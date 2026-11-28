@@ -1,0 +1,490 @@
+{
+  "id": "2026-11-29-21h-pezinho",
+  "tipo": "conceito",
+  "tema": "pezinho",
+  "titulo": "O que é o pezinho do cabelo",
+  "legenda": "Todo mundo pede o pezinho. Mas o que é? 💈\n\nPezinho é o acabamento da linha da nuca, onde o cabelo termina no pescoço. Ele pode ser:\n\n• Quadrado.\n• Arredondado.\n• Em degradê, sumindo aos poucos.\n\nÉ o primeiro lugar onde o corte começa a parecer velho, porque o pelo do pescoço cresce rápido.\n\nSalva pra pedir certo no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nE o seu pezinho, é quadrado, arredondado ou degradê?",
+  "falas": [
+    {
+      "texto": "Todo mundo pede o pezinho. Mas o que é?"
+    },
+    {
+      "texto": "Parece detalhe pequeno. Mas muda o corte inteiro."
+    },
+    {
+      "texto": "Vem comigo que eu explico em um minuto."
+    },
+    {
+      "texto": "Primeiro: onde fica o pezinho?"
+    },
+    {
+      "texto": "Na nuca, na parte de trás do pescoço."
+    },
+    {
+      "texto": "Pezinho é o acabamento da linha da nuca."
+    },
+    {
+      "texto": "É onde o cabelo termina no pescoço."
+    },
+    {
+      "texto": "Agora o segundo ponto: ele tem formatos."
+    },
+    {
+      "texto": "Pode ser quadrado."
+    },
+    {
+      "texto": "Pode ser arredondado."
+    },
+    {
+      "texto": "Ou em degradê, sumindo aos poucos."
+    },
+    {
+      "texto": "O quadrado tem cantos marcados."
+    },
+    {
+      "texto": "O arredondado faz uma curva na nuca."
+    },
+    {
+      "texto": "E o degradê não tem linha: o cabelo some aos poucos."
+    },
+    {
+      "texto": "Agora testa você. Esse aqui é qual?"
+    },
+    {
+      "texto": "Linha reta com cantos? É o quadrado."
+    },
+    {
+      "texto": "E esse, em curva? É o arredondado."
+    },
+    {
+      "texto": "E esse que some aos poucos? É o degradê."
+    },
+    {
+      "texto": "Terceiro ponto: por que todo mundo fala dele?"
+    },
+    {
+      "texto": "O pezinho é o primeiro lugar onde o corte parece velho."
+    },
+    {
+      "texto": "Porque o pelo do pescoço cresce rápido."
+    },
+    {
+      "texto": "Por isso tem cliente que volta só pra isso."
+    },
+    {
+      "texto": "Agora você pede o seu pezinho pelo nome."
+    },
+    {
+      "texto": "Salva esse vídeo pra mostrar no próximo corte."
+    },
+    {
+      "texto": "Entre um corte e outro, tem cliente que só quer o pezinho."
+    },
+    {
+      "texto": "Serviço rápido também merece horário."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente abre o link, escolhe o serviço e vê só os horários livres."
+    },
+    {
+      "texto": "Coloca o nome, confirma, e o horário cai na sua agenda."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Se ele cancelar ou remarcar pelo link, você recebe o aviso."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Até o pezinho tem horário."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "E o seu pezinho, é quadrado, arredondado ou degradê? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "nuca",
+    "pescoço",
+    "quadrado",
+    "arredondado",
+    "rápido",
+    "monta"
+  ],
+  "ponte": "25",
+  "fio": "27",
+  "cenas": [
+    {
+      "tipo": "corte",
+      "de": "1",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "1:pezinho",
+          "estilo": "pezinho",
+          "rotulo": "O pezinho"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Detalhe pequeno.",
+        "Muda tudo."
+      ],
+      "destaque": [
+        "tudo."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "3",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "3:explico",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "Onde fica",
+        "o pezinho?"
+      ],
+      "destaque": [
+        "pezinho?"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "corte",
+      "de": "5",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "5:nuca",
+          "estilo": "pezinho",
+          "rotulo": "Na nuca"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "6",
+      "linhas": [
+        "Acabamento da",
+        "linha da nuca."
+      ],
+      "destaque": [
+        "acabamento"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "objeto",
+      "de": "7",
+      "objeto": "maquina",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "7:termina",
+          "texto": "Onde o cabelo termina"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "8",
+      "titulo": "Os formatos",
+      "passos": [
+        {
+          "em": "9:quadrado",
+          "texto": "Quadrado"
+        },
+        {
+          "em": "10:arredondado",
+          "texto": "Arredondado"
+        },
+        {
+          "em": "11:degradê",
+          "texto": "Em degradê"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "12",
+      "esquerda": {
+        "titulo": "Quadrado",
+        "itens": [
+          "Cantos marcados"
+        ],
+        "objeto": "navalha"
+      },
+      "direita": {
+        "titulo": "Arredondado",
+        "itens": [
+          "Faz uma curva"
+        ],
+        "objeto": "maquina"
+      },
+      "revela": [
+        "12:cantos",
+        "13:curva"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "Degradê:",
+        "sem linha."
+      ],
+      "destaque": [
+        "sem"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "15",
+      "titulo": "Qual é qual?",
+      "passos": [
+        {
+          "em": "15:testa",
+          "texto": "Agora testa você"
+        },
+        {
+          "em": "16:quadrado",
+          "texto": "Reta, com cantos: quadrado"
+        },
+        {
+          "em": "17:arredondado",
+          "texto": "Em curva: arredondado"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "18",
+      "personagem": "ze",
+      "estilos": [
+        {
+          "em": "18:esse",
+          "estilo": "degrade-baixo",
+          "rotulo": "E esse?"
+        },
+        {
+          "em": "18:degradê",
+          "estilo": "degrade-baixo",
+          "rotulo": "Degradê!"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Por que todo",
+        "mundo fala dele?"
+      ],
+      "destaque": [
+        "fala"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "texto",
+      "de": "20",
+      "linhas": [
+        "O primeiro lugar",
+        "que parece velho."
+      ],
+      "destaque": [
+        "velho."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "21",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "21:rápido",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "22",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "22:volta",
+        "rotulo": "Só o pezinho",
+        "titulo": "Passo rapidinho",
+        "texto": "pra acertar a nuca"
+      },
+      "reacoes": [
+        {
+          "em": "22:volta",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "23",
+      "linhas": [
+        "Agora você pede",
+        "pelo nome."
+      ],
+      "destaque": [
+        "nome."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "passos",
+      "de": "24",
+      "titulo": "Pezinho",
+      "passos": [
+        {
+          "em": "24:Salva",
+          "texto": "Salva esse vídeo"
+        },
+        {
+          "em": "24:mostrar",
+          "texto": "Mostra no próximo corte"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "25",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "mensagens": [
+        {
+          "em": "25:só",
+          "de": "Diego",
+          "texto": "Tem horário pro pezinho?"
+        },
+        {
+          "em": "26:horário",
+          "de": "Lucas",
+          "texto": "Dá pra hoje?"
+        }
+      ],
+      "olhaCelular": "26:horário",
+      "reacoes": [
+        {
+          "em": "26:rápido",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "27",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "21:05",
+        "toques": {
+          "servico": "28:escolhe",
+          "dia": "28:vê",
+          "horario": "28:livres",
+          "nome": "29:nome",
+          "confirmar": "29:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "27:agenda",
+          "texto": "O pezinho também marca pelo link"
+        },
+        {
+          "em": "28:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "30:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "31",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "20:15",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "31:aviso",
+            "tipo": "cancelado",
+            "nome": "Davi Rocha",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "32",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "33:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "34"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "32:manda",
+      "ate": "33:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "33:monta",
+      "ate": "33:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

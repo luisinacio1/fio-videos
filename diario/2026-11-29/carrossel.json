@@ -1,0 +1,20 @@
+{
+  "id": "2026-11-29-carrossel-fidelizacao-erros-que-afastam",
+  "tema": "fidelizacao-erros-que-afastam",
+  "rotulo": "Fidelização",
+  "legenda": "Cliente fiel não aparece por sorte. Ele volta porque você cuidou dele.\n\nO Sebrae Paraná aponta erros que afastam o cliente no ramo da beleza: não ter uma base com os dados dos clientes, não chamar o cliente pelo nome, não entregar nenhuma experiência e não perguntar se ele ficou satisfeito. Numa barbearia, oferecer um bom atendimento é essencial, não um luxo.\n\nFontes: Sebrae Paraná e blog da Cielo.\n\nLink na bio pra testar 7 dias grátis.\n\nQual desses erros você já cometeu sem perceber?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Os erros que fazem o cliente não voltar", "curiosidade": "Quase todo barbeiro comete um.", "ilustracao": { "personagem": "juninho" } },
+    { "tipo": "texto", "titulo": "O Sebrae lista os erros que afastam o fiel", "paragrafos": ["Não ter uma base com os dados dos seus clientes é um deles.", "Outro erro da lista: não chamar o cliente pelo nome."], "puxada": "E tem mais dois erros.", "fonte": "Sebrae Paraná" },
+    { "tipo": "texto", "titulo": "Na sua barbearia, é o detalhe que pesa", "paragrafos": ["O Sebrae também cita não entregar nenhuma experiência.", "E não perguntar se o cliente ficou satisfeito.", "Numa barbearia, um bom atendimento é essencial, não um luxo."], "puxada": "O que fazer, então?", "fonte": "Sebrae Paraná e blog da Cielo" },
+    { "tipo": "lista", "titulo": "4 jeitos de segurar o cliente fiel", "itens": [
+      { "termo": "Anote", "texto": "nome e telefone de cada cliente." },
+      { "termo": "Nome", "texto": "chame sempre o cliente pelo nome." },
+      { "termo": "Pergunte", "texto": "se ficou do jeito que ele queria." },
+      { "termo": "Converse", "texto": "com o cliente fora da cadeira também." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "compara", "titulo": "Cliente de passagem ou cliente fiel?", "a": { "rotulo": "Sem cuidado", "linhas": ["Ninguém sabe o nome", "Ninguém pergunta nada", "Ele corta com outro"] }, "b": { "rotulo": "Com cuidado", "linhas": ["Chamado pelo nome", "Perguntou se gostou", "Volta e indica"] } },
+    { "tipo": "tela", "tela": { "nome": "lembretes" }, "frase": "No Fio, às 18h a lista de amanhã vem com a mensagem pronta. Você envia num toque." },
+    { "tipo": "fecho", "frase": "Falar com o cliente fica fácil. O Fio cuida da sua agenda." }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "id": "2026-11-29-18h-figaro-barbeiro-de-sevilha",
+  "tipo": "atracao-2d",
+  "tema": "figaro-barbeiro-de-sevilha",
+  "titulo": "O barbeiro mais famoso da ópera",
+  "legenda": "A ópera do barbeiro foi vaiada na estreia. 🎭\n\nO Barbeiro de Sevilha é uma ópera do italiano Gioachino Rossini, baseada numa comédia de Beaumarchais. Estreou em Roma, no Teatro Argentina, em 20 de fevereiro de 1816, e foi um fracasso: a plateia vaiou o espetáculo inteiro. Rossini compôs toda a música em menos de três semanas. O protagonista, Fígaro, é o barbeiro da cidade, que sempre dá um jeito de entrar em todos os planos e intrigas. A ária \"Largo al factotum\", cantada por ele, é provavelmente a mais famosa da ópera.\n\nFonte: verbete \"O Barbeiro de Sevilha\" (Wikipédia em português).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nSe você fosse o Fígaro, qual seria o seu plano?",
+  "falas": [
+    {
+      "texto": "A ópera do barbeiro foi vaiada na estreia."
+    },
+    {
+      "texto": "Estamos em Roma, em fevereiro de 1816."
+    },
+    {
+      "texto": "A plateia está lotada, esperando uma ópera nova."
+    },
+    {
+      "texto": "O nome dela: O Barbeiro de Sevilha."
+    },
+    {
+      "texto": "Só que a noite não saiu como o compositor queria."
+    },
+    {
+      "texto": "Bora ver o que aconteceu."
+    },
+    {
+      "texto": "A ópera é do italiano Gioachino Rossini."
+    },
+    {
+      "texto": "Ela é baseada numa comédia de Beaumarchais."
+    },
+    {
+      "texto": "Rossini compôs toda a música em menos de três semanas."
+    },
+    {
+      "texto": "Três semanas. Uma ópera inteira."
+    },
+    {
+      "texto": "A estreia foi no Teatro Argentina, em Roma."
+    },
+    {
+      "texto": "No dia vinte de fevereiro de 1816."
+    },
+    {
+      "texto": "E foi um fracasso: a plateia vaiou o espetáculo inteiro."
+    },
+    {
+      "texto": "O espetáculo inteiro, do começo ao fim."
+    },
+    {
+      "texto": "Mas a história tem um herói: o barbeiro, o Fígaro."
+    },
+    {
+      "texto": "Ele é o barbeiro da cidade."
+    },
+    {
+      "texto": "E sempre dá um jeito de entrar em todos os planos e intrigas."
+    },
+    {
+      "texto": "Ou seja: na ópera, o barbeiro está no meio de tudo."
+    },
+    {
+      "texto": "E a ária mais famosa é a dele: Largo al factotum."
+    },
+    {
+      "texto": "Provavelmente a mais famosa da ópera inteira."
+    },
+    {
+      "texto": "Uma estreia vaiada, e o barbeiro virou o centro da história."
+    },
+    {
+      "texto": "Fígaro guardava a cidade inteira na cabeça."
+    },
+    {
+      "texto": "Barbeiro de verdade não precisa disso: a agenda guarda os horários e mostra quem lembrar."
+    },
+    {
+      "texto": "Por isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca sozinho, pelo link."
+    },
+    {
+      "texto": "Escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Seu dia fica numa tela só, na agenda do dia e da semana."
+    },
+    {
+      "texto": "Na véspera, a lista de quem lembrar. A mensagem vem pronta, é só enviar."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A agenda que guarda o dia pra você."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Se você fosse o Fígaro, qual seria o seu plano? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Roma",
+    "Rossini",
+    "vaiou",
+    "Fígaro",
+    "ária",
+    "agenda"
+  ],
+  "ponte": "22",
+  "fio": "24",
+  "cenas": [
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "1:vaiada",
+          "boca": "torta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Roma,",
+        "fevereiro de 1816."
+      ],
+      "destaque": [
+        "Roma,"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "3",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "3:lotada",
+          "boca": "sorriso"
+        },
+        {
+          "em": "4:Sevilha",
+          "boca": "aberta"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "5",
+      "linhas": [
+        "A noite não saiu",
+        "como ele queria."
+      ],
+      "destaque": [
+        "não"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "7",
+      "marcos": [
+        {
+          "em": "7",
+          "ano": "Itália",
+          "texto": "Ópera de Gioachino Rossini",
+          "objeto": "pente"
+        },
+        {
+          "em": "8:comédia",
+          "ano": "Base",
+          "texto": "Comédia de Beaumarchais",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "9:três",
+          "ano": "3 semanas",
+          "texto": "Toda a música composta",
+          "objeto": "navalha"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "10",
+      "linhas": [
+        "Três semanas.",
+        "Uma ópera inteira."
+      ],
+      "destaque": [
+        "Três"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "passos",
+      "de": "11",
+      "titulo": "A estreia",
+      "passos": [
+        {
+          "em": "11:Teatro",
+          "texto": "Teatro Argentina, em Roma"
+        },
+        {
+          "em": "12:fevereiro",
+          "texto": "20 de fevereiro de 1816"
+        },
+        {
+          "em": "13:vaiou",
+          "texto": "A plateia vaiou tudo"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "Do começo",
+        "ao fim."
+      ],
+      "destaque": [
+        "fim."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "15:herói",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "16:cidade",
+          "boca": "aberta"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "17",
+      "objeto": "navalha",
+      "fundo": "acento",
+      "etiquetas": [
+        {
+          "em": "17:planos",
+          "texto": "Entra em todos os planos"
+        },
+        {
+          "em": "17:intrigas",
+          "texto": "E em todas as intrigas"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "18",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "18:tudo",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Largo al factotum:",
+        "a ária mais famosa."
+      ],
+      "destaque": [
+        "famosa."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "texto",
+      "de": "21",
+      "linhas": [
+        "Estreia vaiada.",
+        "Barbeiro no centro."
+      ],
+      "destaque": [
+        "centro."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "22",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "22:cabeça",
+          "boca": "torta",
+          "olhar": "cima"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "23",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "23:agenda",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "24",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "17:30",
+        "toques": {
+          "servico": "25:marca",
+          "dia": "26:vê",
+          "horario": "26:livres",
+          "nome": "26:confirma",
+          "confirmar": "26:fim"
+        }
+      },
+      "frases": [
+        {
+          "em": "25:marca",
+          "texto": "Cliente marca sozinho pelo link"
+        },
+        {
+          "em": "26:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "26:confirma",
+          "texto": "O horário cai na sua agenda"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "27",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Matheus Lima",
+          "em": "27:dia"
+        }
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "28",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "28:pronta",
+            "enviar": "28:enviar"
+          }
+        ],
+        "todos": "28:enviar"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "29",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "30:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "31"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "29:manda",
+      "ate": "30:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "30:monta",
+      "ate": "30:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

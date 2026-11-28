@@ -1,0 +1,471 @@
+{
+  "id": "2026-11-29-11h-ronaldo-cascao",
+  "tipo": "atracao-2d",
+  "tema": "ronaldo-cascao",
+  "titulo": "O corte que mudou o assunto na Copa de 2002",
+  "legenda": "O corte do Ronaldo em 2002 escondia uma dor. ⚽\n\nNa Copa de 2002, antes da semifinal contra a Turquia, Ronaldo apareceu com o corte que ficou conhecido como Cascão. Ele sentia uma dor forte no adutor da coxa e era dúvida para o jogo. Em 2017, contou ao jornal The Sun: \"Minha virilha estava doendo. Eu estava apenas 60%. Então, raspei a cabeça\". À TV Globo, disse que o cabelo ajudou muito na semifinal: \"uma estratégia de marketing\". Na semifinal, um biquinho de Ronaldo na bola, no começo do segundo tempo, deu o gol que levou o Brasil à final, e ele manteve o corte para a decisão contra a Alemanha.\n\nFonte: reportagem da Trivela, \"Quando o biquinho do Cascão colocou o Brasil na final da Copa do Mundo\".\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual corte da seleção você já pediu?",
+  "falas": [
+    {
+      "texto": "O corte do Ronaldo em 2002 escondia uma dor."
+    },
+    {
+      "texto": "Copa de 2002. O Brasil na semifinal, contra a Turquia."
+    },
+    {
+      "texto": "E o Ronaldo aparece com um corte que ninguém esperava."
+    },
+    {
+      "texto": "O famoso Cascão. Cabeça raspada, só um biquinho na frente."
+    },
+    {
+      "texto": "Todo mundo falou do corte. Mas por que ele fez aquilo?"
+    },
+    {
+      "texto": "Bora ver essa história."
+    },
+    {
+      "texto": "Antes da semifinal, o Ronaldo era dúvida para o jogo."
+    },
+    {
+      "texto": "Ele sentia uma dor forte no adutor da coxa."
+    },
+    {
+      "texto": "Anos depois, em 2017, ele contou tudo ao jornal The Sun."
+    },
+    {
+      "texto": "Disse assim: minha virilha estava doendo. Eu estava apenas sessenta por cento."
+    },
+    {
+      "texto": "E completou: então, raspei a cabeça."
+    },
+    {
+      "texto": "Ou seja: o corte nasceu de uma dor."
+    },
+    {
+      "texto": "Já à TV Globo, ele contou de outro jeito."
+    },
+    {
+      "texto": "Disse que o cabelo ajudou muito na semifinal."
+    },
+    {
+      "texto": "E chamou aquilo de estratégia de marketing."
+    },
+    {
+      "texto": "Resultado: o assunto virou o cabelo."
+    },
+    {
+      "texto": "Aí veio o jogo. Começo do segundo tempo."
+    },
+    {
+      "texto": "Um biquinho do Ronaldo na bola deu o gol."
+    },
+    {
+      "texto": "O gol que levou o Brasil à final."
+    },
+    {
+      "texto": "E ele manteve o corte para a decisão contra a Alemanha."
+    },
+    {
+      "texto": "Um corte mudou a conversa de um país."
+    },
+    {
+      "texto": "Na barbearia, a conversa que cansa é outra: tem horário? O dia inteiro, no WhatsApp."
+    },
+    {
+      "texto": "Por isso existe o Fio. O cliente marca sozinho, pelo link."
+    },
+    {
+      "texto": "Escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Ninguém te manda mensagem no meio do corte."
+    },
+    {
+      "texto": "No seu celular, chega o aviso: novo agendamento."
+    },
+    {
+      "texto": "E cada horário cai na sua agenda do dia."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O link responde por você."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual corte da seleção você já pediu? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Turquia",
+    "Cascão",
+    "adutor",
+    "marketing",
+    "biquinho",
+    "final"
+  ],
+  "ponte": "21",
+  "fio": "23",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:corte",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "1:dor",
+          "boca": "torta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Copa de 2002.",
+        "Semifinal."
+      ],
+      "destaque": [
+        "Semifinal."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "corte",
+      "de": "3",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "3:corte",
+          "estilo": "social",
+          "rotulo": "O corte de sempre"
+        },
+        {
+          "em": "4:Cascão",
+          "estilo": "navalhado",
+          "rotulo": "O Cascão"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "5",
+      "linhas": [
+        "Por que ele",
+        "fez aquilo?"
+      ],
+      "destaque": [
+        "fez"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "7",
+      "titulo": "Antes da semifinal",
+      "passos": [
+        {
+          "em": "7:dúvida",
+          "texto": "Dúvida para o jogo"
+        },
+        {
+          "em": "8:dor",
+          "texto": "Dor forte no adutor da coxa"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "9",
+      "marcos": [
+        {
+          "em": "9:Anos",
+          "ano": "2002",
+          "texto": "O Cascão na Copa",
+          "objeto": "maquina"
+        },
+        {
+          "em": "9:jornal",
+          "ano": "2017",
+          "texto": "Conta tudo ao The Sun",
+          "objeto": "pente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "10",
+      "linhas": [
+        "\"Eu estava",
+        "apenas 60%.\""
+      ],
+      "destaque": [
+        "60%."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "\"Então,",
+        "raspei a cabeça.\""
+      ],
+      "destaque": [
+        "raspei"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "12",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "12:dor",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "13",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "13:TV",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "14:ajudou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "15",
+      "linhas": [
+        "\"Uma estratégia",
+        "de marketing.\""
+      ],
+      "destaque": [
+        "marketing.\""
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "16",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "16:cabelo",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "17",
+      "titulo": "A semifinal",
+      "passos": [
+        {
+          "em": "17:segundo",
+          "texto": "Começo do segundo tempo"
+        },
+        {
+          "em": "18:biquinho",
+          "texto": "Biquinho na bola: gol"
+        },
+        {
+          "em": "19:final",
+          "texto": "O Brasil vai à final"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "20",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "20:manteve",
+          "estilo": "navalhado",
+          "rotulo": "Manteve para a decisão"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "21",
+      "linhas": [
+        "Um corte mudou",
+        "a conversa."
+      ],
+      "destaque": [
+        "conversa."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "22",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "mensagens": [
+        {
+          "em": "22:horário",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        },
+        {
+          "em": "22:dia",
+          "de": "Lucas",
+          "texto": "E amanhã?"
+        },
+        {
+          "em": "22:WhatsApp",
+          "de": "Pedro",
+          "texto": "Quanto é a barba?"
+        }
+      ],
+      "olhaCelular": "22:horário",
+      "reacoes": [
+        {
+          "em": "22:cansa",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "23",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "11:30",
+        "toques": {
+          "servico": "24:serviço",
+          "dia": "24:vê",
+          "horario": "24:livres",
+          "nome": "24:confirma",
+          "confirmar": "25:meio"
+        }
+      },
+      "frases": [
+        {
+          "em": "23:marca",
+          "texto": "Cliente marca sozinho pelo link"
+        },
+        {
+          "em": "24:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "25:mensagem",
+          "texto": "Sem mensagem no meio do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:06",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "26:aviso",
+            "tipo": "novo",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "27",
+      "entrada": "subir",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Davi Rocha",
+          "em": "27:horário"
+        }
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "28",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "29:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "30"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "28:manda",
+      "ate": "29:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "29:monta",
+      "ate": "29:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

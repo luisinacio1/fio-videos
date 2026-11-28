@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Lembretes",
+      "quadros": [
+        { "tipo": "dor", "titulo": "Mandar lembrete pra cada cliente dá trabalho. Aí ninguém lembra.", "destaque": "ninguém lembra", "personagem": "juninho", "boca": "torta" },
+        { "tipo": "prova", "titulo": "Às 18h, a lista de quem lembrar. Mensagem pronta.", "destaque": "Mensagem pronta", "tela": { "nome": "aviso", "aviso": { "tipo": "lembretes", "quantidade": 4 }, "hora": "18:00", "data": "segunda-feira, 2 de novembro" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Um toque por cliente, e você envia. A gente monta pra você.", "destaque": "A gente monta pra você" }
+      ]
+    }
+  ]
+}

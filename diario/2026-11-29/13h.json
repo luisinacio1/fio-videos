@@ -1,0 +1,446 @@
+{
+  "id": "2026-11-29-13h-corte-antes-de-data-importante",
+  "tipo": "dica",
+  "tema": "corte-antes-de-data-importante",
+  "titulo": "Quando cortar o cabelo antes de casamento, formatura ou entrevista",
+  "legenda": "Vai ter casamento? Não corte o cabelo na véspera. 💈\n\nTrês coisas pra lembrar antes de uma data importante:\n\n• Corte com degradê fica mais natural de dois a cinco dias depois, quando a marca da máquina suaviza.\n• Cortar em cima da hora não deixa tempo para ajustar se algo não ficar como você queria.\n• Em época de festa, os horários somem rápido: marque com uma ou duas semanas de antecedência.\n\nSalva pra usar antes do próximo evento.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual foi o corte mais em cima da hora da sua vida?",
+  "falas": [
+    {
+      "texto": "Vai ter casamento? Não corte o cabelo na véspera."
+    },
+    {
+      "texto": "Casamento, formatura, entrevista: todo mundo quer o cabelo no ponto."
+    },
+    {
+      "texto": "Só que a hora de cortar importa mais do que parece."
+    },
+    {
+      "texto": "São três coisas pra lembrar. Salva esse vídeo."
+    },
+    {
+      "texto": "Primeira: o degradê fica mais natural depois."
+    },
+    {
+      "texto": "De dois a cinco dias depois do corte."
+    },
+    {
+      "texto": "É quando a marca da máquina suaviza."
+    },
+    {
+      "texto": "Cortou hoje e o evento é amanhã? A marca da máquina ainda não suavizou."
+    },
+    {
+      "texto": "Segunda: não corte em cima da hora."
+    },
+    {
+      "texto": "Porque cortar em cima da hora não deixa tempo para ajustar."
+    },
+    {
+      "texto": "Se algo não ficar como você queria, não dá mais tempo de acertar."
+    },
+    {
+      "texto": "Terceira: marque cedo."
+    },
+    {
+      "texto": "Em época de festa, os horários somem rápido."
+    },
+    {
+      "texto": "Marque com uma ou duas semanas de antecedência."
+    },
+    {
+      "texto": "Recapitulando: corte de dois a cinco dias antes."
+    },
+    {
+      "texto": "Nunca em cima da hora. E marque com antecedência."
+    },
+    {
+      "texto": "Assim dá tempo de ajustar, e o cabelo está natural no grande dia."
+    },
+    {
+      "texto": "Data importante não combina com: vou ver se tem horário."
+    },
+    {
+      "texto": "Em época de festa, o horário que você queria já foi."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Você abre o link e escolhe o serviço."
+    },
+    {
+      "texto": "Vê só os horários livres, coloca o nome e confirma."
+    },
+    {
+      "texto": "Sem mandar mensagem. O horário é seu."
+    },
+    {
+      "texto": "No dia, você pode receber o aviso: seu horário é hoje."
+    },
+    {
+      "texto": "Não vai dar? Você mesmo cancela ou remarca pelo link."
+    },
+    {
+      "texto": "E, barbeiro, ainda anota no caderno? Manda sua lista no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Marque cedo, corte sem susto."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual foi o corte mais em cima da hora da sua vida? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "casamento",
+    "degradê",
+    "máquina",
+    "antecedência",
+    "aviso",
+    "monta"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "corte",
+      "de": "1",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "1:casamento",
+          "estilo": "degrade-medio",
+          "rotulo": "Corte na véspera"
+        },
+        {
+          "em": "1:véspera",
+          "estilo": "degrade-alto",
+          "rotulo": "Marca ainda forte"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "2:formatura",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "2:ponto",
+          "boca": "aberta"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "A hora de cortar",
+        "importa."
+      ],
+      "destaque": [
+        "hora"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "Coisas pra lembrar.",
+        "Salva esse vídeo."
+      ],
+      "destaque": [
+        "Salva"
+      ],
+      "fundo": "escuro",
+      "numero": {
+        "de": 0,
+        "ate": 3,
+        "em": "4:três"
+      }
+    },
+    {
+      "tipo": "corte",
+      "de": "5",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "5:degradê",
+          "estilo": "degrade-alto",
+          "rotulo": "Dia do corte"
+        },
+        {
+          "em": "6:cinco",
+          "estilo": "degrade-medio",
+          "rotulo": "2 a 5 dias depois"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "7",
+      "objeto": "maquina",
+      "fundo": "acento",
+      "etiquetas": [
+        {
+          "em": "7:marca",
+          "texto": "A marca da máquina"
+        },
+        {
+          "em": "7:suaviza",
+          "texto": "Suaviza com os dias"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "8",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "8:amanhã",
+        "rotulo": "Evento",
+        "titulo": "Cortei hoje",
+        "texto": "a marca ficou"
+      },
+      "reacoes": [
+        {
+          "em": "8:amanhã",
+          "boca": "torta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "9",
+      "linhas": [
+        "Em cima da hora?",
+        "Não."
+      ],
+      "destaque": [
+        "Não."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "10:ajustar",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "11:queria",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "Marque cedo."
+      ],
+      "destaque": [
+        "cedo."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "compara",
+      "de": "13",
+      "esquerda": {
+        "titulo": "Em cima da hora",
+        "itens": [
+          "Horários sumiram",
+          "Sem tempo de ajustar"
+        ],
+        "objeto": "pente"
+      },
+      "direita": {
+        "titulo": "Com antecedência",
+        "itens": [
+          "1 a 2 semanas antes",
+          "Horário garantido"
+        ],
+        "objeto": "tesoura"
+      },
+      "vencedor": "direita",
+      "revela": [
+        "13:somem",
+        "14:antecedência",
+        "14:semanas"
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "15",
+      "titulo": "Antes do evento",
+      "passos": [
+        {
+          "em": "15:dias",
+          "texto": "Corte de 2 a 5 dias antes"
+        },
+        {
+          "em": "16:Nunca",
+          "texto": "Nunca em cima da hora"
+        },
+        {
+          "em": "16:antecedência",
+          "texto": "Marque com antecedência"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "17:natural",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "mensagens": [
+        {
+          "em": "18:vou",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        },
+        {
+          "em": "19:horário",
+          "de": "Lucas",
+          "texto": "Tem horário sábado?"
+        }
+      ],
+      "olhaCelular": "18:horário",
+      "reacoes": [
+        {
+          "em": "19:foi",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "12:50",
+        "toques": {
+          "servico": "21:serviço",
+          "dia": "22:Vê",
+          "horario": "22:livres",
+          "nome": "22:nome",
+          "confirmar": "22:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:link",
+          "texto": "Marque cedo pelo link"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:seu",
+          "texto": "Sem mensagem: o horário é seu"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "09:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:aviso",
+            "tipo": "cliente",
+            "hora": "10:00",
+            "quando": "hoje"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "11:42",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:cancela",
+            "tipo": "cancelado",
+            "nome": "Davi Rocha",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}
