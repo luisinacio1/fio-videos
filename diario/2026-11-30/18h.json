@@ -1,0 +1,359 @@
+{
+  "id": "2026-11-30-18h-olivier-le-daim",
+  "tipo": "atracao-2d",
+  "tema": "olivier-le-daim",
+  "titulo": "O barbeiro que virou conde e conselheiro do rei da França",
+  "legenda": "Um barbeiro que o rei da França ouvia. Olivier le Daim nasceu por volta de 1428, em Tielt, na Flandres, de família modesta. Foi para Paris e virou barbeiro e criado de confiança do rei Luís XI. Em 1474 recebeu título de nobreza e o nome Le Daim; em 1477 virou conde de Meulan. Nesse mesmo ano, o rei o mandou à Borgonha para influenciar Maria de Borgonha: zombaram dele e ele foi expulso de Gante. Depois da morte do rei, foi preso, julgado e enforcado em Montfaucon, em 21 de maio de 1484. 💈\n\nFonte: verbete \"Olivier le Daim\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQue história você já ouviu na cadeira do barbeiro?",
+  "falas": [
+    {
+      "texto": "Um barbeiro que o rei da França ouvia."
+    },
+    {
+      "texto": "Ele nasceu de família modesta e virou conde."
+    },
+    {
+      "texto": "Mas a história acaba mal."
+    },
+    {
+      "texto": "Bora conhecer o Olivier le Daim, o barbeiro do rei."
+    },
+    {
+      "texto": "Ele nasceu por volta de 1428, em Tielt, na Flandres."
+    },
+    {
+      "texto": "A família dele era modesta, sem nobreza."
+    },
+    {
+      "texto": "Foi pra Paris e virou barbeiro."
+    },
+    {
+      "texto": "E não era um barbeiro qualquer."
+    },
+    {
+      "texto": "Virou criado de confiança do rei Luís Onze."
+    },
+    {
+      "texto": "Em 1474, recebeu um título de nobreza."
+    },
+    {
+      "texto": "E ganhou o nome Le Daim."
+    },
+    {
+      "texto": "Em 1477, virou conde de Meulan."
+    },
+    {
+      "texto": "Um barbeiro, de origem modesta, virando conde."
+    },
+    {
+      "texto": "No mesmo ano, o rei mandou ele à Borgonha."
+    },
+    {
+      "texto": "A missão era influenciar Maria de Borgonha."
+    },
+    {
+      "texto": "Só que zombaram dele."
+    },
+    {
+      "texto": "E ele foi expulso de Gante."
+    },
+    {
+      "texto": "Aí o rei morreu, e a sorte dele virou."
+    },
+    {
+      "texto": "E o barbeiro foi preso e julgado."
+    },
+    {
+      "texto": "No fim, acabou enforcado em Montfaucon, em 21 de maio de 1484."
+    },
+    {
+      "texto": "O barbeiro do rei ouvia segredos porque o cliente confiava nele."
+    },
+    {
+      "texto": "Hoje essa confiança aparece em coisa pequena: o cliente que avisa quando não vai dar, em vez de sumir."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Quem não vai poder ir cancela pelo link, e você recebe o aviso."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Quem avisa, não some."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Que história você já ouviu na cadeira do barbeiro? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Flandres",
+    "Paris",
+    "Meulan",
+    "Borgonha",
+    "Montfaucon",
+    "lembrar"
+  ],
+  "ponte": "21",
+  "fio": "23",
+  "cenas": [
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "1:rei",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "De barbeiro",
+        "a conde."
+      ],
+      "destaque": [
+        "conde."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Mas a história",
+        "acaba mal."
+      ],
+      "destaque": [
+        "mal."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "5",
+      "marcos": [
+        {
+          "em": "5:nasceu",
+          "ano": "1428",
+          "texto": "Nasce em Tielt, Flandres",
+          "objeto": "navalha"
+        },
+        {
+          "em": "7:Paris",
+          "ano": "Paris",
+          "texto": "Vira barbeiro do rei",
+          "objeto": "pincel"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "8",
+      "objeto": "cadeiraAntiga",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "9:criado",
+          "texto": "Criado de confiança"
+        },
+        {
+          "em": "9:Luís",
+          "texto": "Rei Luís Onze"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "10",
+      "marcos": [
+        {
+          "em": "10:recebeu",
+          "ano": "1474",
+          "texto": "Título de nobreza",
+          "objeto": "pomada"
+        },
+        {
+          "em": "12:conde",
+          "ano": "1477",
+          "texto": "Conde de Meulan",
+          "objeto": "navalha"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "14",
+      "titulo": "A missão na Borgonha",
+      "passos": [
+        {
+          "em": "14:Borgonha",
+          "texto": "O rei manda ele à Borgonha"
+        },
+        {
+          "em": "15:influenciar",
+          "texto": "Influenciar Maria de Borgonha"
+        },
+        {
+          "em": "16:zombaram",
+          "texto": "Zombaram dele"
+        },
+        {
+          "em": "17:expulso",
+          "texto": "Expulso de Gante"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "18",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "19:preso",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "20",
+      "linhas": [
+        "Montfaucon.",
+        "21 de maio de 1484."
+      ],
+      "destaque": [
+        "Montfaucon."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "21",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "21:segredos",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "22",
+      "personagem": "matheus",
+      "mensagem": {
+        "em": "22:avisa",
+        "para": "Rafa",
+        "texto": "Hoje não vou conseguir ir. Posso remarcar?"
+      },
+      "reacoes": [
+        {
+          "em": "22:sumir",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "23",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "24:lista",
+            "enviar": "25:enviar"
+          }
+        ]
+      },
+      "frases": [
+        {
+          "em": "23:agenda",
+          "texto": "A agenda do barbeiro, no celular"
+        },
+        {
+          "em": "24:lista",
+          "texto": "Lista de quem lembrar, às 18h"
+        },
+        {
+          "em": "25:pronta",
+          "texto": "Mensagem pronta, você só envia"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "09:12",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "26:cancela",
+            "tipo": "cancelado",
+            "nome": "Matheus Lima",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "27",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "28:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "29"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "27:manda",
+      "ate": "28:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "28:monta",
+      "ate": "28:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

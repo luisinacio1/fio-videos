@@ -1,0 +1,430 @@
+{
+  "id": "2026-11-30-08h-semana-do-barbeiro",
+  "tipo": "dica",
+  "tema": "semana-do-barbeiro",
+  "titulo": "Como o barbeiro pode organizar a semana",
+  "legenda": "Sua semana tem dia forte e dia fraco. Organizar em cima disso muda o jeito de trabalhar: 💈\n\n1. Olhe quais dias lotam e quais ficam mais calmos.\n2. Deixe limpar os instrumentos e repor material pro dia mais calmo.\n3. Tenha uma folga fixa na semana: ela ajuda o cliente a decidir quando marcar.\n4. Marque almoço e pausa no horário, pra o dia não virar uma fila sem intervalo.\n\nSalva pra organizar a sua semana.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual dia da sua semana é o mais cheio?",
+  "falas": [
+    {
+      "texto": "Sua semana tem dia forte e dia fraco."
+    },
+    {
+      "texto": "Todo barbeiro sabe quais dias lotam e quais ficam mais calmos."
+    },
+    {
+      "texto": "O segredo é planejar a semana em cima disso. Planejar não é complicar: é saber onde cada coisa cabe."
+    },
+    {
+      "texto": "São quatro coisas. Salva esse vídeo pra lembrar."
+    },
+    {
+      "texto": "Primeira: olhe quais dias lotam e quais ficam calmos."
+    },
+    {
+      "texto": "Dia lotado é cadeira cheia, sem tempo pra mais nada."
+    },
+    {
+      "texto": "Dia calmo é o dia de cuidar do resto. Ninguém precisa fazer tudo no mesmo dia."
+    },
+    {
+      "texto": "Segunda: deixe as tarefas pro dia mais calmo."
+    },
+    {
+      "texto": "Limpar os instrumentos e repor material cabem melhor ali."
+    },
+    {
+      "texto": "Assim, o dia cheio fica livre pra cortar."
+    },
+    {
+      "texto": "Terceira: tenha uma folga fixa na semana."
+    },
+    {
+      "texto": "Ela ajuda o cliente a decidir quando marcar."
+    },
+    {
+      "texto": "Ele já sabe em qual dia você não abre."
+    },
+    {
+      "texto": "Quarta: marque o almoço e a pausa no horário."
+    },
+    {
+      "texto": "Senão o dia vira uma fila sem intervalo. Parece detalhe, mas segura o dia inteiro."
+    },
+    {
+      "texto": "Recapitulando: dia forte e calmo, tarefas, folga fixa e pausa marcada."
+    },
+    {
+      "texto": "Mas pausa, folga e almoço só valem se ninguém marcar em cima deles."
+    },
+    {
+      "texto": "Quando o horário está bloqueado na agenda, ele some do link do cliente."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, o dia e um horário livre."
+    },
+    {
+      "texto": "Coloca o nome e confirma. Almoço e folga bloqueados nem aparecem."
+    },
+    {
+      "texto": "No seu celular, chega o aviso: novo agendamento."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Almoço e folga que ninguém atropela."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual dia da sua semana é o mais cheio? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "semana",
+    "calmo",
+    "folga",
+    "almoço",
+    "bloqueado",
+    "monta"
+  ],
+  "ponte": "17",
+  "fio": "19",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:forte",
+          "boca": "aberta",
+          "olhar": "frente"
+        },
+        {
+          "em": "1:fraco",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "2",
+      "esquerda": {
+        "titulo": "Dia forte",
+        "itens": [
+          "Cadeira lotada",
+          "Sem tempo livre"
+        ],
+        "objeto": "cadeiraAntiga"
+      },
+      "direita": {
+        "titulo": "Dia calmo",
+        "itens": [
+          "Cadeira com folga",
+          "Dá pra respirar"
+        ],
+        "objeto": "pincel"
+      },
+      "revela": [
+        "2:quais",
+        "2:lotam",
+        "2:calmos",
+        "3:segredo"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "Salva esse vídeo."
+      ],
+      "destaque": [
+        "Salva"
+      ],
+      "fundo": "escuro",
+      "numero": {
+        "de": 0,
+        "ate": 4,
+        "em": "4:quatro",
+        "sufixo": " dicas"
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "5",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "6:cheia",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "7",
+      "linhas": [
+        "Dia calmo:",
+        "cuidar do resto."
+      ],
+      "destaque": [
+        "calmo:"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "passos",
+      "de": "8",
+      "titulo": "No dia mais calmo",
+      "passos": [
+        {
+          "em": "8:tarefas",
+          "texto": "As tarefas da semana"
+        },
+        {
+          "em": "9:Limpar",
+          "texto": "Limpar os instrumentos"
+        },
+        {
+          "em": "9:repor",
+          "texto": "Repor material"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "10:cortar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "Uma folga",
+        "fixa."
+      ],
+      "destaque": [
+        "fixa."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "12",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "12:decidir",
+        "rotulo": "O cliente pensa",
+        "titulo": "Quando marcar?",
+        "texto": "o dia de folga já é fixo"
+      },
+      "reacoes": [
+        {
+          "em": "13:sabe",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "Almoço e pausa",
+        "no horário."
+      ],
+      "destaque": [
+        "pausa"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "15:fila",
+          "boca": "torta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "16",
+      "titulo": "Sua semana",
+      "passos": [
+        {
+          "em": "16:forte",
+          "texto": "Dia forte e dia calmo"
+        },
+        {
+          "em": "16:tarefas",
+          "texto": "Tarefas no dia calmo"
+        },
+        {
+          "em": "16:folga",
+          "texto": "Folga fixa"
+        },
+        {
+          "em": "16:pausa",
+          "texto": "Pausa marcada"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "17",
+      "objeto": "cadeiraAntiga",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "17:pausa",
+          "texto": "Pausa"
+        },
+        {
+          "em": "17:folga",
+          "texto": "Folga"
+        },
+        {
+          "em": "17:almoço",
+          "texto": "Almoço"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "18",
+      "linhas": [
+        "Bloqueou?",
+        "Some do link."
+      ],
+      "destaque": [
+        "Some"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "19",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Carlos Prado",
+        "hora": "08:40",
+        "toques": {
+          "servico": "20:serviço",
+          "dia": "20:dia",
+          "horario": "20:livre",
+          "nome": "21:nome",
+          "confirmar": "21:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "19:agenda",
+          "texto": "A agenda do barbeiro, no celular"
+        },
+        {
+          "em": "20:livre",
+          "texto": "Só aparece horário livre"
+        },
+        {
+          "em": "21:folga",
+          "texto": "Almoço e folga não aparecem"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "22",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:06",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "22:aviso",
+            "tipo": "novo",
+            "nome": "Carlos Prado",
+            "servico": "Corte masculino",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "24:mensagem",
+            "enviar": "24:toque"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

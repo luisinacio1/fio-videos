@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Agenda 24h",
+      "quadros": [
+        { "tipo": "dor", "titulo": "23h, cliente no Zap pedindo horário. Você já dormiu.", "destaque": "23h", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "No link, ele vê só os horários livres e marca sozinho.", "destaque": "marca sozinho", "tela": { "nome": "horarios" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Amanhã sua agenda já pode estar no link.", "destaque": "no link" }
+      ]
+    }
+  ]
+}

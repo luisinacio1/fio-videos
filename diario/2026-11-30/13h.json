@@ -1,0 +1,393 @@
+{
+  "id": "2026-11-30-13h-retorno-do-cliente",
+  "tipo": "conceito",
+  "tema": "retorno-do-cliente",
+  "titulo": "O que é retorno do cliente",
+  "legenda": "Retorno do cliente: o que o barbeiro precisa saber. ✂️\n\nRetorno é quando o cliente volta à barbearia depois de um atendimento. Cada tipo de corte tem seu tempo natural de retorno: o curtinho volta antes, o mais longo demora mais. Cliente que passa muito mais tempo que o normal sem voltar costuma ter sumido, e uma mensagem simples pode trazer ele de volta. Pra saber se ele voltou, você precisa lembrar a data do último corte dele.\n\nSalva pra lembrar da próxima vez que um cliente sumir.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nDe quanto em quanto tempo você corta o cabelo?",
+  "falas": [
+    {
+      "texto": "Retorno do cliente: o que o barbeiro precisa saber."
+    },
+    {
+      "texto": "Sabe o cliente que corta, vai embora e some?"
+    },
+    {
+      "texto": "Quase todo barbeiro já viveu isso."
+    },
+    {
+      "texto": "Pra isso existe um termo: retorno."
+    },
+    {
+      "texto": "Retorno é quando o cliente volta à barbearia depois de um atendimento."
+    },
+    {
+      "texto": "Simples assim. Ele cortou, e depois voltou."
+    },
+    {
+      "texto": "Mas cada corte tem o seu tempo natural de retorno."
+    },
+    {
+      "texto": "O corte curtinho volta antes."
+    },
+    {
+      "texto": "O corte mais longo demora mais."
+    },
+    {
+      "texto": "Ou seja: tem cliente que volta rápido, e tem cliente que leva mais tempo."
+    },
+    {
+      "texto": "E isso é normal. Cada um no seu ritmo."
+    },
+    {
+      "texto": "Agora, cuidado com o cliente que passa tempo demais sem voltar."
+    },
+    {
+      "texto": "Muito mais do que o normal pro corte dele."
+    },
+    {
+      "texto": "Em geral, esse cliente sumiu."
+    },
+    {
+      "texto": "Mas uma mensagem simples pode trazer ele de volta."
+    },
+    {
+      "texto": "Só que, pra saber se ele voltou, você precisa de uma coisa."
+    },
+    {
+      "texto": "A data do último corte dele."
+    },
+    {
+      "texto": "Sem a data, você nem percebe que ele sumiu."
+    },
+    {
+      "texto": "Resumindo: retorno é o cliente voltar. Cada corte tem o seu tempo, e a data do último corte avisa quando algo mudou."
+    },
+    {
+      "texto": "Quem anota no caderno perde a conta de quem sumiu."
+    },
+    {
+      "texto": "Na agenda, você vê quem veio e quando."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, o dia e um horário livre."
+    },
+    {
+      "texto": "Coloca o nome, confirma, e pode remarcar pelo link."
+    },
+    {
+      "texto": "Na agenda do dia, você vê quem veio e a que horas."
+    },
+    {
+      "texto": "Atendeu? Marca como realizado, e pronto."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A agenda que mostra quem veio."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "De quanto em quanto tempo você corta o cabelo? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "retorno",
+    "curtinho",
+    "sumiu",
+    "mensagem",
+    "data",
+    "monta"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "1:barbeiro",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "carlos",
+      "reacoes": [
+        {
+          "em": "2:some",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "O nome disso:",
+        "retorno."
+      ],
+      "destaque": [
+        "retorno."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "5",
+      "marcos": [
+        {
+          "em": "5",
+          "ano": "Hoje",
+          "texto": "O cliente corta",
+          "objeto": "navalha"
+        },
+        {
+          "em": "5:volta",
+          "ano": "Depois",
+          "texto": "Volta à barbearia",
+          "objeto": "pincel"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "7",
+      "esquerda": {
+        "titulo": "Curtinho",
+        "itens": [
+          "Volta antes",
+          "Retorno mais cedo"
+        ],
+        "objeto": "navalha"
+      },
+      "direita": {
+        "titulo": "Mais longo",
+        "itens": [
+          "Demora mais",
+          "Retorno mais tarde"
+        ],
+        "objeto": "pincel"
+      },
+      "revela": [
+        "8:curtinho",
+        "8:antes",
+        "9:longo",
+        "9:demora"
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "10",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "10:rápido",
+          "estilo": "degrade-alto",
+          "rotulo": "Curtinho: volta antes"
+        },
+        {
+          "em": "10:leva",
+          "estilo": "topete",
+          "rotulo": "Mais longo: demora mais"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "Muito mais tempo",
+        "que o normal."
+      ],
+      "destaque": [
+        "normal."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "14",
+      "personagem": "carlos",
+      "reacoes": [
+        {
+          "em": "14:sumiu",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "15",
+      "personagem": "rafa",
+      "mensagem": {
+        "em": "15:simples",
+        "para": "Carlos",
+        "texto": "E aí, Carlos? Bora marcar?"
+      },
+      "reacoes": [
+        {
+          "em": "15:trazer",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "16",
+      "titulo": "Pra saber se voltou",
+      "passos": [
+        {
+          "em": "16:voltou",
+          "texto": "Ele voltou?"
+        },
+        {
+          "em": "17:data",
+          "texto": "Data do último corte"
+        },
+        {
+          "em": "18:sumiu",
+          "texto": "Sem data, ele some"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Retorno é voltar.",
+        "Anote a data."
+      ],
+      "destaque": [
+        "data."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "sala",
+      "de": "20",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "20:caderno",
+        "rotulo": "No caderno",
+        "titulo": "Quem sumiu?",
+        "texto": "perdi a conta"
+      },
+      "reacoes": [
+        {
+          "em": "21:vê",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Carlos Dias",
+        "hora": "14:20",
+        "toques": {
+          "servico": "23:serviço",
+          "dia": "23:dia",
+          "horario": "23:livre",
+          "nome": "24:nome",
+          "confirmar": "24:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:agenda",
+          "texto": "A agenda do barbeiro, no celular"
+        },
+        {
+          "em": "23:livre",
+          "texto": "Só aparece horário livre"
+        },
+        {
+          "em": "24:remarcar",
+          "texto": "Remarca pelo link, sem te chamar"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Carlos Dias",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "realizar": {
+          "nome": "Carlos Dias",
+          "em": "26:realizado"
+        }
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "27",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "28:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "29"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "27:manda",
+      "ate": "28:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "28:monta",
+      "ate": "28:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

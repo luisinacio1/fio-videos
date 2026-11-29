@@ -1,0 +1,20 @@
+{
+  "id": "2026-11-30-carrossel-avaliacao-pedir-na-hora-do-espelho",
+  "tema": "avaliacao-pedir-na-hora-do-espelho",
+  "rotulo": "Avaliações",
+  "legenda": "Quase todo cliente topa deixar uma avaliação. O problema é que quase ninguém pede.\n\nNum levantamento americano da BrightLocal, 96% dos consumidores disseram estar abertos a escrever uma avaliação. Pedir pessoalmente foi apontado por 27% como o jeito que mais os faria avaliar, atrás do e-mail, com 40%. E 63% disseram que perderiam a confiança num negócio com avaliações quase todas negativas.\n\nO melhor momento de pedir é quando o cliente está se olhando no espelho, satisfeito. Salve pra lembrar no próximo corte.\n\nFonte: BrightLocal, pesquisa com consumidores locais.\n\nLink na bio pra testar 7 dias grátis.\n\nVocê já pede avaliação pros seus clientes? Conta aqui.",
+  "slides": [
+    { "tipo": "capa", "titulo": "96% topam avaliar. Você está pedindo?", "curiosidade": "O melhor momento é o do espelho.", "ilustracao": { "personagem": "rafa" } },
+    { "tipo": "texto", "titulo": "96% estão abertos a escrever uma avaliação", "paragrafos": ["Num levantamento americano da BrightLocal, 96% dos consumidores disseram estar abertos a escrever uma avaliação.", "Mas quem espera o cliente lembrar sozinho costuma esperar muito."], "puxada": "E o pior: avaliação ruim afasta cliente novo.", "fonte": "BrightLocal, pesquisa com consumidores locais" },
+    { "tipo": "texto", "titulo": "Na sua barbearia, isso é cliente novo", "paragrafos": ["Na mesma pesquisa, 63% disseram que perderiam a confiança num negócio com avaliações quase todas negativas.", "Pedir pessoalmente foi apontado por 27% como o jeito que mais os faria avaliar, atrás do e-mail, com 40%."], "puxada": "Então, quando e como pedir?" },
+    { "tipo": "lista", "titulo": "4 jeitos de ter mais avaliações", "itens": [
+      { "termo": "Espelho", "texto": "peça quando o cliente está se olhando, satisfeito." },
+      { "termo": "Zap", "texto": "mande o link da avaliação no WhatsApp." },
+      { "termo": "Responda", "texto": "responda cada avaliação que chegar." },
+      { "termo": "Sem brinde", "texto": "não ofereça brinde em troca de nota." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "compara", "titulo": "Esperar ou pedir?", "a": { "rotulo": "Esperando", "linhas": ["Cliente esquece", "Poucas avaliações", "Cliente novo desconfia"] }, "b": { "rotulo": "Pedindo", "linhas": ["Pede no espelho", "Manda o link no Zap", "Cliente novo confia"] } },
+    { "tipo": "tela", "tela": { "nome": "link" }, "frase": "Quem lê suas avaliações quer marcar. No Fio, o link leva direto ao horário livre." },
+    { "tipo": "fecho", "frase": "Avaliação traz o cliente novo, e o link deixa ele marcar sozinho. O Fio cuida da agenda." }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "id": "2026-11-30-21h-barbeiro-seis-sentidos",
+  "tipo": "curiosidade",
+  "tema": "barbeiro-seis-sentidos",
+  "titulo": "Barbeiro tem seis significados no dicionário",
+  "legenda": "Barbeiro também é o nome de um vento. No dicionário, a palavra tem seis significados: quem faz a barba e corta ou apara o cabelo; um inseto; um peixe; no Brasil, gíria para motorista ruim; por extensão, quem é inábil na profissão; e um vento forte e frio, que corta a cara como uma navalha. 💈\n\nFonte: verbete \"barbeiro\" (Dicio, dicionário online de português).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual desses seis significados você já conhecia?",
+  "falas": [
+    {
+      "texto": "Barbeiro também é o nome de um vento."
+    },
+    {
+      "texto": "No dicionário, a palavra barbeiro tem seis significados diferentes."
+    },
+    {
+      "texto": "E só um deles é o nosso: o de cortar cabelo e fazer barba."
+    },
+    {
+      "texto": "Bora ver os seis, um por um."
+    },
+    {
+      "texto": "O primeiro é o que a gente conhece, o do nosso ofício."
+    },
+    {
+      "texto": "Quem faz a barba e corta ou apara o cabelo."
+    },
+    {
+      "texto": "O segundo é um inseto."
+    },
+    {
+      "texto": "O terceiro é um peixe."
+    },
+    {
+      "texto": "Barbeiro, o inseto. Barbeiro, o peixe. Mesma palavra, bicho diferente."
+    },
+    {
+      "texto": "O quarto é gíria, aqui no Brasil, e não é elogio."
+    },
+    {
+      "texto": "Barbeiro é o motorista ruim."
+    },
+    {
+      "texto": "O quinto vem daí, por extensão."
+    },
+    {
+      "texto": "Quem é inábil na profissão também leva esse apelido, seja qual for o trabalho."
+    },
+    {
+      "texto": "E o sexto é o mais curioso de todos."
+    },
+    {
+      "texto": "Barbeiro é um vento forte e frio."
+    },
+    {
+      "texto": "Um vento que corta a cara como uma navalha."
+    },
+    {
+      "texto": "Seis significados, e a navalha aparece até no vento. Quem diria."
+    },
+    {
+      "texto": "Mas, pro cliente, só um deles importa."
+    },
+    {
+      "texto": "Seis sentidos, mas o cliente só liga pra um."
+    },
+    {
+      "texto": "O barbeiro que corta bem e tem horário pra ele."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente abre o seu link, escolhe o serviço e vê só os horários livres."
+    },
+    {
+      "texto": "Coloca o nome, confirma, e pronto."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Seu link avisa que tem horário."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual desses seis significados você já conhecia? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "dicionário",
+    "inseto",
+    "peixe",
+    "motorista",
+    "vento",
+    "navalha"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:vento",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "significados",
+        "no dicionário."
+      ],
+      "destaque": [
+        "significados"
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 6,
+        "em": "2:seis"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "3",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "3:nosso",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "5",
+      "objeto": "cadeiraAntiga",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "6:barba",
+          "texto": "Faz a barba"
+        },
+        {
+          "em": "6:cabelo",
+          "texto": "Corta o cabelo"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "7",
+      "titulo": "Barbeiro também é",
+      "passos": [
+        {
+          "em": "7:inseto",
+          "texto": "Um inseto"
+        },
+        {
+          "em": "8:peixe",
+          "texto": "Um peixe"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "10",
+      "linhas": [
+        "Barbeiro:",
+        "motorista ruim."
+      ],
+      "destaque": [
+        "motorista"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "13:inábil",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "Um vento",
+        "forte e frio."
+      ],
+      "destaque": [
+        "vento"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "objeto",
+      "de": "16",
+      "objeto": "navalha",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "16:corta",
+          "texto": "Corta a cara"
+        },
+        {
+          "em": "16:navalha",
+          "texto": "Como uma navalha"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "Seis",
+        "significados."
+      ],
+      "destaque": [
+        "Seis"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "18:cliente",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "19",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "19:cliente",
+        "rotulo": "O cliente pensa",
+        "titulo": "Tem horário?",
+        "texto": "quero cortar com ele"
+      },
+      "reacoes": [
+        {
+          "em": "20:horário",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "20:15",
+        "toques": {
+          "servico": "22:serviço",
+          "dia": "22:link",
+          "horario": "22:livres",
+          "nome": "23:nome",
+          "confirmar": "23:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "A agenda do barbeiro, no celular"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:pronto",
+          "texto": "Confirmou, já está na agenda"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "24:lembrar",
+            "enviar": "25:toque"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

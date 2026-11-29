@@ -1,0 +1,421 @@
+{
+  "id": "2026-11-30-11h-elvis-no-exercito",
+  "tipo": "atracao-2d",
+  "tema": "elvis-no-exercito",
+  "titulo": "O corte mais fotografado de 1958",
+  "legenda": "Três fotógrafos para ver um corte de cabelo. Em março de 1958, Elvis Presley entrou no Exército e passou três dias em Fort Chaffee, no Arkansas. Lá, o barbeiro Jimmy B. Peterson deu nele o famoso corte militar. O fotógrafo Jack Cleavenger, um dos três daquele dia, diz que escreveu a legenda: \"Hair today and gone tomorrow\" (cabelo hoje, amanhã não). A antiga barbearia de Fort Chaffee virou museu e comemora o Dia do Corte do Elvis. 💈\n\nFontes: reportagem da Talk Business & Politics e da revista TIME.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQue corte famoso você pediria pro seu barbeiro?",
+  "falas": [
+    {
+      "texto": "Três fotógrafos para ver um corte de cabelo."
+    },
+    {
+      "texto": "O corte do Elvis, no Exército, em 1958."
+    },
+    {
+      "texto": "Bora ver como foi esse dia."
+    },
+    {
+      "texto": "Março de 1958. Elvis Presley entra no Exército."
+    },
+    {
+      "texto": "Ele passa três dias em Fort Chaffee, no Arkansas."
+    },
+    {
+      "texto": "Antes disso, ele já tinha encurtado as costeletas."
+    },
+    {
+      "texto": "Mas a revista TIME achou que ele ainda parecia sonhador demais pro Exército."
+    },
+    {
+      "texto": "Então chega a hora da barbearia."
+    },
+    {
+      "texto": "O barbeiro era o Jimmy B. Peterson."
+    },
+    {
+      "texto": "E foi ele quem deu o famoso corte militar."
+    },
+    {
+      "texto": "Só que tinha gente de olho: três fotógrafos."
+    },
+    {
+      "texto": "Um deles era o Jack Cleavenger."
+    },
+    {
+      "texto": "Ele conta que foi quem escreveu a legenda da foto."
+    },
+    {
+      "texto": "A legenda dizia: Hair today and gone tomorrow."
+    },
+    {
+      "texto": "Em português: cabelo hoje, amanhã não."
+    },
+    {
+      "texto": "Um corte de cabelo virou assunto de jornal e de revista."
+    },
+    {
+      "texto": "Hoje, a antiga barbearia de Fort Chaffee virou museu."
+    },
+    {
+      "texto": "E o museu comemora o Dia do Corte do Elvis."
+    },
+    {
+      "texto": "Elvis teve hora certa pra perder o topete."
+    },
+    {
+      "texto": "Seu cliente também merece hora certa, escolhida por ele no link."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Ninguém te manda mensagem no meio do corte."
+    },
+    {
+      "texto": "No seu celular, chega o aviso: novo agendamento."
+    },
+    {
+      "texto": "E cada horário cai na sua agenda do dia."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A hora certa, escolhida pelo cliente."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Que corte famoso você pediria pro seu barbeiro? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Exército",
+    "Arkansas",
+    "Peterson",
+    "fotógrafos",
+    "legenda",
+    "museu"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "texto",
+      "de": "1",
+      "linhas": [
+        "fotógrafos",
+        "para um corte."
+      ],
+      "destaque": [
+        "fotógrafos"
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 3,
+        "em": "1:Três"
+      }
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "2",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "ano": "1958",
+      "reacoes": [
+        {
+          "em": "2:Elvis",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "4",
+      "marcos": [
+        {
+          "em": "4:Março",
+          "ano": "Março 1958",
+          "texto": "Elvis entra no Exército",
+          "objeto": "navalha"
+        },
+        {
+          "em": "5:três",
+          "ano": "3 dias",
+          "texto": "Fort Chaffee, Arkansas",
+          "objeto": "pincel"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "6",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "6:costeletas",
+          "estilo": "topete",
+          "rotulo": "Costeletas já mais curtas"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "7",
+      "linhas": [
+        "Sonhador demais",
+        "pro Exército."
+      ],
+      "destaque": [
+        "Sonhador"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "8",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "ano": "1958",
+      "reacoes": [
+        {
+          "em": "9:Jimmy",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "10:famoso",
+          "boca": "aberta"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "11",
+      "titulo": "Três fotógrafos",
+      "passos": [
+        {
+          "em": "11:fotógrafos",
+          "texto": "Três fotógrafos na barbearia"
+        },
+        {
+          "em": "12:Jack",
+          "texto": "Jack Cleavenger é um deles"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "13",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "13:legenda",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "Hair today and",
+        "gone tomorrow."
+      ],
+      "destaque": [
+        "gone"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "corte",
+      "de": "15",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "15:cabelo",
+          "estilo": "topete",
+          "rotulo": "Cabelo hoje"
+        },
+        {
+          "em": "15:amanhã",
+          "estilo": "degrade-alto",
+          "rotulo": "Amanhã não"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16",
+      "linhas": [
+        "Um corte virou",
+        "assunto de revista."
+      ],
+      "destaque": [
+        "revista."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "objeto",
+      "de": "17",
+      "objeto": "cadeiraAntiga",
+      "fundo": "claro",
+      "etiquetas": [
+        {
+          "em": "17:museu",
+          "texto": "Hoje é museu"
+        },
+        {
+          "em": "18:Dia",
+          "texto": "Dia do Corte do Elvis"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Hora certa",
+        "pra perder o topete."
+      ],
+      "destaque": [
+        "certa"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "20:cliente",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "11:30",
+        "toques": {
+          "servico": "22:serviço",
+          "dia": "22:vê",
+          "horario": "22:livres",
+          "nome": "22:confirma",
+          "confirmar": "23:meio"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "A agenda do barbeiro, no celular"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:mensagem",
+          "texto": "Sem mensagem no meio do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:06",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:aviso",
+            "tipo": "novo",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Davi Rocha",
+          "em": "25:horário"
+        }
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}
