@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-01-carrossel-concorrencia-27-negocios-por-hora",
+  "tema": "concorrencia-27-negocios-por-hora",
+  "rotulo": "Concorrência",
+  "legenda": "27 negócios de beleza abrem por hora no Brasil. E o seu cliente tem opção na esquina.\n\nSegundo o Sebrae, a cada hora, 27 negócios de beleza são abertos no país. No último ano, cerca de 236 mil pequenos negócios de beleza abriram, mais de 18% sobre o ano anterior. Barbearia tem bastante concorrência, por isso não basta esperar que os clientes voltem sozinhos.\n\nCom concorrência na esquina, o cliente fica com quem atende bem e é fácil de marcar. Salve pra lembrar dos jeitos de segurar o cliente.\n\nFonte: Agência Sebrae.\n\nLink na bio pra testar 7 dias grátis.\n\nO que você faz pro cliente voltar? Conta aqui.",
+  "slides": [
+    { "tipo": "capa", "titulo": "27 negócios de beleza abrem por hora no Brasil", "curiosidade": "Seu cliente tem opção na esquina.", "ilustracao": { "personagem": "juninho" } },
+    { "tipo": "texto", "titulo": "27 negócios de beleza abrem por hora", "paragrafos": ["Segundo o Sebrae, a cada hora, 27 negócios de beleza são abertos no Brasil.", "Cerca de 236 mil pequenos negócios de beleza abriram no último ano, mais de 18% sobre o ano anterior."], "puxada": "E barbearia tem bastante concorrência.", "fonte": "Agência Sebrae" },
+    { "tipo": "texto", "titulo": "Na sua barbearia, não dá pra esperar", "paragrafos": ["Barbearia tem bastante concorrência, por isso não basta esperar que os clientes voltem sozinhos.", "Com concorrência na esquina, o cliente fica com quem atende bem e é fácil de marcar."], "puxada": "O que fazer, então?" },
+    { "tipo": "lista", "titulo": "4 jeitos de segurar o cliente", "itens": [
+      { "termo": "Horário", "texto": "cumpra o horário marcado." },
+      { "termo": "Nome", "texto": "chame cada cliente pelo nome." },
+      { "termo": "Próximo corte", "texto": "facilite marcar o próximo corte." },
+      { "termo": "Ambiente", "texto": "cuide do que o cliente vê e sente." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "texto", "titulo": "O cliente fica onde é fácil de marcar", "paragrafos": ["Com tanta opção perto, quem atende bem e deixa marcar sem esforço sai na frente.", "Cada passo a menos entre o cliente e o horário é um cliente a mais voltando."], "puxada": "E como facilitar a marcação?" },
+    { "tipo": "tela", "tela": { "nome": "link" }, "frase": "No Fio, o cliente marca pelo link, sem baixar nada e sem criar conta." },
+    { "tipo": "fecho", "frase": "Com concorrência na esquina, marcar fácil faz diferença. O Fio cuida da agenda." }
+  ]
+}

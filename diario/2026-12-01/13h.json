@@ -1,0 +1,412 @@
+{
+  "id": "2026-12-01-13h-secador-de-cabelo-e-o-fogao",
+  "tipo": "curiosidade",
+  "tema": "secador-de-cabelo-e-o-fogao",
+  "titulo": "O primeiro secador de cabelo ligava no fogão",
+  "legenda": "O primeiro secador de cabelo era preso ao fogão. 💈\n\nO primeiro secador foi inventado em 1888 pelo cabeleireiro francês Alexandre Godefroy. Era grande, feito para a pessoa ficar sentada, e se ligava ao cano da chaminé de um fogão a gás, por isso não era portátil. Por volta de 1920, os secadores de segurar na mão começaram a ser vendidos. Os de capacete rígido surgiram nos anos 1950 e são o tipo mais visto em salões.\n\nFonte: verbete \"Hair dryer\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual é o aparelho mais antigo que você já viu num salão?",
+  "falas": [
+    {
+      "texto": "O primeiro secador de cabelo era preso ao fogão."
+    },
+    {
+      "texto": "Parece piada, mas é história de verdade."
+    },
+    {
+      "texto": "Bora ver como era esse secador."
+    },
+    {
+      "texto": "Ele foi inventado em 1888."
+    },
+    {
+      "texto": "O inventor foi o cabeleireiro francês Alexandre Godefroy."
+    },
+    {
+      "texto": "Só que não era um secador de segurar."
+    },
+    {
+      "texto": "Era um modelo grande."
+    },
+    {
+      "texto": "Feito pra pessoa ficar sentada."
+    },
+    {
+      "texto": "E ele se ligava ao cano da chaminé de um fogão a gás."
+    },
+    {
+      "texto": "Ou seja: o secador não ia até a pessoa."
+    },
+    {
+      "texto": "A pessoa é que tinha que ir até o secador."
+    },
+    {
+      "texto": "Não era portátil. Não dava pra levar pra lugar nenhum."
+    },
+    {
+      "texto": "Isso só mudou por volta de 1920."
+    },
+    {
+      "texto": "Foi quando começaram a vender os secadores de segurar na mão."
+    },
+    {
+      "texto": "Agora sim: o secador cabia na mão."
+    },
+    {
+      "texto": "Nos anos 1950, surgiu outro tipo."
+    },
+    {
+      "texto": "O de capacete rígido."
+    },
+    {
+      "texto": "Aquele que cobre a cabeça como se fosse um capacete."
+    },
+    {
+      "texto": "Hoje, é o tipo mais visto em salões."
+    },
+    {
+      "texto": "Do fogão ao capacete, o secador mudou muito."
+    },
+    {
+      "texto": "Antes, quem secava o cabelo ficava preso a um fogão."
+    },
+    {
+      "texto": "Hoje, o que prende o barbeiro é o celular apitando no meio do corte: tem horário?"
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente abre o link, escolhe o serviço, o dia e confirma."
+    },
+    {
+      "texto": "Só aparecem horários livres, e sem criar conta nem baixar nada."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O link responde por você."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual é o aparelho mais antigo que você já viu num salão? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "fogão",
+    "Godefroy",
+    "chaminé",
+    "portátil",
+    "capacete",
+    "salões"
+  ],
+  "ponte": "21",
+  "fio": "23",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "1:fogão",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Parece piada,",
+        "mas é verdade."
+      ],
+      "destaque": [
+        "verdade."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "3",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "1888",
+      "reacoes": [
+        {
+          "em": "3:secador",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "4",
+      "marcos": [
+        {
+          "em": "4:inventado",
+          "ano": "1888",
+          "texto": "Primeiro secador de cabelo",
+          "objeto": "pente"
+        },
+        {
+          "em": "5:Alexandre",
+          "ano": "França",
+          "texto": "Alexandre Godefroy",
+          "objeto": "tesoura"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "6",
+      "titulo": "O secador de 1888",
+      "passos": [
+        {
+          "em": "7:grande",
+          "texto": "Modelo grande"
+        },
+        {
+          "em": "8:sentada",
+          "texto": "Pra ficar sentada"
+        },
+        {
+          "em": "9:chaminé",
+          "texto": "Ligado à chaminé do fogão"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "10",
+      "personagem": "bia",
+      "reacoes": [
+        {
+          "em": "11:tinha",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "Nada de",
+        "portátil."
+      ],
+      "destaque": [
+        "portátil."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "13",
+      "marcos": [
+        {
+          "em": "13",
+          "ano": "Por volta de 1920",
+          "texto": "Secador de segurar na mão",
+          "objeto": "pente"
+        },
+        {
+          "em": "16:surgiu",
+          "ano": "Anos 1950",
+          "texto": "Secador de capacete rígido",
+          "objeto": "pincel"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "15",
+      "esquerda": {
+        "titulo": "Fogão",
+        "itens": [
+          "Preso na chaminé",
+          "Pessoa sentada"
+        ],
+        "objeto": "pincel"
+      },
+      "direita": {
+        "titulo": "Na mão",
+        "itens": [
+          "Cabe na mão",
+          "Anda com você"
+        ],
+        "objeto": "pente"
+      },
+      "vencedor": "direita",
+      "revela": [
+        "15:cabia",
+        "15:mão",
+        "15:sim",
+        "15:agora"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "18:cabeça",
+          "boca": "aberta"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Mais visto",
+        "em salões."
+      ],
+      "destaque": [
+        "salões."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "20",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "20:mudou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "21",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "mensagens": [
+        {
+          "em": "22:celular",
+          "de": "Cliente",
+          "texto": "Tem horário hoje?"
+        }
+      ],
+      "olhaCelular": "22:celular",
+      "reacoes": [
+        {
+          "em": "22:apitando",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "23",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Bia Alves",
+        "hora": "12:15",
+        "toques": {
+          "servico": "24:serviço",
+          "dia": "24:dia",
+          "horario": "25:livres",
+          "nome": "24:confirma",
+          "confirmar": "25:conta"
+        }
+      },
+      "frases": [
+        {
+          "em": "23:agenda",
+          "texto": "A agenda do barbeiro, no celular"
+        },
+        {
+          "em": "25:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "25:conta",
+          "texto": "Sem criar conta nem baixar"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "26:véspera",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "27",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "27:mensagem",
+            "enviar": "27:toque"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "28",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "29:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "30"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "28:manda",
+      "ate": "29:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "29:monta",
+      "ate": "29:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "id": "2026-12-01-18h-um-dia-na-vida-do-barbeiro",
+  "tipo": "atracao-2d",
+  "tema": "um-dia-na-vida-do-barbeiro",
+  "titulo": "Um dia na vida de um barbeiro",
+  "legenda": "Sete da manhã. A navalha já está esterilizada. 💈\n\nO barbeiro de hoje não só corta: esteriliza os equipamentos, limpa piso e cadeiras depois de cada corte e ajuda o cliente a escolher o estilo pelo formato do rosto, pelo cabelo e pelo jeito de viver. A barbearia moderna também virou lugar de encontro, com música, café e conversa. E, em muitas barbearias, o dono ainda cuida da parte administrativa.\n\nFonte: guia \"Ideia de negócio: barbearia\" (Sebrae).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual parte do seu dia você mais gostaria de tirar da mão?",
+  "falas": [
+    {
+      "texto": "Sete da manhã. A navalha já está esterilizada."
+    },
+    {
+      "texto": "Vem comigo passar um dia numa barbearia."
+    },
+    {
+      "texto": "Primeiro, a rotina que ninguém vê."
+    },
+    {
+      "texto": "Esterilizar os equipamentos."
+    },
+    {
+      "texto": "Limpar o piso e as cadeiras."
+    },
+    {
+      "texto": "E isso se repete depois de cada corte."
+    },
+    {
+      "texto": "Ou seja: o dia todo, uma limpeza atrás da outra."
+    },
+    {
+      "texto": "Aí o primeiro cliente senta na cadeira."
+    },
+    {
+      "texto": "E o barbeiro faz bem mais do que cortar."
+    },
+    {
+      "texto": "Ele ajuda o cliente a escolher o estilo."
+    },
+    {
+      "texto": "Olha o formato do rosto."
+    },
+    {
+      "texto": "Olha o tipo de cabelo."
+    },
+    {
+      "texto": "E olha o jeito de viver do cliente."
+    },
+    {
+      "texto": "Porque o corte tem que combinar com a vida da pessoa."
+    },
+    {
+      "texto": "Enquanto isso, a barbearia vira lugar de encontro."
+    },
+    {
+      "texto": "Tem música, tem café, tem conversa."
+    },
+    {
+      "texto": "O cliente chega pra cortar e fica pra papear."
+    },
+    {
+      "texto": "E tem o lado que o cliente nem vê."
+    },
+    {
+      "texto": "Em muitas barbearias, o dono também cuida da parte administrativa."
+    },
+    {
+      "texto": "Ou seja: corta o dia todo e ainda cuida da papelada."
+    },
+    {
+      "texto": "Um dia inteiro de cadeira, conversa e limpeza."
+    },
+    {
+      "texto": "E de noite, o dia ainda não acabou: chega mensagem pedindo horário."
+    },
+    {
+      "texto": "Esse pedaço do dia dá pra deixar com o link."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, o dia e confirma."
+    },
+    {
+      "texto": "Só aparecem horários livres, sem mensagem de madrugada."
+    },
+    {
+      "texto": "Você abre a agenda do dia e vê quem vem e a que horas."
+    },
+    {
+      "texto": "Atendeu? Marca como realizado, e pronto."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Cliente marca, você corta."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual parte do seu dia você mais gostaria de tirar da mão? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "esterilizada",
+    "estilo",
+    "rosto",
+    "café",
+    "papelada",
+    "monta"
+  ],
+  "ponte": "22",
+  "fio": "24",
+  "cenas": [
+    {
+      "tipo": "quarto",
+      "de": "1",
+      "personagem": "rafa",
+      "hora": "07:00",
+      "reacoes": [
+        {
+          "em": "1:navalha",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ],
+      "amanhece": "1:manhã"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "2:Vem",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "3",
+      "titulo": "A rotina que ninguém vê",
+      "passos": [
+        {
+          "em": "4:Esterilizar",
+          "texto": "Esterilizar os equipamentos",
+          "objeto": "navalha"
+        },
+        {
+          "em": "5:Limpar",
+          "texto": "Limpar piso e cadeiras"
+        },
+        {
+          "em": "6:cada",
+          "texto": "Depois de cada corte"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "7",
+      "linhas": [
+        "Uma limpeza",
+        "atrás da outra."
+      ],
+      "destaque": [
+        "limpeza"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "8",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "8:primeiro",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "10",
+      "objeto": "pente",
+      "fundo": "claro",
+      "etiquetas": [
+        {
+          "em": "11:formato",
+          "texto": "Formato do rosto"
+        },
+        {
+          "em": "12:tipo",
+          "texto": "Tipo de cabelo"
+        },
+        {
+          "em": "13:jeito",
+          "texto": "Jeito de viver"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "14",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "14:combinar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "16:música",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "16",
+      "objeto": "cadeiraAntiga",
+      "fundo": "acento",
+      "etiquetas": [
+        {
+          "em": "16:música",
+          "texto": "Música"
+        },
+        {
+          "em": "16:café",
+          "texto": "Café"
+        },
+        {
+          "em": "16:conversa",
+          "texto": "Conversa"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "17:papear",
+          "boca": "sorriso",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "18",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "18:vê",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "O dono também",
+        "cuida da parte",
+        "administrativa."
+      ],
+      "destaque": [
+        "administrativa."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "20",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "20:papelada",
+        "rotulo": "Depois do corte",
+        "titulo": "E a papelada?",
+        "texto": "ainda falta fazer"
+      },
+      "reacoes": [
+        {
+          "em": "20:papelada",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "21",
+      "linhas": [
+        "Cadeira, conversa",
+        "e limpeza."
+      ],
+      "destaque": [
+        "conversa"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "quarto",
+      "de": "22",
+      "personagem": "rafa",
+      "hora": "23:10",
+      "celularAcende": "22:mensagem",
+      "reacoes": [
+        {
+          "em": "22:mensagem",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "23",
+      "personagem": "rafa",
+      "mensagem": {
+        "em": "23:link",
+        "para": "Cliente",
+        "texto": "Marca pelo link, é rapidinho."
+      },
+      "reacoes": [
+        {
+          "em": "23:link",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "24",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Carlos Prado",
+        "hora": "23:12",
+        "toques": {
+          "servico": "25:serviço",
+          "dia": "25:dia",
+          "horario": "26:livres",
+          "nome": "25:confirma",
+          "confirmar": "26:madrugada"
+        }
+      },
+      "frases": [
+        {
+          "em": "24:agenda",
+          "texto": "A agenda do barbeiro, no celular"
+        },
+        {
+          "em": "25:confirma",
+          "texto": "Cliente marca sozinho pelo link"
+        },
+        {
+          "em": "26:livres",
+          "texto": "Só os horários livres aparecem"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "27",
+      "entrada": "subir",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Carlos Prado",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "realizar": {
+          "nome": "Carlos Prado",
+          "em": "28:realizado"
+        }
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "29",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "30:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "31"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "29:manda",
+      "ate": "30:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "30:monta",
+      "ate": "30:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

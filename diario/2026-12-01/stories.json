@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "A gente monta",
+      "quadros": [
+        { "tipo": "dor", "titulo": "Quer largar o caderno, mas não tem tempo de configurar nada.", "destaque": "não tem tempo", "personagem": "juninho", "boca": "torta" },
+        { "tipo": "prova", "titulo": "Você manda a lista no direct e a agenda volta pronta em até 2 dias.", "destaque": "pronta em até 2 dias", "tela": { "nome": "agenda" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Manda sua lista hoje. A gente monta o resto.", "destaque": "A gente monta" }
+      ]
+    }
+  ]
+}

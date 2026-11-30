@@ -1,0 +1,398 @@
+{
+  "id": "2026-12-01-11h-cabelo-dos-beatles",
+  "tipo": "atracao-2d",
+  "tema": "cabelo-dos-beatles",
+  "titulo": "O corte dos Beatles assustava os pais",
+  "legenda": "Os jornais chamavam esse corte de esfregão. 💈\n\nOs tabloides britânicos apelidaram os Beatles de \"moptops\", cabeças de esfregão, por causa do cabelo. O corte, de comprimento médio, era muito zoado pelos adultos e virou símbolo de rebeldia da juventude. A partir de 1963, perucas dos Beatles eram vendidas nas lojas do Reino Unido; nos Estados Unidos, viraram a novidade mais vendida desde o ioiô. O visual americano de corte curto ou cabelo penteado pra trás deu lugar ao cabelo comprido. Na União Soviética, imitar o corte era visto como rebeldia, e os jovens eram chamados de \"cabeludos\".\n\nFonte: verbete \"Mop-top\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual corte seus pais ou seus avós reclamavam?",
+  "falas": [
+    {
+      "texto": "Os jornais chamavam esse corte de esfregão."
+    },
+    {
+      "texto": "Era o corte dos Beatles, e os adultos zoavam muito."
+    },
+    {
+      "texto": "Bora ver como um cabelo virou assunto em vários países."
+    },
+    {
+      "texto": "Os tabloides britânicos apelidaram a banda de moptops."
+    },
+    {
+      "texto": "Em português: cabeças de esfregão."
+    },
+    {
+      "texto": "Tudo por causa do cabelo deles."
+    },
+    {
+      "texto": "Era um corte de comprimento médio, nada de mais."
+    },
+    {
+      "texto": "Mas os adultos zoavam sem parar."
+    },
+    {
+      "texto": "E a garotada viu nisso um símbolo de rebeldia."
+    },
+    {
+      "texto": "Quanto mais zoavam, mais a juventude gostava."
+    },
+    {
+      "texto": "A partir de 1963, as perucas dos Beatles chegaram às lojas do Reino Unido."
+    },
+    {
+      "texto": "Era o cabelo deles, pra vestir na cabeça."
+    },
+    {
+      "texto": "Nos Estados Unidos, virou a novidade mais vendida desde o ioiô."
+    },
+    {
+      "texto": "A peruca dos Beatles passou o ioiô, olha só."
+    },
+    {
+      "texto": "Até o visual americano mudou."
+    },
+    {
+      "texto": "O corte curto, ou o cabelo penteado pra trás, deu lugar ao cabelo comprido."
+    },
+    {
+      "texto": "Na União Soviética, imitar o corte era visto como rebeldia."
+    },
+    {
+      "texto": "E os jovens que imitavam eram chamados de cabeludos."
+    },
+    {
+      "texto": "Um corte de cabelo mexeu com três países."
+    },
+    {
+      "texto": "Todo corte novo começa com alguém sentando na cadeira."
+    },
+    {
+      "texto": "E hoje, pra sentar, o cliente marca pelo link, até de madrugada."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Ninguém te chama no meio do corte, e ninguém baixa aplicativo."
+    },
+    {
+      "texto": "No seu celular, chega o aviso: novo agendamento."
+    },
+    {
+      "texto": "E cada horário cai na sua agenda do dia, sem você anotar."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Seu link avisa que tem horário."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual corte seus pais ou seus avós reclamavam? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "esfregão",
+    "moptops",
+    "rebeldia",
+    "perucas",
+    "ioiô",
+    "cabeludos"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "texto",
+      "de": "1",
+      "linhas": [
+        "Cabeça",
+        "de esfregão."
+      ],
+      "destaque": [
+        "esfregão."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "2:zoavam",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "4",
+      "marcos": [
+        {
+          "em": "4:tabloides",
+          "ano": "Tabloides",
+          "texto": "Moptops: cabeças de esfregão",
+          "objeto": "pincel"
+        },
+        {
+          "em": "6",
+          "ano": "O motivo",
+          "texto": "O cabelo deles",
+          "objeto": "pente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "7",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "7:comprimento",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "8",
+      "personagem": "carlos",
+      "reacoes": [
+        {
+          "em": "8:zoavam",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "9",
+      "linhas": [
+        "Símbolo de",
+        "rebeldia."
+      ],
+      "destaque": [
+        "rebeldia."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "10:juventude",
+          "boca": "aberta"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "11",
+      "marcos": [
+        {
+          "em": "11:partir",
+          "ano": "1963",
+          "texto": "Perucas nas lojas do Reino Unido",
+          "objeto": "pente"
+        },
+        {
+          "em": "13:Unidos",
+          "ano": "EUA",
+          "texto": "Mais vendida desde o ioiô",
+          "objeto": "pincel"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "15",
+      "esquerda": {
+        "titulo": "Antes",
+        "itens": [
+          "Corte curto",
+          "Cabelo pra trás"
+        ],
+        "objeto": "navalha"
+      },
+      "direita": {
+        "titulo": "Depois",
+        "itens": [
+          "Cabelo comprido",
+          "Visual mudou"
+        ],
+        "objeto": "pente"
+      },
+      "vencedor": "direita",
+      "revela": [
+        "16:curto",
+        "16:trás",
+        "16:comprido",
+        "16:lugar"
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "17",
+      "personagem": "bia",
+      "reacoes": [
+        {
+          "em": "17:rebeldia",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Três países",
+        "mexidos por",
+        "um corte."
+      ],
+      "destaque": [
+        "Três"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "20:sentando",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "23:10",
+        "toques": {
+          "servico": "23:serviço",
+          "dia": "23:vê",
+          "horario": "23:livres",
+          "nome": "23:confirma",
+          "confirmar": "24:aplicativo"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:agenda",
+          "texto": "A agenda do barbeiro, no celular"
+        },
+        {
+          "em": "23:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "24:aplicativo",
+          "texto": "Sem baixar nada"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "23:12",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:aviso",
+            "tipo": "novo",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "entrada": "subir",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Davi Rocha",
+          "em": "26:horário"
+        }
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "27",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "28:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "29"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "27:manda",
+      "ate": "28:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "28:monta",
+      "ate": "28:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

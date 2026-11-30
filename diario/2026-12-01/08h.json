@@ -1,0 +1,432 @@
+{
+  "id": "2026-12-01-08h-corte-social",
+  "tipo": "conceito",
+  "tema": "corte-social",
+  "titulo": "O que é corte social",
+  "legenda": "Corte social não sai de moda. Por quê? 💈\n\nCorte social é o corte clássico: laterais curtas, sem raspar, e o alto um pouco mais comprido, penteado de lado ou para trás. Ele cresce sem perder muito a forma, por isso aguenta mais tempo entre um corte e outro. E funciona no trabalho formal e em festa.\n\nSalva pra pedir certo no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê corta social ou prefere outro estilo?",
+  "falas": [
+    {
+      "texto": "Corte social não sai de moda. Por quê?"
+    },
+    {
+      "texto": "Você já viu esse corte em todo lugar, em todo tipo de gente."
+    },
+    {
+      "texto": "Mas sabe o que ele é de verdade, e por que ele dura tanto?"
+    },
+    {
+      "texto": "Vou explicar rapidinho, do começo ao fim."
+    },
+    {
+      "texto": "O corte social é o corte clássico."
+    },
+    {
+      "texto": "As laterais ficam curtas, mas sem raspar."
+    },
+    {
+      "texto": "Repara: curta não é a mesma coisa que raspada."
+    },
+    {
+      "texto": "Já o alto fica um pouco mais comprido."
+    },
+    {
+      "texto": "E é penteado de lado ou pra trás."
+    },
+    {
+      "texto": "Esse é o social. Simples assim, sem segredo nenhum."
+    },
+    {
+      "texto": "Agora, a parte que o cliente mais gosta."
+    },
+    {
+      "texto": "Ele cresce sem perder muito a forma."
+    },
+    {
+      "texto": "Ou seja: o cabelo cresce, mas o corte continua bonito."
+    },
+    {
+      "texto": "Por isso ele aguenta mais tempo entre um corte e outro."
+    },
+    {
+      "texto": "Dá pra esperar mais entre uma ida e outra."
+    },
+    {
+      "texto": "E tem mais uma vantagem."
+    },
+    {
+      "texto": "Funciona no trabalho formal."
+    },
+    {
+      "texto": "E funciona em festa também."
+    },
+    {
+      "texto": "Resumindo: o social é o clássico, de laterais curtas e alto mais comprido."
+    },
+    {
+      "texto": "Aguenta o tempo e serve do trabalho à festa."
+    },
+    {
+      "texto": "O social pede menos visitas, então cada visita conta."
+    },
+    {
+      "texto": "Cliente marcado que esquece é uma cadeira parada."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço e o dia, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A agenda que diminui as faltas."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você corta social ou prefere outro estilo? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "clássico",
+    "laterais",
+    "comprido",
+    "penteado",
+    "formal",
+    "lembrete"
+  ],
+  "ponte": "21",
+  "fio": "23",
+  "cenas": [
+    {
+      "tipo": "corte",
+      "de": "1",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "1:social",
+          "estilo": "social",
+          "rotulo": "Corte social"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "2:todo",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "O que é",
+        "corte social?"
+      ],
+      "destaque": [
+        "social?"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "objeto",
+      "de": "5",
+      "objeto": "cadeiraAntiga",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "5:clássico",
+          "texto": "O corte clássico"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "6",
+      "esquerda": {
+        "titulo": "Curta",
+        "itens": [
+          "Cabelo ainda na lateral",
+          "É o social"
+        ],
+        "objeto": "tesoura"
+      },
+      "direita": {
+        "titulo": "Raspada",
+        "itens": [
+          "Máquina zerada",
+          "Não é o social"
+        ],
+        "objeto": "maquina"
+      },
+      "revela": [
+        "6:curtas",
+        "6:sem",
+        "7:curta",
+        "7:raspada"
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "8",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "8:alto",
+          "estilo": "social",
+          "rotulo": "Alto mais comprido"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "9:penteado",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "10",
+      "linhas": [
+        "Social:",
+        "simples assim."
+      ],
+      "destaque": [
+        "Social:"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "11",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "11:cliente",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "12",
+      "marcos": [
+        {
+          "em": "12:cresce",
+          "ano": "Cresce",
+          "texto": "Sem perder muito a forma",
+          "objeto": "pente"
+        },
+        {
+          "em": "14:aguenta",
+          "ano": "Dura mais",
+          "texto": "Mais tempo entre cortes",
+          "objeto": "tesoura"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "15",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "15:esperar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "16",
+      "titulo": "Onde o social funciona",
+      "passos": [
+        {
+          "em": "17:trabalho",
+          "texto": "No trabalho formal"
+        },
+        {
+          "em": "18:festa",
+          "texto": "Em festa"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Clássico, curto",
+        "dos lados, comprido",
+        "em cima."
+      ],
+      "destaque": [
+        "Clássico,"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "20:tempo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "21",
+      "linhas": [
+        "Menos visitas.",
+        "Cada uma conta."
+      ],
+      "destaque": [
+        "conta."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "22",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "22:esquece",
+        "rotulo": "Cliente marcado",
+        "titulo": "Cadê o cliente?",
+        "texto": "cadeira parada"
+      },
+      "reacoes": [
+        {
+          "em": "22:parada",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "23",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "09:40",
+        "toques": {
+          "servico": "24:serviço",
+          "dia": "24:dia",
+          "horario": "24:livres",
+          "nome": "24:confirma",
+          "confirmar": "24:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "23:agenda",
+          "texto": "A agenda do barbeiro, no celular"
+        },
+        {
+          "em": "24:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "24:confirma",
+          "texto": "Cliente marca sozinho pelo link"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:véspera",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "26:mensagem",
+            "enviar": "26:toque"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "27",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "28:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "29"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "27:manda",
+      "ate": "28:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "28:monta",
+      "ate": "28:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

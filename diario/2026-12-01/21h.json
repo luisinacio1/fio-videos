@@ -1,0 +1,342 @@
+{
+  "id": "2026-12-01-21h-anotar-atendimento-no-dia",
+  "tipo": "dica",
+  "tema": "anotar-atendimento-no-dia",
+  "titulo": "Anote cada atendimento no dia, não no fim do mês",
+  "legenda": "Comissão errada começa com anotação esquecida. ✂️\n\nA dica: anote o atendimento no dia, não no fim do mês.\n\n1. Anote logo depois de terminar: quem atendeu, qual serviço e a forma de pagamento.\n2. No fim do mês ninguém lembra direito, e a conta da comissão vira discussão.\n3. Combine por escrito a porcentagem de cada serviço antes de começar.\n\nSalva pra usar na próxima conta de comissão.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nNa sua barbearia, quem anota os atendimentos?",
+  "falas": [
+    {
+      "texto": "Comissão errada começa com anotação esquecida."
+    },
+    {
+      "texto": "Sabe aquela discussão no fim do mês?"
+    },
+    {
+      "texto": "Quase sempre ela nasce de um atendimento que ninguém anotou na hora."
+    },
+    {
+      "texto": "Então vai a dica de hoje: anote cada atendimento no dia, não no fim do mês."
+    },
+    {
+      "texto": "Não deixa pra depois, porque depois a gente esquece."
+    },
+    {
+      "texto": "Passo um: anote logo depois de terminar."
+    },
+    {
+      "texto": "Quem atendeu."
+    },
+    {
+      "texto": "Qual foi o serviço."
+    },
+    {
+      "texto": "E a forma de pagamento."
+    },
+    {
+      "texto": "Só três coisas, e pronto. Dá pra fazer rapidinho."
+    },
+    {
+      "texto": "Por que logo depois?"
+    },
+    {
+      "texto": "Porque no fim do mês, ninguém lembra direito."
+    },
+    {
+      "texto": "Foi o Juninho ou o Rafa que atendeu? Foi corte ou corte e barba?"
+    },
+    {
+      "texto": "E aí a conta da comissão vira discussão."
+    },
+    {
+      "texto": "Passo dois: combine a porcentagem de cada serviço."
+    },
+    {
+      "texto": "Combine por escrito."
+    },
+    {
+      "texto": "E combine antes de começar."
+    },
+    {
+      "texto": "Assim ninguém se surpreende na hora de somar tudo no fim do mês."
+    },
+    {
+      "texto": "Resumindo: anotou no dia, combinou por escrito, ninguém precisa discutir depois."
+    },
+    {
+      "texto": "Só que anotar no caderno, no meio do corte, é fácil de esquecer."
+    },
+    {
+      "texto": "E conta de comissão no caderno vira dor de cabeça."
+    },
+    {
+      "texto": "Por isso existe o Fio, a agenda do barbeiro que trabalha sozinho ou numa barbearia pequena."
+    },
+    {
+      "texto": "No plano Equipe, a comissão de cada atendimento já entra na conta."
+    },
+    {
+      "texto": "Marcou como realizado, a comissão já entra."
+    },
+    {
+      "texto": "E o dono vê a comissão do mês de cada barbeiro."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Cada atendimento, anotado no dia."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Na sua barbearia, quem anota os atendimentos? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "comissão",
+    "atendimento",
+    "pagamento",
+    "porcentagem",
+    "escrito",
+    "caderno"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:Comissão",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "2:discussão",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "Anote no dia,",
+        "não no fim do mês."
+      ],
+      "destaque": [
+        "dia,"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "6",
+      "titulo": "Logo depois de terminar",
+      "passos": [
+        {
+          "em": "7:atendeu",
+          "texto": "Quem atendeu"
+        },
+        {
+          "em": "8:serviço",
+          "texto": "Qual foi o serviço"
+        },
+        {
+          "em": "9:pagamento",
+          "texto": "Forma de pagamento"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "11",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "11:logo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "12",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "12:ninguém",
+        "rotulo": "Fim do mês",
+        "titulo": "Quem atendeu?",
+        "texto": "não lembro direito"
+      },
+      "reacoes": [
+        {
+          "em": "12:lembra",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "13",
+      "esquerda": {
+        "titulo": "Anotou no dia",
+        "itens": [
+          "Lembra de tudo",
+          "Conta fácil"
+        ],
+        "objeto": "pincel"
+      },
+      "direita": {
+        "titulo": "Deixou pro fim",
+        "itens": [
+          "Ninguém lembra",
+          "Vira discussão"
+        ],
+        "objeto": "maquina"
+      },
+      "vencedor": "esquerda",
+      "revela": [
+        "13:Juninho",
+        "13:Rafa",
+        "14:conta",
+        "14:discussão"
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "15",
+      "titulo": "Combine a comissão",
+      "passos": [
+        {
+          "em": "15:porcentagem",
+          "texto": "Porcentagem de cada serviço"
+        },
+        {
+          "em": "16:escrito",
+          "texto": "Por escrito"
+        },
+        {
+          "em": "17:antes",
+          "texto": "Antes de começar"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "18:surpreende",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Anotou. Combinou.",
+        "Ninguém discute."
+      ],
+      "destaque": [
+        "discute."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "sala",
+      "de": "20",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "20:caderno",
+        "rotulo": "No caderno",
+        "titulo": "Anotei?",
+        "texto": "esqueci de novo"
+      },
+      "reacoes": [
+        {
+          "em": "20:esquecer",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "equipe",
+        "contar": "24:comissão"
+      },
+      "frases": [
+        {
+          "em": "22:Fio",
+          "texto": "A agenda do barbeiro, no celular"
+        },
+        {
+          "em": "23:comissão",
+          "texto": "Comissão de cada atendimento"
+        },
+        {
+          "em": "25:dono",
+          "texto": "Comissão do mês de cada um"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}
