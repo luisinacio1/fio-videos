@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-02-08h-quanto-custa-o-minimo",
+  "tema": "quanto-custa-o-minimo",
+  "titulo": "Dá pra abrir uma barbearia com quanto?",
+  "legenda": "Dá pra abrir uma barbearia de 1 cadeira só com o essencial? 💈\n\nCadeira hidráulica reclinável: R$ 2.500\nEspelho e bancada: R$ 1.500\nMáquinas e ferramentas: R$ 2.000\nPintura: R$ 1.500\nElétrica e luz: R$ 2.500\nProdutos da primeira compra: R$ 1.000\nLetreiro e poste: R$ 2.000\n\nTotal: cerca de R$ 13.000, sem piso novo, sem lavatório e sem aluguel. Valores médios de 2026; mudam com a cidade e o padrão.\n\nE depois de abrir, cada falta é cadeira parada. No Fio, a mensagem de lembrete da véspera já vem pronta: você manda num toque. E a gente monta a sua agenda pra você.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nCom quanto você abriu a sua? Conta aqui 👇",
+  "cadeiras": 1,
+  "contador": "SÓ O ESSENCIAL",
+  "chaves": ["cadeira", "espelho", "máquina", "fachada", "aparece", "lembrete"],
+  "falas": [
+    { "texto": "Dá pra abrir uma barbearia com quanto?" },
+    { "texto": "Começa pelo coração dela: a cadeira. Hidráulica e reclinável. Dois mil e quinhentos.", "pausa": 0.4 },
+    { "texto": "Na frente, espelho e bancada. Mil e quinhentos." },
+    { "texto": "Máquina sem fio, acabamento, shaver, tesoura e navalha. Dois mil." },
+    { "texto": "Pintura nas paredes: mil e quinhentos." },
+    { "texto": "Elétrica e luz boa em cima da cadeira. Dois mil e quinhentos." },
+    { "texto": "Pomada, óleo, lâmina e toalha pra começar. Mil." },
+    { "texto": "E na fachada, letreiro e poste. Dois mil." },
+    { "texto": "Só o essencial: cerca de treze mil reais. Sem piso novo, sem lavatório e sem aluguel.", "pausa": 0.5 },
+    { "texto": "Aí você abre a porta. O cliente marca... e não aparece.", "pausa": 0.5 },
+    { "texto": "É a sua cadeira de dois mil e quinhentos, parada." },
+    { "texto": "No Fio, a mensagem de lembrete da véspera já vem pronta. Você manda num toque." },
+    { "texto": "Fio. A agenda que diminui as faltas. E a gente monta pra você.", "pausa": 0.4 },
+    { "texto": "Com quanto você abriu a sua? Conta aqui." }
+  ],
+  "etapas": [
+    { "em": "2:cadeira", "rotulo": "Cadeira", "valor": 2500, "pecas": ["cadeiras"] },
+    { "em": "3:espelho", "rotulo": "Espelho e bancada", "valor": 1500, "pecas": ["espelhos"] },
+    { "em": "4:Máquina", "rotulo": "Máquinas e ferramentas", "valor": 2000, "pecas": ["ferramentas"] },
+    { "em": "5:Pintura", "rotulo": "Pintura", "valor": 1500, "pecas": ["pintura"] },
+    { "em": "6:Elétrica", "rotulo": "Elétrica e luz", "valor": 2500, "pecas": ["luz"] },
+    { "em": "7:Pomada", "rotulo": "Produtos", "valor": 1000, "pecas": ["produtos"] },
+    { "em": "8:fachada", "rotulo": "Letreiro e poste", "valor": 2000, "pecas": ["fachada"] }
+  ],
+  "total": "9:essencial",
+  "falta": { "marca": "10:marca", "some": "10:aparece", "parada": "11" },
+  "app": { "de": "12", "tela": { "nome": "lembretes", "toques": ["12:lembrete"], "todos": "12:toque" } },
+  "final": { "de": "13", "chamada": "Teste grátis por 7 dias", "subchamada": "link na bio · a gente monta tudo pra você" },
+  "rodape": "Valores médios · 2026 · sem aluguel"
+}

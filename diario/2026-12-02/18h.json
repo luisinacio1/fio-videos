@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-02-18h-quanto-custa-a-primeira-impressao",
+  "tema": "quanto-custa-a-primeira-impressao",
+  "titulo": "Quanto custa a primeira impressão do seu cliente?",
+  "legenda": "Quanto custa a primeira impressão de uma barbearia de 2 cadeiras? 💈\n\nLetreiro e poste: R$ 2.500\nSofá e mesinha da espera: R$ 3.000\nEspelhos e bancadas: R$ 3.000\nPintura: R$ 2.000\n\nTotal: cerca de R$ 10.500 só no que o cliente vê. Valores médios de 2026; mudam com a cidade e o padrão.\n\nMas hoje a primeira impressão começa antes da porta: na hora de marcar. No link do Fio, o cliente escolhe o horário em segundos e só vê os horários livres. E a gente monta a sua agenda pra você.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nO que mais chama o cliente na sua: a fachada ou o atendimento? Conta aqui 👇",
+  "cadeiras": 2,
+  "contador": "O QUE O CLIENTE VÊ",
+  "chaves": ["letreiro", "sofá", "espelhos", "pintura", "marcar", "link"],
+  "falas": [
+    { "texto": "Quanto custa a primeira impressão do seu cliente?" },
+    { "texto": "Lá fora, o letreiro e o poste. Dois mil e quinhentos.", "pausa": 0.4 },
+    { "texto": "Entrou: um sofá e uma mesinha pra quem espera. Três mil." },
+    { "texto": "Espelhos e bancadas na frente das duas cadeiras. Três mil." },
+    { "texto": "E a pintura que deixa tudo com a sua cara. Dois mil." },
+    { "texto": "Só no que o cliente vê: cerca de dez mil e quinhentos reais.", "pausa": 0.5 },
+    { "texto": "Mas hoje a primeira impressão começa antes da porta.", "pausa": 0.3 },
+    { "texto": "Começa na hora de marcar. E ninguém gosta de esperar resposta no Zap." },
+    { "texto": "No link do Fio, o cliente escolhe o horário em segundos e só vê os horários livres." },
+    { "texto": "Fio. A agenda que diminui as faltas. E a gente monta pra você.", "pausa": 0.4 },
+    { "texto": "O que mais chama o cliente na sua? Conta aqui." }
+  ],
+  "etapas": [
+    { "em": "2:letreiro", "rotulo": "Letreiro e poste", "valor": 2500, "pecas": ["fachada"] },
+    { "em": "3:sofá", "rotulo": "Sofá e mesinha", "valor": 3000, "pecas": ["recepcao"] },
+    { "em": "4:Espelhos", "rotulo": "Espelhos e bancadas", "valor": 3000, "pecas": ["espelhos"] },
+    { "em": "5:pintura", "rotulo": "Pintura", "valor": 2000, "pecas": ["pintura"] }
+  ],
+  "total": "6:Só",
+  "app": { "de": "9", "tela": { "nome": "agendamento", "cliente": "Bruno Almeida", "toques": { "servico": "9:escolhe", "horario": "9:livres" } } },
+  "final": { "de": "10", "chamada": "Teste grátis por 7 dias", "subchamada": "link na bio · a gente monta tudo pra você" },
+  "rodape": "Valores médios · 2026 · sem aluguel"
+}

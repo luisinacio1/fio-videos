@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-02-11h-quanto-custa-a-reforma",
+  "tema": "quanto-custa-a-reforma",
+  "titulo": "Quanto custa só a reforma de uma barbearia?",
+  "legenda": "Quanto custa só a reforma de uma barbearia de 2 cadeiras? 💈\n\nPiso novo: R$ 4.500\nPintura: R$ 2.000\nElétrica e luz em cima de cada cadeira: R$ 3.500\nHidráulica pro lavatório: R$ 1.500\n\nTotal: cerca de R$ 11.500, antes de comprar a primeira cadeira. Valores médios de 2026; mudam com a cidade e o padrão.\n\nDepois de tanto gasto, cada horário vazio dói. No link do Fio, o cliente marca sozinho, a qualquer hora, e só vê os horários livres. E a gente monta a sua agenda pra você.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQuanto ficou a obra da sua? Conta aqui 👇",
+  "cadeiras": 2,
+  "contador": "SÓ A OBRA",
+  "chaves": ["piso", "pintura", "elétrica", "cano", "vazio", "link"],
+  "falas": [
+    { "texto": "Quanto custa só a reforma de uma barbearia?" },
+    { "texto": "Duas cadeiras. Primeiro, o piso novo: quatro mil e quinhentos.", "pausa": 0.4 },
+    { "texto": "Pintura nas paredes: dois mil." },
+    { "texto": "A elétrica, com luz boa em cima de cada cadeira. Três mil e quinhentos." },
+    { "texto": "E o cano pronto pro lavatório. Mil e quinhentos." },
+    { "texto": "Só a obra: cerca de onze mil e quinhentos reais. E nenhuma cadeira comprada ainda.", "pausa": 0.5 },
+    { "texto": "Depois de tanto gasto, o cliente marca... e não aparece.", "pausa": 0.4 },
+    { "texto": "Cada horário vazio dói no bolso." },
+    { "texto": "No link do Fio, o cliente marca sozinho, a qualquer hora, e só vê os horários livres." },
+    { "texto": "Fio. A agenda que diminui as faltas. E a gente monta pra você.", "pausa": 0.4 },
+    { "texto": "Quanto ficou a obra da sua? Conta aqui." }
+  ],
+  "etapas": [
+    { "em": "2:piso", "rotulo": "Piso", "valor": 4500, "pecas": ["piso"] },
+    { "em": "3:Pintura", "rotulo": "Pintura", "valor": 2000, "pecas": ["pintura"] },
+    { "em": "4:elétrica", "rotulo": "Elétrica e luz", "valor": 3500, "pecas": ["luz"] },
+    { "em": "5:cano", "rotulo": "Hidráulica", "valor": 1500, "pecas": ["cano"] }
+  ],
+  "total": "6:obra",
+  "falta": { "marca": "7:marca", "some": "7:aparece", "parada": "8" },
+  "app": { "de": "9", "tela": { "nome": "agendamento", "cliente": "Matheus Lima", "toques": { "servico": "9:marca", "dia": "9:qualquer", "horario": "9:livres" } } },
+  "final": { "de": "10", "chamada": "Teste grátis por 7 dias", "subchamada": "link na bio · a gente monta tudo pra você" },
+  "rodape": "Valores médios · 2026 · sem aluguel"
+}

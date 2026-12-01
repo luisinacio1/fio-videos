@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-02-13h-quanto-custa-mais-um-barbeiro",
+  "tema": "quanto-custa-mais-um-barbeiro",
+  "titulo": "Quanto custa colocar mais um barbeiro na equipe?",
+  "legenda": "Quanto custa colocar mais um barbeiro na sua barbearia? 💈\n\nCadeira hidráulica reclinável: R$ 2.500\nEspelho e bancada: R$ 1.500\nMáquinas e ferramentas do barbeiro: R$ 2.000\n\nTotal: cerca de R$ 6.000 por barbeiro novo. Valores médios de 2026; mudam com a cidade e o padrão.\n\nE com equipe vem a conta da comissão. No Fio, cada atendimento fica registrado e a comissão de cada barbeiro sai calculada, sem caderno. E a gente monta a sua agenda pra você.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQuantos barbeiros tem na sua? Conta aqui 👇",
+  "cadeiras": 2,
+  "contador": "BARBEIRO NOVO",
+  "chaves": ["cadeira", "espelho", "máquina", "comissão", "caderno"],
+  "falas": [
+    { "texto": "Quanto custa colocar mais um barbeiro na equipe?" },
+    { "texto": "Ele precisa de uma cadeira. Hidráulica e reclinável: dois mil e quinhentos.", "pausa": 0.4 },
+    { "texto": "Na frente dela, espelho e bancada. Mil e quinhentos." },
+    { "texto": "E o kit dele: máquina sem fio, acabamento, shaver, tesoura e navalha. Dois mil." },
+    { "texto": "Cada barbeiro novo: cerca de seis mil reais.", "pausa": 0.5 },
+    { "texto": "Mas com equipe vem a parte chata: a comissão no fim do mês.", "pausa": 0.4 },
+    { "texto": "Caderno, calculadora, e sempre alguém achando que a conta não bateu." },
+    { "texto": "No Fio, cada atendimento fica registrado e a comissão de cada barbeiro sai calculada." },
+    { "texto": "Fio. A agenda que diminui as faltas. E a gente monta pra você.", "pausa": 0.4 },
+    { "texto": "Quantos barbeiros tem na sua? Conta aqui." }
+  ],
+  "etapas": [
+    { "em": "2:cadeira", "rotulo": "Cadeira", "valor": 2500, "pecas": ["cadeiras"] },
+    { "em": "3:espelho", "rotulo": "Espelho e bancada", "valor": 1500, "pecas": ["espelhos"] },
+    { "em": "4:máquina", "rotulo": "Kit do barbeiro", "valor": 2000, "pecas": ["ferramentas"] }
+  ],
+  "total": "5:Cada",
+  "app": { "de": "8", "tela": { "nome": "equipe", "contar": "8:comissão" } },
+  "final": { "de": "9", "chamada": "Teste grátis por 7 dias", "subchamada": "link na bio · a gente monta tudo pra você" },
+  "rodape": "Valores médios · 2026 · por barbeiro"
+}
