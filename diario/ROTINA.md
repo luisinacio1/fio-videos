@@ -53,6 +53,9 @@ repita um tipo para cobrir outro horário.
 
 ### 1. Prepare e leia
 
+0. **Reels já feitos:** se existir o arquivo `diario/$DIA/reels-prontos.txt`, os 5 reels desse dia já foram feitos e
+   agendados à mão. Não escreva, não renderize e não publique nenhum reel: pule os passos 2 a 5 e faça só os stories
+   (passo 6) e o carrossel (passo 7). No resumo, diga que os reels vieram prontos.
 1. Marque a hora do começo: `mkdir -p out && date +%s > out/inicio.txt`. Para ver quanto tempo passou:
    `echo $(( ($(date +%s) - $(cat out/inicio.txt)) / 60 )) min`.
 2. Se a pasta `diario/$DIA/` já tiver roteiros (a rotina rodou de novo no mesmo dia), não escolha outro tema para
