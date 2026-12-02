@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-02-carrossel-ticket-medio-quanto-cada-cliente-deixa",
+  "tema": "ticket-medio-quanto-cada-cliente-deixa",
+  "rotulo": "Ticket médio",
+  "legenda": "Você sabe quanto cada cliente deixa na sua barbearia?\n\nTicket médio é o gasto médio por atendimento: o total vendido dividido pelo número de vendas, explica o Sebrae Paraná. No levantamento norte-americano da Zenoti, a barbearia típica ficou em US$ 34 por visita, e as 10% melhores, em US$ 48. Nas melhores, o ticket subiu 30% em um ano, de US$ 37 pra US$ 48.\n\nSalve pra lembrar dos passos pra começar a medir e a subir o seu.\n\nFontes: Sebrae Paraná e Zenoti.\n\nLink na bio pra testar 7 dias grátis.\n\nVocê sabe o seu ticket médio? Conta aqui.",
+  "slides": [
+    { "tipo": "capa", "titulo": "Quanto cada cliente deixa na sua barbearia?", "curiosidade": "Barbearias do topo: US$ 48 por visita.", "ilustracao": { "personagem": "rafa" } },
+    { "tipo": "texto", "titulo": "US$ 34 contra US$ 48 por visita", "paragrafos": ["No levantamento da Zenoti, a barbearia típica teve ticket médio de US$ 34 por visita.", "Nas 10% melhores, foi US$ 48. E subiu 30% em um ano, de US$ 37 pra US$ 48."], "puxada": "Mas o que é ticket médio?", "fonte": "Zenoti, tendências 2026" },
+    { "tipo": "texto", "titulo": "Na sua barbearia, é o gasto por atendimento", "paragrafos": ["Ticket médio é o total vendido dividido pelo número de vendas, explica o Sebrae Paraná.", "Quem não mede não sabe se o dia rendeu."], "puxada": "Como medir e subir o seu?" },
+    { "tipo": "lista", "titulo": "4 passos pro seu ticket médio", "itens": [
+      { "termo": "Some", "texto": "tudo o que entrou no mês." },
+      { "termo": "Divida", "texto": "pelo número de atendimentos." },
+      { "termo": "Barba junto", "texto": "ofereça a barba junto com o corte." },
+      { "termo": "Balcão", "texto": "tenha produto à venda no balcão." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "texto", "titulo": "Produto também sobe o ticket", "paragrafos": ["Vender produtos em consignação é uma forma de aumentar o ticket médio das visitas, segundo o blog da Cielo.", "Cada visita pode deixar um pouco mais."], "puxada": "E pra oferecer na hora certa?", "fonte": "Blog da Cielo" },
+    { "tipo": "tela", "tela": { "nome": "agenda" }, "frase": "No Fio, o dia inteiro fica num lugar só: você vê quem vem e oferece a barba na hora certa." },
+    { "tipo": "fecho", "frase": "Saber quem vem ajuda a vender mais. O Fio cuida da sua agenda." }
+  ]
+}

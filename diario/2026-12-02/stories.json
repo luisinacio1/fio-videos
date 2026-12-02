@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Sem baixar app",
+      "quadros": [
+        { "tipo": "dor", "titulo": "Seu cliente não vai baixar aplicativo só pra marcar um corte.", "destaque": "não vai baixar aplicativo", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "No Fio ele abre o link, escolhe o horário livre e marca.", "destaque": "abre o link", "tela": { "nome": "link" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Sem baixar nada, sem criar conta. Só o link.", "destaque": "Só o link" }
+      ]
+    }
+  ]
+}
