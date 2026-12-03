@@ -6,12 +6,13 @@ name: Vídeos do dia
 
 on:
   schedule:
-    # 6h17 em Brasília: o GitHub tem atrasado ~6 horas, então na prática roda perto do meio-dia
-    - cron: "17 9 * * *"
+    # 3 vezes por dia (0h17, 6h17 e 12h17 em Brasília): o GitHub atrasa os agendamentos, às vezes por mais de um dia.
+    # Cada rodada só trabalha se faltar um dia (veja "Qual dia" abaixo); as outras terminam em segundos.
+    - cron: "17 3,9,15 * * *"
   workflow_dispatch:
     inputs:
       dia:
-        description: "Dia dos vídeos (AAAA-MM-DD). Vazio = amanhã."
+        description: "Dia dos vídeos (AAAA-MM-DD). Vazio = o primeiro dia sem vídeos (hoje ou amanhã)."
         required: false
       teste_3d:
         description: "Só testa o vídeo 3D do piloto (não escreve roteiro nem publica)"
@@ -63,9 +64,17 @@ jobs:
           echo "Chave do Claude: ${#CLAUDE_CODE_OAUTH_TOKEN} caracteres"
           echo "Chave do Supabase: ${#FIO_SUPABASE_SERVICE_KEY} caracteres"
           export DIA="${{ inputs.dia }}"
-          # se o GitHub atrasou e já passou da meia-noite, o "amanhã" de quando a rotina devia rodar é hoje
-          [ -z "$DIA" ] && [ "$(TZ=America/Sao_Paulo date +%-H)" -lt 6 ] && export DIA=$(TZ=America/Sao_Paulo date +%F)
-          [ -z "$DIA" ] && export DIA=$(TZ=America/Sao_Paulo date -d tomorrow +%F)
+          # Qual dia: o primeiro, entre hoje e amanhã, que ainda não tem pasta em diario/. Se hoje ficou sem nada (o
+          # GitHub atrasou demais), faz hoje: o que já passou da hora fica de fora e o resto ainda sai. Se os dois já
+          # estão feitos, não há o que fazer.
+          HOJE=$(TZ=America/Sao_Paulo date +%F)
+          AMANHA=$(TZ=America/Sao_Paulo date -d tomorrow +%F)
+          if [ -z "$DIA" ]; then
+            if [ ! -d "diario/$HOJE" ]; then export DIA=$HOJE
+            elif [ ! -d "diario/$AMANHA" ]; then export DIA=$AMANHA
+            else echo "Hoje ($HOJE) e amanhã ($AMANHA) já estão feitos."; exit 0
+            fi
+          fi
           if [ "${{ inputs.teste_3d }}" = "true" ]; then
             time node scripts/motor/fazer-3d.mjs diario/pilotos/atracao-3d.json --quadros
             exit 0
