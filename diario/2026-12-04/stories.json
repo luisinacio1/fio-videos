@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Horário livre",
+      "quadros": [
+        { "tipo": "dor", "titulo": "Dois clientes querendo o mesmo horário. Quem pediu primeiro?", "destaque": "o mesmo horário", "personagem": "juninho", "boca": "torta" },
+        { "tipo": "prova", "titulo": "No link do Fio só aparecem os horários livres. Ninguém marca em cima.", "destaque": "só aparecem os horários livres", "tela": { "nome": "horarios" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Amanhã seu link já pode mostrar só o que está livre.", "destaque": "só o que está livre" }
+      ]
+    }
+  ]
+}

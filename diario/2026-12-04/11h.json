@@ -1,0 +1,375 @@
+{
+  "id": "2026-12-04-11h-barbeiro-que-virou-banqueiro",
+  "tipo": "atracao-2d",
+  "tema": "barbeiro-que-virou-banqueiro",
+  "titulo": "O barbeiro que nasceu escravizado e fundou uma seguradora",
+  "legenda": "Ele começou engraxando sapato numa barbearia e terminou fundando uma seguradora gigante. 💈\n\nJohn Merrick nasceu escravizado, na Carolina do Norte, em 1859. Foi pedreiro, engraxate numa barbearia e depois barbeiro. Em 1892 tinha cinco barbearias em Durham. Ajudou a criar uma empresa de seguros fraternal, a Royal Knights of King David, e isso o levou a fundar a North Carolina Mutual Life Insurance Company. A página do governo estadual chama a empresa de maior negócio de propriedade de negros dos Estados Unidos. Merrick foi presidente da seguradora até morrer, em 1919.\n\nFonte: blog do Departamento de Recursos Naturais e Culturais da Carolina do Norte (dncr.nc.gov).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nSe você tivesse cinco cadeiras, por onde começaria?",
+  "falas": [
+    {
+      "texto": "Ele começou engraxando sapato numa barbearia."
+    },
+    {
+      "texto": "E terminou fundando uma seguradora gigante."
+    },
+    {
+      "texto": "Essa é a história de John Merrick."
+    },
+    {
+      "texto": "Bora ver como ele chegou lá."
+    },
+    {
+      "texto": "Merrick nasceu escravizado, no condado de Sampson, na Carolina do Norte."
+    },
+    {
+      "texto": "Isso foi em 7 de setembro de 1859."
+    },
+    {
+      "texto": "Mais tarde, foi pedreiro, em Raleigh."
+    },
+    {
+      "texto": "Depois, trabalhou como engraxate numa barbearia."
+    },
+    {
+      "texto": "Até que ele mesmo virou barbeiro."
+    },
+    {
+      "texto": "Em 1892, ele já tinha cinco barbearias em Durham."
+    },
+    {
+      "texto": "Três para clientes brancos e duas para clientes negros."
+    },
+    {
+      "texto": "Mas ele não parou nas barbearias."
+    },
+    {
+      "texto": "Ele ajudou a criar uma empresa de seguros fraternal."
+    },
+    {
+      "texto": "O nome dela: Royal Knights of King David."
+    },
+    {
+      "texto": "E isso o levou a fundar a North Carolina Mutual Life Insurance Company."
+    },
+    {
+      "texto": "Pra página do governo estadual, é o maior negócio de propriedade de negros dos Estados Unidos."
+    },
+    {
+      "texto": "Merrick foi presidente da seguradora até morrer, em 1919."
+    },
+    {
+      "texto": "Tudo isso começou numa cadeira de barbeiro."
+    },
+    {
+      "texto": "Merrick começou com a cadeira de um barbeiro e fez de cada cliente o começo de algo maior."
+    },
+    {
+      "texto": "Pro seu negócio crescer, o primeiro passo é a cadeira não ficar vazia."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca pelo link e só vê os horários livres."
+    },
+    {
+      "texto": "Cada horário novo cai direto na sua agenda do dia."
+    },
+    {
+      "texto": "Às seis da tarde, chega a lista de quem lembrar. A mensagem vem pronta, você só envia."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. A agenda que diminui as faltas.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Se você tivesse cinco cadeiras, por onde começaria? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "escravizado",
+    "engraxate",
+    "seguros",
+    "presidente",
+    "lembrar"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "1:engraxando",
+          "boca": "sorriso"
+        },
+        {
+          "em": "2:gigante",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "John Merrick,",
+        "barbeiro."
+      ],
+      "destaque": [
+        "Merrick,"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "5",
+      "marcos": [
+        {
+          "em": "5",
+          "ano": "1859",
+          "texto": "Nasce na Carolina do Norte",
+          "objeto": "pente"
+        },
+        {
+          "em": "7:pedreiro",
+          "ano": "Raleigh",
+          "texto": "Pedreiro e engraxate",
+          "objeto": "navalha"
+        },
+        {
+          "em": "9:barbeiro",
+          "ano": "Depois",
+          "texto": "Vira barbeiro",
+          "objeto": "tesoura"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "10",
+      "titulo": "Durham, 1892",
+      "passos": [
+        {
+          "em": "10:cinco",
+          "texto": "Cinco barbearias"
+        },
+        {
+          "em": "11:brancos",
+          "texto": "Três para clientes brancos"
+        },
+        {
+          "em": "11:negros",
+          "texto": "Duas para clientes negros"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "12",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "12:parou",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "Uma empresa",
+        "de seguros."
+      ],
+      "destaque": [
+        "seguros."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "14",
+      "titulo": "Dos seguros",
+      "passos": [
+        {
+          "em": "14:Royal",
+          "texto": "Royal Knights of King David"
+        },
+        {
+          "em": "15:North",
+          "texto": "North Carolina Mutual"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16",
+      "linhas": [
+        "O maior negócio",
+        "de propriedade",
+        "de negros dos EUA."
+      ],
+      "destaque": [
+        "maior"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "objeto",
+      "de": "17",
+      "objeto": "cadeiraAntiga",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "17:presidente",
+          "texto": "Presidente até 1919"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "18",
+      "linhas": [
+        "Tudo começou",
+        "numa cadeira."
+      ],
+      "destaque": [
+        "cadeira."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "juninho",
+      "reacoes": [
+        {
+          "em": "19:começo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "juninho",
+      "mensagens": [
+        {
+          "em": "20:cadeira",
+          "de": "Pedro",
+          "texto": "Tem horário amanhã?"
+        }
+      ],
+      "olhaCelular": "20:vazia"
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Pedro Alves",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Caio Mendes",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "Tiago Rocha",
+            "servico": "Barba"
+          }
+        ],
+        "destaque": {
+          "nome": "Caio Mendes",
+          "em": "23:novo"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:link",
+          "texto": "Cliente marca pelo link"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:agenda",
+          "texto": "Cada horário cai na sua agenda"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:seis",
+            "tipo": "lembretes",
+            "quantidade": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "id": "2026-12-04-08h-barba-desenhada-ou-por-fazer",
+  "tipo": "conceito",
+  "tema": "barba-desenhada-ou-por-fazer",
+  "titulo": "Barba desenhada ou barba por fazer: qual a diferença",
+  "legenda": "Barba desenhada ou por fazer? Não é a mesma. 💈\n\nBarba desenhada tem linhas definidas: bochecha, pescoço e contorno feitos na navalha ou na máquina. Barba por fazer é curta e mais solta, com contorno natural e pouco desenho.\n\nA diferença que pesa está depois: a desenhada pede retoque mais seguido, porque as linhas perdem a forma quando o pelo cresce. A por fazer dá menos trabalho, mas também precisa de aparo para não virar barba desleixada.\n\nSalva pra pedir certo no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nE você, barba desenhada ou por fazer?",
+  "falas": [
+    {
+      "texto": "Barba desenhada ou por fazer? Não é a mesma."
+    },
+    {
+      "texto": "Parece só uma questão de nome. Mas muda o corte inteiro."
+    },
+    {
+      "texto": "E muda também o quanto você volta na cadeira."
+    },
+    {
+      "texto": "Primeiro: o que é a barba desenhada?"
+    },
+    {
+      "texto": "Ela tem linhas definidas: na bochecha, no pescoço e no contorno."
+    },
+    {
+      "texto": "Essas linhas são feitas na navalha ou na máquina."
+    },
+    {
+      "texto": "É a barba de desenho marcado, que o olho percebe na hora."
+    },
+    {
+      "texto": "Agora a barba por fazer."
+    },
+    {
+      "texto": "Ela é curta e mais solta, com contorno natural."
+    },
+    {
+      "texto": "Tem pouco desenho. Parece que ela só nasceu assim."
+    },
+    {
+      "texto": "Mas a diferença que pesa mesmo vem depois do corte."
+    },
+    {
+      "texto": "A desenhada pede retoque mais seguido."
+    },
+    {
+      "texto": "Porque as linhas perdem a forma quando o pelo cresce."
+    },
+    {
+      "texto": "A por fazer dá menos trabalho."
+    },
+    {
+      "texto": "Mas também precisa de aparo, senão vira barba desleixada."
+    },
+    {
+      "texto": "Agora testa você. Linhas marcadas na bochecha e no pescoço?"
+    },
+    {
+      "texto": "É a desenhada. E contorno solto, curto e natural? É a por fazer."
+    },
+    {
+      "texto": "Resumindo: desenhada é linha marcada e retoque seguido."
+    },
+    {
+      "texto": "Por fazer é contorno solto e aparo de vez em quando."
+    },
+    {
+      "texto": "Barba desenhada pede retoque marcado. Mas o cliente diz: semana que vem eu passo aí."
+    },
+    {
+      "texto": "E a cadeira fica sem horário certo."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente abre o link, escolhe o serviço e vê só os horários livres."
+    },
+    {
+      "texto": "Confirma e sai da cadeira com o próximo retoque marcado."
+    },
+    {
+      "texto": "Na véspera, chega a lista de quem lembrar. A mensagem vem pronta, você só envia."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. O retoque já sai marcado.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "E você, barba desenhada ou por fazer? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "retoque",
+    "aparo",
+    "desleixada",
+    "solto",
+    "marcado"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:desenhada",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "1:mesma",
+          "boca": "torta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Parece igual.",
+        "Não é."
+      ],
+      "destaque": [
+        "Não"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "Barba",
+        "desenhada."
+      ],
+      "destaque": [
+        "desenhada."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "5",
+      "titulo": "Barba desenhada",
+      "passos": [
+        {
+          "em": "5:bochecha",
+          "texto": "Linha na bochecha"
+        },
+        {
+          "em": "5:pescoço",
+          "texto": "Linha no pescoço"
+        },
+        {
+          "em": "5:contorno",
+          "texto": "Contorno definido"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "6",
+      "objeto": "navalha",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "6:navalha",
+          "texto": "Na navalha"
+        },
+        {
+          "em": "6:máquina",
+          "texto": "Ou na máquina"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "7",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "7:marcado",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "8",
+      "linhas": [
+        "Barba",
+        "por fazer."
+      ],
+      "destaque": [
+        "fazer."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "passos",
+      "de": "9",
+      "titulo": "Barba por fazer",
+      "passos": [
+        {
+          "em": "9:curta",
+          "texto": "Curta"
+        },
+        {
+          "em": "9:solta",
+          "texto": "Mais solta"
+        },
+        {
+          "em": "9:natural",
+          "texto": "Contorno natural"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "A diferença",
+        "vem depois."
+      ],
+      "destaque": [
+        "depois."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "objeto",
+      "de": "12",
+      "objeto": "maquina",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "12:retoque",
+          "texto": "Retoque mais seguido"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "13",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "13:perdem",
+          "boca": "torta"
+        },
+        {
+          "em": "13:cresce",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "14",
+      "objeto": "tesoura",
+      "etiquetas": [
+        {
+          "em": "14:menos",
+          "texto": "Menos trabalho"
+        },
+        {
+          "em": "15:aparo",
+          "texto": "Precisa de aparo"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "16",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "16:testa",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "17:desenhada",
+          "boca": "aberta"
+        },
+        {
+          "em": "17:solto",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "18",
+      "esquerda": {
+        "titulo": "Desenhada",
+        "itens": [
+          "Linhas definidas",
+          "Retoque seguido"
+        ],
+        "objeto": "navalha"
+      },
+      "direita": {
+        "titulo": "Por fazer",
+        "itens": [
+          "Contorno solto",
+          "Aparo de vez em quando"
+        ],
+        "objeto": "tesoura"
+      },
+      "revela": [
+        "18:linha",
+        "18:retoque",
+        "19:contorno",
+        "19:aparo"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "juninho",
+      "mensagens": [
+        {
+          "em": "20:semana",
+          "de": "Diego",
+          "texto": "Semana que vem eu passo aí"
+        }
+      ],
+      "olhaCelular": "20:passo"
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Lucas Prado",
+        "hora": "08:30",
+        "toques": {
+          "servico": "23:serviço",
+          "dia": "23:vê",
+          "horario": "23:livres",
+          "confirmar": "24:marcado"
+        }
+      },
+      "frases": [
+        {
+          "em": "23:link",
+          "texto": "Cliente marca pelo link"
+        },
+        {
+          "em": "23:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "24:retoque",
+          "texto": "O retoque sai marcado"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:envia"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "id": "2026-12-04-18h-barbeiro-do-grande-ditador",
+  "tipo": "atracao-2d",
+  "tema": "barbeiro-do-grande-ditador",
+  "titulo": "O barbeiro que Chaplin pôs no cinema contra um ditador",
+  "legenda": "Um barbeiro enfrentou um ditador. No cinema. 💈\n\nO Grande Ditador, de 1940, foi escrito, dirigido, produzido e estrelado por Charlie Chaplin. Ele faz dois papéis: Adenoid Hynkel, um ditador inspirado em Hitler, e um barbeiro judeu perseguido. O filme estreou em Nova York em 15 de outubro de 1940 e foi o primeiro filme realmente falado de Chaplin. A cena de barbear usa a Dança Húngara nº 5, de Brahms. No fim, o discurso do barbeiro sobre fraternidade e democracia foi usado em mais de 40 músicas. Foi o maior sucesso comercial de Chaplin, com cinco indicações ao Oscar.\n\nFonte: verbete \"The Great Dictator\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nSe a vida de um barbeiro virasse filme, qual seria o título?",
+  "falas": [
+    {
+      "texto": "Um barbeiro enfrentou um ditador. No cinema."
+    },
+    {
+      "texto": "E quem fez os dois foi a mesma pessoa."
+    },
+    {
+      "texto": "Charlie Chaplin."
+    },
+    {
+      "texto": "Bora ver essa história."
+    },
+    {
+      "texto": "O Grande Ditador é um filme de 1940."
+    },
+    {
+      "texto": "Chaplin escreveu, dirigiu, produziu e estrelou o filme."
+    },
+    {
+      "texto": "Ou seja: o filme era dele de cabo a rabo."
+    },
+    {
+      "texto": "E ele fez dois papéis."
+    },
+    {
+      "texto": "Um é Adenoid Hynkel, um ditador inspirado em Hitler."
+    },
+    {
+      "texto": "O outro é um barbeiro judeu perseguido."
+    },
+    {
+      "texto": "O filme estreou em Nova York, em 15 de outubro de 1940."
+    },
+    {
+      "texto": "Foi o primeiro filme realmente falado de Chaplin."
+    },
+    {
+      "texto": "Tem uma cena de barbear no filme, com música de fundo."
+    },
+    {
+      "texto": "Nela, toca a Dança Húngara número 5, de Brahms."
+    },
+    {
+      "texto": "No final, o barbeiro faz um discurso sobre fraternidade e democracia."
+    },
+    {
+      "texto": "Esse mesmo discurso foi usado, depois, em mais de 40 músicas."
+    },
+    {
+      "texto": "O filme foi o de maior sucesso comercial na carreira de Chaplin."
+    },
+    {
+      "texto": "E recebeu cinco indicações ao Oscar."
+    },
+    {
+      "texto": "No filme, o barbeiro de repente tem a plateia do mundo."
+    },
+    {
+      "texto": "Na vida real, o público dele está na cadeira. E ele quer que cada um chegue na hora."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca pelo link e só vê os horários livres."
+    },
+    {
+      "texto": "Às seis da tarde, chega a lista de quem lembrar. A mensagem vem pronta, você só envia."
+    },
+    {
+      "texto": "Quem já foi avisado fica marcado."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. Cada cliente na hora certa.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Se a vida de um barbeiro virasse filme, qual seria o título? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Chaplin",
+    "Hitler",
+    "Brahms",
+    "discurso",
+    "Oscar",
+    "lembrar"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:barbeiro",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "1:ditador",
+          "boca": "torta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Charlie",
+        "Chaplin."
+      ],
+      "destaque": [
+        "Chaplin."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "objeto",
+      "de": "5",
+      "objeto": "cadeiraAntiga",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "5:Grande",
+          "texto": "O Grande Ditador"
+        },
+        {
+          "em": "6:escreveu",
+          "texto": "Escreveu e dirigiu"
+        },
+        {
+          "em": "6:produziu",
+          "texto": "Produziu e estrelou"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "7",
+      "linhas": [
+        "Filme dele",
+        "de cabo a rabo."
+      ],
+      "destaque": [
+        "dele"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "compara",
+      "de": "8",
+      "esquerda": {
+        "titulo": "Ditador",
+        "itens": [
+          "Adenoid Hynkel",
+          "Inspirado em Hitler"
+        ]
+      },
+      "direita": {
+        "titulo": "Barbeiro",
+        "itens": [
+          "Judeu",
+          "Perseguido"
+        ],
+        "objeto": "navalha"
+      },
+      "revela": [
+        "9:Adenoid",
+        "9:inspirado",
+        "10:judeu",
+        "10:perseguido"
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "11",
+      "marcos": [
+        {
+          "em": "11",
+          "ano": "1940",
+          "texto": "Estreia em Nova York",
+          "objeto": "cadeiraAntiga"
+        },
+        {
+          "em": "12:primeiro",
+          "ano": "Primeiro",
+          "texto": "Primeiro filme falado",
+          "objeto": "pente"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "13",
+      "objeto": "navalha",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "13:barbear",
+          "texto": "A cena de barbear"
+        },
+        {
+          "em": "14:Brahms",
+          "texto": "Brahms, Dança Húngara 5"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "1940",
+      "reacoes": [
+        {
+          "em": "15:discurso",
+          "boca": "aberta"
+        },
+        {
+          "em": "15:democracia",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16",
+      "linhas": [
+        "músicas com",
+        "o discurso."
+      ],
+      "destaque": [
+        "músicas"
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 40,
+        "prefixo": "+",
+        "em": "16:depois"
+      }
+    },
+    {
+      "tipo": "passos",
+      "de": "17",
+      "titulo": "O maior sucesso",
+      "passos": [
+        {
+          "em": "17:maior",
+          "texto": "Maior sucesso comercial"
+        },
+        {
+          "em": "18:cinco",
+          "texto": "Cinco indicações ao Oscar"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "A plateia",
+        "do mundo."
+      ],
+      "destaque": [
+        "mundo."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "mensagens": [
+        {
+          "em": "20:chegue",
+          "de": "Pedro",
+          "texto": "Posso chegar mais tarde?"
+        }
+      ],
+      "olhaCelular": "20:hora"
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Lucas Prado",
+        "hora": "12:15",
+        "toques": {
+          "servico": "22:marca",
+          "dia": "22:vê",
+          "horario": "22:livres",
+          "confirmar": "23:lembrar"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:link",
+          "texto": "Cliente marca pelo link"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:seis",
+          "texto": "Lista de quem lembrar, às 18h"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "23:pronta",
+            "enviar": "23:envia"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-04-carrossel",
+  "tema": "encaixe-no-grito-vs-organizado",
+  "rotulo": "Encaixe",
+  "legenda": "Encaixe no grito atrasa quem marcou certinho.\n\nNo estudo clássico de David Maister sobre filas, espera injusta parece mais longa do que espera justa, e espera sem explicação parece mais longa do que espera explicada. Quando o encaixe passa na frente, quem marcou hora sente que foi passado pra trás.\n\nEncaixe bom é o que cabe num horário livre, sem empurrar ninguém.\n\nFonte: David Maister, \"The Psychology of Waiting Lines\".\n\nLink na bio pra testar 7 dias grátis.\n\nComo você encaixa cliente que chega sem marcar?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Encaixe no grito atrasa quem marcou certinho", "curiosidade": "Quem marcou sente quando é passado pra trás.", "ilustracao": { "personagem": "juninho" } },
+    { "tipo": "compara", "titulo": "A espera pesa mais quando é injusta", "a": { "rotulo": "No grito", "linhas": ["Passa na frente", "Espera injusta"] }, "b": { "rotulo": "Organizado", "linhas": ["Cabe no livre", "Espera justa"] }, "puxada": "E sem explicação, pesa ainda mais." },
+    { "tipo": "compara", "titulo": "Quem marcou sente na hora", "a": { "rotulo": "No grito", "linhas": ["Marcou hora", "Foi passado pra trás"] }, "b": { "rotulo": "Organizado", "linhas": ["Marcou hora", "Senta na sua vez"] }, "puxada": "E o dia inteiro atrasa." },
+    { "tipo": "lista", "titulo": "4 regras pro encaixe organizado", "itens": [
+      { "termo": "Só no livre", "texto": "encaixe onde já tem horário vago." },
+      { "termo": "Sem empurrar", "texto": "nunca passe na frente de quem marcou." },
+      { "termo": "Explique", "texto": "diga ao cliente quanto vai demorar." },
+      { "termo": "Anote", "texto": "quem chegou sem marcar entra na agenda." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "compara", "titulo": "Como fica o seu dia", "a": { "rotulo": "No grito", "linhas": ["Dia inteiro atrasa", "Cliente reclama"] }, "b": { "rotulo": "Organizado", "linhas": ["Cada um na sua hora", "Todo mundo explicado"] } },
+    { "tipo": "tela", "tela": { "nome": "horarios" }, "frase": "No link do Fio, o cliente de encaixe só vê os horários livres de verdade." },
+    { "tipo": "fecho", "frase": "Encaixe bom não empurra ninguém. O Fio mostra só o que está livre." }
+  ]
+}

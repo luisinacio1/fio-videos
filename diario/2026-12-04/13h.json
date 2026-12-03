@@ -1,0 +1,397 @@
+{
+  "id": "2026-12-04-13h-costeleta-e-o-general-burnside",
+  "tipo": "curiosidade",
+  "tema": "costeleta-e-o-general-burnside",
+  "titulo": "A costeleta tem nome de general",
+  "legenda": "A costeleta leva o nome de um general. 💈\n\nEm inglês, costeleta é sideburns, uma deturpação do século 19 de burnsides. O nome homenageia Ambrose Burnside, general da Guerra Civil americana, que unia costeletas grossas a um bigode e deixava o queixo sem barba. Há costeletas em estátuas e máscaras romanas do século 1. Saíram de moda no início do século 20: as máscaras de gás da Primeira Guerra exigiam homens sem barba, mas bigode era permitido. Voltaram em meados dos anos 1950, impulsionadas por Marlon Brando em O Selvagem e por Elvis Presley.\n\nFonte: verbete \"Sideburns\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual costeleta você usa?",
+  "falas": [
+    {
+      "texto": "A costeleta leva o nome de um general."
+    },
+    {
+      "texto": "Pois é. Aquele pedacinho de barba do lado do rosto."
+    },
+    {
+      "texto": "Tem história de guerra, de moda e até de máscara de gás."
+    },
+    {
+      "texto": "Bora ver."
+    },
+    {
+      "texto": "Em inglês, costeleta é sideburns."
+    },
+    {
+      "texto": "Mas essa palavra é uma deturpação, do século 19, de burnsides."
+    },
+    {
+      "texto": "Burnsides vem de Ambrose Burnside."
+    },
+    {
+      "texto": "Ele foi general da Guerra Civil americana."
+    },
+    {
+      "texto": "E tinha um estilo: costeletas grossas, bigode e o queixo sem barba."
+    },
+    {
+      "texto": "Foi assim que o nome pegou."
+    },
+    {
+      "texto": "Mas a costeleta é bem mais velha que o general."
+    },
+    {
+      "texto": "Há costeletas em estátuas e máscaras romanas do século 1."
+    },
+    {
+      "texto": "Depois ela saiu de moda, no início do século 20."
+    },
+    {
+      "texto": "A culpa foi da Primeira Guerra."
+    },
+    {
+      "texto": "As máscaras de gás exigiam homens sem barba."
+    },
+    {
+      "texto": "Mas o bigode era permitido."
+    },
+    {
+      "texto": "Aí, em meados dos anos 1950, a costeleta voltou."
+    },
+    {
+      "texto": "Com Marlon Brando em O Selvagem, e com Elvis Presley."
+    },
+    {
+      "texto": "Do general ao Elvis, a costeleta já passou por muita coisa."
+    },
+    {
+      "texto": "Costeleta é detalhe: um milímetro a mais muda tudo."
+    },
+    {
+      "texto": "Por isso o barbeiro precisa de tempo certo, sem encaixe no meio do corte."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca pelo link, escolhe o serviço e vê só os horários livres."
+    },
+    {
+      "texto": "Você vê o dia inteiro na agenda, cliente por cliente."
+    },
+    {
+      "texto": "Na véspera, chega a lista de quem lembrar. A mensagem vem pronta, um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. Cada cliente no horário certo.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual costeleta você usa? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "sideburns",
+    "general",
+    "gás",
+    "bigode",
+    "Elvis",
+    "lembrar"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "1:costeleta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "1:general",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Guerra, moda",
+        "e máscara de gás."
+      ],
+      "destaque": [
+        "gás."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "objeto",
+      "de": "5",
+      "objeto": "pente",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "5:sideburns",
+          "texto": "Sideburns"
+        },
+        {
+          "em": "6:burnsides",
+          "texto": "Burnsides"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "7",
+      "linhas": [
+        "Ambrose Burnside,",
+        "general."
+      ],
+      "destaque": [
+        "general."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "passos",
+      "de": "9",
+      "titulo": "O estilo do general",
+      "passos": [
+        {
+          "em": "9:costeletas",
+          "texto": "Costeletas grossas"
+        },
+        {
+          "em": "9:bigode",
+          "texto": "Bigode"
+        },
+        {
+          "em": "9:queixo",
+          "texto": "Queixo sem barba"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "10",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "10:nome",
+          "boca": "sorriso"
+        },
+        {
+          "em": "11:velha",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "12",
+      "marcos": [
+        {
+          "em": "12",
+          "ano": "Século 1",
+          "texto": "Em estátuas e máscaras",
+          "objeto": "navalha"
+        },
+        {
+          "em": "13:moda",
+          "ano": "Século 20",
+          "texto": "Saem de moda",
+          "objeto": "pente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "A culpa foi",
+        "da Primeira Guerra."
+      ],
+      "destaque": [
+        "Guerra."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "compara",
+      "de": "15",
+      "esquerda": {
+        "titulo": "Barba",
+        "itens": [
+          "Sem barba"
+        ],
+        "objeto": "navalha"
+      },
+      "direita": {
+        "titulo": "Bigode",
+        "itens": [
+          "Permitido"
+        ],
+        "objeto": "tesoura"
+      },
+      "revela": [
+        "15:sem",
+        "16:permitido"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "17:voltou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "18",
+      "objeto": "tesoura",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "18:Marlon",
+          "texto": "Marlon Brando"
+        },
+        {
+          "em": "18:Selvagem",
+          "texto": "O Selvagem"
+        },
+        {
+          "em": "18:Elvis",
+          "texto": "Elvis Presley"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Do general",
+        "ao Elvis."
+      ],
+      "destaque": [
+        "Elvis."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "20:milímetro",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "21:corte",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Pedro Souza",
+        "hora": "16:10",
+        "toques": {
+          "servico": "23:escolhe",
+          "dia": "23:vê",
+          "horario": "23:livres",
+          "confirmar": "24:agenda"
+        }
+      },
+      "frases": [
+        {
+          "em": "23:link",
+          "texto": "Cliente marca pelo link"
+        },
+        {
+          "em": "23:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "24:inteiro",
+          "texto": "O dia inteiro na agenda"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:toque"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

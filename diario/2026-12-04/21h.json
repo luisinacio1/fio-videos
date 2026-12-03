@@ -1,0 +1,390 @@
+{
+  "id": "2026-12-04-21h-o-que-levar-ao-barbeiro",
+  "tipo": "dica",
+  "tema": "o-que-levar-ao-barbeiro",
+  "titulo": "O que levar ao barbeiro para o corte sair como você quer",
+  "legenda": "Leve isto e o corte não sai errado. ✂️\n\nQuatro coisas para levar ao barbeiro:\n\n• Uma foto do corte que você quer. Explica melhor do que muita conversa.\n• Se possível, uma foto do que você não quer, para o barbeiro entender o limite.\n• Cabelo limpo e sem boné apertado há horas, para o barbeiro ver como ele cai de verdade.\n• Diga logo no começo quanto tempo você tem, para o barbeiro ajustar o que cabe no horário.\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nO que você sempre esquece de levar?",
+  "falas": [
+    {
+      "texto": "Leve isto e o corte não sai errado."
+    },
+    {
+      "texto": "Parece simples. Mas quase ninguém faz isso antes de sentar na cadeira."
+    },
+    {
+      "texto": "São quatro coisas. Rapidinho, é só guardar."
+    },
+    {
+      "texto": "A primeira: uma foto do corte que você quer."
+    },
+    {
+      "texto": "Uma foto explica melhor do que muita conversa."
+    },
+    {
+      "texto": "Você mostra a foto, e o barbeiro entende na hora o corte que você quer."
+    },
+    {
+      "texto": "A segunda: se der, leve também uma foto do que você não quer."
+    },
+    {
+      "texto": "Assim o barbeiro entende o limite do que você aceita."
+    },
+    {
+      "texto": "A terceira: chegue com o cabelo limpo."
+    },
+    {
+      "texto": "E sem boné apertado há horas."
+    },
+    {
+      "texto": "Assim o barbeiro vê como o cabelo cai de verdade."
+    },
+    {
+      "texto": "A quarta: diga logo, no começo, quanto tempo você tem."
+    },
+    {
+      "texto": "Assim o barbeiro ajusta o que cabe no horário que você tem."
+    },
+    {
+      "texto": "Repetindo: foto do que quer, foto do que não quer,"
+    },
+    {
+      "texto": "cabelo limpo, sem boné, e o tempo que você tem."
+    },
+    {
+      "texto": "Salva esse vídeo pra lembrar antes do próximo corte."
+    },
+    {
+      "texto": "Muita gente chega correndo sem saber se o horário combina com o corte."
+    },
+    {
+      "texto": "Quando o cliente escolhe o serviço pelo link, o barbeiro já sabe quanto tempo reservar."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente abre o link, escolhe o serviço e vê só os horários livres."
+    },
+    {
+      "texto": "Confirma com nome e telefone. Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "No seu celular, chega o aviso: novo agendamento."
+    },
+    {
+      "texto": "E o dia aparece inteiro na sua agenda."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. O link que já mostra o tempo.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "O que você sempre esquece de levar? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "foto",
+    "limpo",
+    "boné",
+    "tempo",
+    "aviso"
+  ],
+  "ponte": "17",
+  "fio": "19",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:leve",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "1:errado",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Quase ninguém",
+        "faz."
+      ],
+      "destaque": [
+        "ninguém"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "3",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "3:quatro",
+          "boca": "aberta"
+        },
+        {
+          "em": "3:Rapidinho",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "5:explica",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "7",
+      "esquerda": {
+        "titulo": "Quero",
+        "itens": [
+          "Foto do corte"
+        ],
+        "objeto": "tesoura"
+      },
+      "direita": {
+        "titulo": "Não quero",
+        "itens": [
+          "Foto do que evitar"
+        ],
+        "objeto": "navalha"
+      },
+      "revela": [
+        "7:segunda",
+        "7:não"
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "9",
+      "titulo": "Cabelo de verdade",
+      "passos": [
+        {
+          "em": "9:limpo",
+          "texto": "Cabelo limpo"
+        },
+        {
+          "em": "10:boné",
+          "texto": "Sem boné apertado"
+        },
+        {
+          "em": "11:cai",
+          "texto": "Pra ver como ele cai"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "Quanto tempo",
+        "você tem?"
+      ],
+      "destaque": [
+        "tempo"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "13",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "13:ajusta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "14",
+      "titulo": "Antes de sentar",
+      "passos": [
+        {
+          "em": "14:foto",
+          "texto": "Foto do que quer"
+        },
+        {
+          "em": "14:não",
+          "texto": "Foto do que não quer"
+        },
+        {
+          "em": "15:cabelo",
+          "texto": "Cabelo limpo, sem boné"
+        },
+        {
+          "em": "15:tempo",
+          "texto": "Quanto tempo você tem"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16",
+      "linhas": [
+        "Salva pra",
+        "lembrar."
+      ],
+      "destaque": [
+        "Salva"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "17:correndo",
+          "boca": "aberta",
+          "sacode": true
+        },
+        {
+          "em": "18:reservar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "19",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Rafael Costa",
+        "hora": "20:50",
+        "toques": {
+          "servico": "20:escolhe",
+          "dia": "20:vê",
+          "horario": "20:livres",
+          "nome": "21:nome",
+          "confirmar": "21:telefone"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:link",
+          "texto": "Cliente marca pelo link"
+        },
+        {
+          "em": "20:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "21:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "22",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "20:52",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "22:aviso",
+            "tipo": "novo",
+            "nome": "Rafael Costa",
+            "servico": "Corte masculino",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "entrada": "subir",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "Rafael Costa",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "12:00",
+            "nome": "José Prado",
+            "servico": "Barba"
+          }
+        ],
+        "destaque": {
+          "nome": "Rafael Costa",
+          "em": "23:aparece"
+        }
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "24",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "25:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "26"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "24:manda",
+      "ate": "25:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "25:monta",
+      "ate": "25:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}
