@@ -1,0 +1,393 @@
+{
+  "id": "2026-12-05-18h-corte-ou-cabeca-dinastia-qing",
+  "tipo": "atracao-2d",
+  "tema": "corte-ou-cabeca-dinastia-qing",
+  "titulo": "Cortar o cabelo ou perder a cabeça: a lei do rabo-de-cavalo na China",
+  "legenda": "Na China, o corte de cabelo era lei. 💈\n\nO queue, ou soncoho em manchu, era o penteado masculino do povo manchu. Em 21 de julho de 1645, o regente Dorgon mandou os homens han rasparem a frente da cabeça e trançarem o resto do cabelo. Eles tinham 10 dias para obedecer, ou enfrentariam a pena de morte. O lema da dinastia Qing era algo como: corte o cabelo e mantenha a cabeça, ou mantenha o cabelo e perca a cabeça. Depois da Revolução Xinhai, de 1911, e da queda dos Qing, em 1912, a trança deixou de ser obrigatória, e a maioria a abandonou depois que Puyi, o último imperador, cortou a dele, em 1922.\n\nFonte: verbete \"Queue (hairstyle)\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê cortaria o cabelo ou arriscaria a cabeça?",
+  "falas": [
+    {
+      "texto": "Na China, o corte de cabelo era lei."
+    },
+    {
+      "texto": "E quem não obedecia podia perder a cabeça. De verdade."
+    },
+    {
+      "texto": "Bora ver essa história."
+    },
+    {
+      "texto": "O queue era o penteado dos homens do povo manchu, no centro da Manchúria."
+    },
+    {
+      "texto": "Em manchu, ele se chamava soncoho."
+    },
+    {
+      "texto": "Agora vem o dia 21 de julho de 1645."
+    },
+    {
+      "texto": "O regente Dorgon deu uma ordem aos homens han."
+    },
+    {
+      "texto": "Raspar a frente da cabeça. E trançar o resto do cabelo."
+    },
+    {
+      "texto": "E tinha prazo: dez dias pra obedecer."
+    },
+    {
+      "texto": "Quem não obedecesse enfrentaria a pena de morte."
+    },
+    {
+      "texto": "Pensa na pressão: era cortar, ou arriscar a vida."
+    },
+    {
+      "texto": "O lema da dinastia Qing resumia tudo."
+    },
+    {
+      "texto": "Algo como: corte o cabelo e mantenha a cabeça."
+    },
+    {
+      "texto": "Ou mantenha o cabelo e perca a cabeça."
+    },
+    {
+      "texto": "A trança só deixou de ser obrigatória depois da Revolução Xinhai, de 1911, e da queda dos Qing, em 1912."
+    },
+    {
+      "texto": "Mas a maioria só largou a trança depois que Puyi, o último imperador, cortou a dele, em 1922."
+    },
+    {
+      "texto": "Moral da história: corte de cabelo já foi assunto de Estado."
+    },
+    {
+      "texto": "Em 1645, o corte tinha prazo: dez dias, sob pena de morte."
+    },
+    {
+      "texto": "O prazo do seu cliente é mais leve: o horário marcado."
+    },
+    {
+      "texto": "Pra esse prazo não passar, existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca pelo link e vê só os horários livres."
+    },
+    {
+      "texto": "No celular do barbeiro, chega o aviso: novo agendamento."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. A agenda que diminui as faltas.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você cortaria o cabelo ou arriscaria a cabeça? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "queue",
+    "Dorgon",
+    "trança",
+    "Puyi",
+    "prazo",
+    "lembrar"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "1:lei",
+          "boca": "aberta",
+          "sacode": true
+        },
+        {
+          "em": "2:obedecia",
+          "boca": "torta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2:perder",
+      "linhas": [
+        "Cortar o cabelo",
+        "ou perder",
+        "a cabeça?"
+      ],
+      "destaque": [
+        "a cabeça?"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "objeto",
+      "de": "4",
+      "objeto": "navalha",
+      "fundo": "acento",
+      "etiquetas": [
+        {
+          "em": "4:queue",
+          "texto": "Queue: penteado manchu"
+        },
+        {
+          "em": "5:soncoho",
+          "texto": "Soncoho, em manchu"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "6",
+      "linhas": [
+        "21 de julho",
+        "de 1645"
+      ],
+      "destaque": [
+        "1645"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "7",
+      "titulo": "A ordem do regente Dorgon",
+      "passos": [
+        {
+          "em": "7",
+          "texto": "Ordem aos homens han"
+        },
+        {
+          "em": "8:Raspar",
+          "texto": "Raspar a frente da cabeça"
+        },
+        {
+          "em": "8:trançar",
+          "texto": "Trançar o resto do cabelo"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "9",
+      "linhas": [
+        "Prazo:"
+      ],
+      "destaque": [
+        "dias"
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 10,
+        "sufixo": " dias",
+        "em": "9:dez"
+      }
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "10",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "10:morte",
+          "boca": "aberta",
+          "sacode": true
+        },
+        {
+          "em": "11:pressão",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "12",
+      "esquerda": {
+        "titulo": "Corta o cabelo",
+        "itens": [
+          "Mantém a cabeça"
+        ]
+      },
+      "direita": {
+        "titulo": "Mantém o cabelo",
+        "itens": [
+          "Perde a cabeça"
+        ]
+      },
+      "revela": [
+        "13:mantenha",
+        "14:perca"
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "15",
+      "marcos": [
+        {
+          "em": "15:Xinhai",
+          "ano": "1911",
+          "texto": "Revolução Xinhai",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "15:queda",
+          "ano": "1912",
+          "texto": "Cai a dinastia Qing",
+          "objeto": "navalha"
+        },
+        {
+          "em": "16:Puyi",
+          "ano": "1922",
+          "texto": "Puyi corta a trança",
+          "objeto": "tesoura"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "Corte de cabelo",
+        "já foi assunto",
+        "de Estado."
+      ],
+      "destaque": [
+        "Estado."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "mensagens": [
+        {
+          "em": "19:prazo",
+          "de": "Diego",
+          "texto": "Posso remarcar?"
+        }
+      ],
+      "olhaCelular": "19:prazo",
+      "reacoes": [
+        {
+          "em": "19:leve",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "10:30",
+        "toques": {
+          "servico": "20:passar",
+          "dia": "20:agenda",
+          "horario": "21:vê",
+          "confirmar": "21:livres"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:Fio",
+          "texto": "O prazo é o horário marcado"
+        },
+        {
+          "em": "21:marca",
+          "texto": "Cliente marca pelo link"
+        },
+        {
+          "em": "21:livres",
+          "texto": "Só os horários livres aparecem"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "22",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "09:12",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "22:aviso",
+            "tipo": "novo",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "24:pronta",
+            "enviar": "24:enviar"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

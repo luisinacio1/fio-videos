@@ -1,0 +1,33 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Lembretes",
+      "quadros": [
+        {
+          "tipo": "dor",
+          "titulo": "Mandar lembrete um por um, no meio do corte, dá trabalho.",
+          "destaque": "um por um",
+          "personagem": "rafa",
+          "boca": "torta"
+        },
+        {
+          "tipo": "prova",
+          "titulo": "Às 18h chega a lista de amanhã. A mensagem já vem pronta.",
+          "destaque": "A mensagem já vem pronta",
+          "tela": {
+            "nome": "lembretes"
+          }
+        },
+        {
+          "tipo": "beneficios"
+        },
+        {
+          "tipo": "chamada",
+          "titulo": "Amanhã seu lembrete já pode ser um toque.",
+          "destaque": "um toque"
+        }
+      ]
+    }
+  ]
+}

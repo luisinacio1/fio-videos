@@ -1,0 +1,358 @@
+{
+  "id": "2026-12-05-13h-primeiro-corte-da-crianca",
+  "tipo": "dica",
+  "tema": "primeiro-corte-da-crianca",
+  "titulo": "Como levar a criança para o primeiro corte",
+  "legenda": "Primeiro corte da criança sem choro: tem jeito. ✂️\n\nQuase sempre o choro não é do corte, é do momento. São 3 coisas pra fazer antes de sentar na cadeira:\n\n1. Escolha um horário em que ela esteja descansada e alimentada. Criança com sono ou fome tem menos paciência.\n2. Deixe ela ver outra pessoa cortando antes, de preferência alguém da família.\n3. Leve um brinquedo ou desenho no celular e combine com o barbeiro um corte simples e rápido.\n\nSalva pra usar no primeiro corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nComo foi o primeiro corte da sua criança?",
+  "falas": [
+    {
+      "texto": "Primeiro corte da criança sem choro: tem jeito."
+    },
+    {
+      "texto": "Quase sempre o choro não é do corte. É do momento."
+    },
+    {
+      "texto": "São três coisas pra fazer antes de sentar na cadeira."
+    },
+    {
+      "texto": "Salva esse vídeo, porque você vai usar quando chegar a hora."
+    },
+    {
+      "texto": "Primeira: escolha o horário certo."
+    },
+    {
+      "texto": "Um horário em que a criança esteja descansada e alimentada."
+    },
+    {
+      "texto": "Criança com sono ou fome tem menos paciência."
+    },
+    {
+      "texto": "Então nada de levar no horário do sono ou da fome."
+    },
+    {
+      "texto": "Segunda: deixe ela ver outra pessoa cortando antes."
+    },
+    {
+      "texto": "De preferência alguém da família."
+    },
+    {
+      "texto": "Aí ela vê que é normal, e perde o medo da cadeira."
+    },
+    {
+      "texto": "Terceira: leve um brinquedo ou um desenho no celular."
+    },
+    {
+      "texto": "Isso distrai, e a criança fica mais quieta na cadeira."
+    },
+    {
+      "texto": "E combine com o barbeiro um corte simples e rápido."
+    },
+    {
+      "texto": "Primeiro corte não é dia de corte complicado."
+    },
+    {
+      "texto": "Recapitulando: horário descansado, ver alguém cortando, brinquedo ou desenho."
+    },
+    {
+      "texto": "E um corte simples e rápido, combinado com o barbeiro."
+    },
+    {
+      "texto": "Com criança, o horário certo faz metade do trabalho."
+    },
+    {
+      "texto": "Pelo link, a família escolhe o horário livre que dá certo pra ela."
+    },
+    {
+      "texto": "É assim no link do Fio, a agenda do seu barbeiro."
+    },
+    {
+      "texto": "Você escolhe o serviço, o dia e um horário livre."
+    },
+    {
+      "texto": "Coloca o nome, confirma, e pronto. Sem baixar aplicativo."
+    },
+    {
+      "texto": "Na véspera, o barbeiro te manda o lembrete no WhatsApp, em um toque."
+    },
+    {
+      "texto": "Não deu pra ir? Remarca pelo link, sem precisar mandar mensagem."
+    },
+    {
+      "texto": "E, barbeiro, ainda anota no caderno? Manda sua lista no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. Horário certo, corte tranquilo.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Como foi o primeiro corte da sua criança? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "descansada",
+    "família",
+    "brinquedo",
+    "simples",
+    "horário",
+    "monta"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "1:choro",
+          "boca": "torta"
+        },
+        {
+          "em": "1:jeito",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "3 coisas antes",
+        "de sentar na cadeira."
+      ],
+      "destaque": [
+        "3 coisas"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "5",
+      "personagem": "davi",
+      "pensamento": {
+        "em": "6:descansada",
+        "rotulo": "Horário",
+        "titulo": "Descansada e alimentada"
+      },
+      "reacoes": [
+        {
+          "em": "7:sono",
+          "boca": "torta"
+        },
+        {
+          "em": "8:sono",
+          "boca": "aberta"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "10:família",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "11",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "11:normal",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "12",
+      "titulo": "Pra distrair",
+      "passos": [
+        {
+          "em": "12:brinquedo",
+          "texto": "Um brinquedo"
+        },
+        {
+          "em": "12:desenho",
+          "texto": "Ou um desenho no celular"
+        },
+        {
+          "em": "13:quieta",
+          "texto": "Criança mais quieta"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "14",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "14:simples",
+          "estilo": "social",
+          "rotulo": "Simples e rápido"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "15",
+      "linhas": [
+        "Primeiro corte:",
+        "simples."
+      ],
+      "destaque": [
+        "simples."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "16",
+      "titulo": "Antes do primeiro corte",
+      "passos": [
+        {
+          "em": "16:horário",
+          "texto": "Horário descansado"
+        },
+        {
+          "em": "16:cortando",
+          "texto": "Ver alguém cortando"
+        },
+        {
+          "em": "16:brinquedo",
+          "texto": "Brinquedo ou desenho"
+        },
+        {
+          "em": "17:simples",
+          "texto": "Corte simples e rápido"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "juninho",
+      "mensagens": [
+        {
+          "em": "19:link",
+          "de": "Camila",
+          "texto": "Tem horário amanhã de manhã?"
+        }
+      ],
+      "olhaCelular": "19:link",
+      "reacoes": [
+        {
+          "em": "18:horário",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Camila Souza",
+        "hora": "09:15",
+        "toques": {
+          "servico": "20:assim",
+          "dia": "21:dia",
+          "horario": "21:horário",
+          "nome": "22:nome",
+          "confirmar": "22:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:link",
+          "texto": "A família marca pelo link"
+        },
+        {
+          "em": "21:horário",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "22:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "23:lembrete",
+            "enviar": "23:toque"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "09:12",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:Remarca",
+            "tipo": "cancelado",
+            "nome": "Camila Souza",
+            "quando": "ter 03/11 às 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

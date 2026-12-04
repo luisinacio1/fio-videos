@@ -1,0 +1,406 @@
+{
+  "id": "2026-12-05-21h-pomada-cera-gel",
+  "tipo": "conceito",
+  "tema": "pomada-cera-gel",
+  "titulo": "Pomada, cera e gel: qual usar",
+  "legenda": "Pomada, cera ou gel? Cada um faz uma coisa. 💈\n\n• Gel: fixa forte e seca com aspecto molhado ou duro.\n• Pomada: dá brilho e deixa repentear durante o dia.\n• Cera (ou pomada matte): segura sem brilho, com cara de cabelo natural.\n\nSalva pra pedir certo no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nE o seu cabelo, é gel, pomada ou cera?",
+  "falas": [
+    {
+      "texto": "Pomada, cera ou gel? Cada um faz uma coisa."
+    },
+    {
+      "texto": "Os três parecem iguais no pote. Mas o resultado é bem diferente."
+    },
+    {
+      "texto": "Pedir o produto errado estraga o penteado."
+    },
+    {
+      "texto": "Vamos por partes. Primeiro: o gel."
+    },
+    {
+      "texto": "Gel fixa forte."
+    },
+    {
+      "texto": "E seca com aspecto molhado ou duro."
+    },
+    {
+      "texto": "Quer o cabelo firme o dia todo? É o gel."
+    },
+    {
+      "texto": "Só lembra que ele pode ficar com cara de duro."
+    },
+    {
+      "texto": "Segundo: a pomada."
+    },
+    {
+      "texto": "Pomada dá brilho."
+    },
+    {
+      "texto": "E deixa repentear durante o dia."
+    },
+    {
+      "texto": "Ou seja: se o cabelo bagunçou, você ajeita de novo."
+    },
+    {
+      "texto": "Terceiro: a cera, ou a pomada matte."
+    },
+    {
+      "texto": "Ela segura, mas sem brilho."
+    },
+    {
+      "texto": "Com cara de cabelo natural."
+    },
+    {
+      "texto": "Lado a lado: gel, forte e duro. Pomada, brilho. Cera, natural."
+    },
+    {
+      "texto": "Agora testa você. Quer cabelo firme que não mexe? Gel."
+    },
+    {
+      "texto": "Quer brilho e poder repentear? Pomada."
+    },
+    {
+      "texto": "Quer segurar sem brilho, com cara natural? Cera."
+    },
+    {
+      "texto": "Salva esse vídeo pra mostrar no próximo corte."
+    },
+    {
+      "texto": "Na dúvida, pergunta pro seu barbeiro na próxima vez."
+    },
+    {
+      "texto": "E a próxima vez fica mais fácil quando dá pra marcar sem esperar resposta."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente abre o link, escolhe o serviço e vê só os horários livres."
+    },
+    {
+      "texto": "Coloca o nome, confirma, e pronto. Sem baixar aplicativo."
+    },
+    {
+      "texto": "Na véspera, o barbeiro te lembra no WhatsApp, em um toque."
+    },
+    {
+      "texto": "Não deu pra ir? Você remarca pelo link, e o barbeiro recebe o aviso."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. Marcar sem esperar resposta.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "E o seu cabelo, é gel, pomada ou cera? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "gel",
+    "pomada",
+    "cera",
+    "brilho",
+    "natural",
+    "resposta"
+  ],
+  "ponte": "21",
+  "fio": "23",
+  "cenas": [
+    {
+      "tipo": "objeto",
+      "de": "1",
+      "objeto": "pomada",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "1:cera",
+          "texto": "Pomada, cera ou gel?"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Pedir errado",
+        "estraga o penteado."
+      ],
+      "destaque": [
+        "estraga"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "Primeiro:",
+        "o gel."
+      ],
+      "destaque": [
+        "gel."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "5",
+      "titulo": "Gel",
+      "passos": [
+        {
+          "em": "5:fixa",
+          "texto": "Fixa forte"
+        },
+        {
+          "em": "6:seca",
+          "texto": "Seca com aspecto molhado"
+        },
+        {
+          "em": "7:firme",
+          "texto": "Firme o dia todo"
+        },
+        {
+          "em": "8:duro",
+          "texto": "Pode ficar duro"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "9",
+      "objeto": "pomada",
+      "fundo": "acento",
+      "etiquetas": [
+        {
+          "em": "10:brilho",
+          "texto": "Dá brilho"
+        },
+        {
+          "em": "11:repentear",
+          "texto": "Deixa repentear"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "12:bagunçou",
+          "boca": "torta"
+        },
+        {
+          "em": "12:ajeita",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "Terceiro:",
+        "a cera."
+      ],
+      "destaque": [
+        "cera."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "corte",
+      "de": "14",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "14:segura",
+          "estilo": "topete",
+          "rotulo": "Cera: segura sem brilho"
+        },
+        {
+          "em": "15:natural",
+          "estilo": "social",
+          "rotulo": "Cara de cabelo natural"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "16",
+      "titulo": "Lado a lado",
+      "passos": [
+        {
+          "em": "16:gel",
+          "texto": "Gel: forte e duro"
+        },
+        {
+          "em": "16:Pomada",
+          "texto": "Pomada: brilho"
+        },
+        {
+          "em": "16:Cera",
+          "texto": "Cera: natural"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "17:firme",
+          "boca": "neutra"
+        },
+        {
+          "em": "18:brilho",
+          "boca": "sorriso"
+        },
+        {
+          "em": "19:natural",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "20",
+      "linhas": [
+        "Salva pra pedir",
+        "certo no corte."
+      ],
+      "destaque": [
+        "certo"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "21",
+      "barbeiro": "juninho",
+      "mensagens": [
+        {
+          "em": "22:esperar",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        },
+        {
+          "em": "22:resposta",
+          "de": "Lucas",
+          "texto": "Tem horário amanhã?"
+        }
+      ],
+      "olhaCelular": "22:esperar",
+      "reacoes": [
+        {
+          "em": "21:dúvida",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "23",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Lucas Prado",
+        "hora": "16:40",
+        "toques": {
+          "servico": "24:serviço",
+          "dia": "24:vê",
+          "horario": "24:livres",
+          "nome": "25:nome",
+          "confirmar": "25:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "23:Fio",
+          "texto": "O cliente marca pelo link"
+        },
+        {
+          "em": "24:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "25:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "26:lembra",
+            "enviar": "26:toque"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "27",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "09:12",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "27:remarca",
+            "tipo": "cancelado",
+            "nome": "Lucas Prado",
+            "quando": "ter 03/11 às 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "28",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "29:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "30"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "28:manda",
+      "ate": "29:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "29:monta",
+      "ate": "29:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

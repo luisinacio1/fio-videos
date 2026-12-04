@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-05-carrossel-faltas-desmarcar-sem-vergonha",
+  "tema": "faltas-desmarcar-sem-vergonha",
+  "rotulo": "Faltas",
+  "legenda": "Quem tem vergonha de desmarcar simplesmente some.\n\nNum levantamento norte-americano da Zenoti, as barbearias tiveram 4% de cancelamentos e 4% de faltas em 2025. Somando os dois, cerca de 8% dos horários marcados se perdem antes de acontecer. Desmarcar por ligação ou mensagem dá vergonha em muita gente, e quem tem vergonha não avisa.\n\nHorário desmarcado com antecedência ainda dá tempo de encaixar outro cliente. Falta sem aviso, não. Por isso, facilite o aviso: deixe claro que pode desmarcar, peça pra avisar cedo e não dê bronca.\n\nFonte: Zenoti, levantamento sobre barbearias.\n\nLink na bio pra testar 7 dias grátis.\n\nSeu cliente consegue desmarcar sem constrangimento?",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Quem tem vergonha de desmarcar some",
+      "curiosidade": "E o horário fica vazio.",
+      "ilustracao": {
+        "personagem": "juninho"
+      }
+    },
+    {
+      "tipo": "texto",
+      "titulo": "8% dos horários se perdem antes de acontecer",
+      "paragrafos": [
+        "Num levantamento da Zenoti, as barbearias tiveram 4% de cancelamentos e 4% de faltas em 2025.",
+        "Somando os dois, cerca de 8% dos horários marcados se perdem."
+      ],
+      "puxada": "E o pior: muita gente some em vez de avisar.",
+      "fonte": "Zenoti, levantamento sobre barbearias"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Na sua barbearia, vergonha vira cadeira vazia",
+      "paragrafos": [
+        "Desmarcar por ligação ou mensagem dá vergonha em muita gente.",
+        "E quem tem vergonha não avisa.",
+        "Desmarcou com antecedência? Ainda dá pra encaixar outro. Faltou sem aviso, não."
+      ],
+      "puxada": "O que fazer, então?"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "4 jeitos de o cliente avisar antes",
+      "itens": [
+        {
+          "termo": "Deixe claro",
+          "texto": "o cliente pode desmarcar."
+        },
+        {
+          "termo": "Peça cedo",
+          "texto": "que avise o quanto antes."
+        },
+        {
+          "termo": "Sem bronca",
+          "texto": "quem desmarca não leva sermão."
+        },
+        {
+          "termo": "Novo horário",
+          "texto": "ofereça logo outro."
+        }
+      ],
+      "puxada": "Salve pra lembrar."
+    },
+    {
+      "tipo": "compara",
+      "titulo": "Faltou ou avisou?",
+      "a": {
+        "rotulo": "Sem aviso",
+        "linhas": [
+          "Cadeira vazia",
+          "Ninguém pra encaixar",
+          "Você descobre tarde"
+        ]
+      },
+      "b": {
+        "rotulo": "Avisou antes",
+        "linhas": [
+          "Dá pra encaixar outro",
+          "Horário não se perde",
+          "Sem constrangimento"
+        ]
+      }
+    },
+    {
+      "tipo": "tela",
+      "tela": {
+        "nome": "aviso",
+        "aviso": {
+          "tipo": "cancelado",
+          "nome": "Diego Souza",
+          "quando": "ter 03/11 às 11:00"
+        },
+        "hora": "18:24",
+        "data": "segunda-feira, 2 de novembro"
+      },
+      "frase": "No Fio, o cliente desmarca pelo link e você recebe o aviso na hora."
+    },
+    {
+      "tipo": "fecho",
+      "frase": "Quem desmarca sem vergonha deixa o horário pra outro. O Fio cuida disso."
+    }
+  ]
+}

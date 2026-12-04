@@ -1,0 +1,361 @@
+{
+  "id": "2026-12-05-08h-tesoura-de-mola-a-pivo",
+  "tipo": "curiosidade",
+  "tema": "tesoura-de-mola-a-pivo",
+  "titulo": "A tesoura já foi uma peça só, de mola",
+  "legenda": "A tesoura antiga nem tinha parafuso no meio. 💈\n\nNa Europa, tesouras de arco, de uma peça só, aparecem por volta de 1000 a.C. A tesoura com pivô, aquela com duas lâminas unidas no meio, ficou comum no noroeste da Europa por volta dos séculos 13 e 14. Sheffield, na Inglaterra, teve a primeira produção em massa de tesouras, a partir de 1761, e Robert Hinchliffe, de lá, produziu o primeiro par de tesouras de aço fundido, pensado para o mercado de massa.\n\nFonte: verbete \"Scissors\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual a tesoura mais antiga que você já viu?",
+  "falas": [
+    {
+      "texto": "A tesoura antiga nem tinha parafuso no meio."
+    },
+    {
+      "texto": "Parece estranho, mas a tesoura nem sempre foi assim."
+    },
+    {
+      "texto": "Vem comigo lá pra trás."
+    },
+    {
+      "texto": "Na Europa, por volta de 1000 antes de Cristo, já existiam tesouras."
+    },
+    {
+      "texto": "Mas eram tesouras de arco: uma peça só, de mola."
+    },
+    {
+      "texto": "Sem parafuso. Sem duas lâminas se cruzando."
+    },
+    {
+      "texto": "Aí veio a tesoura com pivô: duas lâminas unidas no meio."
+    },
+    {
+      "texto": "O pivô é o ponto onde as duas lâminas se encontram."
+    },
+    {
+      "texto": "Ela ficou comum no noroeste da Europa, por volta dos séculos 13 e 14."
+    },
+    {
+      "texto": "Ou seja: a tesoura que seu barbeiro usa vem de muito longe."
+    },
+    {
+      "texto": "Depois, a tesoura virou produto de fábrica."
+    },
+    {
+      "texto": "Em Sheffield, na Inglaterra, a partir de 1761, teve a primeira produção em massa."
+    },
+    {
+      "texto": "Produção em massa quer dizer muita tesoura, feita rápido, pra muita gente."
+    },
+    {
+      "texto": "E um nome ficou marcado: Robert Hinchliffe, de Sheffield."
+    },
+    {
+      "texto": "Ele produziu o primeiro par de tesouras de aço fundido, pensado pro mercado de massa."
+    },
+    {
+      "texto": "Resumindo: primeiro uma peça só, depois o pivô, depois a fábrica."
+    },
+    {
+      "texto": "Cada vez que o barbeiro abre e fecha a tesoura, tem séculos de história ali."
+    },
+    {
+      "texto": "Tesoura boa, o barbeiro afia e usa de novo."
+    },
+    {
+      "texto": "Horário furado ninguém recupera. Na agenda, ele vê o buraco antes do prejuízo."
+    },
+    {
+      "texto": "É pra isso que existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Você vê o dia inteiro e onde tem horário vazio."
+    },
+    {
+      "texto": "O cliente marca pelo link, e o horário cai direto na agenda."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Na véspera, chega a lista de quem lembrar. A mensagem vem pronta, você só envia."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. A agenda que mostra o horário vazio.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual a tesoura mais antiga que você já viu? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "pivô",
+    "Sheffield",
+    "Hinchliffe",
+    "arco",
+    "fábrica",
+    "agenda"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "objeto",
+      "de": "1",
+      "objeto": "tesoura",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "1:antiga",
+          "texto": "Tesoura antiga"
+        },
+        {
+          "em": "1:parafuso",
+          "texto": "Sem parafuso no meio"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Nem sempre foi",
+        "assim."
+      ],
+      "destaque": [
+        "assim."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "objeto",
+      "de": "4",
+      "objeto": "tesoura",
+      "fundo": "claro",
+      "etiquetas": [
+        {
+          "em": "4:Europa",
+          "texto": "Europa, 1000 a.C."
+        },
+        {
+          "em": "5:arco",
+          "texto": "Tesoura de arco"
+        },
+        {
+          "em": "6:parafuso",
+          "texto": "Sem parafuso"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "7",
+      "marcos": [
+        {
+          "em": "7:Aí",
+          "ano": "1000 a.C.",
+          "texto": "Tesoura de arco, peça só",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "8:pivô",
+          "ano": "Séc. 13",
+          "texto": "Tesoura com pivô",
+          "objeto": "tesoura"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "10",
+      "linhas": [
+        "Vem de",
+        "muito longe."
+      ],
+      "destaque": [
+        "longe."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "Sheffield, Inglaterra:",
+        "a primeira produção",
+        "em massa, desde 1761."
+      ],
+      "destaque": [
+        "em massa,"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "13",
+      "titulo": "Produção em massa",
+      "passos": [
+        {
+          "em": "13",
+          "texto": "Muita tesoura"
+        },
+        {
+          "em": "13:rápido",
+          "texto": "Feita rápido"
+        },
+        {
+          "em": "13:gente",
+          "texto": "Pra muita gente"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "14",
+      "objeto": "tesoura",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "14:Hinchliffe",
+          "texto": "Robert Hinchliffe"
+        },
+        {
+          "em": "15:aço",
+          "texto": "Aço fundido"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16",
+      "linhas": [
+        "Uma peça só.",
+        "Depois o pivô.",
+        "Depois a fábrica."
+      ],
+      "destaque": [
+        "fábrica."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "17",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "17:abre",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "juninho",
+      "reacoes": [
+        {
+          "em": "18:afia",
+          "boca": "sorriso"
+        },
+        {
+          "em": "19:furado",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:30",
+            "nome": "Davi Rocha",
+            "servico": "Barba"
+          },
+          {
+            "hora": "14:00",
+            "nome": "Carlos Souza",
+            "servico": "Corte + barba"
+          }
+        ]
+      },
+      "frases": [
+        {
+          "em": "20:agenda",
+          "texto": "Seu dia inteiro numa tela"
+        },
+        {
+          "em": "21:vazio",
+          "texto": "Vê onde tem horário vazio"
+        },
+        {
+          "em": "22:link",
+          "texto": "Cliente marca pelo link"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "24:mensagem",
+            "enviar": "24:envia"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

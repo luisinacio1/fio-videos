@@ -1,0 +1,359 @@
+{
+  "id": "2026-12-05-11h-barbeiras-da-historia",
+  "tipo": "atracao-2d",
+  "tema": "barbeiras-da-historia",
+  "titulo": "As barbeiras que a história esqueceu",
+  "legenda": "Barbeiro sempre foi homem? Nunca foi. 💈\n\nNa Grécia antiga já havia mulheres barbeiras. Na Inglaterra da rainha Elizabeth I, Elinor Sneshell trabalhava como barbeira-cirurgiã. Na Polônia do século 17, Magdalena Bendzisławska foi barbeira-cirurgiã e é apontada como a primeira cirurgiã do país. E na Suécia, em 1863, Johanna Hedén fez o exame de barbeira e cirurgiã, para desgosto dos colegas homens.\n\nFontes: verbetes \"Barber\", \"Barber surgeon\" e \"Johanna Hedén\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual barbeira você já conheceu?",
+  "falas": [
+    {
+      "texto": "Barbeiro sempre foi homem? Nunca foi."
+    },
+    {
+      "texto": "A história esqueceu muitas barbeiras. Bora lembrar de algumas."
+    },
+    {
+      "texto": "Começa na Grécia antiga."
+    },
+    {
+      "texto": "Lá já havia mulheres barbeiras. Isso mesmo: a profissão nunca foi só de homem."
+    },
+    {
+      "texto": "Agora pula pra Inglaterra, no tempo da rainha Elizabeth primeira."
+    },
+    {
+      "texto": "Lá, Elinor Sneshell trabalhava como barbeira-cirurgiã."
+    },
+    {
+      "texto": "Barbeira-cirurgiã: o nome já conta que ela fazia mais do que cortar cabelo."
+    },
+    {
+      "texto": "Agora vamos pra Polônia, no século 17."
+    },
+    {
+      "texto": "Lá, Magdalena Bendzisławska foi barbeira-cirurgiã."
+    },
+    {
+      "texto": "E hoje ela é apontada como a primeira cirurgiã do país."
+    },
+    {
+      "texto": "Uma barbeira abrindo caminho. A história quase não conta isso."
+    },
+    {
+      "texto": "Última parada: Suécia, em 1863."
+    },
+    {
+      "texto": "Johanna Hedén fez o exame de barbeira e cirurgiã."
+    },
+    {
+      "texto": "Os colegas homens ficaram com desgosto. Não gostaram nada."
+    },
+    {
+      "texto": "Mas ela fez o exame do mesmo jeito."
+    },
+    {
+      "texto": "Resumindo: Grécia, Inglaterra, Polônia e Suécia. Em todo canto tinha barbeira."
+    },
+    {
+      "texto": "Elas só não entraram nos livros. Mas estavam lá, de tesoura na mão."
+    },
+    {
+      "texto": "Barbeira ou barbeiro, a correria é a mesma: cortar, responder e lembrar cliente."
+    },
+    {
+      "texto": "Pelo menos as duas últimas dá pra deixar mais leves."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca sozinho pelo link, e você não precisa responder um por um."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Cliente desistiu? Ele cancela ou remarca pelo link, e você é avisado."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. Lembrar cliente em um toque.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual barbeira você já conheceu? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Grécia",
+    "Elinor",
+    "Polônia",
+    "Johanna",
+    "desgosto",
+    "lembrar"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "bia",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:Nunca",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Grécia antiga:",
+        "já tinha barbeira."
+      ],
+      "destaque": [
+        "barbeira."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "objeto",
+      "de": "5",
+      "objeto": "tesoura",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "6:Elinor",
+          "texto": "Elinor Sneshell"
+        },
+        {
+          "em": "7:nome",
+          "texto": "Barbeira-cirurgiã"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "8",
+      "marcos": [
+        {
+          "em": "8:Polônia",
+          "ano": "Séc. 17",
+          "texto": "Magdalena Bendzisławska",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "10:primeira",
+          "ano": "Hoje",
+          "texto": "Apontada como a 1ª cirurgiã",
+          "objeto": "navalha"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "Suécia, 1863:",
+        "Johanna Hedén"
+      ],
+      "destaque": [
+        "Johanna"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "compara",
+      "de": "14",
+      "esquerda": {
+        "titulo": "Colegas homens",
+        "itens": [
+          "Não gostaram"
+        ]
+      },
+      "direita": {
+        "titulo": "Johanna",
+        "itens": [
+          "Fez o exame"
+        ],
+        "objeto": "tesoura"
+      },
+      "vencedor": "direita",
+      "revela": [
+        "14:desgosto",
+        "15:exame"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16",
+      "linhas": [
+        "Grécia, Inglaterra,",
+        "Polônia e Suécia."
+      ],
+      "destaque": [
+        "Suécia."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "bia",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "17:tesoura",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "mensagens": [
+        {
+          "em": "18:responder",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        },
+        {
+          "em": "18:lembrar",
+          "de": "Lucas",
+          "texto": "Posso remarcar?"
+        }
+      ],
+      "olhaCelular": "18:responder",
+      "reacoes": [
+        {
+          "em": "19:leves",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Matheus Lima",
+        "hora": "10:05",
+        "toques": {
+          "servico": "20:existe",
+          "dia": "21:marca",
+          "horario": "21:link",
+          "nome": "21:precisa",
+          "confirmar": "21:um"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:Fio",
+          "texto": "Cliente marca sozinho pelo link"
+        },
+        {
+          "em": "21:sozinho",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "21:responder",
+          "texto": "Sem responder um por um"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "22",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "22:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "23:pronta",
+            "enviar": "23:enviar"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "09:12",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:remarca",
+            "tipo": "cancelado",
+            "nome": "Davi Rocha",
+            "quando": "ter 03/11 às 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}
