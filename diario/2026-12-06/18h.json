@@ -1,0 +1,432 @@
+{
+  "id": "2026-12-06-18h-barbearia-refugio-holman",
+  "tipo": "atracao-2d",
+  "tema": "barbearia-refugio-holman",
+  "titulo": "A barbearia onde se podia conversar em paz, mesmo na segregação",
+  "legenda": "Na segregação, uma barbearia era refúgio. 💈\n\nA Holman's Barber Shop ficava na Gervais Street, 2128, em Columbia, na Carolina do Sul. Lewis Holman nasceu em 1900, foi estudar na Universidade Allen e escolheu a barbearia como profissão. Era um lugar onde clientes negros podiam se encontrar, conversar e ser bem atendidos, sem o assédio que sofriam em espaços controlados por brancos. Os clientes falavam de assuntos da comunidade e do país, às vezes jogando damas ou engraxando os sapatos. A barbearia funcionou até 2018, consta do Registro Nacional de Lugares Históricos dos Estados Unidos e foi listada no guia Green Book.\n\nFonte: página \"Holman's Barber Shop\" (National Park Service).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual barbearia é um refúgio pra você?",
+  "falas": [
+    {
+      "texto": "Na segregação, uma barbearia era refúgio."
+    },
+    {
+      "texto": "Um lugar onde se podia conversar em paz."
+    },
+    {
+      "texto": "Bora conhecer a Holman's Barber Shop."
+    },
+    {
+      "texto": "Ela ficava na Gervais Street, 2128, em Columbia, na Carolina do Sul."
+    },
+    {
+      "texto": "O dono era Lewis Holman, que nasceu em 1900."
+    },
+    {
+      "texto": "Ele foi estudar na Universidade Allen."
+    },
+    {
+      "texto": "E escolheu a barbearia como profissão."
+    },
+    {
+      "texto": "Por quê? Por causa do que a barbearia era."
+    },
+    {
+      "texto": "Na segregação, clientes negros sofriam assédio em espaços controlados por brancos."
+    },
+    {
+      "texto": "Já na Holman's, eles podiam se encontrar, conversar e ser bem atendidos."
+    },
+    {
+      "texto": "Era um lugar pra respirar."
+    },
+    {
+      "texto": "Os clientes falavam de assuntos da comunidade e do país."
+    },
+    {
+      "texto": "Às vezes jogando damas. Ou engraxando os sapatos."
+    },
+    {
+      "texto": "A barbearia funcionou até 2018."
+    },
+    {
+      "texto": "Hoje ela consta do Registro Nacional de Lugares Históricos dos Estados Unidos."
+    },
+    {
+      "texto": "E foi listada no guia Green Book."
+    },
+    {
+      "texto": "Mais que um corte, ali era um lugar de encontro."
+    },
+    {
+      "texto": "Barbearia boa é lugar onde o cliente quer voltar."
+    },
+    {
+      "texto": "Só que, na hora do aperto, ele pergunta: tem horário?"
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "A lista de horários livres no link responde por você, no meio do corte."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, o dia e confirma."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "E cada horário novo aparece na sua agenda do dia."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Seu link responde por você."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual barbearia é um refúgio pra você? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "refúgio",
+    "Holman's",
+    "Allen",
+    "damas",
+    "Green Book",
+    "monta"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "1:refúgio",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Conversar",
+        "em paz."
+      ],
+      "destaque": [
+        "paz."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "objeto",
+      "de": "3",
+      "objeto": "cadeiraAntiga",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "3:conhecer",
+          "texto": "Holman's Barber Shop"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "4",
+      "titulo": "O endereço",
+      "passos": [
+        {
+          "em": "4:Gervais",
+          "texto": "Gervais Street, 2128"
+        },
+        {
+          "em": "4:Columbia",
+          "texto": "Columbia"
+        },
+        {
+          "em": "4:Carolina",
+          "texto": "Carolina do Sul"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "5",
+      "marcos": [
+        {
+          "em": "5",
+          "ano": "1900",
+          "texto": "Nasce Lewis Holman",
+          "objeto": "navalha"
+        },
+        {
+          "em": "6:Universidade",
+          "ano": "Allen",
+          "texto": "Estuda na Universidade Allen",
+          "objeto": "pente"
+        },
+        {
+          "em": "7:barbearia",
+          "ano": "Ofício",
+          "texto": "Escolhe a barbearia",
+          "objeto": "cadeiraAntiga"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "8",
+      "linhas": [
+        "Por quê?"
+      ],
+      "destaque": [
+        "quê?"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "9",
+      "personagem": "carlos",
+      "reacoes": [
+        {
+          "em": "9:assédio",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "10",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "10:conversar",
+          "boca": "aberta"
+        },
+        {
+          "em": "10:atendidos",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "Um lugar",
+        "pra respirar."
+      ],
+      "destaque": [
+        "respirar."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "12",
+      "titulo": "Na Holman's",
+      "passos": [
+        {
+          "em": "12:comunidade",
+          "texto": "Assuntos da comunidade"
+        },
+        {
+          "em": "12:país",
+          "texto": "E do país"
+        },
+        {
+          "em": "13:damas",
+          "texto": "Jogo de damas"
+        },
+        {
+          "em": "13:engraxando",
+          "texto": "Sapato engraxado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "Funcionou",
+        "até 2018."
+      ],
+      "destaque": [
+        "2018."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "objeto",
+      "de": "15",
+      "objeto": "cadeiraAntiga",
+      "fundo": "claro",
+      "etiquetas": [
+        {
+          "em": "15:Registro",
+          "texto": "Registro Nacional"
+        },
+        {
+          "em": "15:Históricos",
+          "texto": "Lugares Históricos dos EUA"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16",
+      "linhas": [
+        "Listada no",
+        "guia Green Book."
+      ],
+      "destaque": [
+        "Green"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "17",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "17:encontro",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "mensagens": [
+        {
+          "em": "19:aperto",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        },
+        {
+          "em": "19:horário",
+          "de": "Lucas",
+          "texto": "E amanhã?"
+        }
+      ],
+      "olhaCelular": "19:aperto",
+      "reacoes": [
+        {
+          "em": "18:voltar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Matheus Lima",
+        "hora": "17:50",
+        "toques": {
+          "servico": "22:serviço",
+          "dia": "22:dia",
+          "horario": "21:livres",
+          "confirmar": "22:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "21:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "21:corte",
+          "texto": "Ninguém te chama no meio do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Barba"
+          }
+        ],
+        "destaque": {
+          "nome": "Matheus Lima",
+          "em": "24:novo"
+        }
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

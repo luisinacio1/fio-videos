@@ -1,0 +1,444 @@
+{
+  "id": "2026-12-06-21h-poste-em-todo-lugar",
+  "tipo": "curiosidade",
+  "tema": "poste-em-todo-lugar",
+  "titulo": "O poste de barbeiro foi parar até na NASA",
+  "legenda": "Até a Apollo 13 tinha poste de barbeiro. 💈\n\nNas naves Apollo e no ônibus espacial, um tipo de indicador do painel era chamado de \"barberpole\", poste de barbeiro. O astronauta Jim Lovell usou o termo durante a missão Apollo 13. E tem mais: nos Estados Unidos, o farol de White Shoal é descrito como o único farol listrado feito poste de barbeiro, e o dinossauro Sinosauropteryx, da China, tinha uma cauda listrada que podia lembrar um poste de barbeiro.\n\nFonte: verbete \"Barber's pole\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual o lugar mais inesperado onde você viu um poste listrado?",
+  "falas": [
+    {
+      "texto": "Até a Apollo 13 tinha poste de barbeiro."
+    },
+    {
+      "texto": "Sim, aquela viagem ao espaço."
+    },
+    {
+      "texto": "Mas o poste, lá em cima, não era de barbearia. Bora entender."
+    },
+    {
+      "texto": "Nas naves Apollo e no ônibus espacial, o painel tinha um indicador."
+    },
+    {
+      "texto": "Um tipo desses indicadores era chamado de barberpole."
+    },
+    {
+      "texto": "Em português: poste de barbeiro."
+    },
+    {
+      "texto": "Quem usou esse nome durante a missão Apollo 13?"
+    },
+    {
+      "texto": "O astronauta Jim Lovell."
+    },
+    {
+      "texto": "Ou seja: o poste de barbeiro foi parar até na NASA."
+    },
+    {
+      "texto": "Pensa só: a listra da barbearia chegou perto das estrelas."
+    },
+    {
+      "texto": "E não parou aí. Nos Estados Unidos tem um farol listrado."
+    },
+    {
+      "texto": "É o farol de White Shoal."
+    },
+    {
+      "texto": "Ele é descrito como o único farol listrado feito poste de barbeiro."
+    },
+    {
+      "texto": "Agora a mais inesperada: um dinossauro."
+    },
+    {
+      "texto": "O Sinosauropteryx, da China."
+    },
+    {
+      "texto": "A cauda dele era listrada."
+    },
+    {
+      "texto": "E podia lembrar um poste de barbeiro."
+    },
+    {
+      "texto": "Listrado e girando na porta, ou parado numa cauda de dinossauro."
+    },
+    {
+      "texto": "Do espaço ao farol, até um dinossauro: a listra do poste está em todo lugar."
+    },
+    {
+      "texto": "A listra do poste virou sinal até no espaço."
+    },
+    {
+      "texto": "Na barbearia, o sinal que o barbeiro quer ver é outro: novo agendamento."
+    },
+    {
+      "texto": "E quem manda esse sinal é o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente abre o seu link, escolhe o serviço e vê só os horários livres."
+    },
+    {
+      "texto": "Coloca o nome, confirma, e o aviso cai no seu celular. Você nem parou o corte."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Às seis da tarde, chega o aviso: lembretes de amanhã."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O aviso que o barbeiro quer ver."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual o lugar mais inesperado onde você viu um poste listrado? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Apollo",
+    "Lovell",
+    "farol",
+    "dinossauro",
+    "aviso",
+    "monta"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "objeto",
+      "de": "1",
+      "objeto": "poste",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "1:Apollo",
+          "texto": "Missão Apollo 13"
+        },
+        {
+          "em": "1:poste",
+          "texto": "Poste de barbeiro"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Sim,",
+        "no espaço."
+      ],
+      "destaque": [
+        "espaço."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "3",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "3:barbearia",
+          "boca": "torta",
+          "olhar": "frente"
+        },
+        {
+          "em": "3:entender",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "4",
+      "titulo": "No painel",
+      "passos": [
+        {
+          "em": "4:Apollo",
+          "texto": "Naves Apollo"
+        },
+        {
+          "em": "4:ônibus",
+          "texto": "Ônibus espacial"
+        },
+        {
+          "em": "5:barberpole",
+          "texto": "Indicador: barberpole"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "6",
+      "linhas": [
+        "Barberpole =",
+        "poste de barbeiro."
+      ],
+      "destaque": [
+        "barbeiro."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "sala",
+      "de": "7",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "7:quem",
+        "rotulo": "Quem falou?",
+        "titulo": "Apollo 13",
+        "texto": "durante a missão"
+      },
+      "reacoes": [
+        {
+          "em": "7:missão",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "8",
+      "linhas": [
+        "Jim Lovell,",
+        "astronauta."
+      ],
+      "destaque": [
+        "Lovell,"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "objeto",
+      "de": "9",
+      "objeto": "poste",
+      "fundo": "acento",
+      "etiquetas": [
+        {
+          "em": "9:NASA",
+          "texto": "Até na NASA"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "11",
+      "titulo": "Nos Estados Unidos",
+      "passos": [
+        {
+          "em": "11:farol",
+          "texto": "Um farol listrado"
+        },
+        {
+          "em": "12:White",
+          "texto": "Farol de White Shoal"
+        },
+        {
+          "em": "13:único",
+          "texto": "O único feito poste"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "Agora, um",
+        "dinossauro."
+      ],
+      "destaque": [
+        "dinossauro."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "15",
+      "titulo": "Sinosauropteryx",
+      "passos": [
+        {
+          "em": "15:China",
+          "texto": "Da China"
+        },
+        {
+          "em": "16:cauda",
+          "texto": "Cauda listrada"
+        },
+        {
+          "em": "17:poste",
+          "texto": "Lembra um poste"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "19",
+      "objeto": "poste",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "19:espaço",
+          "texto": "No espaço"
+        },
+        {
+          "em": "19:farol",
+          "texto": "No farol"
+        },
+        {
+          "em": "19:dinossauro",
+          "texto": "Num dinossauro"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "mensagens": [
+        {
+          "em": "21:outro",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        },
+        {
+          "em": "21:novo",
+          "de": "Lucas",
+          "texto": "E amanhã?"
+        }
+      ],
+      "olhaCelular": "21:outro",
+      "reacoes": [
+        {
+          "em": "20:espaço",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "21:10",
+        "toques": {
+          "servico": "23:serviço",
+          "dia": "23:vê",
+          "horario": "23:livres",
+          "nome": "24:nome",
+          "confirmar": "24:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:sinal",
+          "texto": "O link avisa: tem horário"
+        },
+        {
+          "em": "23:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "25:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24:aviso",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "21:11",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:aviso",
+            "tipo": "novo",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino",
+            "quando": "seg 02/11 às 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "26:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "27",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "27:pronta",
+            "enviar": "27:enviar"
+          }
+        ],
+        "todos": "27:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "28",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "29:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "30"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "28:manda",
+      "ate": "29:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "29:monta",
+      "ate": "29:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

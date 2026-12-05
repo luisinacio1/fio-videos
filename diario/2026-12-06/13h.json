@@ -1,0 +1,485 @@
+{
+  "id": "2026-12-06-13h-barboterapia",
+  "tipo": "conceito",
+  "tema": "barboterapia",
+  "titulo": "O que é barboterapia",
+  "legenda": "Barboterapia: o nome chique da barba com toalha quente. 💈\n\nÉ o ritual completo da barba, um passo depois do outro:\n\n• Toalha quente: vem antes, para preparar a barba para a navalha.\n• Espuma.\n• Navalha.\n• Finalização com óleo ou balm.\n\nLeva mais tempo que uma barba comum, por isso costuma ser um serviço à parte.\n\nSalva pra pedir certo no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já fez barboterapia?",
+  "falas": [
+    {
+      "texto": "Barboterapia: o nome chique da barba com toalha quente."
+    },
+    {
+      "texto": "Parece coisa de spa. Mas é um serviço bem de barbearia."
+    },
+    {
+      "texto": "Só que muita gente pede sem saber o que vem junto."
+    },
+    {
+      "texto": "Então vamos por partes. Primeiro: o que é?"
+    },
+    {
+      "texto": "Barboterapia é o ritual completo da barba."
+    },
+    {
+      "texto": "Não é só passar a navalha. São vários passos, um depois do outro."
+    },
+    {
+      "texto": "Passo um: a toalha quente."
+    },
+    {
+      "texto": "Ela vem antes de tudo."
+    },
+    {
+      "texto": "Serve pra preparar a barba pra navalha."
+    },
+    {
+      "texto": "Passo dois: a espuma."
+    },
+    {
+      "texto": "Passo três: a navalha."
+    },
+    {
+      "texto": "É a hora de a lâmina passar, com calma."
+    },
+    {
+      "texto": "E o passo quatro: a finalização, com óleo ou balm."
+    },
+    {
+      "texto": "Balm é um creme pra cuidar da barba depois."
+    },
+    {
+      "texto": "É o toque final, pra barba ficar cuidada depois da navalha."
+    },
+    {
+      "texto": "Pronto: toalha quente, espuma, navalha e óleo ou balm."
+    },
+    {
+      "texto": "Agora a pergunta: por que costuma ser um serviço à parte?"
+    },
+    {
+      "texto": "Porque leva mais tempo que uma barba comum."
+    },
+    {
+      "texto": "Por isso ela pede um horário só dela."
+    },
+    {
+      "texto": "Ritual sem pressa precisa de horário sem pressa."
+    },
+    {
+      "texto": "Marcado, com o tempo certo, e sem ninguém esperando."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O dia da cadeira fica inteiro numa tela só."
+    },
+    {
+      "texto": "Cada serviço entra na agenda com o seu tempo."
+    },
+    {
+      "texto": "E o cliente marca sozinho pelo link, só nos horários livres."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Cada serviço no seu horário."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você já fez barboterapia? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "toalha",
+    "espuma",
+    "navalha",
+    "balm",
+    "tempo",
+    "monta"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "objeto",
+      "de": "1",
+      "objeto": "toalha",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "1:toalha",
+          "texto": "Toalha quente"
+        },
+        {
+          "em": "1:barba",
+          "texto": "Barba"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "2:spa",
+          "boca": "aberta",
+          "olhar": "frente"
+        },
+        {
+          "em": "2:barbearia",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "3",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "3:pede",
+        "rotulo": "Pedi isso?",
+        "titulo": "Barboterapia",
+        "texto": "o que vem junto?"
+      },
+      "reacoes": [
+        {
+          "em": "3:saber",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "Primeiro:",
+        "o que é?"
+      ],
+      "destaque": [
+        "é?"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "5",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "5:ritual",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "6",
+      "titulo": "Não é só a navalha",
+      "passos": [
+        {
+          "em": "6:vários",
+          "texto": "Vários passos"
+        },
+        {
+          "em": "6:depois",
+          "texto": "Um depois do outro"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "7",
+      "objeto": "toalha",
+      "fundo": "acento",
+      "etiquetas": [
+        {
+          "em": "7:toalha",
+          "texto": "Passo 1: toalha quente"
+        },
+        {
+          "em": "8:antes",
+          "texto": "Vem antes de tudo"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "9",
+      "linhas": [
+        "Prepara a barba",
+        "pra navalha."
+      ],
+      "destaque": [
+        "navalha."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "objeto",
+      "de": "10",
+      "objeto": "pincel",
+      "fundo": "claro",
+      "etiquetas": [
+        {
+          "em": "10:dois",
+          "texto": "Passo 2: espuma"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "11",
+      "objeto": "navalha",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "11:navalha",
+          "texto": "Passo 3: navalha"
+        },
+        {
+          "em": "12:calma",
+          "texto": "Com calma"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "Passo 4:",
+        "óleo ou balm."
+      ],
+      "destaque": [
+        "balm."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "14",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "14:creme",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "16",
+      "titulo": "Barboterapia",
+      "passos": [
+        {
+          "em": "16:toalha",
+          "texto": "Toalha quente",
+          "objeto": "toalha"
+        },
+        {
+          "em": "16:espuma",
+          "texto": "Espuma",
+          "objeto": "pincel"
+        },
+        {
+          "em": "16:navalha",
+          "texto": "Navalha",
+          "objeto": "navalha"
+        },
+        {
+          "em": "16:óleo",
+          "texto": "Óleo ou balm"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "17",
+      "personagem": "davi",
+      "pensamento": {
+        "em": "17:parte",
+        "rotulo": "Por quê?",
+        "titulo": "Serviço à parte",
+        "texto": "leva mais tempo"
+      },
+      "reacoes": [
+        {
+          "em": "17:costuma",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "18",
+      "linhas": [
+        "Leva mais tempo",
+        "que a barba comum."
+      ],
+      "destaque": [
+        "tempo"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "19:horário",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "mensagens": [
+        {
+          "em": "21:esperando",
+          "de": "Lucas",
+          "texto": "Tem horário hoje?"
+        }
+      ],
+      "olhaCelular": "21:esperando",
+      "reacoes": [
+        {
+          "em": "20:pressa",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "José Prado",
+            "servico": "Barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          }
+        ],
+        "destaque": {
+          "nome": "José Prado",
+          "em": "23:inteiro"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "24:serviço",
+          "texto": "Cada serviço com o seu tempo"
+        },
+        {
+          "em": "25:livres",
+          "texto": "Cliente marca só em horário livre"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "26:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "27",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "27:pronta",
+            "enviar": "27:enviar"
+          }
+        ],
+        "todos": "27:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "28",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "29:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "30"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "28:manda",
+      "ate": "29:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "29:monta",
+      "ate": "29:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

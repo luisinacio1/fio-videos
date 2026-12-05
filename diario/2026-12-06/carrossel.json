@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-06-carrossel",
+  "tema": "cliente-sumido-60-a-90-dias",
+  "rotulo": "Cliente sumido",
+  "legenda": "Sumiu há 60 dias? Chame antes de perder de vez.\n\nNo levantamento norte-americano da Zenoti, as visitas de clientes novos às barbearias caíram 17% em 2025, e as de quem já era cliente subiram 2%. O faturamento dessas barbearias cresceu 2%, puxado por quem já era cliente. A própria Zenoti recomenda falar direto com quem não aparece há 60 a 90 dias, antes que vire uma perda de vez.\n\nQuem demora a voltar muitas vezes só esqueceu ou ficou sem tempo de marcar. Uma mensagem com o nome e o link resolve.\n\nFonte: Zenoti, levantamento sobre tendências das barbearias.\n\nLink na bio pra testar 7 dias grátis.\n\nQuantos clientes seus não aparecem há dois meses?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Sumiu há 60 dias? Chame antes de perder de vez", "curiosidade": "Cliente novo caiu 17%. Quem já veio, subiu 2%.", "ilustracao": { "personagem": "carlos" } },
+    { "tipo": "texto", "titulo": "Gente nova caiu. Cliente antigo segurou.", "paragrafos": ["As visitas de clientes novos às barbearias caíram 17% em 2025.", "As de quem já era cliente subiram 2%.", "O faturamento cresceu 2%, puxado por quem já era cliente."], "puxada": "E o cliente que sumiu?", "fonte": "Zenoti, levantamento sobre barbearias" },
+    { "tipo": "texto", "titulo": "Na sua barbearia, quem sumiu pode voltar", "paragrafos": ["A Zenoti recomenda falar direto com quem não aparece há 60 a 90 dias, antes que vire perda de vez.", "Quem demora a voltar muitas vezes só esqueceu ou ficou sem tempo de marcar."], "puxada": "O que fazer, então?" },
+    { "tipo": "lista", "titulo": "4 passos pra chamar quem sumiu", "itens": [
+      { "termo": "Veja", "texto": "quem não vem há dois meses." },
+      { "termo": "Seja pessoal", "texto": "mande mensagem com o nome do cliente." },
+      { "termo": "Mande o link", "texto": "junto, pra ele marcar na hora." },
+      { "termo": "Sem desconto", "texto": "não ofereça desconto logo de cara." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "texto", "titulo": "Chamar não é cobrar", "paragrafos": ["Quem esqueceu não precisa de bronca.", "Uma mensagem com o nome e o link já resolve: ele só precisa de um jeito fácil de marcar."] },
+    { "tipo": "tela", "tela": { "nome": "link" }, "frase": "Mande o link do Fio: ele vê os horários livres e marca sozinho, sem baixar nada." },
+    { "tipo": "fecho", "frase": "Cliente que sumiu pode voltar. O Fio leva o link até ele." }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "id": "2026-12-06-08h-bio-da-barbearia",
+  "tipo": "dica",
+  "tema": "bio-da-barbearia",
+  "titulo": "O que escrever na bio da barbearia",
+  "legenda": "Sua bio responde o que o cliente pergunta? São 3 linhas pra arrumar hoje: ✂️\n\n1. Na primeira linha, diga o que você faz e em que bairro, como \"Barbearia no Centro\".\n2. Diga os dias e horários de funcionamento.\n3. Termine com uma chamada clara e o link para marcar.\n\nSalva pra arrumar a sua bio.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nO que está escrito na sua bio hoje?",
+  "falas": [
+    {
+      "texto": "Sua bio responde o que o cliente pergunta?"
+    },
+    {
+      "texto": "O cliente cai no seu perfil e decide em poucos segundos."
+    },
+    {
+      "texto": "Ele quer saber três coisas. E a sua bio tem que responder."
+    },
+    {
+      "texto": "Salva esse vídeo, porque dá pra arrumar a bio ainda hoje."
+    },
+    {
+      "texto": "Primeira: na primeira linha, diga o que você faz."
+    },
+    {
+      "texto": "E em que bairro você fica."
+    },
+    {
+      "texto": "Tipo: barbearia no Centro. Simples assim."
+    },
+    {
+      "texto": "Quem chega de fora já descobre se você é perto dele."
+    },
+    {
+      "texto": "Segunda: diga os dias e os horários de funcionamento."
+    },
+    {
+      "texto": "Abre de segunda a sábado? Escreve. Fecha às oito? Escreve também."
+    },
+    {
+      "texto": "Assim ninguém precisa te chamar só pra perguntar se está aberto."
+    },
+    {
+      "texto": "Terceira: termine com uma chamada clara."
+    },
+    {
+      "texto": "E coloque o link pra marcar horário."
+    },
+    {
+      "texto": "Chamada clara é um convite direto: marque seu horário pelo link."
+    },
+    {
+      "texto": "Quem lê a bio até o fim já sabe exatamente o que fazer."
+    },
+    {
+      "texto": "Recapitulando: o que você faz e onde."
+    },
+    {
+      "texto": "Os dias e horários. E uma chamada com o link."
+    },
+    {
+      "texto": "Três linhas, e a sua bio já trabalha por você."
+    },
+    {
+      "texto": "Bio boa termina num link. Só que não é qualquer link."
+    },
+    {
+      "texto": "E link bom é o que deixa o cliente marcar sem te chamar."
+    },
+    {
+      "texto": "Esse link existe: é o do Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente abre, escolhe o serviço e vê só os horários livres."
+    },
+    {
+      "texto": "Coloca o nome, confirma, e o horário cai na sua agenda."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "No seu celular chega o aviso: novo agendamento. Você nem parou o corte."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O link da bio que marca horário."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "O que está escrito na sua bio hoje? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "bairro",
+    "horários",
+    "chamada",
+    "link",
+    "aplicativo",
+    "monta"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "sala",
+      "de": "1",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "1:cliente",
+          "boca": "aberta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Decide em",
+        "poucos segundos."
+      ],
+      "destaque": [
+        "segundos."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Coisas que ele",
+        "quer saber."
+      ],
+      "destaque": [
+        "saber."
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 3,
+        "em": "3:três"
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "4",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "4:arrumar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "5",
+      "linhas": [
+        "1ª linha:",
+        "o que você faz."
+      ],
+      "destaque": [
+        "faz."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "6",
+      "barbeiro": "juninho",
+      "reacoes": [
+        {
+          "em": "6:bairro",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "7",
+      "linhas": [
+        "Barbearia",
+        "no Centro."
+      ],
+      "destaque": [
+        "Centro."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "8",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "8:perto",
+        "rotulo": "Será que é perto?",
+        "titulo": "No Centro",
+        "texto": "é perto de mim"
+      },
+      "reacoes": [
+        {
+          "em": "8:descobre",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "9",
+      "titulo": "Funcionamento",
+      "passos": [
+        {
+          "em": "9:dias",
+          "texto": "Os dias da semana"
+        },
+        {
+          "em": "9:horários",
+          "texto": "Abre e fecha que horas"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "11",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "mensagens": [
+        {
+          "em": "11:chamar",
+          "de": "Lucas",
+          "texto": "Tá aberto hoje?"
+        }
+      ],
+      "olhaCelular": "11:chamar",
+      "reacoes": [
+        {
+          "em": "11:ninguém",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "Termine com",
+        "uma chamada."
+      ],
+      "destaque": [
+        "chamada."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "13",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "13:link",
+          "boca": "aberta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "Marque seu horário",
+        "pelo link."
+      ],
+      "destaque": [
+        "link."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "15:sabe",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "16",
+      "titulo": "Sua bio",
+      "passos": [
+        {
+          "em": "16:faz",
+          "texto": "O que você faz e onde"
+        },
+        {
+          "em": "17:dias",
+          "texto": "Dias e horários"
+        },
+        {
+          "em": "17:chamada",
+          "texto": "Chamada com o link"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "18",
+      "linhas": [
+        "3 linhas.",
+        "A bio trabalha."
+      ],
+      "destaque": [
+        "trabalha."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "mensagens": [
+        {
+          "em": "20:marcar",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        },
+        {
+          "em": "20:chamar",
+          "de": "Lucas",
+          "texto": "E amanhã?"
+        }
+      ],
+      "olhaCelular": "20:marcar",
+      "reacoes": [
+        {
+          "em": "19:link",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "10:05",
+        "toques": {
+          "servico": "22:serviço",
+          "dia": "22:escolhe",
+          "horario": "22:livres",
+          "nome": "23:nome",
+          "confirmar": "23:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:link",
+          "texto": "O link da bio marca horário"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "24:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:06",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:aviso",
+            "tipo": "novo",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino",
+            "quando": "seg 02/11 às 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

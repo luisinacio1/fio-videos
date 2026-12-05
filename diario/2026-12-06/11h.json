@@ -1,0 +1,445 @@
+{
+  "id": "2026-12-06-11h-primeiro-barbeiro-de-roma",
+  "tipo": "atracao-2d",
+  "tema": "primeiro-barbeiro-de-roma",
+  "titulo": "Quando os romanos descobriram o barbeiro",
+  "legenda": "Em Roma, por muito tempo, ninguém tinha barbeiro. 💈\n\nNo começo, a maioria das pessoas cortava o próprio cabelo. Segundo o verbete, Públio Titínio Mena trouxe um barbeiro das colônias gregas da Sicília para Roma, em 209 ou 300 a.C. O ofício virou profissão e prosperou mais na época imperial. As barbearias, as tonstrinae, eram lugares de encontro social, muitas em lojinhas perto do Circo Máximo, com sinais de tesoura ou espelho na porta. O barbeiro segurava um espelho para o cliente ver o resultado, e o primeiro barbear de um rapaz era muitas vezes comemorado como passagem para a vida adulta.\n\nFonte: verbete \"Roman hairstyles\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê ainda escolhe barbeiro pela placa na porta?",
+  "falas": [
+    {
+      "texto": "Em Roma, por muito tempo, ninguém tinha barbeiro."
+    },
+    {
+      "texto": "Cada um cortava o próprio cabelo, e dava no que dava."
+    },
+    {
+      "texto": "Até que alguém trouxe um barbeiro lá da Grécia."
+    },
+    {
+      "texto": "Bora ver essa história."
+    },
+    {
+      "texto": "No começo, a maioria dos romanos cortava o próprio cabelo."
+    },
+    {
+      "texto": "Aí, segundo o verbete, um homem chamado Públio Titínio Mena trouxe um barbeiro pra Roma."
+    },
+    {
+      "texto": "Ele veio das colônias gregas da Sicília."
+    },
+    {
+      "texto": "Isso foi em 209 ou 300 antes de Cristo. Os registros divergem."
+    },
+    {
+      "texto": "O ofício virou profissão e prosperou, ainda mais na época imperial."
+    },
+    {
+      "texto": "Os barbeiros trabalhavam em lojinhas, muitas perto do Circo Máximo."
+    },
+    {
+      "texto": "E como o cliente achava a loja? Por um sinal na porta."
+    },
+    {
+      "texto": "Uma tesoura ou um espelho marcava o lugar."
+    },
+    {
+      "texto": "Lá dentro, o barbeiro segurava um espelho pro cliente ver o resultado."
+    },
+    {
+      "texto": "E cada navalha tinha o seu estojo."
+    },
+    {
+      "texto": "Essas barbearias se chamavam tonstrinae."
+    },
+    {
+      "texto": "E eram lugares de encontro social: gente entrava pra cortar e ficava pra conversar."
+    },
+    {
+      "texto": "Tinha até festa: o primeiro barbear de um rapaz era muitas vezes comemorado."
+    },
+    {
+      "texto": "Era a passagem pra vida adulta."
+    },
+    {
+      "texto": "Ou seja: em Roma, o barbeiro virou lugar, ofício e tradição."
+    },
+    {
+      "texto": "Em Roma, o cliente achava o barbeiro pela placa na porta."
+    },
+    {
+      "texto": "Hoje ele acha pelo celular, e a primeira pergunta é a mesma: tem horário?"
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente abre o seu link, escolhe o serviço e vê só os horários livres."
+    },
+    {
+      "texto": "Coloca o nome, confirma, e o horário cai na sua agenda."
+    },
+    {
+      "texto": "Mudou o plano? Ele cancela ou remarca pelo próprio link."
+    },
+    {
+      "texto": "E você recebe o aviso na hora, mesmo no meio do corte."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Seu link avisa que tem horário."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você ainda escolhe barbeiro pela placa na porta? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Roma",
+    "Sicília",
+    "tonstrinae",
+    "espelho",
+    "navalha",
+    "monta"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "objeto",
+      "de": "1",
+      "objeto": "cadeiraAntiga",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "1:Roma",
+          "texto": "Roma antiga"
+        },
+        {
+          "em": "1:ninguém",
+          "texto": "Sem barbeiro"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "2",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "2:próprio",
+          "estilo": "topete",
+          "rotulo": "Cada um no seu cabelo"
+        },
+        {
+          "em": "2:dava",
+          "estilo": "risco",
+          "rotulo": "Dava no que dava"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "3",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "3:barbeiro",
+          "boca": "sorriso"
+        },
+        {
+          "em": "3:Grécia",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "5",
+      "personagem": "carlos",
+      "reacoes": [
+        {
+          "em": "5:maioria",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "6",
+      "marcos": [
+        {
+          "em": "6",
+          "ano": "Sicília",
+          "texto": "Um barbeiro grego é trazido",
+          "objeto": "navalha"
+        },
+        {
+          "em": "8:Cristo",
+          "ano": "209/300 a.C.",
+          "texto": "Chega a Roma",
+          "objeto": "cadeiraAntiga"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "9",
+      "linhas": [
+        "Virou profissão.",
+        "E prosperou."
+      ],
+      "destaque": [
+        "profissão."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "10",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "10:Circo",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "Um sinal",
+        "na porta."
+      ],
+      "destaque": [
+        "sinal"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "objeto",
+      "de": "12",
+      "objeto": "tesoura",
+      "fundo": "acento",
+      "etiquetas": [
+        {
+          "em": "12:tesoura",
+          "texto": "Tesoura na porta"
+        },
+        {
+          "em": "12:espelho",
+          "texto": "Ou um espelho"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "13",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "13:espelho",
+          "boca": "sorriso"
+        },
+        {
+          "em": "13:resultado",
+          "boca": "aberta"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "14",
+      "objeto": "navalha",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "14:navalha",
+          "texto": "Cada navalha"
+        },
+        {
+          "em": "14:estojo",
+          "texto": "Com o seu estojo"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "15",
+      "linhas": [
+        "Tonstrinae:",
+        "as barbearias."
+      ],
+      "destaque": [
+        "Tonstrinae:"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "16",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "16:conversar",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "17",
+      "titulo": "O primeiro barbear",
+      "passos": [
+        {
+          "em": "17:primeiro",
+          "texto": "O primeiro barbear"
+        },
+        {
+          "em": "17:comemorado",
+          "texto": "Era comemorado"
+        },
+        {
+          "em": "18:vida",
+          "texto": "Passagem pra vida adulta"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Em Roma, o barbeiro",
+        "virou tradição."
+      ],
+      "destaque": [
+        "tradição."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "mensagens": [
+        {
+          "em": "21:celular",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        },
+        {
+          "em": "21:horário",
+          "de": "Lucas",
+          "texto": "E amanhã?"
+        }
+      ],
+      "olhaCelular": "21:celular",
+      "reacoes": [
+        {
+          "em": "20:placa",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "12:30",
+        "toques": {
+          "servico": "23:serviço",
+          "dia": "23:vê",
+          "horario": "23:livres",
+          "nome": "24:nome",
+          "confirmar": "24:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:agenda",
+          "texto": "Cliente marca pelo seu link"
+        },
+        {
+          "em": "23:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "25:cancela",
+          "texto": "Cancela ou remarca pelo link"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "12:45",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "26:aviso",
+            "tipo": "cancelado",
+            "nome": "Davi Rocha",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "27",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "28:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "29"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "27:manda",
+      "ate": "28:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "28:monta",
+      "ate": "28:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Caderno",
+      "quadros": [
+        { "tipo": "dor", "titulo": "23h, cliente marcando no Zap. O caderno nem fica sabendo.", "destaque": "O caderno nem fica sabendo", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "No Fio, o aviso de novo agendamento chega no seu celular.", "destaque": "novo agendamento", "tela": { "nome": "aviso", "aviso": { "tipo": "novo", "nome": "Diego Souza", "servico": "Corte masculino", "quando": "ter 03/11 às 11:00" }, "hora": "23:04", "data": "segunda-feira, 2 de novembro" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Amanhã seu celular já pode avisar quem marcou.", "destaque": "avisar quem marcou" }
+      ]
+    }
+  ]
+}
