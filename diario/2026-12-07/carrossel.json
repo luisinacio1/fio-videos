@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-07-carrossel-comissao-caderno-vs-por-barbeiro",
+  "tema": "comissao-caderno-vs-por-barbeiro",
+  "rotulo": "Comissão",
+  "legenda": "Comissão no caderno vira briga no fim do mês.\n\nO Sebrae Paraná recomenda registrar todos os gastos do mês antes de definir a comissão, e revisar os valores de tempos em tempos, conforme o mercado muda. Quando cada barbeiro vê o que fez, a conversa sobre comissão fica bem mais tranquila.\n\nNo contrato de parceria, pela Lei 13.352, de 2016, é o salão que centraliza os pagamentos e recebimentos.\n\nFontes: Sebrae Paraná, artigo sobre comissão no salão de beleza; Lei 13.352/2016.\n\nLink na bio pra testar 7 dias grátis.\n\nHoje a comissão da sua equipe está no caderno ou separada por barbeiro?",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Comissão no caderno vira briga no fim do mês",
+      "curiosidade": "Cada um lembra de um jeito.",
+      "ilustracao": { "personagem": "rafa" }
+    },
+    {
+      "tipo": "compara",
+      "titulo": "Antes da comissão, anote os gastos do mês",
+      "a": { "rotulo": "No caderno", "linhas": ["Cada um lembra de um jeito", "Conta feita no fim do mês"] },
+      "b": { "rotulo": "Por barbeiro", "linhas": ["Gastos do mês registrados", "O número já está separado"] },
+      "puxada": "O Sebrae Paraná recomenda registrar tudo antes."
+    },
+    {
+      "tipo": "compara",
+      "titulo": "Na sua barbearia, o fim do mês pesa",
+      "a": { "rotulo": "No caderno", "linhas": ["Cada um lembra de um jeito", "Conversa vira discussão"] },
+      "b": { "rotulo": "Por barbeiro", "linhas": ["Cada um vê o que fez", "Conversa mais tranquila"] },
+      "puxada": "E os valores, quando revisar?"
+    },
+    {
+      "tipo": "compara",
+      "titulo": "Revise os valores de tempos em tempos",
+      "a": { "rotulo": "Nunca revisa", "linhas": ["O mercado muda", "O valor fica parado"] },
+      "b": { "rotulo": "Revisa sempre", "linhas": ["Acompanha o mercado", "Conversa aberta com a equipe"] },
+      "puxada": "Salve pra lembrar."
+    },
+    {
+      "tipo": "compara",
+      "titulo": "Em parceria, quem centraliza os pagamentos?",
+      "a": { "rotulo": "Cada um recebe", "linhas": ["Dinheiro espalhado", "Conta difícil de fechar"] },
+      "b": { "rotulo": "Centralizado", "linhas": ["Lei 13.352 (2016): o salão", "Centraliza os pagamentos"] },
+      "puxada": "E cada barbeiro vê o que fez?"
+    },
+    {
+      "tipo": "tela",
+      "tela": { "nome": "equipe" },
+      "frase": "No Fio, a comissão de cada barbeiro aparece separada, pronta pra conferir junto com ele."
+    },
+    {
+      "tipo": "fecho",
+      "frase": "Quando cada um vê o que fez, a conversa fica tranquila. O Fio ajuda nisso."
+    }
+  ]
+}
