@@ -959,5 +959,326 @@
     ],
     "tela": "link",
     "ponte": "Num mercado cheio, marcar fácil faz diferença: no Fio o cliente marca pelo link, a qualquer hora, sem baixar nada."
+  },
+  {
+    "id": "preco-no-chute-vs-na-conta",
+    "titulo": "Preço no chute ou preço na conta?",
+    "capa": "Seu preço cobre a sua hora?",
+    "formato": "compara",
+    "fatos": [
+      {
+        "texto": "Para calcular o custo por hora, o texto manda dividir as despesas fixas do mês, incluindo o pró-labore, pelas horas que você pretende trabalhar.",
+        "fonte": "https://blog.cielo.com.br/financas/precificar-servicos-beleza/"
+      },
+      {
+        "texto": "O custo direto de um serviço é o custo por hora vezes o tempo de atendimento, mais o custo dos materiais.",
+        "fonte": "https://blog.cielo.com.br/financas/precificar-servicos-beleza/"
+      },
+      {
+        "texto": "No exemplo do próprio texto (valores ilustrativos de um salão), com R$ 30,00 de custo por hora, R$ 10,00 de material, 10% de impostos e taxas de cartão e 20% de lucro, o preço mínimo do corte dá R$ 57,14.",
+        "fonte": "https://blog.cielo.com.br/financas/precificar-servicos-beleza/"
+      },
+      {
+        "texto": "O texto recomenda rever os preços a cada seis meses.",
+        "fonte": "https://blog.cielo.com.br/financas/precificar-servicos-beleza/"
+      }
+    ],
+    "quadro": [
+      "Some o que você gasta por mês, com o seu pró-labore",
+      "Divida pelas horas que você realmente atende",
+      "Some o material de cada serviço",
+      "Separe a taxa de cartão e o imposto",
+      "Revise o preço de seis em seis meses"
+    ],
+    "tela": "agenda",
+    "ponte": "Preço certo precisa de lista de serviços em ordem: manda seus serviços e preços pro direct do Fio e a gente monta tudo pra você, em até 2 dias."
+  },
+  {
+    "id": "faturou-nao-e-lucrou",
+    "titulo": "Faturar não é o mesmo que lucrar",
+    "capa": "Faturou muito. E sobrou quanto?",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "Num exemplo do Sebrae Paraná, um salão fechou o mês com receita bruta de R$ 27.860,00.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/o-seu-salao-de-beleza-e-lucrativo"
+      },
+      {
+        "texto": "No mesmo exemplo, o lucro do mês ficou em 23,17% da receita, depois de tirar custos variáveis e fixos.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/o-seu-salao-de-beleza-e-lucrativo"
+      },
+      {
+        "texto": "Ainda nesse exemplo, 59,48% da receita foi para fornecedores, operadoras de cartão, mão de obra terceirizada e governo.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/o-seu-salao-de-beleza-e-lucrativo"
+      },
+      {
+        "texto": "Para saber o lucro, é preciso anotar cada atendimento e a forma de pagamento, não só olhar o dinheiro que entrou na semana.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Anote cada atendimento do mês",
+      "Separe taxa de cartão e imposto",
+      "Some o custo fixo",
+      "O que sobra é o seu lucro"
+    ],
+    "tela": "agenda",
+    "ponte": "No Fio, você marca o atendimento como realizado e escolhe a forma de pagamento: a receita entra no financeiro sem depender da memória."
+  },
+  {
+    "id": "whats-business-tres-recursos",
+    "titulo": "WhatsApp Business: três recursos que poupam tempo",
+    "capa": "Três recursos do Zap que poupam seu tempo",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "Segundo pesquisa do Sebrae de 2018, 72% das micro e pequenas empresas se comunicam com os clientes pelo WhatsApp.",
+        "fonte": "https://pr.agenciasebrae.com.br/cultura-empreendedora/cinco-dicas-para-pequenas-empresas-utilizarem-o-whatsapp-business/"
+      },
+      {
+        "texto": "O Sebrae sugere configurar mensagens automáticas para o primeiro contato e para fora do expediente.",
+        "fonte": "https://pr.agenciasebrae.com.br/cultura-empreendedora/cinco-dicas-para-pequenas-empresas-utilizarem-o-whatsapp-business/"
+      },
+      {
+        "texto": "Dá para criar respostas rápidas, acionadas por uma letra ou caractere, e etiquetas para organizar quem está pendente.",
+        "fonte": "https://pr.agenciasebrae.com.br/cultura-empreendedora/cinco-dicas-para-pequenas-empresas-utilizarem-o-whatsapp-business/"
+      },
+      {
+        "texto": "O catálogo pode listar serviços com foto, descrição e preço.",
+        "fonte": "https://pr.agenciasebrae.com.br/cultura-empreendedora/cinco-dicas-para-pequenas-empresas-utilizarem-o-whatsapp-business/"
+      }
+    ],
+    "quadro": [
+      "Mensagem para fora do expediente",
+      "Resposta rápida para o endereço e o preço",
+      "Etiqueta em quem ficou pendente",
+      "Catálogo com os seus serviços"
+    ],
+    "tela": "whats",
+    "ponte": "O cliente que só quer marcar horário não precisa esperar sua resposta: no Fio ele abre o link, vê só os horários livres e confirma sozinho."
+  },
+  {
+    "id": "google-perfil-gratis-qr-code",
+    "titulo": "Seu perfil no Google trabalha de graça",
+    "capa": "Seu perfil no Google é de graça",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "O texto manda começar criando o cadastro da empresa no Google Meu Negócio, que é gratuito.",
+        "fonte": "https://blog.cielo.com.br/dicas-e-historias-de-sucesso/como-atrair-clientes-para-barbearia/"
+      },
+      {
+        "texto": "Esse cadastro faz a barbearia aparecer nas buscas por barbearias da região.",
+        "fonte": "https://blog.cielo.com.br/dicas-e-historias-de-sucesso/como-atrair-clientes-para-barbearia/"
+      },
+      {
+        "texto": "O texto sugere pedir avaliação aos clientes no perfil do Google e deixar um QR Code que leve direto à página de avaliações.",
+        "fonte": "https://blog.cielo.com.br/dicas-e-historias-de-sucesso/como-atrair-clientes-para-barbearia/"
+      },
+      {
+        "texto": "Perfil com horário e endereço certos evita o cliente que chega e encontra a porta fechada.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Crie o perfil no Google, é grátis",
+      "Confira endereço e horário",
+      "Deixe um QR Code de avaliação no espelho",
+      "Coloque o link da sua agenda no perfil"
+    ],
+    "tela": "link",
+    "ponte": "Ponha o link do Fio no seu perfil: quem achou sua barbearia no Google escolhe o horário livre ali mesmo, sem baixar app nem criar conta."
+  },
+  {
+    "id": "avaliacao-responder-com-calma",
+    "titulo": "Como responder uma avaliação ruim",
+    "capa": "Avaliação ruim: responda assim",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "O Google recomenda, como boa prática, responder às avaliações e compartilhar a sua perspectiva.",
+        "fonte": "https://support.google.com/business/answer/3474122?hl=pt-BR"
+      },
+      {
+        "texto": "Segundo o Google, as respostas são públicas e ajudam a criar bons relacionamentos com os clientes.",
+        "fonte": "https://support.google.com/business/answer/3474122?hl=pt-BR"
+      },
+      {
+        "texto": "As orientações são: ser gentil e profissional, pedir desculpas se necessário, personalizar a resposta assinando com seu nome e responder em tempo hábil.",
+        "fonte": "https://support.google.com/business/answer/3474122?hl=pt-BR"
+      },
+      {
+        "texto": "Quem lê a resposta é o próximo cliente: ver o dono educado pesa mais do que a reclamação.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Responda sem pressa e sem briga",
+      "Peça desculpas se o erro foi seu",
+      "Assine com o seu nome",
+      "Convide o cliente a voltar"
+    ],
+    "tela": "horarios",
+    "ponte": "Quem lê sua resposta e se convence já precisa achar horário: no Fio, o link mostra só os horários livres para o cliente marcar na hora."
+  },
+  {
+    "id": "atendimento-errou-assuma",
+    "titulo": "O corte não agradou: como resolver",
+    "capa": "Errou no corte? Faça isso primeiro",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "Segundo o Sebrae Paraná, conquistar um novo cliente custa de 5 a 7 vezes mais que manter um atual, citando Philip Kotler.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/a-experiencia-do-cliente-como-fidelizacao-no-mundo-da-beleza"
+      },
+      {
+        "texto": "O método DDD do texto tem três passos: assumir o erro e pedir desculpas, identificar o motivo do descontentamento e descrever o que você entendeu para combinar o que fazer.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/a-experiencia-do-cliente-como-fidelizacao-no-mundo-da-beleza"
+      },
+      {
+        "texto": "O texto lembra que a maioria dos problemas é previsível e evitável.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/a-experiencia-do-cliente-como-fidelizacao-no-mundo-da-beleza"
+      },
+      {
+        "texto": "Muita reclamação vem de mal-entendido de horário: o cliente entendeu um horário e você marcou outro.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Assuma e peça desculpas",
+      "Pergunte o que incomodou",
+      "Repita o que entendeu",
+      "Combine como resolver"
+    ],
+    "tela": "confirmado",
+    "ponte": "Horário errado é problema evitável: no Fio o cliente escolhe o horário e recebe a confirmação na tela, e dá pra remarcar pelo link."
+  },
+  {
+    "id": "mei-relatorio-mensal-dia-20",
+    "titulo": "MEI: anotar o faturamento todo mês",
+    "capa": "MEI barbeiro: dia 20 tem lição de casa",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "O Relatório de Receitas Brutas do MEI organiza e comprova os valores mensais recebidos com a atividade.",
+        "fonte": "https://www.gov.br/pt-br/servicos/baixar-relatorio-mensal-de-receitas-brutas"
+      },
+      {
+        "texto": "O prazo é até o dia 20 do mês seguinte ao de referência.",
+        "fonte": "https://www.gov.br/pt-br/servicos/baixar-relatorio-mensal-de-receitas-brutas"
+      },
+      {
+        "texto": "A página manda preencher o faturamento bruto de cada mês e manter o documento arquivado, disponível em caso de exigência.",
+        "fonte": "https://www.gov.br/pt-br/servicos/baixar-relatorio-mensal-de-receitas-brutas"
+      },
+      {
+        "texto": "Quem anota atendimento por atendimento fecha o mês em minutos; quem confia na memória adivinha o total.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Anote cada atendimento no dia",
+      "Some o mês inteiro",
+      "Preencha até o dia 20",
+      "Guarde o relatório arquivado"
+    ],
+    "tela": "agenda",
+    "ponte": "No Fio, cada atendimento marcado como realizado registra a receita no financeiro, então o total do mês já está organizado quando você precisar dele."
+  },
+  {
+    "id": "fidelidade-cartao-vs-retorno-marcado",
+    "titulo": "Cartão de fidelidade ou retorno já marcado?",
+    "capa": "Cartão fidelidade ou retorno marcado?",
+    "formato": "compara",
+    "fatos": [
+      {
+        "texto": "O Sebrae Paraná cita o modelo de uma recompensa a cada dez serviços, geralmente com cartão de carimbos.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/tres-dicas-para-fidelizar-clientes-no-mercado-da-beleza"
+      },
+      {
+        "texto": "O mesmo texto cita um banco de créditos: o cliente compra R$ 600 em créditos pagando R$ 400 e gasta aos poucos.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/tres-dicas-para-fidelizar-clientes-no-mercado-da-beleza"
+      },
+      {
+        "texto": "Outro exemplo do texto é recompensar o cliente que responde uma pesquisa de satisfação ou agenda o retorno.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/tres-dicas-para-fidelizar-clientes-no-mercado-da-beleza"
+      },
+      {
+        "texto": "Cartão de papel some na carteira; o horário marcado fica na agenda dos dois.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Cartão: dá recompensa, mas some no bolso",
+      "Crédito: prende o cliente, exige caixa",
+      "Retorno marcado: o próximo corte já tem dia",
+      "Combine o que cabe no seu bolso"
+    ],
+    "tela": "link",
+    "ponte": "Pra facilitar o retorno, o cliente marca o próximo corte pelo link do Fio, em qualquer hora, e você recebe o aviso de novo agendamento no celular."
+  },
+  {
+    "id": "cadastro-cliente-gosto-de-cada-um",
+    "titulo": "Lembrar o gosto de cada cliente",
+    "capa": "Você sabe o que cada cliente pede?",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "O Sebrae Paraná recomenda manter o cadastro dos clientes atualizado para identificar serviços, produtos e preferências de cada um.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/6-dicas-para-quem-tem-um-negocio-na-beleza"
+      },
+      {
+        "texto": "O texto também manda manter os clientes aquecidos, falando com eles por WhatsApp e Instagram.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/6-dicas-para-quem-tem-um-negocio-na-beleza"
+      },
+      {
+        "texto": "Outro texto do Sebrae Paraná diz: não espere que o cliente venha até você.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/como-fazer-uma-boa-administracao-de-salao-de-beleza"
+      },
+      {
+        "texto": "Quem anota o corte de cada cliente não pergunta toda vez, e o cliente sente que é conhecido.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Anote o corte e o serviço de cada um",
+      "Guarde nome e telefone num lugar só",
+      "Chame quem sumiu",
+      "Pergunte o que ele achou"
+    ],
+    "tela": "lembretes",
+    "ponte": "Ainda guarda os clientes no caderno? Manda a lista pro direct do Fio e a gente monta tudo pra você, sem custo, em até 2 dias."
+  },
+  {
+    "id": "equipe-barbeiro-novo-combine-antes",
+    "titulo": "Barbeiro novo na cadeira: combine antes",
+    "capa": "Barbeiro novo? Combine tudo antes",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "O Sebrae Paraná recomenda selecionar profissionais com as habilidades de que o negócio precisa.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/como-fazer-uma-boa-administracao-de-salao-de-beleza"
+      },
+      {
+        "texto": "O mesmo texto recomenda investir em treinamento de atendimento para a equipe.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/como-fazer-uma-boa-administracao-de-salao-de-beleza"
+      },
+      {
+        "texto": "Combinar a comissão antes de começar, por escrito, evita discussão no fim do mês.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Cada barbeiro precisa ver o que fez e o que tem a receber, senão a conta vira desconfiança.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Escolha pela habilidade",
+      "Treine o atendimento, não só o corte",
+      "Combine a comissão por escrito",
+      "Mostre a conta de cada um"
+    ],
+    "tela": "equipe",
+    "ponte": "No plano Equipe do Fio, cada atendimento realizado já entra com a comissão, e o dono vê a comissão do mês de cada barbeiro."
   }
 ]

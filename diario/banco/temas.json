@@ -4256,5 +4256,1277 @@
     "pecas": [
       "viagemNoTempo"
     ]
+  },
+  {
+    "id": "ziryab-e-a-franja",
+    "tipo": "atracao-2d",
+    "titulo": "Ziryab, o músico que mudou o corte da corte de Córdoba",
+    "gancho": "Um músico de Bagdá mudou o corte dos cortesãos.",
+    "fatos": [
+      {
+        "texto": "Ziryab foi cantor, tocador de alaúde, compositor, poeta e professor, e provavelmente nasceu em Bagdá.",
+        "fonte": "https://en.wikipedia.org/wiki/Ziryab"
+      },
+      {
+        "texto": "Ele se instalou em Córdoba, na atual Espanha, com salário mensal de 200 dinares de ouro.",
+        "fonte": "https://en.wikipedia.org/wiki/Ziryab"
+      },
+      {
+        "texto": "Antes dele, os cortesãos usavam o cabelo longo, repartido ao meio e solto até os ombros.",
+        "fonte": "https://en.wikipedia.org/wiki/Ziryab"
+      },
+      {
+        "texto": "Ziryab cortou o cabelo com franja até as sobrancelhas, reta na testa.",
+        "fonte": "https://en.wikipedia.org/wiki/Ziryab"
+      },
+      {
+        "texto": "Ele é apontado como quem popularizou o rosto barbeado entre os homens e lançou novas modas de corte.",
+        "fonte": "https://en.wikipedia.org/wiki/Ziryab"
+      }
+    ],
+    "ponte": "Uma moda nova começava num corte só e todo mundo queria o mesmo. Hoje, quando todo mundo quer o horário de sábado, o cliente pergunta: tem vaga? O Fio mostra só os horários livres.",
+    "tela": "agendamento",
+    "pecas": [
+      "barbeariaAntiga",
+      "linhaDoTempo",
+      "corte",
+      "apresentaFio",
+      "final"
+    ]
+  },
+  {
+    "id": "sweeney-todd-lenda-de-fleet-street",
+    "tipo": "atracao-2d",
+    "titulo": "Sweeney Todd: o barbeiro de Fleet Street que nasceu num folhetim",
+    "gancho": "O barbeiro mais assustador da história nunca existiu?",
+    "fatos": [
+      {
+        "texto": "Sweeney Todd apareceu pela primeira vez no folhetim popular The String of Pearls, publicado em 1846 e 1847.",
+        "fonte": "https://en.wikipedia.org/wiki/Sweeney_Todd"
+      },
+      {
+        "texto": "O folhetim foi provavelmente escrito por James Malcolm Rymer, mas Thomas Peckett Prest também já recebeu o crédito.",
+        "fonte": "https://en.wikipedia.org/wiki/Sweeney_Todd"
+      },
+      {
+        "texto": "A história é chamada de lenda londrina, e os estudiosos contestam com força que Todd tenha sido uma pessoa real.",
+        "fonte": "https://en.wikipedia.org/wiki/Sweeney_Todd"
+      },
+      {
+        "texto": "Na história, a barbearia de Todd ficava no número 186 da Fleet Street, em Londres, ao lado da igreja de St. Dunstan.",
+        "fonte": "https://en.wikipedia.org/wiki/Sweeney_Todd"
+      },
+      {
+        "texto": "A história virou peça de teatro em 1847 e, em 1979, o musical de Stephen Sondheim e Hugh Wheeler estreou na Broadway.",
+        "fonte": "https://en.wikipedia.org/wiki/Sweeney_Todd"
+      },
+      {
+        "texto": "Tim Burton levou o musical de Sondheim ao cinema em 2007.",
+        "fonte": "https://en.wikipedia.org/wiki/Sweeney_Todd"
+      }
+    ],
+    "ponte": "Na lenda, o cliente entra e não sai. Na vida real, o problema é outro: o cliente marca e simplesmente não aparece. O Fio deixa o lembrete pronto no WhatsApp, e você envia em um toque.",
+    "tela": "lembretes",
+    "pecas": [
+      "cidade",
+      "barbeariaAntiga",
+      "linhaDoTempo",
+      "apresentaFio",
+      "final"
+    ]
+  },
+  {
+    "id": "vidal-sassoon-do-orfanato-ao-corte-geometrico",
+    "tipo": "atracao-2d",
+    "titulo": "Vidal Sassoon: do orfanato ao corte geométrico",
+    "gancho": "Do orfanato ao corte mais copiado de Londres.",
+    "fatos": [
+      {
+        "texto": "Vidal Sassoon nasceu em 17 de janeiro de 1928, em Hammersmith, no oeste de Londres.",
+        "fonte": "https://en.wikipedia.org/wiki/Vidal_Sassoon"
+      },
+      {
+        "texto": "O pai foi embora quando ele tinha três anos, a família ficou pobre e a mãe o deixou num orfanato judeu, onde ele ficou sete anos.",
+        "fonte": "https://en.wikipedia.org/wiki/Vidal_Sassoon"
+      },
+      {
+        "texto": "Ele queria ser jogador de futebol, mas, por sugestão da mãe, virou aprendiz de cabeleireiro depois de sair da escola aos 14 anos.",
+        "fonte": "https://en.wikipedia.org/wiki/Vidal_Sassoon"
+      },
+      {
+        "texto": "Ele abriu seu primeiro salão em 1954, em Londres.",
+        "fonte": "https://en.wikipedia.org/wiki/Vidal_Sassoon"
+      },
+      {
+        "texto": "Sassoon popularizou o corte geométrico e rente chamado five-point cut, usado pela estilista Mary Quant.",
+        "fonte": "https://en.wikipedia.org/wiki/Vidal_Sassoon"
+      },
+      {
+        "texto": "Em 1964 ele criou um corte curto e anguloso, a recriação do clássico corte bob.",
+        "fonte": "https://en.wikipedia.org/wiki/Vidal_Sassoon"
+      }
+    ],
+    "ponte": "Todo salão grande começou com uma cadeira e um nome que as pessoas passaram adiante. O que mantém a cadeira cheia é a agenda em ordem: o Fio mostra o dia e a semana inteira.",
+    "tela": "agenda",
+    "pecas": [
+      "linhaDoTempo",
+      "corte",
+      "barbearia",
+      "apresentaFio",
+      "final"
+    ]
+  },
+  {
+    "id": "ambroise-pare-barbeiro-cirurgiao",
+    "tipo": "atracao-2d",
+    "titulo": "Ambroise Paré: do barbeiro-cirurgião ao cirurgião de quatro reis",
+    "gancho": "O aprendiz de barbeiro que virou cirurgião de reis.",
+    "fatos": [
+      {
+        "texto": "Ambroise Paré nasceu por volta de 1510 e morreu em 20 de dezembro de 1590.",
+        "fonte": "https://en.wikipedia.org/wiki/Ambroise_Par%C3%A9"
+      },
+      {
+        "texto": "Ele começou como aprendiz do irmão mais velho, que era barbeiro-cirurgião em Paris.",
+        "fonte": "https://en.wikipedia.org/wiki/Ambroise_Par%C3%A9"
+      },
+      {
+        "texto": "Ele também foi aluno do Hôtel-Dieu de Paris, descrito como o hospital mais antigo da França.",
+        "fonte": "https://en.wikipedia.org/wiki/Ambroise_Par%C3%A9"
+      },
+      {
+        "texto": "Paré foi um pioneiro da medicina de campo de batalha, e o artigo o coloca com o exército francês no cerco de Perpignan, em 1542.",
+        "fonte": "https://en.wikipedia.org/wiki/Ambroise_Par%C3%A9"
+      },
+      {
+        "texto": "Ele defendeu a ligadura das artérias no lugar da cauterização nas amputações, técnica que já tinha sido descrita antes por Celso e Al-Zahrawi.",
+        "fonte": "https://en.wikipedia.org/wiki/Ambroise_Par%C3%A9"
+      },
+      {
+        "texto": "Foi cirurgião dos reis Henrique II, Francisco II, Carlos IX e Henrique III.",
+        "fonte": "https://en.wikipedia.org/wiki/Ambroise_Par%C3%A9"
+      }
+    ],
+    "ponte": "Naquele tempo o barbeiro atendia na pressa, sem hora marcada. Hoje o cliente quer saber se tem horário antes de sair de casa. O Fio mostra os horários livres num link.",
+    "tela": "bloqueio",
+    "pecas": [
+      "barbeariaAntiga",
+      "linhaDoTempo",
+      "objeto",
+      "apresentaFio",
+      "final"
+    ]
+  },
+  {
+    "id": "jacob-schick-o-oficial-do-barbeador-eletrico",
+    "tipo": "atracao-2d",
+    "titulo": "Jacob Schick: o oficial do exército que patenteou o barbeador elétrico",
+    "gancho": "Um oficial do exército patenteou o barbeador elétrico.",
+    "fatos": [
+      {
+        "texto": "Jacob Schick foi um oficial militar, inventor e empresário americano que patenteou um dos primeiros barbeadores elétricos.",
+        "fonte": "https://en.wikipedia.org/wiki/Jacob_Schick"
+      },
+      {
+        "texto": "Ele se alistou no 14º Regimento de Infantaria em 1898 e, um ano depois, foi para o Alasca, onde ajudou a instalar linhas de telégrafo.",
+        "fonte": "https://en.wikipedia.org/wiki/Jacob_Schick"
+      },
+      {
+        "texto": "Ele fez um protótipo da sua primeira navalha em 1921 e a patenteou em 1923.",
+        "fonte": "https://en.wikipedia.org/wiki/Jacob_Schick"
+      },
+      {
+        "texto": "Em 1928 ele vendeu essa empresa para a American Chain & Cable Company, o que deu o dinheiro para o projeto do barbeador elétrico.",
+        "fonte": "https://en.wikipedia.org/wiki/Jacob_Schick"
+      },
+      {
+        "texto": "Schick patenteou o primeiro barbeador elétrico em maio de 1930.",
+        "fonte": "https://en.wikipedia.org/wiki/Jacob_Schick"
+      },
+      {
+        "texto": "Ele morreu em Nova York, em 1937.",
+        "fonte": "https://en.wikipedia.org/wiki/Jacob_Schick"
+      }
+    ],
+    "ponte": "Schick passou anos testando até a ideia ficar pronta. Muito barbeiro também testa, no caderno, até desistir da bagunça. O Fio guarda a agenda do dia e da semana num lugar só.",
+    "tela": "agenda",
+    "pecas": [
+      "objeto",
+      "linhaDoTempo",
+      "compara",
+      "apresentaFio",
+      "final"
+    ]
+  },
+  {
+    "id": "marcel-grateau-e-a-onda-marcel",
+    "tipo": "atracao-2d",
+    "titulo": "Marcel Grateau e a onda que levava o nome dele",
+    "gancho": "Ele ondulou o cabelo com ferro quente.",
+    "fatos": [
+      {
+        "texto": "Marcel Grateau (1852-1936) é apontado como o inventor, na década de 1870, da técnica de ondular o cabelo conhecida como onda Marcel.",
+        "fonte": "https://en.wikipedia.org/wiki/Marcel_wave"
+      },
+      {
+        "texto": "Os relatos divergem sobre o ano: 1872 ou 1875.",
+        "fonte": "https://en.wikipedia.org/wiki/Marcel_wave"
+      },
+      {
+        "texto": "A técnica usa tenazes quentes de frisar para induzir um cacho no cabelo.",
+        "fonte": "https://en.wikipedia.org/wiki/Marcel_wave"
+      },
+      {
+        "texto": "O penteado parecia a onda feita com os dedos (finger wave), mas era produzido por outro método.",
+        "fonte": "https://en.wikipedia.org/wiki/Marcel_wave"
+      },
+      {
+        "texto": "O cabelo ondulado à Marcel foi um penteado popular nos anos 1920, muitas vezes junto com o corte bob, e Josephine Baker foi uma famosa adepta.",
+        "fonte": "https://en.wikipedia.org/wiki/Marcel_wave"
+      },
+      {
+        "texto": "Grateau mudou-se para os Estados Unidos, recebeu uma patente de ferro de frisar em 1905 e outra, em 1918, para um modelo elétrico.",
+        "fonte": "https://en.wikipedia.org/wiki/Marcel_wave"
+      }
+    ],
+    "ponte": "A onda Marcel exigia mão firme e tempo, então cada cliente ocupava a cadeira por um bom pedaço da tarde. Para o horário não encavalar, o Fio bloqueia o que está fechado e o link só mostra o que está livre.",
+    "tela": "bloqueio",
+    "pecas": [
+      "objeto",
+      "linhaDoTempo",
+      "corte",
+      "apresentaFio",
+      "final"
+    ]
+  },
+  {
+    "id": "maasai-corte-do-guerreiro",
+    "tipo": "atracao-2d",
+    "titulo": "Maasai: o dia em que as mães raspam a cabeça dos guerreiros",
+    "gancho": "Anos de cabelo crescendo. Então a mãe raspa.",
+    "fatos": [
+      {
+        "texto": "No Eunoto, ritual maasai do Quênia, o cabelo dos jovens é raspado pelas mães.",
+        "fonte": "https://www.aljazeera.com/gallery/2023/8/21/kenyas-young-maasai-reconnect-with-their-culture-at-eunoto-ceremony"
+      },
+      {
+        "texto": "O cabelo é coberto com uma mistura de ocre e óleo, no vermelho sagrado que os maasai usam na cerimônia.",
+        "fonte": "https://www.aljazeera.com/gallery/2023/8/21/kenyas-young-maasai-reconnect-with-their-culture-at-eunoto-ceremony"
+      },
+      {
+        "texto": "A cerimônia dura cinco dias, com cantos guturais, danças em fila sobre uma perna e o adumu.",
+        "fonte": "https://www.aljazeera.com/gallery/2023/8/21/kenyas-young-maasai-reconnect-with-their-culture-at-eunoto-ceremony"
+      },
+      {
+        "texto": "Segundo a reportagem, cada clã realiza a cerimônia a cada oito a dez anos.",
+        "fonte": "https://www.aljazeera.com/gallery/2023/8/21/kenyas-young-maasai-reconnect-with-their-culture-at-eunoto-ceremony"
+      },
+      {
+        "texto": "Desde 2018, os três ritos de passagem maasai estão inscritos na lista da Unesco de patrimônio imaterial que precisa de salvaguarda urgente.",
+        "fonte": "https://www.aljazeera.com/gallery/2023/8/21/kenyas-young-maasai-reconnect-with-their-culture-at-eunoto-ceremony"
+      }
+    ],
+    "ponte": "Esse corte tem data marcada, e ninguém falta. Na barbearia o dia também pode ser marcado: o cliente escolhe no link, e o barbeiro bloqueia o que está fechado.",
+    "tela": "bloqueio",
+    "pecas": [
+      "cidade",
+      "corte",
+      "passos",
+      "final"
+    ]
+  },
+  {
+    "id": "o-edito-que-acabou-com-o-coque-japones",
+    "tipo": "atracao-2d",
+    "titulo": "O decreto de 1871 que mandou os samurais cortarem o coque",
+    "gancho": "Em 1871, o Japão mandou cortar o coque.",
+    "fatos": [
+      {
+        "texto": "O chonmage é um corte tradicional japonês masculino, com coque no alto da cabeça.",
+        "fonte": "https://en.wikipedia.org/wiki/Chonmage"
+      },
+      {
+        "texto": "Ele surgiu como forma de usar o cabelo para firmar o capacete kabuto do samurai na batalha e depois virou símbolo de status.",
+        "fonte": "https://en.wikipedia.org/wiki/Chonmage"
+      },
+      {
+        "texto": "O Edito Danpatsurei de 1871, emitido em nome do imperador Meiji, obrigou os homens das classes samurais a cortar o cabelo curto, o que na prática acabou com o chonmage.",
+        "fonte": "https://en.wikipedia.org/wiki/Chonmage"
+      },
+      {
+        "texto": "Hoje os únicos que ainda usam o chonmage são os lutadores de sumô e os atores de kabuki.",
+        "fonte": "https://en.wikipedia.org/wiki/Chonmage"
+      },
+      {
+        "texto": "A Associação Japonesa de Sumô emprega cabeleireiros especializados, os tokoyama, para cortar e preparar o cabelo dos lutadores.",
+        "fonte": "https://en.wikipedia.org/wiki/Chonmage"
+      },
+      {
+        "texto": "Cortar o coque é o centro da cerimônia de aposentadoria de um lutador.",
+        "fonte": "https://en.wikipedia.org/wiki/Chonmage"
+      }
+    ],
+    "ponte": "No sumô, quem cuida do cabelo tem função e hora marcada. Na barbearia é igual: cada cliente no seu horário, e o lembrete da véspera sai em um toque.",
+    "tela": "lembretes",
+    "pecas": [
+      "linhaDoTempo",
+      "objeto",
+      "barbearia",
+      "final"
+    ]
+  },
+  {
+    "id": "barbershop-o-filme",
+    "tipo": "atracao-2d",
+    "titulo": "Barbershop: o filme que pôs a barbearia de Chicago no cinema",
+    "gancho": "Um filme inteiro passa dentro de uma barbearia.",
+    "fatos": [
+      {
+        "texto": "Barbershop foi lançado em 13 de setembro de 2002 nos Estados Unidos e no Canadá, com direção de Tim Story.",
+        "fonte": "https://en.wikipedia.org/wiki/Barbershop_(film)"
+      },
+      {
+        "texto": "A trama gira em torno da vida social de uma barbearia no South Side de Chicago.",
+        "fonte": "https://en.wikipedia.org/wiki/Barbershop_(film)"
+      },
+      {
+        "texto": "O elenco tem Ice Cube, Anthony Anderson, Cedric the Entertainer, Keith David, Eve e Sean Patrick Thomas.",
+        "fonte": "https://en.wikipedia.org/wiki/Barbershop_(film)"
+      },
+      {
+        "texto": "O orçamento foi de 12 milhões de dólares e o filme arrecadou 77 milhões de dólares no mundo.",
+        "fonte": "https://en.wikipedia.org/wiki/Barbershop_(film)"
+      },
+      {
+        "texto": "Vieram depois Barbershop 2 (2004), o derivado Beauty Shop (2005), uma série no Showtime (2005) e Barbershop: The Next Cut (2016).",
+        "fonte": "https://en.wikipedia.org/wiki/Barbershop_(film)"
+      }
+    ],
+    "ponte": "No filme, a barbearia é onde todo mundo aparece. Na vida real, o dono precisa saber quem aparece e a que horas. A agenda do dia mostra isso numa tela.",
+    "tela": "agenda",
+    "pecas": [
+      "sala",
+      "barbearia",
+      "linhaDoTempo",
+      "apresentaFio"
+    ]
+  },
+  {
+    "id": "madam-walker-cabelo-e-negocio",
+    "tipo": "atracao-2d",
+    "titulo": "Madam C. J. Walker: a filha de gente escravizada que montou uma empresa de cabelo",
+    "gancho": "Ela nasceu livre e criou uma empresa de cabelo.",
+    "fatos": [
+      {
+        "texto": "Sarah Breedlove, depois conhecida como Madam C. J. Walker, nasceu em 1867 perto de Delta, na Louisiana, e foi a primeira da família a nascer em liberdade.",
+        "fonte": "https://en.wikipedia.org/wiki/Madam_C._J._Walker"
+      },
+      {
+        "texto": "Sua fortuna veio de desenvolver e vender uma linha de cosméticos e produtos para o cabelo de mulheres negras.",
+        "fonte": "https://en.wikipedia.org/wiki/Madam_C._J._Walker"
+      },
+      {
+        "texto": "Em 1910 ela levou seus negócios para Indianápolis, onde fundou a sede da Madam C. J. Walker Manufacturing Company.",
+        "fonte": "https://en.wikipedia.org/wiki/Madam_C._J._Walker"
+      },
+      {
+        "texto": "Entre 1911 e 1919, a empresa empregou vários milhares de mulheres como agentes de vendas.",
+        "fonte": "https://en.wikipedia.org/wiki/Madam_C._J._Walker"
+      },
+      {
+        "texto": "O Guinness World Records a registra como a primeira mulher a se tornar milionária por conta própria nos Estados Unidos.",
+        "fonte": "https://en.wikipedia.org/wiki/Madam_C._J._Walker"
+      }
+    ],
+    "ponte": "Ela cresceu porque vendia e organizava gente. Quem trabalha com cabelo também cresce quando o horário vago vira cliente na cadeira, e o link mostra só os livres.",
+    "tela": "bloqueio",
+    "pecas": [
+      "linhaDoTempo",
+      "objeto",
+      "cidade",
+      "final"
+    ]
+  },
+  {
+    "id": "creme-que-alisou-sem-querer",
+    "tipo": "atracao-2d",
+    "titulo": "Garrett Morgan: o creme de cabelo que nasceu de um líquido para agulhas",
+    "gancho": "Ele queria polir agulhas e acabou alisando cabelo.",
+    "fatos": [
+      {
+        "texto": "Garrett Morgan nasceu em 4 de março de 1877, em Paris, no Kentucky.",
+        "fonte": "https://en.wikipedia.org/wiki/Garrett_Morgan"
+      },
+      {
+        "texto": "Em 1905, Morgan descobriu por acaso que um líquido que ele usava para polir agulhas de máquina de costura podia alisar cabelo.",
+        "fonte": "https://en.wikipedia.org/wiki/Garrett_Morgan"
+      },
+      {
+        "texto": "No teste, ele passou o líquido num pedaço de pano de pele de pônei e os pelos ficaram retos; viu o mesmo efeito no cachorro de um vizinho e no próprio cabelo.",
+        "fonte": "https://en.wikipedia.org/wiki/Garrett_Morgan"
+      },
+      {
+        "texto": "Ele transformou o líquido em um creme alisante para vender.",
+        "fonte": "https://en.wikipedia.org/wiki/Garrett_Morgan"
+      },
+      {
+        "texto": "Em 1914 ele patenteou um capuz de segurança contra fumaça, e em 1923 patenteou um sinal de trânsito, cujos direitos vendeu depois à General Electric.",
+        "fonte": "https://en.wikipedia.org/wiki/Garrett_Morgan"
+      }
+    ],
+    "ponte": "Morgan viu um acidente e desenhou um sinal. O barbeiro vê o mesmo problema toda semana: cliente que esquece. Um lembrete na véspera, em um toque no WhatsApp, ajuda.",
+    "tela": "lembretes",
+    "pecas": [
+      "objeto",
+      "linhaDoTempo",
+      "compara",
+      "final"
+    ]
+  },
+  {
+    "id": "barba-mais-longa-langseth",
+    "tipo": "curiosidade",
+    "titulo": "O homem da barba de 5,33 metros",
+    "gancho": "Barba de 5 metros? Existiu, e está num museu.",
+    "fatos": [
+      {
+        "texto": "Hans Langseth nasceu em Eidsvoll, na Noruega, em 14 de julho de 1846, e foi para os Estados Unidos em 1867.",
+        "fonte": "https://en.wikipedia.org/wiki/Hans_Langseth"
+      },
+      {
+        "texto": "Ele trabalhou como fazendeiro em Elkton Township, em Minnesota.",
+        "fonte": "https://en.wikipedia.org/wiki/Hans_Langseth"
+      },
+      {
+        "texto": "Aos 19 anos começou a deixar a barba crescer e nunca mais se barbeou até morrer.",
+        "fonte": "https://en.wikipedia.org/wiki/Hans_Langseth"
+      },
+      {
+        "texto": "Já mais velho, viajou pelos Estados Unidos mostrando a barba num espetáculo de curiosidades.",
+        "fonte": "https://en.wikipedia.org/wiki/Hans_Langseth"
+      },
+      {
+        "texto": "Quando ele morreu, a barba media 5,33 metros, e ele tinha o recorde de barba mais longa do mundo.",
+        "fonte": "https://en.wikipedia.org/wiki/Hans_Langseth"
+      },
+      {
+        "texto": "A barba foi doada em 1967 ao Departamento de Antropologia do Instituto Smithsonian.",
+        "fonte": "https://en.wikipedia.org/wiki/Hans_Langseth"
+      }
+    ],
+    "ponte": "A barba do Hans nunca viu navalha. A do seu cliente vê toda semana, e ele precisa lembrar de voltar. Um lembrete na véspera resolve.",
+    "tela": "lembretes",
+    "pecas": [
+      "linhaDoTempo",
+      "compara",
+      "texto"
+    ]
+  },
+  {
+    "id": "permanente-de-seis-horas",
+    "tipo": "curiosidade",
+    "titulo": "A permanente que levava seis horas",
+    "gancho": "Fazer permanente já foi um dia de trabalho.",
+    "fatos": [
+      {
+        "texto": "Em 1872, o francês Marcel Grateau foi o primeiro a criar um método prático de ondular o cabelo com calor.",
+        "fonte": "https://en.wikipedia.org/wiki/Perm_(hairstyle)"
+      },
+      {
+        "texto": "A permanente foi inventada em 1905 pelo cabeleireiro alemão Karl Nessler, que trabalhava na ideia desde 1896.",
+        "fonte": "https://en.wikipedia.org/wiki/Perm_(hairstyle)"
+      },
+      {
+        "texto": "A primeira demonstração pública foi em 8 de outubro de 1905.",
+        "fonte": "https://en.wikipedia.org/wiki/Perm_(hairstyle)"
+      },
+      {
+        "texto": "O processo usava uns doze rolos de latão de 0,9 quilo cada e levava seis horas.",
+        "fonte": "https://en.wikipedia.org/wiki/Perm_(hairstyle)"
+      },
+      {
+        "texto": "O cabelo era aquecido a 100 °C ou mais por bastante tempo, e contrapesos mantinham os rolos longe do couro cabeludo.",
+        "fonte": "https://en.wikipedia.org/wiki/Perm_(hairstyle)"
+      },
+      {
+        "texto": "A máquina elétrica de Nessler foi usada em Londres em 1909.",
+        "fonte": "https://en.wikipedia.org/wiki/Perm_(hairstyle)"
+      }
+    ],
+    "ponte": "Seis horas numa cadeira só dá certo com a tarde inteira reservada. Hoje o serviço longo pede o mesmo: horário bloqueado, e ninguém te chamando no meio.",
+    "tela": "bloqueio",
+    "pecas": [
+      "objeto",
+      "passos",
+      "linhaDoTempo"
+    ]
+  },
+  {
+    "id": "cabelo-visivel-esta-morto",
+    "tipo": "curiosidade",
+    "titulo": "O cabelo que você vê já está morto",
+    "gancho": "O barbeiro corta cabelo morto. Sério.",
+    "fatos": [
+      {
+        "texto": "O cabelo é feito principalmente de proteínas chamadas queratinas.",
+        "fonte": "https://en.wikipedia.org/wiki/Hair"
+      },
+      {
+        "texto": "A parte visível, a haste, não tem atividade bioquímica e é considerada morta.",
+        "fonte": "https://en.wikipedia.org/wiki/Hair"
+      },
+      {
+        "texto": "Cada fio é formado por três partes: medula, córtex e cutícula.",
+        "fonte": "https://en.wikipedia.org/wiki/Hair"
+      },
+      {
+        "texto": "O diâmetro do cabelo humano vai de 0,017 a 0,18 milímetro.",
+        "fonte": "https://en.wikipedia.org/wiki/Hair"
+      }
+    ],
+    "ponte": "O fio cortado não sente nada. Já o barbeiro sente o celular apitando no meio do corte. O aviso chega na tela bloqueada, e você vê quando puder.",
+    "tela": "bloqueio",
+    "pecas": [
+      "objeto",
+      "compara",
+      "texto"
+    ]
+  },
+  {
+    "id": "dreadlocks-quatro-mil-anos",
+    "tipo": "curiosidade",
+    "titulo": "Dreads têm cerca de 4 mil anos",
+    "gancho": "Esse penteado tem cerca de 4 mil anos.",
+    "fatos": [
+      {
+        "texto": "A evidência arqueológica mais antiga de dreadlocks é da cultura Kerma, de cerca de 2500 a 1500 a.C., uns 4 mil anos atrás.",
+        "fonte": "https://en.wikipedia.org/wiki/Dreadlocks"
+      },
+      {
+        "texto": "No Egito antigo, aparecem cabelos em mechas e perucas em relevos e estátuas.",
+        "fonte": "https://en.wikipedia.org/wiki/Dreadlocks"
+      },
+      {
+        "texto": "Foram achadas múmias egípcias com perucas de mechas.",
+        "fonte": "https://en.wikipedia.org/wiki/Dreadlocks"
+      },
+      {
+        "texto": "Cabelo trançado é usado no deserto do Saara desde 3000 a.C.",
+        "fonte": "https://en.wikipedia.org/wiki/Dreadlocks"
+      },
+      {
+        "texto": "As possíveis imagens mais antigas na Europa são de 1600 a 1500 a.C., em afrescos da ilha de Thera.",
+        "fonte": "https://en.wikipedia.org/wiki/Dreadlocks"
+      }
+    ],
+    "ponte": "Trança e loc levam horas, e a tarde de quem faz fica comprometida. Na agenda do dia você vê o que cabe, sem ninguém marcar em cima.",
+    "tela": "agenda",
+    "pecas": [
+      "linhaDoTempo",
+      "barbeariaAntiga",
+      "texto"
+    ]
+  },
+  {
+    "id": "cabelo-mais-comprido-do-mundo",
+    "tipo": "curiosidade",
+    "titulo": "Um cabelo de mais de 5 metros",
+    "gancho": "Esse cabelo começou a crescer em 1973.",
+    "fatos": [
+      {
+        "texto": "Xie Qiuping tem o recorde de cabelo mais longo do mundo.",
+        "fonte": "https://en.wikipedia.org/wiki/Xie_Qiuping"
+      },
+      {
+        "texto": "Em 8 de maio de 2004, o cabelo dela foi medido com 5,627 metros.",
+        "fonte": "https://en.wikipedia.org/wiki/Xie_Qiuping"
+      },
+      {
+        "texto": "Ela começou a deixar o cabelo crescer em 1973, aos 13 anos.",
+        "fonte": "https://en.wikipedia.org/wiki/Xie_Qiuping"
+      },
+      {
+        "texto": "Ela consta como recordista do Guinness em 2018.",
+        "fonte": "https://en.wikipedia.org/wiki/Xie_Qiuping"
+      }
+    ],
+    "ponte": "Cabelo que passa décadas sem tesoura é raro. Cliente de verdade volta de tempos em tempos, e um lembrete na véspera ajuda ele a não esquecer.",
+    "tela": "lembretes",
+    "pecas": [
+      "linhaDoTempo",
+      "texto",
+      "compara"
+    ]
+  },
+  {
+    "id": "movember-nasceu-de-um-bigode",
+    "tipo": "curiosidade",
+    "titulo": "Movember: de onde vem esse nome",
+    "gancho": "Movember é uma palavra inventada. Por quem?",
+    "fatos": [
+      {
+        "texto": "Movember junta \"mo\", jeito australiano de dizer bigode, com November, novembro.",
+        "fonte": "https://en.wikipedia.org/wiki/Movember"
+      },
+      {
+        "texto": "Em 1999, um grupo de rapazes de Adelaide, na Austrália, criou o termo, e o grupo começou com 80 homens.",
+        "fonte": "https://en.wikipedia.org/wiki/Movember"
+      },
+      {
+        "texto": "Um grupo de Melbourne organizou um evento em que 30 homens deixavam o bigode crescer por 30 dias.",
+        "fonte": "https://en.wikipedia.org/wiki/Movember"
+      },
+      {
+        "texto": "O evento quer chamar atenção para a saúde dos homens, como o câncer de próstata.",
+        "fonte": "https://en.wikipedia.org/wiki/Movember"
+      },
+      {
+        "texto": "Em 2007, o evento chegou a 11 países, entre eles Irlanda, Canadá, Espanha, Reino Unido e Estados Unidos.",
+        "fonte": "https://en.wikipedia.org/wiki/Movember"
+      }
+    ],
+    "ponte": "Em novembro aparece cliente querendo acertar o bigode. Com a agenda do dia na mão, você vê o que cabe antes de responder.",
+    "tela": "agenda",
+    "pecas": [
+      "texto",
+      "compara",
+      "passos"
+    ]
+  },
+  {
+    "id": "tintura-de-cabelo-tres-mil-anos",
+    "tipo": "curiosidade",
+    "titulo": "Tinta de cabelo: do papiro ao laboratório",
+    "gancho": "Receita de tinta para cabelo grisalho em papiro.",
+    "fatos": [
+      {
+        "texto": "O papiro egípcio Ebers, de cerca de 1550 a.C., traz receitas para tingir cabelo grisalho e sobrancelhas.",
+        "fonte": "https://en.wikipedia.org/wiki/Hair_dye"
+      },
+      {
+        "texto": "Na Antiguidade, as tintas vinham muitas vezes de plantas, e a hena é uma das mais conhecidas.",
+        "fonte": "https://en.wikipedia.org/wiki/Hair_dye"
+      },
+      {
+        "texto": "Em 1856, William Henry Perkin descobriu por acaso o primeiro corante sintético, a malveína, quando tentava fazer quinino.",
+        "fonte": "https://en.wikipedia.org/wiki/Hair_dye"
+      },
+      {
+        "texto": "Eugène Schueller, fundador da L'Oréal, é reconhecido por criar a primeira tintura sintética de cabelo, em 1907.",
+        "fonte": "https://en.wikipedia.org/wiki/Hair_dye"
+      }
+    ],
+    "ponte": "Tinta pede tempo para agir, e o barbeiro não pode largar tudo para atender o celular. O aviso fica na tela bloqueada até você ter as mãos livres.",
+    "tela": "bloqueio",
+    "pecas": [
+      "linhaDoTempo",
+      "objeto",
+      "passos"
+    ]
+  },
+  {
+    "id": "escova-de-cabelo-patentes",
+    "tipo": "curiosidade",
+    "titulo": "A escova de cabelo e suas patentes",
+    "gancho": "Até a escova de cabelo teve briga de patente.",
+    "fatos": [
+      {
+        "texto": "A primeira patente americana de uma escova de cabelo moderna é de Hugh Rock, em 1854.",
+        "fonte": "https://en.wikipedia.org/wiki/Hairbrush"
+      },
+      {
+        "texto": "Samuel Firey patenteou em 1870 uma escova com dentes de arame elástico junto de cerdas naturais.",
+        "fonte": "https://en.wikipedia.org/wiki/Hairbrush"
+      },
+      {
+        "texto": "Em 1898, Lyda D. Newman desenhou uma escova de limpeza mais fácil e cerdas mais espaçadas.",
+        "fonte": "https://en.wikipedia.org/wiki/Hairbrush"
+      },
+      {
+        "texto": "As cerdas costumam ser de javali, crina de cavalo, náilon, aço inoxidável ou cabra.",
+        "fonte": "https://en.wikipedia.org/wiki/Hairbrush"
+      }
+    ],
+    "ponte": "Pequena invenção, grande diferença no dia a dia. Na agenda, o mesmo: ver o dia inteiro num lugar só evita bagunça de horário.",
+    "tela": "agenda",
+    "pecas": [
+      "objeto",
+      "linhaDoTempo",
+      "passos"
+    ]
+  },
+  {
+    "id": "navalha-de-seguranca-da-franca",
+    "tipo": "curiosidade",
+    "titulo": "A navalha com proteção nasceu antes do Gillette",
+    "gancho": "Navalha com proteção é mais velha que Gillette.",
+    "fatos": [
+      {
+        "texto": "A primeira navalha reta moderna, com cabos decorados e lâmina côncava, foi feita em Sheffield, na Inglaterra.",
+        "fonte": "https://en.wikipedia.org/wiki/Razor"
+      },
+      {
+        "texto": "A primeira navalha com proteção foi muito provavelmente inventada pelo cuteleiro francês Jean-Jacques Perret, por volta de 1762.",
+        "fonte": "https://en.wikipedia.org/wiki/Razor"
+      },
+      {
+        "texto": "O termo safety razor, navalha de segurança, foi usado pela primeira vez em 1880.",
+        "fonte": "https://en.wikipedia.org/wiki/Razor"
+      },
+      {
+        "texto": "King Camp Gillette, com ajuda de William Nickerson, pediu em 1901 a patente de uma navalha de segurança com lâminas descartáveis, concedida em 1904.",
+        "fonte": "https://en.wikipedia.org/wiki/Razor"
+      }
+    ],
+    "ponte": "A navalha ficou mais segura com o tempo. A agenda também: o que está fechado some do link, e ninguém marca em cima do seu almoço.",
+    "tela": "agenda",
+    "pecas": [
+      "linhaDoTempo",
+      "objeto",
+      "compara"
+    ]
+  },
+  {
+    "id": "cabelo-limpo-sem-produto-pesado",
+    "tipo": "dica",
+    "titulo": "Chegue com o cabelo limpo, sem produto pesado",
+    "gancho": "Pomada de ontem no cabelo? Leia antes.",
+    "fatos": [
+      {
+        "texto": "Se der, chegue com o cabelo sem pomada, cera ou gel duro, porque o barbeiro precisa ver o cabelo como ele é.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Produto pesado gruda na máquina e na tesoura e deixa o corte mais demorado.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se você usou muito produto, avise o barbeiro, que pode lavar o cabelo antes de começar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Não precisa chegar arrumado: cabelo bagunçado mostra melhor o redemoinho e o jeito que ele cai.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Cliente que chega sem aviso atrasa o dia inteiro, e o barbeiro corre para recuperar. No fim da tarde, o lembrete de amanhã já está na lista, e ele manda do próprio WhatsApp, um toque por cliente.",
+    "tela": "lembretes",
+    "pecas": [
+      "quarto",
+      "compara",
+      "passos",
+      "app"
+    ]
+  },
+  {
+    "id": "marque-a-volta-antes-de-sair",
+    "tipo": "dica",
+    "titulo": "Marque a próxima ida antes de levantar da cadeira",
+    "gancho": "Levantou da cadeira? Marque a volta agora.",
+    "fatos": [
+      {
+        "texto": "Na hora de pagar, o corte ainda está novo e você já sabe de quanto em quanto tempo gosta de cortar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Quem deixa para marcar depois costuma descobrir que os horários bons da semana já foram.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Marcar a volta na mesma hora tira da cabeça uma tarefa que sempre fica para amanhã.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se a data ainda não estiver certa, marque assim mesmo: dá para remarcar depois.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "O cliente sai da cadeira e esquece de voltar, e a cadeira fica vazia semanas depois. Pelo link, ele marca a volta do próprio celular e, se mudar de ideia, remarca pelo mesmo link.",
+    "tela": "agenda",
+    "pecas": [
+      "barbearia",
+      "objeto",
+      "passos",
+      "final"
+    ]
+  },
+  {
+    "id": "avisar-que-tem-hora-para-sair",
+    "tipo": "dica",
+    "titulo": "Tem hora para sair? Avise ao marcar",
+    "gancho": "Tem hora para sair? Avise antes do corte.",
+    "fatos": [
+      {
+        "texto": "Se você tem compromisso depois do corte, conte ao marcar, para o barbeiro saber quanto tempo tem.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Corte com acabamento, barba e sobrancelha levam mais tempo que só a máquina, então diga o que quer fazer.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Avisar na cadeira, com o corte pela metade, é a pior hora: o barbeiro vai ter que correr.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Chegar no horário ajuda muito mais do que pedir pressa depois.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Cliente com pressa e agenda apertada é o encontro que dá errado. Na agenda do barbeiro cada horário tem começo e fim, e o que está bloqueado nem aparece para o cliente marcar.",
+    "tela": "bloqueio",
+    "pecas": [
+      "sala",
+      "compara",
+      "app",
+      "corte"
+    ]
+  },
+  {
+    "id": "pedir-para-ensinar-a-arrumar",
+    "tipo": "dica",
+    "titulo": "Peça ao barbeiro para ensinar a arrumar em casa",
+    "gancho": "Saiu bonito, mas em casa não sai igual?",
+    "fatos": [
+      {
+        "texto": "Antes de sair da cadeira, peça para o barbeiro mostrar como ele arrumou o cabelo.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Pergunte quanto produto usar, em que sentido secar e se pode usar o pente ou só a mão.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Repita o gesto na frente do espelho da barbearia, com o barbeiro olhando, para ele corrigir na hora.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se esquecer, pergunte na próxima ida: barbeiro gosta de ver o cliente se cuidando.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Cliente que aprende a manter o corte volta na hora certa, e o barbeiro quer saber quando. Na véspera da volta, o lembrete sai do seu WhatsApp com a mensagem pronta, em um toque.",
+    "tela": "lembretes",
+    "pecas": [
+      "corte",
+      "passos",
+      "apresentaFio",
+      "objeto"
+    ]
+  },
+  {
+    "id": "chegar-na-hora-certa",
+    "tipo": "dica",
+    "titulo": "Chegue na hora certa, nem tarde nem cedo demais",
+    "gancho": "Chegou cedo demais? Isso também atrapalha.",
+    "fatos": [
+      {
+        "texto": "Chegar um pouco antes do horário é bom: dá tempo de guardar as coisas, tomar uma água e sentar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Chegar muito cedo também atrapalha, porque o barbeiro ainda está com o cliente da frente.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se for atrasar, avise antes: um aviso rápido deixa o barbeiro reorganizar o horário.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se perdeu o horário, não suma: peça para remarcar, que é mais fácil do que parece.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "O cliente que chega na hora faz o dia do barbeiro andar sem tropeço. No dia do corte, o cliente que ativou recebe 'Seu horário é hoje às 10:00' algumas horas antes, e se não der ele cancela ou remarca pelo mesmo link.",
+    "tela": "lembretes",
+    "pecas": [
+      "sala",
+      "linhaDoTempo",
+      "barbearia",
+      "final"
+    ]
+  },
+  {
+    "id": "marque-em-dupla",
+    "tipo": "dica",
+    "titulo": "Vai levar o filho ou o amigo? Marque os dois de uma vez",
+    "gancho": "Vai levar o filho? Marque os dois juntos.",
+    "fatos": [
+      {
+        "texto": "Se vão cortar os dois, marque dois horários seguidos, um atrás do outro, para ninguém esperar sem saber.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Diga logo quem é cada um e o que cada um vai fazer, porque corte de criança e barba levam tempos diferentes.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Quem leva o filho pela primeira vez deve avisar ao barbeiro, que pode reservar um pouco mais de calma.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Chegue com os dois na hora, porque se um atrasar o outro também perde o horário.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Dois horários seguidos na mesma tarde é encaixe bom para o barbeiro, desde que a agenda esteja organizada. Na agenda do dia ele vê os dois clientes um atrás do outro, sem se perder.",
+    "tela": "agenda",
+    "pecas": [
+      "barbearia",
+      "passos",
+      "objeto",
+      "compara"
+    ]
+  },
+  {
+    "id": "barba-e-corte-no-mesmo-dia",
+    "tipo": "dica",
+    "titulo": "Corte e barba no mesmo dia: peça os dois ao marcar",
+    "gancho": "Quer corte e barba? Peça os dois ao marcar.",
+    "fatos": [
+      {
+        "texto": "Corte e barba juntos levam mais tempo que só um dos serviços, e o barbeiro precisa saber disso.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Quando você pede só o corte e depois quer a barba, o barbeiro nem sempre tem folga para fazer.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "O jeito mais fácil é dizer, na hora de marcar, tudo o que quer fazer no dia.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se quiser só a barba, diga também, para o barbeiro não reservar tempo de corte à toa.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Horário de dois serviços ocupa a cadeira por mais tempo, e na agenda isso precisa estar claro. Na agenda do dia o barbeiro enxerga o que está marcado e o que ainda está livre, antes de aceitar mais um.",
+    "tela": "agenda",
+    "pecas": [
+      "quarto",
+      "passos",
+      "objeto",
+      "compara"
+    ]
+  },
+  {
+    "id": "pompadour",
+    "titulo": "O que é pompadour, e de onde vem o nome",
+    "gancho": "Pompadour: nome de uma mulher do século 18",
+    "fatos": [
+      {
+        "texto": "O verbete descreve o pompadour como um grande volume de cabelo levantado para cima, longe do rosto, e usado alto sobre a testa.",
+        "fonte": "https://en.wikipedia.org/wiki/Pompadour_(hairstyle)"
+      },
+      {
+        "texto": "O nome vem de Madame de Pompadour (1721–1764), amante de Luís 15, mas o verbete diz que ela usava o cabelo para trás, não para cima.",
+        "fonte": "https://en.wikipedia.org/wiki/Pompadour_(hairstyle)"
+      },
+      {
+        "texto": "O verbete diz que o nome foi criado no século 20.",
+        "fonte": "https://en.wikipedia.org/wiki/Pompadour_(hairstyle)"
+      },
+      {
+        "texto": "A moda começou nos penteados femininos da corte francesa, pela primeira vez nos anos 1680.",
+        "fonte": "https://en.wikipedia.org/wiki/Pompadour_(hairstyle)"
+      },
+      {
+        "texto": "A versão masculina ficou popular nos anos 1950 e no início dos 1960, e voltou em meados dos anos 2000; Elvis Presley e James Dean estão entre os usuários citados.",
+        "fonte": "https://en.wikipedia.org/wiki/Pompadour_(hairstyle)"
+      }
+    ],
+    "ponte": "Topo alto leva tempo de cadeira e capricho. Esse tempo precisa estar reservado, e a agenda mostra o dia inteiro num olhar.",
+    "tela": "agenda",
+    "pecas": [
+      "linhaDoTempo",
+      "objeto",
+      "barbeariaAntiga"
+    ],
+    "tipo": "conceito"
+  },
+  {
+    "id": "corte-tigela",
+    "titulo": "O que é corte tigela (bowl cut)",
+    "gancho": "Corte tigela: já usaram uma tigela de verdade",
+    "fatos": [
+      {
+        "texto": "O verbete define o bowl cut como um corte simples em que o cabelo da frente é cortado com franja reta.",
+        "fonte": "https://en.wikipedia.org/wiki/Bowl_cut"
+      },
+      {
+        "texto": "O nome vem de uma prática medieval, em que uma tigela era posta na cabeça como guia de corte.",
+        "fonte": "https://en.wikipedia.org/wiki/Bowl_cut"
+      },
+      {
+        "texto": "Na Europa medieval, era fácil de fazer em casa; em algumas culturas era comum e em outras indicava pobreza.",
+        "fonte": "https://en.wikipedia.org/wiki/Bowl_cut"
+      },
+      {
+        "texto": "Foi especialmente popular entre os homens europeus na primeira metade do século 15.",
+        "fonte": "https://en.wikipedia.org/wiki/Bowl_cut"
+      },
+      {
+        "texto": "Em fevereiro de 1429, Joana d'Arc cortou o cabelo nesse estilo e passou a usar roupas masculinas.",
+        "fonte": "https://en.wikipedia.org/wiki/Bowl_cut"
+      }
+    ],
+    "ponte": "Hoje ninguém corta com tigela, mas muita gente ainda deixa o corte para a última hora. O cliente marca pelo link, e só aparecem os horários livres.",
+    "tela": "agendamento",
+    "pecas": [
+      "linhaDoTempo",
+      "compara",
+      "barbearia"
+    ],
+    "tipo": "conceito"
+  },
+  {
+    "id": "moicano-ou-fauxhawk",
+    "titulo": "Moicano, fauxhawk e outras versões: qual a diferença",
+    "gancho": "Moicano, fauxhawk, nohawk: você sabe a diferença?",
+    "fatos": [
+      {
+        "texto": "O verbete descreve o mohawk (moicano) como um corte em que os lados da cabeça são raspados, deixando uma faixa de cabelo visivelmente mais longa no centro.",
+        "fonte": "https://en.wikipedia.org/wiki/Mohawk_hairstyle"
+      },
+      {
+        "texto": "O fauxhawk copia o mohawk sem raspar as laterais, e geralmente é mais curto, muitas vezes com uma pequena ponta.",
+        "fonte": "https://en.wikipedia.org/wiki/Mohawk_hairstyle"
+      },
+      {
+        "texto": "O euro-hawk é um fauxhawk em que o cabelo do centro é mais longo que o das laterais.",
+        "fonte": "https://en.wikipedia.org/wiki/Mohawk_hairstyle"
+      },
+      {
+        "texto": "No mohawk reverso (nohawk), uma faixa raspada vai da testa à nuca, com cabelo dos dois lados.",
+        "fonte": "https://en.wikipedia.org/wiki/Mohawk_hairstyle"
+      },
+      {
+        "texto": "O verbete diz que, nos anos 1970, o moicano foi usado na subcultura punk.",
+        "fonte": "https://en.wikipedia.org/wiki/Mohawk_hairstyle"
+      }
+    ],
+    "ponte": "Cada versão pede um tipo de máquina e de acabamento, então o cliente precisa explicar o que quer. Melhor isso na cadeira que numa conversa de WhatsApp no meio de outro corte.",
+    "tela": "bloqueio",
+    "pecas": [
+      "compara",
+      "passos",
+      "sala"
+    ],
+    "tipo": "conceito"
+  },
+  {
+    "id": "quiff",
+    "titulo": "O que é quiff",
+    "gancho": "Quiff: parente do pompadour, mas não igual",
+    "fatos": [
+      {
+        "texto": "O verbete diz que o quiff combina o pompadour e o flattop dos anos 1950 e, às vezes, o mohawk.",
+        "fonte": "https://en.wikipedia.org/wiki/Quiff"
+      },
+      {
+        "texto": "As versões modernas têm o cabelo mais longo na frente, diminuindo para mais curto atrás, com laterais e nuca aparadas.",
+        "fonte": "https://en.wikipedia.org/wiki/Quiff"
+      },
+      {
+        "texto": "Segundo o verbete, o quiff surgiu como reação do pós-guerra aos cortes masculinos curtos e rígidos.",
+        "fonte": "https://en.wikipedia.org/wiki/Quiff"
+      },
+      {
+        "texto": "Foi marca do movimento britânico dos Teddy Boys, voltou a ser popular na Europa no início dos anos 1980 e teve nova alta nos anos 1990.",
+        "fonte": "https://en.wikipedia.org/wiki/Quiff"
+      },
+      {
+        "texto": "O verbete diz que a origem da palavra é incerta; entre as hipóteses estão o francês coiffe e o holandês kuif, que quer dizer crista.",
+        "fonte": "https://en.wikipedia.org/wiki/Quiff"
+      }
+    ],
+    "ponte": "Quiff cresce e perde o formato em semanas. O cliente esquece de voltar na hora certa. A mensagem de véspera ajuda, e o barbeiro envia em um toque.",
+    "tela": "lembretes",
+    "pecas": [
+      "compara",
+      "linhaDoTempo",
+      "barbearia"
+    ],
+    "tipo": "conceito"
+  },
+  {
+    "id": "ivy-league",
+    "titulo": "O que é corte Ivy League",
+    "gancho": "Ivy League: o corte do cabelo repartido curto",
+    "fatos": [
+      {
+        "texto": "O verbete define o Ivy League como um tipo de crew cut em que o cabelo da frente do topo é longo o bastante para repartir de lado, e a coroa da cabeça fica curta.",
+        "fonte": "https://en.wikipedia.org/wiki/Ivy_League_(haircut)"
+      },
+      {
+        "texto": "Ele também é conhecido como \"Harvard Clip\" ou \"Princeton\".",
+        "fonte": "https://en.wikipedia.org/wiki/Ivy_League_(haircut)"
+      },
+      {
+        "texto": "Em geral, as laterais e a nuca são afinadas em tamanho curto, semicurto ou médio.",
+        "fonte": "https://en.wikipedia.org/wiki/Ivy_League_(haircut)"
+      },
+      {
+        "texto": "Tradicionalmente, o penteado é fixado com butch wax.",
+        "fonte": "https://en.wikipedia.org/wiki/Ivy_League_(haircut)"
+      },
+      {
+        "texto": "O verbete mostra fotos do corte em um remador da Cornell em 1955 e em um estudante de Yale em 1959.",
+        "fonte": "https://en.wikipedia.org/wiki/Ivy_League_(haircut)"
+      }
+    ],
+    "ponte": "Corte de repartido limpo mostra rápido quando passou da hora. Na véspera, o barbeiro envia o lembrete no WhatsApp, em um toque.",
+    "tela": "lembretes",
+    "pecas": [
+      "passos",
+      "barbeariaAntiga",
+      "objeto"
+    ],
+    "tipo": "conceito"
+  },
+  {
+    "id": "cavanhaque-ou-van-dyke",
+    "titulo": "Cavanhaque ou Van Dyke: qual a diferença",
+    "gancho": "Cavanhaque e Van Dyke: são a mesma barba?",
+    "fatos": [
+      {
+        "texto": "O verbete diz que um Van Dyke tem bigode e cavanhaque, com os pelos das bochechas raspados.",
+        "fonte": "https://en.wikipedia.org/wiki/Van_Dyke_beard"
+      },
+      {
+        "texto": "O nome homenageia Anthony van Dyck (1599–1641), pintor flamengo do século 17.",
+        "fonte": "https://en.wikipedia.org/wiki/Van_Dyke_beard"
+      },
+      {
+        "texto": "Foi chamado às vezes de \"Charlie\", por causa de Carlos 1 da Inglaterra, que van Dyck pintou com essa barba.",
+        "fonte": "https://en.wikipedia.org/wiki/Van_Dyke_beard"
+      },
+      {
+        "texto": "O estilo foi popular na Europa no século 17.",
+        "fonte": "https://en.wikipedia.org/wiki/Van_Dyke_beard"
+      },
+      {
+        "texto": "Até o fim do século 20, \"goatee\" (cavanhaque) era só um tufo de pelo no queixo, nome dado por lembrar o queixo de um bode.",
+        "fonte": "https://en.wikipedia.org/wiki/Goatee"
+      },
+      {
+        "texto": "Nos anos 1990, a palavra virou termo geral para estilos com pelo no queixo e sem pelo nas bochechas.",
+        "fonte": "https://en.wikipedia.org/wiki/Goatee"
+      }
+    ],
+    "ponte": "Barba desenhada pede acabamento, e acabamento pede tempo. Reserve na agenda o horário certo, e o que está bloqueado some do link.",
+    "tela": "bloqueio",
+    "pecas": [
+      "compara",
+      "linhaDoTempo",
+      "objeto"
+    ],
+    "tipo": "conceito"
+  },
+  {
+    "id": "bigode-de-guidao",
+    "titulo": "O que é bigode de guidão (handlebar)",
+    "gancho": "Bigode de guidão: o nome vem da bicicleta",
+    "fatos": [
+      {
+        "texto": "O verbete define o handlebar moustache como um bigode com pontas particularmente longas e curvadas para cima.",
+        "fonte": "https://en.wikipedia.org/wiki/Handlebar_moustache"
+      },
+      {
+        "texto": "O nome vem da semelhança com o guidão de uma bicicleta.",
+        "fonte": "https://en.wikipedia.org/wiki/Handlebar_moustache"
+      },
+      {
+        "texto": "O estilo geralmente é feito com cera de bigode; gel, modelador de cachos ou cacho natural também podem ajudar.",
+        "fonte": "https://en.wikipedia.org/wiki/Handlebar_moustache"
+      },
+      {
+        "texto": "Sem cera ou cuidado, o bigode pode parecer mais um bigode de morsa (walrus).",
+        "fonte": "https://en.wikipedia.org/wiki/Handlebar_moustache"
+      },
+      {
+        "texto": "Em 1972, o arremessador Rollie Fingers, do Oakland A's, deixou crescer um bigode assim para ganhar um prêmio de US$ 300 de melhor pelo facial.",
+        "fonte": "https://en.wikipedia.org/wiki/Handlebar_moustache"
+      }
+    ],
+    "ponte": "Bigode de guidão pede visita regular para manter a forma. Quem anota no caderno esquece. O barbeiro recebe a lista de quem lembrar amanhã, às 18h.",
+    "tela": "lembretes",
+    "pecas": [
+      "objeto",
+      "linhaDoTempo",
+      "barbeariaAntiga"
+    ],
+    "tipo": "conceito"
+  },
+  {
+    "id": "flattop",
+    "titulo": "O que é flattop",
+    "gancho": "Flattop: o topo reto como uma mesa",
+    "fatos": [
+      {
+        "texto": "O verbete define o flattop como um corte masculino clássico com laterais e nuca curtas e o topo curto, em pé, num plano reto.",
+        "fonte": "https://en.wikipedia.org/wiki/Flattop"
+      },
+      {
+        "texto": "O topo é cortado reto da frente para trás, e as laterais e a nuca são afinadas até se juntar ao topo.",
+        "fonte": "https://en.wikipedia.org/wiki/Flattop"
+      },
+      {
+        "texto": "A máquina elétrica faz a maior parte do trabalho, e o barbeiro pode terminar com tesoura para tirar fios soltos do topo.",
+        "fonte": "https://en.wikipedia.org/wiki/Flattop"
+      },
+      {
+        "texto": "Nos anos 1950, a cera usada para fixar o topo era chamada de \"butch wax\".",
+        "fonte": "https://en.wikipedia.org/wiki/Flattop"
+      },
+      {
+        "texto": "O verbete diz que, como o corte cresce rápido, a manutenção é necessária a cada duas ou três semanas, e alguns clientes vão toda semana, a \"Flattop Friday\".",
+        "fonte": "https://en.wikipedia.org/wiki/Flattop"
+      }
+    ],
+    "ponte": "Quem tem flattop volta de duas em duas semanas, e cliente fixo assim não pode se perder. A agenda do dia e da semana mostra quem vem e quando.",
+    "tela": "agenda",
+    "pecas": [
+      "objeto",
+      "passos",
+      "barbearia"
+    ],
+    "tipo": "conceito"
+  },
+  {
+    "id": "barba-de-contorno-chinstrap",
+    "titulo": "O que é barba chinstrap",
+    "gancho": "Chinstrap: a barba que segue o contorno do queixo",
+    "fatos": [
+      {
+        "texto": "O verbete descreve a chinstrap como pelo facial que vai do começo do cabelo de um lado do rosto ao outro, incluindo costeletas, seguindo a linha do maxilar.",
+        "fonte": "https://en.wikipedia.org/wiki/Chinstrap_beard"
+      },
+      {
+        "texto": "Ela é parecida com a chin curtain, mas cobre só as bordas do maxilar e do queixo, não o queixo inteiro.",
+        "fonte": "https://en.wikipedia.org/wiki/Chinstrap_beard"
+      },
+      {
+        "texto": "Em geral, a chinstrap não tem bigode.",
+        "fonte": "https://en.wikipedia.org/wiki/Chinstrap_beard"
+      },
+      {
+        "texto": "Foi moda do fim do século 18 até meados do século 19 na Europa, e depois também na Rússia e no Japão.",
+        "fonte": "https://en.wikipedia.org/wiki/Chinstrap_beard"
+      },
+      {
+        "texto": "Paul Kruger, presidente da República do Transvaal no século 19, usava uma.",
+        "fonte": "https://en.wikipedia.org/wiki/Chinstrap_beard"
+      }
+    ],
+    "ponte": "Barba de contorno só funciona com linha limpa, e linha limpa vem de retoque frequente. Marque o próximo na hora, e o cliente confirma pelo link.",
+    "tela": "agendamento",
+    "pecas": [
+      "compara",
+      "barbeariaAntiga",
+      "passos"
+    ],
+    "tipo": "conceito"
   }
 ]
