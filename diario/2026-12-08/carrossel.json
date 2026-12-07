@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-08-carrossel-confirmar-ligando-vs-mensagem",
+  "tema": "confirmar-ligando-vs-mensagem",
+  "rotulo": "Confirmação",
+  "legenda": "Ligar pra cada cliente ou mandar mensagem na véspera? Uma das duas toma a sua tarde.\n\nNuma pesquisa Mobile Time/Opinion Box, 93% dos brasileiros com WhatsApp disseram abrir o app todo dia, e o WhatsApp estava instalado em 99% dos celulares. A revista britânica Professional Beauty recomenda lembretes por mensagem pra reduzir a chance de o cliente esquecer o horário. Ligação cai na hora errada; mensagem o cliente lê quando pode.\n\nFontes: pesquisa Mobile Time/Opinion Box (WhatsApp no Brasil); revista Professional Beauty.\n\nLink na bio pra testar 7 dias grátis.\n\nVocê confirma seus horários ligando ou por mensagem?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Ligar um por um ou mandar mensagem na véspera?", "curiosidade": "Uma delas toma a sua tarde.", "ilustracao": { "personagem": "juninho" } },
+    { "tipo": "compara", "titulo": "Pra você, que confirma", "a": { "rotulo": "Ligando", "linhas": ["Uma tarde inteira no telefone", "Um cliente de cada vez"] }, "b": { "rotulo": "Mensagem", "linhas": ["Escreve e segue o dia", "Fica escrito dia e hora"] }, "puxada": "E pro cliente, qual é melhor?" },
+    { "tipo": "compara", "titulo": "Pro cliente, o que muda?", "a": { "rotulo": "Ligando", "linhas": ["Liga na hora errada", "Muita gente não atende"] }, "b": { "rotulo": "Mensagem", "linhas": ["Lê quando pode", "Confere o horário depois"] }, "puxada": "Ligação cai na hora errada." },
+    { "tipo": "compara", "titulo": "93% abrem o WhatsApp todo dia", "a": { "rotulo": "Ligando", "linhas": ["Depende de atender", "Fora do WhatsApp"] }, "b": { "rotulo": "Mensagem", "linhas": ["Onde o cliente já está", "Instalado em 99% dos celulares"] }, "puxada": "Pesquisa Mobile Time/Opinion Box." },
+    { "tipo": "compara", "titulo": "E contra o esquecimento?", "a": { "rotulo": "Ligando", "linhas": ["Esquece quem não atendeu", "Horário vazio sem aviso"] }, "b": { "rotulo": "Mensagem", "linhas": ["Reduz a chance de esquecer", "Recomendado pela Professional Beauty"] }, "puxada": "Salve pra lembrar." },
+    { "tipo": "tela", "tela": { "nome": "lembretes" }, "frase": "No Fio, às 18h a lista de amanhã vem com a mensagem pronta. Você envia num toque." },
+    { "tipo": "fecho", "frase": "Menos tempo no telefone, mais tempo na cadeira. O Fio ajuda nisso." }
+  ]
+}

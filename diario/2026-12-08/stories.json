@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Desistência",
+      "quadros": [
+        { "tipo": "dor", "titulo": "\"Não vou conseguir ir.\" Mensagem às 8h, pro horário das 9h.", "destaque": "Não vou conseguir ir", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "No Fio, ele cancela ou remarca pelo link e você recebe o aviso.", "destaque": "recebe o aviso", "tela": { "nome": "aviso", "aviso": { "tipo": "cancelado", "nome": "Diego Souza", "quando": "ter 03/11 às 11:00" }, "hora": "08:12", "data": "segunda-feira, 2 de novembro" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Amanhã seu link já pode receber o cancelamento.", "destaque": "seu link" }
+      ]
+    }
+  ]
+}

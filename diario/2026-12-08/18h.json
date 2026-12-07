@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-08-18h-creme-que-alisou-sem-querer",
+  "tipo": "atracao-2d",
+  "tema": "creme-que-alisou-sem-querer",
+  "titulo": "Garrett Morgan: o creme de cabelo que nasceu de um líquido para agulhas",
+  "legenda": "Ele queria polir agulhas e acabou alisando cabelo. Foi um acidente, e virou um produto. 💈\n\nGarrett Morgan nasceu em 4 de março de 1877, em Paris, no Kentucky. Em 1905, descobriu por acaso que um líquido que usava para polir agulhas de máquina de costura podia alisar cabelo. No teste, passou o líquido num pedaço de pano de pele de pônei e os pelos ficaram retos; viu o mesmo efeito no cachorro de um vizinho e no próprio cabelo. Depois transformou o líquido em um creme alisante para vender. Em 1914 patenteou um capuz de segurança contra fumaça, e em 1923 um sinal de trânsito, cujos direitos vendeu à General Electric.\n\nFonte: verbete \"Garrett Morgan\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual invenção por acaso mais te surpreendeu? Conta aqui.",
+  "falas": [
+    { "texto": "Ele queria polir agulhas e acabou alisando cabelo." },
+    { "texto": "Foi um acidente. E virou um produto." },
+    { "texto": "Esse é Garrett Morgan." },
+    { "texto": "Ele nasceu em 4 de março de 1877, em Paris, no Kentucky." },
+    { "texto": "Paris, só que a do Kentucky." },
+    { "texto": "Em 1905, ele usava um líquido pra polir agulhas de máquina de costura." },
+    { "texto": "E descobriu, por acaso, que aquele líquido também alisava cabelo." },
+    { "texto": "Pra testar, passou o líquido num pedaço de pano de pele de pônei." },
+    { "texto": "Os pelos ficaram retos." },
+    { "texto": "Depois, viu o mesmo efeito no cachorro de um vizinho." },
+    { "texto": "E, por fim, no próprio cabelo." },
+    { "texto": "Funcionou nos três." },
+    { "texto": "Então ele transformou o líquido num creme alisante." },
+    { "texto": "E passou a vender. Mas a história não para aí." },
+    { "texto": "Em 1914, ele patenteou um capuz de segurança contra fumaça." },
+    { "texto": "E, em 1923, patenteou um sinal de trânsito." },
+    { "texto": "Os direitos do sinal ele vendeu depois à General Electric." },
+    { "texto": "Tudo isso começou com uma descoberta por acaso." },
+    { "texto": "Morgan olhou pra um problema e inventou um jeito de resolver." },
+    { "texto": "O barbeiro tem o dele toda semana: o cliente que esquece." },
+    { "texto": "Pra isso existe o Fio, a agenda do barbeiro." },
+    { "texto": "Todo dia, às seis da tarde, chega o aviso: quantos clientes lembrar." },
+    { "texto": "Na lista de amanhã, você aperta lembrar no WhatsApp." },
+    { "texto": "A mensagem vem pronta. Você aperta enviar. Um toque." },
+    { "texto": "E se o cliente desistir, ele cancela pelo link e você é avisado." },
+    { "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct." },
+    { "texto": "A gente monta a sua agenda pra você. Sem custo." },
+    { "pausa": 0.3, "texto": "Fio. Cliente lembrado, cadeira ocupada." },
+    { "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro." },
+    { "texto": "Qual invenção por acaso mais te surpreendeu? Conta aqui." }
+  ],
+  "chaves": ["agulhas", "pônei", "cachorro", "capuz", "sinal", "lembretes"],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    { "tipo": "compara", "de": "1",
+      "esquerda": { "titulo": "Queria", "itens": ["Polir agulhas"], "objeto": "pente" },
+      "direita": { "titulo": "Fez", "itens": ["Alisar cabelo"], "objeto": "pomada" },
+      "revela": ["1:polir", "1:alisando"] },
+    { "tipo": "texto", "de": "2", "linhas": ["Foi acidente.", "Virou produto."], "destaque": ["produto."], "fundo": "acento" },
+    { "tipo": "linhaDoTempo", "de": "3", "marcos": [
+      { "em": "3", "ano": "Morgan", "texto": "Garrett Morgan", "objeto": "pente" },
+      { "em": "4:nasceu", "ano": "1877", "texto": "Nasce em Paris, no Kentucky", "objeto": "tesoura" },
+      { "em": "6:agulhas", "ano": "1905", "texto": "O líquido das agulhas", "objeto": "navalha" }
+    ] },
+    { "tipo": "texto", "de": "7", "linhas": ["Descoberta", "por acaso."], "destaque": ["acaso."], "fundo": "escuro" },
+    { "tipo": "passos", "de": "8", "titulo": "Os testes", "passos": [
+      { "em": "8:pano", "texto": "Pano de pele de pônei" },
+      { "em": "9:retos", "texto": "Os pelos ficaram retos" },
+      { "em": "10:cachorro", "texto": "Cachorro do vizinho" },
+      { "em": "11:próprio", "texto": "O próprio cabelo" }
+    ] },
+    { "tipo": "objeto", "de": "13", "objeto": "pomada", "fundo": "acento", "etiquetas": [
+      { "em": "13:creme", "texto": "Creme alisante" },
+      { "em": "14:vender", "texto": "Pra vender" }
+    ] },
+    { "tipo": "linhaDoTempo", "de": "15", "marcos": [
+      { "em": "15:capuz", "ano": "1914", "texto": "Capuz contra fumaça", "objeto": "pente" },
+      { "em": "16:sinal", "ano": "1923", "texto": "Sinal de trânsito", "objeto": "tesoura" },
+      { "em": "17:General", "ano": "Depois", "texto": "Vendido à General Electric", "objeto": "navalha" }
+    ] },
+    { "tipo": "texto", "de": "18", "linhas": ["Tudo começou", "por acaso."], "destaque": ["acaso."], "fundo": "claro" },
+    { "tipo": "barbearia", "de": "19", "barbeiro": "juninho", "cliente": "ze", "reacoes": [{ "em": "19:problema", "boca": "aberta", "olhar": "frente" }, { "em": "19:resolver", "boca": "sorriso" }] },
+    { "tipo": "barbearia", "de": "20", "barbeiro": "rafa", "olhaCelular": "20:esquece", "reacoes": [{ "em": "20:semana", "boca": "torta", "olhar": "celular" }] },
+    { "tipo": "apresentaFio", "de": "21", "tela": {
+      "nome": "bloqueio",
+      "hora": "18:00",
+      "data": "segunda-feira, 2 de novembro",
+      "avisos": [{ "em": "22:seis", "tipo": "lembretes", "quantidade": 4 }]
+    }, "frases": [
+      { "em": "21:agenda", "texto": "A agenda do barbeiro" },
+      { "em": "22:seis", "texto": "Às 18h, aviso dos lembretes" },
+      { "em": "24:pronta", "texto": "Mensagem pronta, você só envia" }
+    ] },
+    { "tipo": "app", "de": "23", "entrada": "subir", "tela": { "nome": "lembretes", "toques": [{ "toque": "23:lista", "enviar": "24:enviar" }], "todos": "24:toque" } },
+    { "tipo": "app", "de": "25", "tela": { "nome": "bloqueio", "hora": "09:12", "data": "segunda-feira, 2 de novembro", "avisos": [{ "em": "25:cancela", "tipo": "cancelado", "nome": "Matheus Lima", "quando": "ter 03/11 às 11:00" }] } },
+    { "tipo": "sala", "de": "26", "personagem": "juninho", "reacoes": [{ "em": "27:monta", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "final", "de": "28" }
+  ],
+  "extras": [
+    { "tipo": "zap", "em": "26:manda", "ate": "27:fim", "de": "Você", "texto": "@agendafio, segue minha lista de clientes e serviços." },
+    { "tipo": "zap", "em": "27:monta", "ate": "27:fim", "de": "@agendafio", "texto": "Recebido! Em até 2 dias sua agenda fica pronta." }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-08-11h-maasai-corte-do-guerreiro",
+  "tipo": "atracao-2d",
+  "tema": "maasai-corte-do-guerreiro",
+  "titulo": "Maasai: o dia em que as mães raspam a cabeça dos guerreiros",
+  "legenda": "Anos de cabelo crescendo. Então a mãe raspa. Não é castigo: é uma cerimônia de passagem. 💈\n\nNo Eunoto, ritual maasai do Quênia, o cabelo dos jovens é raspado pelas mães e coberto com uma mistura de ocre e óleo, no vermelho sagrado que os maasai usam na cerimônia. A festa dura cinco dias, com cantos guturais, danças em fila sobre uma perna e o adumu. Segundo a reportagem, cada clã faz a cerimônia a cada oito a dez anos. Desde 2018, os três ritos de passagem maasai estão na lista da Unesco de patrimônio imaterial que precisa de salvaguarda urgente.\n\nFonte: reportagem da Al Jazeera sobre a cerimônia Eunoto, no Quênia.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual corte marcou uma fase da sua vida? Conta aqui.",
+  "falas": [
+    { "texto": "Anos de cabelo crescendo. Então a mãe raspa." },
+    { "texto": "Não é castigo. É uma cerimônia de passagem." },
+    { "texto": "Vem comigo pro Quênia, conhecer o povo maasai." },
+    { "texto": "A cerimônia se chama Eunoto." },
+    { "texto": "Nela, o cabelo dos jovens é raspado pelas mães." },
+    { "texto": "O cabelo que veio crescendo vai embora pelas mãos da mãe." },
+    { "texto": "Depois, o cabelo é coberto com uma mistura." },
+    { "texto": "De ocre e óleo. Ocre é uma terra de cor forte." },
+    { "texto": "O resultado é o vermelho sagrado que os maasai usam na cerimônia." },
+    { "texto": "E a festa dura cinco dias." },
+    { "texto": "Tem cantos guturais, que saem do fundo da garganta." },
+    { "texto": "Tem dança em fila, sobre uma perna só." },
+    { "texto": "E tem o adumu, uma das danças da cerimônia." },
+    { "texto": "Segundo a reportagem, cada clã faz a cerimônia a cada oito a dez anos." },
+    { "texto": "Desde 2018, os três ritos de passagem maasai estão na lista da Unesco." },
+    { "texto": "É a lista de patrimônio imaterial que precisa de salvaguarda urgente." },
+    { "texto": "Ou seja: uma tradição que o mundo quer ver protegida." },
+    { "texto": "Para os maasai, o corte do cabelo é um marco na vida do guerreiro." },
+    { "texto": "Esse corte tem data marcada, e ninguém falta." },
+    { "texto": "Na barbearia, o cliente também marca o dia e o horário." },
+    { "texto": "Pra isso existe o Fio, a agenda do barbeiro." },
+    { "texto": "O cliente escolhe o dia e o horário pelo link." },
+    { "texto": "Na hora, chega no seu celular o aviso de novo agendamento." },
+    { "texto": "E o que você bloqueou, como uma folga, some do link." },
+    { "texto": "Na véspera, chega a lista de quem lembrar, e a mensagem vem pronta." },
+    { "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct." },
+    { "texto": "A gente monta a sua agenda pra você. Sem custo." },
+    { "pausa": 0.3, "texto": "Fio. O dia certo, no horário certo." },
+    { "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro." },
+    { "texto": "Qual corte marcou uma fase da sua vida? Conta aqui." }
+  ],
+  "chaves": ["Eunoto", "ocre", "vermelho", "adumu", "Unesco", "bloqueou"],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    { "tipo": "corte", "de": "1", "personagem": "davi", "estilos": [
+      { "em": "1:cabelo", "estilo": "topete", "rotulo": "Anos de cabelo" },
+      { "em": "1:raspa", "estilo": "degrade-alto", "rotulo": "A mãe raspa" }
+    ] },
+    { "tipo": "texto", "de": "2", "linhas": ["Não é castigo.", "É passagem."], "destaque": ["passagem."], "fundo": "acento" },
+    { "tipo": "passos", "de": "3", "titulo": "No Quênia", "passos": [
+      { "em": "3:Quênia", "texto": "O povo maasai" },
+      { "em": "4:Eunoto", "texto": "A cerimônia: Eunoto" }
+    ] },
+    { "tipo": "corte", "de": "5", "personagem": "matheus", "estilos": [
+      { "em": "5:cabelo", "estilo": "topete", "rotulo": "Cabelo dos jovens" },
+      { "em": "5:raspado", "estilo": "degrade-alto", "rotulo": "Raspado pelas mães" }
+    ] },
+    { "tipo": "objeto", "de": "7", "objeto": "pomada", "fundo": "acento", "etiquetas": [
+      { "em": "8:ocre", "texto": "Ocre" },
+      { "em": "8:óleo", "texto": "Óleo" },
+      { "em": "9:vermelho", "texto": "Vermelho sagrado" }
+    ] },
+    { "tipo": "texto", "de": "10", "linhas": ["dias de", "cerimônia."], "destaque": ["dias"], "fundo": "escuro", "numero": { "de": 0, "ate": 5, "em": "10:cinco" } },
+    { "tipo": "passos", "de": "11", "titulo": "Na festa", "passos": [
+      { "em": "11:cantos", "texto": "Cantos guturais" },
+      { "em": "12:fila", "texto": "Dança em fila" },
+      { "em": "12:perna", "texto": "Sobre uma perna só" },
+      { "em": "13:adumu", "texto": "O adumu" }
+    ] },
+    { "tipo": "texto", "de": "14", "linhas": ["Cada clã faz", "a cada 8 a 10 anos."], "destaque": ["anos."], "fundo": "claro" },
+    { "tipo": "linhaDoTempo", "de": "15", "marcos": [
+      { "em": "15:ritos", "ano": "2018", "texto": "Três ritos maasai na Unesco", "objeto": "pente" },
+      { "em": "16:salvaguarda", "ano": "Hoje", "texto": "Salvaguarda urgente", "objeto": "tesoura" }
+    ] },
+    { "tipo": "texto", "de": "17", "linhas": ["Uma tradição", "protegida."], "destaque": ["protegida."], "fundo": "acento" },
+    { "tipo": "barbearia", "de": "18", "barbeiro": "rafa", "cliente": "davi", "reacoes": [{ "em": "18:marco", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "barbearia", "de": "19", "barbeiro": "juninho", "cliente": "ze", "mensagens": [
+      { "em": "20:cliente", "de": "Diego", "texto": "Quarta às 10h pode?" },
+      { "em": "20:horário", "de": "Lucas", "texto": "Tem horário sábado?" }
+    ], "olhaCelular": "20:horário", "reacoes": [{ "em": "19:marcada", "boca": "sorriso" }, { "em": "20:também", "boca": "aberta", "olhar": "celular" }] },
+    { "tipo": "apresentaFio", "de": "21", "tela": {
+      "nome": "bloqueio",
+      "hora": "10:05",
+      "data": "segunda-feira, 2 de novembro",
+      "avisos": [{ "em": "23:aviso", "tipo": "novo", "nome": "Davi Rocha", "servico": "Corte masculino", "quando": "seg 02/11 às 15:00" }]
+    }, "frases": [
+      { "em": "22:link", "texto": "Cliente escolhe pelo link" },
+      { "em": "23:aviso", "texto": "Aviso de novo agendamento" },
+      { "em": "24:bloqueou", "texto": "O que você bloqueou some do link" }
+    ] },
+    { "tipo": "app", "de": "25", "entrada": "subir", "tela": { "nome": "lembretes", "toques": [{ "toque": "25:lista", "enviar": "25:pronta" }], "todos": "25:mensagem" } },
+    { "tipo": "sala", "de": "26", "personagem": "rafa", "reacoes": [{ "em": "27:monta", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "final", "de": "28" }
+  ],
+  "extras": [
+    { "tipo": "zap", "em": "26:manda", "ate": "27:fim", "de": "Você", "texto": "@agendafio, segue minha lista de clientes e serviços." },
+    { "tipo": "zap", "em": "27:monta", "ate": "27:fim", "de": "@agendafio", "texto": "Recebido! Em até 2 dias sua agenda fica pronta." }
+  ]
+}

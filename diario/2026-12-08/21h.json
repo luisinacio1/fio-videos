@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-08-21h-pompadour",
+  "tipo": "conceito",
+  "tema": "pompadour",
+  "titulo": "O que é pompadour, e de onde vem o nome",
+  "legenda": "Pompadour: nome de uma mulher do século 18. E ela nem usava o cabelo assim. 💈\n\nPompadour é um grande volume de cabelo levantado para cima, longe do rosto, usado alto sobre a testa. O nome vem de Madame de Pompadour (1721–1764), amante de Luís 15, mas o verbete diz que ela usava o cabelo para trás, não para cima, e que o nome foi criado no século 20. A moda começou nos penteados femininos da corte francesa, nos anos 1680. A versão masculina ficou popular nos anos 1950 e no início dos 1960, e voltou em meados dos anos 2000. Elvis Presley e James Dean estão entre os usuários citados.\n\nFonte: verbete \"Pompadour (hairstyle)\" (Wikipédia em inglês).\n\nSalva pra pedir certo no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê usaria um pompadour? Conta aqui.",
+  "falas": [
+    { "texto": "Pompadour: nome de uma mulher do século 18." },
+    { "texto": "E ela nem usava o cabelo assim." },
+    { "texto": "Bora entender o que é pompadour." },
+    { "texto": "Pompadour é um grande volume de cabelo levantado pra cima." },
+    { "texto": "Longe do rosto, e alto sobre a testa." },
+    { "texto": "Pensa num penteado alto, cheio de volume." },
+    { "texto": "Agora, o nome. Vem de Madame de Pompadour." },
+    { "texto": "Ela viveu de 1721 a 1764 e foi amante do rei Luís 15." },
+    { "texto": "Só que tem um detalhe. O nome ficou com ela." },
+    { "texto": "Mas ela usava o cabelo pra trás, não pra cima." },
+    { "texto": "Ou seja: o nome veio dela, mas o penteado não era o dela." },
+    { "texto": "E tem mais: segundo o verbete, o nome foi criado no século 20." },
+    { "texto": "Mas a moda é bem mais velha." },
+    { "texto": "Ela começou nos penteados femininos da corte francesa." },
+    { "texto": "Pela primeira vez nos anos 1680." },
+    { "texto": "A versão masculina ficou popular nos anos 1950 e no início dos 1960." },
+    { "texto": "Elvis Presley e James Dean estão entre os usuários citados." },
+    { "texto": "E ela voltou a ser moda em meados dos anos 2000." },
+    { "texto": "Resumindo: volume pra cima, nome de quem usava o cabelo pra trás." },
+    { "texto": "Topo alto leva tempo de cadeira e capricho." },
+    { "texto": "Esse tempo precisa estar reservado antes do cliente chegar." },
+    { "texto": "Pra isso existe o Fio, a agenda do barbeiro." },
+    { "texto": "Você vê o dia inteiro e a semana inteira num olhar." },
+    { "texto": "O cliente marca pelo link e escolhe só entre os horários livres." },
+    { "texto": "Cada horário novo aparece na sua agenda do dia." },
+    { "texto": "Na véspera, a mensagem do lembrete vem pronta. Você envia no WhatsApp, em um toque." },
+    { "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct." },
+    { "texto": "A gente monta a sua agenda pra você. Sem custo." },
+    { "pausa": 0.3, "texto": "Fio. O tempo da cadeira, reservado." },
+    { "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro." },
+    { "texto": "Você usaria um pompadour? Conta aqui." }
+  ],
+  "chaves": ["volume", "Madame", "corte", "Elvis", "capricho", "monta"],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    { "tipo": "corte", "de": "1", "personagem": "matheus", "estilos": [{ "em": "1:Pompadour", "estilo": "topete", "rotulo": "Pompadour" }] },
+    { "tipo": "texto", "de": "2", "linhas": ["Ela nem usava", "o cabelo assim."], "destaque": ["nem"], "fundo": "claro" },
+    { "tipo": "corte", "de": "4", "personagem": "davi", "estilos": [
+      { "em": "4:volume", "estilo": "topete", "rotulo": "Volume pra cima" },
+      { "em": "5:Longe", "estilo": "topete", "rotulo": "Longe do rosto" },
+      { "em": "5:alto", "estilo": "topete", "rotulo": "Alto sobre a testa" }
+    ] },
+    { "tipo": "texto", "de": "7", "linhas": ["Madame de", "Pompadour."], "destaque": ["Pompadour."], "fundo": "acento" },
+    { "tipo": "passos", "de": "8", "titulo": "Madame de Pompadour", "passos": [
+      { "em": "8:viveu", "texto": "Viveu de 1721 a 1764" },
+      { "em": "8:amante", "texto": "Amante do rei Luís 15" }
+    ] },
+    { "tipo": "compara", "de": "9",
+      "esquerda": { "titulo": "O penteado", "itens": ["Cabelo pra cima"], "objeto": "pente" },
+      "direita": { "titulo": "Ela", "itens": ["Cabelo pra trás"], "objeto": "pente" },
+      "revela": ["9:detalhe", "10:trás"] },
+    { "tipo": "texto", "de": "11", "linhas": ["O nome veio dela,", "o penteado não."], "destaque": ["não."], "fundo": "escuro" },
+    { "tipo": "texto", "de": "12", "linhas": ["Nome criado", "no século 20."], "destaque": ["século"], "fundo": "acento" },
+    { "tipo": "linhaDoTempo", "de": "13", "marcos": [
+      { "em": "13", "ano": "Anos 1680", "texto": "Penteado feminino da corte", "objeto": "pente" },
+      { "em": "16:masculina", "ano": "Anos 1950", "texto": "Versão masculina é popular", "objeto": "tesoura" }
+    ] },
+    { "tipo": "corte", "de": "17", "personagem": "matheus", "estilos": [
+      { "em": "17:Elvis", "estilo": "topete", "rotulo": "Elvis Presley" },
+      { "em": "17:James", "estilo": "topete", "rotulo": "James Dean" }
+    ] },
+    { "tipo": "texto", "de": "18", "linhas": ["Voltou em meados", "dos anos 2000."], "destaque": ["Voltou"], "fundo": "claro" },
+    { "tipo": "passos", "de": "19", "titulo": "Pompadour", "passos": [
+      { "em": "19:Resumindo", "texto": "Volume pra cima" },
+      { "em": "19:nome", "texto": "Nome de quem usava pra trás" }
+    ] },
+    { "tipo": "barbearia", "de": "20", "barbeiro": "rafa", "cliente": "matheus", "reacoes": [{ "em": "20:capricho", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "barbearia", "de": "21", "barbeiro": "juninho", "reacoes": [{ "em": "21:reservado", "boca": "aberta", "olhar": "celular" }] },
+    { "tipo": "apresentaFio", "de": "22", "tela": {
+      "nome": "agenda",
+      "clientes": [
+        { "hora": "09:00", "nome": "Davi Rocha", "servico": "Corte masculino" },
+        { "hora": "10:00", "nome": "Matheus Lima", "servico": "Corte + barba" },
+        { "hora": "11:00", "nome": "José Prado", "servico": "Corte masculino" }
+      ],
+      "destaque": { "nome": "Davi Rocha", "em": "25:novo" }
+    }, "frases": [
+      { "em": "22:agenda", "texto": "A agenda do barbeiro" },
+      { "em": "23:semana", "texto": "O dia e a semana num olhar" },
+      { "em": "24:livres", "texto": "Só os horários livres no link" }
+    ] },
+    { "tipo": "app", "de": "26", "entrada": "subir", "tela": { "nome": "lembretes", "toques": [{ "toque": "26:mensagem", "enviar": "26:toque" }] } },
+    { "tipo": "sala", "de": "27", "personagem": "rafa", "reacoes": [{ "em": "28:monta", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "final", "de": "29" }
+  ],
+  "extras": [
+    { "tipo": "zap", "em": "27:manda", "ate": "28:fim", "de": "Você", "texto": "@agendafio, segue minha lista de clientes e serviços." },
+    { "tipo": "zap", "em": "28:monta", "ate": "28:fim", "de": "@agendafio", "texto": "Recebido! Em até 2 dias sua agenda fica pronta." }
+  ]
+}

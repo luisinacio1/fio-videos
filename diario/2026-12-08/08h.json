@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-08-08h-dreadlocks-quatro-mil-anos",
+  "tipo": "curiosidade",
+  "tema": "dreadlocks-quatro-mil-anos",
+  "titulo": "Dreads têm cerca de 4 mil anos",
+  "legenda": "Esse penteado tem cerca de 4 mil anos. Parece moda de agora, mas a história dele é bem mais antiga. 💈\n\nA evidência arqueológica mais antiga de dreadlocks é da cultura Kerma, de cerca de 2500 a 1500 a.C. No Egito antigo, relevos e estátuas mostram cabelos em mechas e perucas, e já acharam múmias egípcias com perucas de mechas. Cabelo trançado é usado no deserto do Saara desde 3000 a.C. E as possíveis imagens mais antigas na Europa são de 1600 a 1500 a.C., em afrescos da ilha de Thera.\n\nFonte: verbete \"Dreadlocks\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê sabia que o cabelo em mechas era tão antigo? Conta aqui.",
+  "falas": [
+    { "texto": "Esse penteado tem cerca de 4 mil anos." },
+    { "texto": "Parece coisa moderna. Mas a história dele é bem mais antiga." },
+    { "texto": "Estou falando dos dreadlocks, o cabelo em mechas enroladas." },
+    { "texto": "A evidência mais antiga que se conhece é da cultura Kerma." },
+    { "texto": "Ela vem de cerca de 2500 a 1500 antes de Cristo." },
+    { "texto": "Ou seja, uns quatro mil anos atrás." },
+    { "texto": "Agora vem comigo pro Egito antigo." },
+    { "texto": "Lá, relevos e estátuas mostram cabelos em mechas." },
+    { "texto": "Relevo é aquela imagem esculpida na pedra." },
+    { "texto": "E aparecem também perucas feitas de mechas." },
+    { "texto": "Foram achadas até múmias egípcias usando essas perucas." },
+    { "texto": "E o cabelo trançado? Também é coisa antiga no deserto do Saara." },
+    { "texto": "Lá, ele é usado desde 3000 antes de Cristo." },
+    { "texto": "E na Europa? As possíveis imagens mais antigas são de 1600 a 1500 antes de Cristo." },
+    { "texto": "Estão em afrescos, que são pinturas feitas na parede, na ilha de Thera." },
+    { "texto": "Então não é moda passageira." },
+    { "texto": "É um penteado que atravessa lugares e séculos." },
+    { "texto": "Quatro mil anos depois, o cabelo em mechas continua por aí." },
+    { "texto": "Penteado assim leva horas, e a tarde de quem faz fica comprometida." },
+    { "texto": "Aí, marcar um cliente em cima do outro vira dor de cabeça." },
+    { "texto": "Pra isso existe o Fio, a agenda do barbeiro." },
+    { "texto": "Você vê o dia e a semana inteira, e o que cabe em cada tarde." },
+    { "texto": "O cliente marca pelo link e só aparecem os horários livres." },
+    { "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar." },
+    { "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque." },
+    { "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct." },
+    { "texto": "A gente monta a sua agenda pra você. Sem custo." },
+    { "pausa": 0.3, "texto": "Fio. O dia inteiro numa olhada." },
+    { "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro." },
+    { "texto": "Você sabia que o cabelo em mechas era tão antigo? Conta aqui." }
+  ],
+  "chaves": ["Kerma", "Egito", "perucas", "múmias", "Saara", "afrescos"],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    { "tipo": "texto", "de": "1", "linhas": ["anos de", "história no cabelo."], "destaque": ["história"], "fundo": "escuro", "numero": { "de": 0, "ate": 4, "sufixo": " mil", "em": "1:cerca" } },
+    { "tipo": "barbearia", "de": "2", "barbeiro": "rafa", "cliente": "ze", "reacoes": [{ "em": "2:moderna", "boca": "aberta", "olhar": "frente" }, { "em": "2:antiga", "boca": "sorriso", "sacode": true }] },
+    { "tipo": "texto", "de": "3", "linhas": ["Dreadlocks:", "cabelo em mechas."], "destaque": ["mechas."], "fundo": "acento" },
+    { "tipo": "linhaDoTempo", "de": "4", "marcos": [
+      { "em": "4", "ano": "Kerma", "texto": "A evidência mais antiga", "objeto": "pente" },
+      { "em": "5:cerca", "ano": "2500 a.C.", "texto": "De cerca de 2500 a 1500", "objeto": "tesoura" },
+      { "em": "6:quatro", "ano": "4 mil anos", "texto": "Uns quatro mil anos atrás", "objeto": "navalha" }
+    ] },
+    { "tipo": "texto", "de": "7", "linhas": ["Egito", "antigo."], "destaque": ["Egito"], "fundo": "claro" },
+    { "tipo": "passos", "de": "8", "titulo": "No Egito antigo", "passos": [
+      { "em": "8:relevos", "texto": "Relevos e estátuas" },
+      { "em": "8:mechas", "texto": "Cabelos em mechas" },
+      { "em": "10:perucas", "texto": "Perucas de mechas" },
+      { "em": "11:múmias", "texto": "Múmias com peruca" }
+    ] },
+    { "tipo": "texto", "de": "12", "linhas": ["Trança no Saara", "desde 3000 a.C."], "destaque": ["Saara"], "fundo": "escuro" },
+    { "tipo": "linhaDoTempo", "de": "14", "marcos": [
+      { "em": "14:europa", "ano": "Europa", "texto": "As possíveis imagens mais antigas", "objeto": "pente" },
+      { "em": "15:afrescos", "ano": "1600 a.C.", "texto": "Afrescos na ilha de Thera", "objeto": "tesoura" }
+    ] },
+    { "tipo": "texto", "de": "16", "linhas": ["Não é moda", "passageira."], "destaque": ["passageira."], "fundo": "acento" },
+    { "tipo": "barbeariaAntiga", "de": "17", "barbeiro": "rafa", "cliente": "ze", "ano": "sempre", "reacoes": [{ "em": "17:séculos", "boca": "sorriso" }] },
+    { "tipo": "barbearia", "de": "18", "barbeiro": "juninho", "cliente": "davi", "reacoes": [{ "em": "18:continua", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "barbearia", "de": "19", "barbeiro": "rafa", "cliente": "matheus", "mensagens": [
+      { "em": "20:cliente", "de": "Diego", "texto": "Cabe eu hoje à tarde?" },
+      { "em": "20:outro", "de": "Lucas", "texto": "Tem horário às 15h?" }
+    ], "olhaCelular": "20:cabeça", "reacoes": [{ "em": "19:horas", "boca": "aberta" }, { "em": "20:cabeça", "boca": "torta", "sacode": true }] },
+    { "tipo": "apresentaFio", "de": "21", "tela": {
+      "nome": "agenda",
+      "clientes": [
+        { "hora": "13:00", "nome": "Davi Rocha", "servico": "Corte masculino" },
+        { "hora": "14:00", "nome": "Matheus Lima", "servico": "Corte + barba" },
+        { "hora": "16:00", "nome": "José Prado", "servico": "Corte masculino" }
+      ],
+      "destaque": { "nome": "Matheus Lima", "em": "22:semana" }
+    }, "frases": [
+      { "em": "21:agenda", "texto": "A agenda do barbeiro" },
+      { "em": "22:dia", "texto": "O dia inteiro numa olhada" },
+      { "em": "23:livres", "texto": "Só os horários livres aparecem" }
+    ] },
+    { "tipo": "app", "de": "24", "entrada": "subir", "tela": { "nome": "lembretes", "toques": [{ "toque": "24:lista", "enviar": "25:enviar" }], "todos": "25:toque" } },
+    { "tipo": "sala", "de": "26", "personagem": "juninho", "reacoes": [{ "em": "27:monta", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "final", "de": "28" }
+  ],
+  "extras": [
+    { "tipo": "zap", "em": "26:manda", "ate": "27:fim", "de": "Você", "texto": "@agendafio, segue minha lista de clientes e serviços." },
+    { "tipo": "zap", "em": "27:monta", "ate": "27:fim", "de": "@agendafio", "texto": "Recebido! Em até 2 dias sua agenda fica pronta." }
+  ]
+}

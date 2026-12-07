@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-08-13h-horario-mais-tranquilo",
+  "tipo": "dica",
+  "tema": "horario-mais-tranquilo",
+  "titulo": "O melhor horário para ir ao barbeiro sem correria",
+  "legenda": "Quer corte sem pressa? Fuja do sábado. Tem um motivo, e são 3 coisas pra saber antes de marcar: ✂️\n\n1. Saiba quando está mais cheio: sábado, véspera de feriado e fim de tarde costumam ser os horários mais disputados.\n2. Saiba quando está mais calmo: de terça a quinta, pela manhã ou no começo da tarde, a barbearia costuma estar mais tranquila.\n3. Entenda por que importa: horário calmo dá mais tempo para conversar sobre o corte e fazer com capricho.\n\nSalva pra usar na hora de marcar.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual horário você prefere pra cortar? Conta aqui.",
+  "falas": [
+    { "texto": "Quer corte sem pressa? Fuja do sábado." },
+    { "texto": "Parece estranho, mas tem um motivo." },
+    { "texto": "São três coisas pra saber antes de marcar." },
+    { "texto": "Salva esse vídeo, que ele vai te ajudar na hora de marcar." },
+    { "texto": "Primeira: saiba quando a barbearia costuma estar mais cheia." },
+    { "texto": "Sábado é um dos horários mais disputados." },
+    { "texto": "Véspera de feriado também." },
+    { "texto": "E o fim de tarde costuma ser disputado também." },
+    { "texto": "Quando todo mundo quer o mesmo horário, tem correria." },
+    { "texto": "Segunda: saiba quando está mais calma." },
+    { "texto": "De terça a quinta, pela manhã, a barbearia costuma estar mais tranquila." },
+    { "texto": "No começo da tarde também." },
+    { "texto": "Terça, quarta ou quinta. Anota aí." },
+    { "texto": "Terceira: por que isso importa." },
+    { "texto": "Horário calmo dá mais tempo pra conversar sobre o corte." },
+    { "texto": "Dá pra explicar o que você quer, sem pressa." },
+    { "texto": "E o barbeiro faz com mais capricho." },
+    { "texto": "Recapitulando: foge de sábado, de véspera de feriado e do fim de tarde." },
+    { "texto": "Prefere terça a quinta, de manhã ou no começo da tarde." },
+    { "texto": "Escolher o horário certo faz diferença no corte." },
+    { "texto": "Pra achar esse horário calmo, você nem precisa perguntar." },
+    { "texto": "Basta olhar quais horários estão livres." },
+    { "texto": "É assim no link do Fio, a agenda do seu barbeiro." },
+    { "texto": "Você escolhe o serviço, o dia e um horário livre." },
+    { "texto": "Coloca o nome, confirma, e pronto. Sem mandar mensagem." },
+    { "texto": "Na véspera, o barbeiro te manda o lembrete no WhatsApp, em um toque." },
+    { "texto": "Não vai dar pra ir? Você mesmo cancela ou remarca pelo link." },
+    { "texto": "E, barbeiro, ainda anota no caderno? Manda sua lista no direct." },
+    { "texto": "A gente monta a sua agenda pra você. Sem custo." },
+    { "pausa": 0.3, "texto": "Fio. Horário livre, sem correria." },
+    { "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro." },
+    { "texto": "Qual horário você prefere pra cortar? Conta aqui." }
+  ],
+  "chaves": ["sábado", "feriado", "calma", "capricho", "serviço", "monta"],
+  "ponte": "21",
+  "fio": "23",
+  "cenas": [
+    { "tipo": "barbearia", "de": "1", "barbeiro": "rafa", "cliente": "matheus", "reacoes": [{ "em": "1:pressa", "boca": "sorriso", "olhar": "frente" }, { "em": "1:sábado", "boca": "aberta", "sacode": true }] },
+    { "tipo": "sala", "de": "2", "personagem": "matheus", "reacoes": [{ "em": "2:estranho", "boca": "torta", "olhar": "frente" }, { "em": "2:motivo", "boca": "sorriso" }] },
+    { "tipo": "texto", "de": "3", "linhas": ["coisas pra saber", "antes de marcar."], "destaque": ["antes"], "fundo": "acento", "numero": { "de": 0, "ate": 3, "em": "3:três" } },
+    { "tipo": "barbearia", "de": "4", "barbeiro": "juninho", "cliente": "ze", "reacoes": [{ "em": "4:vídeo", "boca": "sorriso", "olhar": "frente" }, { "em": "5:cheia", "boca": "aberta" }] },
+    { "tipo": "passos", "de": "6", "titulo": "Mais disputado", "passos": [
+      { "em": "6:Sábado", "texto": "Sábado" },
+      { "em": "7:feriado", "texto": "Véspera de feriado" },
+      { "em": "8:tarde", "texto": "Fim de tarde" }
+    ] },
+    { "tipo": "barbearia", "de": "9", "barbeiro": "juninho", "cliente": "davi", "mensagens": [
+      { "em": "9:todo", "de": "Diego", "texto": "Dá pra encaixar hoje?" },
+      { "em": "9:mesmo", "de": "Lucas", "texto": "Tem horário às 17h?" }
+    ], "olhaCelular": "9:correria", "reacoes": [{ "em": "9:correria", "boca": "torta", "sacode": true }] },
+    { "tipo": "texto", "de": "10", "linhas": ["Quando está", "mais calma?"], "destaque": ["calma?"], "fundo": "escuro" },
+    { "tipo": "passos", "de": "11", "titulo": "Mais calmo", "passos": [
+      { "em": "11:terça", "texto": "Terça a quinta, de manhã" },
+      { "em": "12:começo", "texto": "Começo da tarde" }
+    ] },
+    { "tipo": "texto", "de": "13", "linhas": ["Terça, quarta", "ou quinta."], "destaque": ["quinta."], "fundo": "claro" },
+    { "tipo": "corte", "de": "15", "personagem": "davi", "estilos": [
+      { "em": "15:conversar", "estilo": "social", "rotulo": "Conversar sobre o corte" },
+      { "em": "16:explicar", "estilo": "topete", "rotulo": "Explicar o que quer" }
+    ] },
+    { "tipo": "barbearia", "de": "17", "barbeiro": "rafa", "cliente": "matheus", "reacoes": [{ "em": "17:capricho", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "passos", "de": "18", "titulo": "Recapitulando", "passos": [
+      { "em": "18:foge", "texto": "Foge de sábado e feriado" },
+      { "em": "18:fim", "texto": "E do fim de tarde" },
+      { "em": "19:Prefere", "texto": "Terça a quinta" },
+      { "em": "19:manhã", "texto": "De manhã ou começo da tarde" }
+    ] },
+    { "tipo": "texto", "de": "20", "linhas": ["Horário certo,", "corte melhor."], "destaque": ["certo,"], "fundo": "claro" },
+    { "tipo": "barbearia", "de": "21", "barbeiro": "rafa", "cliente": "ze", "mensagens": [
+      { "em": "21:calmo", "de": "Diego", "texto": "Tem horário amanhã?" }
+    ], "olhaCelular": "21:precisa", "reacoes": [{ "em": "22:livres", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "apresentaFio", "de": "23", "tela": {
+      "nome": "agendamento",
+      "cliente": "Davi Rocha",
+      "hora": "14:20",
+      "toques": { "servico": "24:serviço", "dia": "24:dia", "horario": "24:livre", "nome": "25:nome", "confirmar": "25:confirma" }
+    }, "frases": [
+      { "em": "24:serviço", "texto": "Escolhe o serviço" },
+      { "em": "24:livre", "texto": "Só aparece horário livre" },
+      { "em": "25:mensagem", "texto": "Marca sem mandar mensagem" }
+    ] },
+    { "tipo": "app", "de": "26", "entrada": "subir", "tela": { "nome": "lembretes", "toques": [{ "toque": "26:lembrete", "enviar": "26:toque" }] } },
+    { "tipo": "app", "de": "27", "tela": { "nome": "bloqueio", "hora": "09:12", "data": "segunda-feira, 2 de novembro", "avisos": [{ "em": "27:cancela", "tipo": "cancelado", "nome": "Davi Rocha", "quando": "ter 03/11 às 11:00" }] } },
+    { "tipo": "sala", "de": "28", "personagem": "rafa", "reacoes": [{ "em": "29:monta", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "final", "de": "30" }
+  ],
+  "extras": [
+    { "tipo": "zap", "em": "28:manda", "ate": "29:fim", "de": "Você", "texto": "@agendafio, segue minha lista de clientes e serviços." },
+    { "tipo": "zap", "em": "29:monta", "ate": "29:fim", "de": "@agendafio", "texto": "Recebido! Em até 2 dias sua agenda fica pronta." }
+  ]
+}
