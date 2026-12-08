@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-09-18h-vidal-sassoon-do-orfanato-ao-corte-geometrico",
+  "tipo": "atracao-2d",
+  "tema": "vidal-sassoon-do-orfanato-ao-corte-geometrico",
+  "titulo": "Vidal Sassoon: do orfanato ao corte geométrico",
+  "legenda": "Do orfanato ao corte mais copiado de Londres. Essa é a história de Vidal Sassoon. 💈\n\nEle nasceu em 17 de janeiro de 1928, em Hammersmith, no oeste de Londres. O pai foi embora quando ele tinha três anos, a família ficou pobre e a mãe o deixou num orfanato judeu, onde ele ficou sete anos. Queria ser jogador de futebol, mas, por sugestão da mãe, virou aprendiz de cabeleireiro depois de sair da escola aos 14 anos. Abriu o primeiro salão em 1954, em Londres, popularizou o corte geométrico e rente chamado five-point cut, usado pela estilista Mary Quant, e em 1964 criou um corte curto e anguloso, a recriação do clássico corte bob.\n\nFonte: verbete \"Vidal Sassoon\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê usaria um corte geométrico? Conta aqui.",
+  "falas": [
+    { "texto": "Do orfanato ao corte mais copiado de Londres." },
+    { "texto": "Ele queria ser jogador de futebol." },
+    { "texto": "Mas a vida levou ele pra outra cadeira." },
+    { "texto": "Bora conhecer Vidal Sassoon." },
+    { "texto": "Vidal nasceu em 17 de janeiro de 1928, em Hammersmith, no oeste de Londres." },
+    { "texto": "Quando ele tinha três anos, o pai foi embora." },
+    { "texto": "A família ficou pobre." },
+    { "texto": "E a mãe o deixou num orfanato judeu." },
+    { "texto": "Ele ficou lá sete anos." },
+    { "texto": "Aos 14 anos, saiu da escola." },
+    { "texto": "Por sugestão da mãe, virou aprendiz de cabeleireiro." },
+    { "texto": "Sonho de futebol de lado, tesoura na mão." },
+    { "texto": "Em 1954, ele abriu o primeiro salão, em Londres." },
+    { "texto": "Aí veio o corte que ficou famoso." },
+    { "texto": "Um corte geométrico e rente, o five-point cut." },
+    { "texto": "Quem usava era a estilista Mary Quant." },
+    { "texto": "Pelo verbete, foi ele quem popularizou esse estilo." },
+    { "texto": "Em 1964, ele criou um corte curto e anguloso." },
+    { "texto": "Uma recriação do clássico corte bob." },
+    { "texto": "Ou seja: ele pegou um corte antigo e deu forma nova." },
+    { "texto": "Tudo isso, de um menino que cresceu num orfanato." },
+    { "texto": "Todo salão grande começou com uma cadeira e um nome passado adiante." },
+    { "texto": "Mas cada cadeira só rende com a agenda em ordem." },
+    { "texto": "Pra isso existe o Fio, a agenda do barbeiro." },
+    { "texto": "Ela mostra o seu dia e a semana inteira." },
+    { "texto": "Quem vem, que horas e qual serviço." },
+    { "texto": "Quando o atendimento termina, você marca como realizado e escolhe o pagamento." },
+    { "texto": "A receita já entra no financeiro." },
+    { "texto": "E o cliente marca sozinho pelo link, só nos horários livres." },
+    { "texto": "Ainda anota no caderno? Manda sua lista pra gente no direct." },
+    { "texto": "A gente monta a sua agenda pra você. Sem custo." },
+    { "pausa": 0.3, "texto": "Fio. O seu dia inteiro num lugar só." },
+    { "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro." },
+    { "texto": "Você usaria um corte geométrico? Conta aqui." }
+  ],
+  "chaves": ["futebol", "aprendiz", "Mary", "anguloso", "financeiro", "monta"],
+  "ponte": "22",
+  "fio": "24",
+  "cenas": [
+    { "tipo": "barbearia", "de": "1", "barbeiro": "rafa", "cliente": "bia",
+      "reacoes": [{ "em": "1:orfanato", "boca": "aberta", "olhar": "lado" }, { "em": "1:copiado", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "sala", "de": "2", "personagem": "davi", "pensamento": { "em": "2:jogador", "rotulo": "Sonho", "titulo": "Ser craque de bola" },
+      "reacoes": [{ "em": "2:queria", "boca": "sorriso", "olhar": "cima" }] },
+    { "tipo": "texto", "de": "3", "linhas": ["A vida levou", "pra outra cadeira."], "destaque": ["outra"], "fundo": "acento" },
+    { "tipo": "linhaDoTempo", "de": "5", "marcos": [
+      { "em": "5", "ano": "1928", "texto": "Nasce no oeste de Londres", "objeto": "pente" },
+      { "em": "6:três", "ano": "3 anos", "texto": "O pai vai embora", "objeto": "tesoura" }
+    ] },
+    { "tipo": "texto", "de": "7", "linhas": ["A família", "ficou pobre."], "destaque": ["pobre."], "fundo": "escuro" },
+    { "tipo": "sala", "de": "8", "personagem": "davi", "pensamento": { "em": "8:orfanato", "rotulo": "Orfanato", "titulo": "Sete anos lá" },
+      "reacoes": [{ "em": "9:sete", "boca": "torta", "olhar": "lado" }] },
+    { "tipo": "passos", "de": "10", "titulo": "Do futebol à tesoura", "passos": [
+      { "em": "10:escola", "texto": "Sai da escola aos 14" },
+      { "em": "11:sugestão", "texto": "A mãe sugere cabeleireiro" },
+      { "em": "12:tesoura", "texto": "Tesoura na mão", "objeto": "tesoura" }
+    ] },
+    { "tipo": "linhaDoTempo", "de": "13", "marcos": [
+      { "em": "13:abriu", "ano": "1954", "texto": "Abre o primeiro salão", "objeto": "tesoura" }
+    ] },
+    { "tipo": "texto", "de": "15", "linhas": ["Corte geométrico", "e rente."], "destaque": ["geométrico"], "fundo": "escuro" },
+    { "tipo": "barbearia", "de": "16", "barbeiro": "juninho", "cliente": "bia",
+      "reacoes": [{ "em": "16:estilista", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "objeto", "de": "17", "objeto": "tesoura", "fundo": "acento", "etiquetas": [
+      { "em": "17:verbete", "texto": "Estilo popularizado por ele" }
+    ] },
+    { "tipo": "linhaDoTempo", "de": "18", "marcos": [
+      { "em": "18:criou", "ano": "1964", "texto": "Corte curto de ângulos", "objeto": "tesoura" }
+    ] },
+    { "tipo": "compara", "de": "20",
+      "esquerda": { "titulo": "Bob clássico", "itens": ["O corte antigo"], "objeto": "pente" },
+      "direita": { "titulo": "Versão 1964", "itens": ["Forma nova"], "objeto": "tesoura" },
+      "revela": ["20:antigo", "20:forma"] },
+    { "tipo": "barbearia", "de": "21", "barbeiro": "rafa", "cliente": "davi",
+      "reacoes": [{ "em": "21:menino", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "objeto", "de": "22", "objeto": "cadeiraAntiga", "fundo": "escuro", "etiquetas": [
+      { "em": "22:cadeira", "texto": "Uma cadeira" },
+      { "em": "22:nome", "texto": "E um nome passado adiante" }
+    ] },
+    { "tipo": "barbearia", "de": "23", "barbeiro": "rafa",
+      "mensagens": [{ "em": "23:agenda", "de": "Diego", "texto": "Tem horário hoje?" }, { "em": "23:ordem", "de": "Lucas", "texto": "E amanhã?" }],
+      "olhaCelular": "23:cada",
+      "reacoes": [{ "em": "23:rende", "boca": "torta" }] },
+    { "tipo": "apresentaFio", "de": "24",
+      "tela": { "nome": "agenda", "clientes": [
+        { "hora": "09:00", "nome": "Davi Rocha", "servico": "Corte masculino" },
+        { "hora": "10:00", "nome": "Matheus Lima", "servico": "Corte + barba" },
+        { "hora": "11:00", "nome": "José Prado", "servico": "Corte masculino" }
+      ], "destaque": { "nome": "Matheus Lima", "em": "26:quem" } },
+      "frases": [
+        { "em": "24:agenda", "texto": "A agenda do seu barbeiro" },
+        { "em": "25:semana", "texto": "Seu dia e a semana inteira" },
+        { "em": "26:serviço", "texto": "Quem vem, que horas, qual serviço" }
+      ] },
+    { "tipo": "app", "de": "27", "entrada": "subir", "tela": { "nome": "agenda", "clientes": [
+        { "hora": "09:00", "nome": "Davi Rocha", "servico": "Corte masculino" },
+        { "hora": "10:00", "nome": "Matheus Lima", "servico": "Corte + barba" },
+        { "hora": "11:00", "nome": "José Prado", "servico": "Corte masculino" }
+      ], "realizar": { "nome": "Matheus Lima", "em": "27:marca" } } },
+    { "tipo": "app", "de": "29", "entrada": "subir", "tela": { "nome": "bloqueio", "hora": "10:05", "data": "segunda-feira, 2 de novembro",
+      "avisos": [{ "em": "29:marca", "tipo": "novo", "nome": "Bia Alves", "servico": "Corte masculino", "quando": "ter 03/11 às 11:00" }] } },
+    { "tipo": "sala", "de": "30", "personagem": "rafa", "reacoes": [{ "em": "31:monta", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "final", "de": "32" }
+  ],
+  "extras": [
+    { "tipo": "zap", "em": "30:manda", "ate": "31:fim", "de": "Você", "texto": "@agendafio, segue minha lista de clientes e serviços." },
+    { "tipo": "zap", "em": "31:monta", "ate": "31:fim", "de": "@agendafio", "texto": "Recebido! Em até 2 dias sua agenda fica pronta." }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "2026-12-09-13h-flattop",
+  "tipo": "conceito",
+  "tema": "flattop",
+  "titulo": "O que é flattop",
+  "legenda": "Flattop: o corte com o topo reto como uma mesa. Já pediu um desses? 💈\n\nÉ um corte masculino clássico, com laterais e nuca curtas e o topo curto, em pé, num plano reto. O topo é cortado reto da frente para trás, e as laterais e a nuca são afinadas até se juntar ao topo. A máquina faz a maior parte do trabalho, e o barbeiro pode terminar com a tesoura para tirar fios soltos. Nos anos 1950, a cera que fixava o topo era chamada de \"butch wax\". Como o corte cresce rápido, a manutenção é a cada duas ou três semanas, e tem gente que vai toda semana, a \"Flattop Friday\".\n\nFonte: verbete \"Flattop\" (Wikipédia em inglês).\n\nSalva pra pedir certo no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já usou flattop? Conta aqui.",
+  "falas": [
+    { "texto": "Flattop: o corte com o topo reto como mesa." },
+    { "texto": "Parece simples. Mas tem um jeito certo de fazer." },
+    { "texto": "Se você pedir flattop, vai querer saber o que é." },
+    { "texto": "Bora entender." },
+    { "texto": "Primeiro: o que é flattop?" },
+    { "texto": "É um corte masculino clássico." },
+    { "texto": "Laterais e nuca curtas. E o topo curto, em pé." },
+    { "texto": "Esse topo fica num plano reto, como uma mesa." },
+    { "texto": "O topo é cortado reto, da frente para trás." },
+    { "texto": "E as laterais e a nuca são afinadas até se juntar ao topo." },
+    { "texto": "E quem faz o trabalho? A máquina elétrica faz a maior parte." },
+    { "texto": "No final, o barbeiro pode usar a tesoura." },
+    { "texto": "É pra tirar os fios soltos do topo." },
+    { "texto": "Nos anos 1950, a cera que fixava o topo tinha nome." },
+    { "texto": "Era a butch wax." },
+    { "texto": "Resumindo: topo reto, laterais e nuca curtas." },
+    { "texto": "Máquina na maior parte, tesoura no acabamento." },
+    { "texto": "Agora o detalhe que muda tudo: esse corte cresce rápido." },
+    { "texto": "O verbete diz que a manutenção é a cada duas ou três semanas." },
+    { "texto": "Tem gente que vai toda semana. É a tal Flattop Friday." },
+    { "texto": "Quem tem flattop volta de duas em duas semanas." },
+    { "texto": "Cliente fixo assim não pode se perder no caderno." },
+    { "texto": "Pra isso existe o Fio, a agenda do barbeiro." },
+    { "texto": "Ela mostra o dia e a semana inteira: quem vem e quando." },
+    { "texto": "O cliente fixo marca o próximo pelo link, só nos horários livres." },
+    { "texto": "Na véspera, o lembrete vem pronto. Você aperta enviar no WhatsApp." },
+    { "texto": "Um toque por cliente. Quem já foi avisado fica marcado." },
+    { "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct." },
+    { "texto": "A gente monta a sua agenda pra você. Sem custo." },
+    { "pausa": 0.3, "texto": "Fio. A agenda de quem sempre volta." },
+    { "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro." },
+    { "texto": "Você já usou flattop? Conta aqui." }
+  ],
+  "chaves": ["plano", "máquina", "tesoura", "cera", "Friday", "monta"],
+  "ponte": "21",
+  "fio": "23",
+  "cenas": [
+    { "tipo": "barbearia", "de": "1", "barbeiro": "rafa", "cliente": "davi",
+      "reacoes": [{ "em": "1:topo", "boca": "aberta", "olhar": "cima" }, { "em": "1:mesa", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "texto", "de": "2", "linhas": ["Parece simples.", "Tem jeito certo."], "destaque": ["certo."], "fundo": "escuro" },
+    { "tipo": "sala", "de": "3", "personagem": "matheus", "pensamento": { "em": "3:pedir", "rotulo": "Flattop", "titulo": "O que é isso?" },
+      "reacoes": [{ "em": "3:querer", "boca": "aberta", "olhar": "celular" }] },
+    { "tipo": "texto", "de": "5", "linhas": ["O que é", "flattop?"], "destaque": ["flattop?"], "fundo": "acento" },
+    { "tipo": "barbearia", "de": "6", "barbeiro": "juninho", "cliente": "ze",
+      "reacoes": [{ "em": "6:clássico", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "passos", "de": "7", "titulo": "Flattop", "passos": [
+      { "em": "7:laterais", "texto": "Laterais curtas" },
+      { "em": "7:nuca", "texto": "Nuca curta" },
+      { "em": "7:topo", "texto": "Topo curto, em pé" }
+    ] },
+    { "tipo": "objeto", "de": "8", "objeto": "pente", "fundo": "acento", "etiquetas": [
+      { "em": "8:plano", "texto": "Topo num plano reto" },
+      { "em": "8:mesa", "texto": "Como uma mesa" }
+    ] },
+    { "tipo": "compara", "de": "9",
+      "esquerda": { "titulo": "Topo", "itens": ["Reto, da frente pra trás", "Curto, em pé"], "objeto": "tesoura" },
+      "direita": { "titulo": "Laterais e nuca", "itens": ["Afinadas", "Se juntam ao topo"], "objeto": "maquina" },
+      "revela": ["9:topo", "9:reto", "10:laterais", "10:afinadas"] },
+    { "tipo": "objeto", "de": "11", "objeto": "maquina", "fundo": "escuro", "etiquetas": [{ "em": "11:maior", "texto": "Quase todo o trabalho" }] },
+    { "tipo": "objeto", "de": "12", "objeto": "tesoura", "fundo": "claro", "etiquetas": [
+      { "em": "12:final", "texto": "Acabamento" },
+      { "em": "13:soltos", "texto": "Fios soltos do topo" }
+    ] },
+    { "tipo": "objeto", "de": "14", "objeto": "pomada", "fundo": "acento", "etiquetas": [
+      { "em": "14:fixava", "texto": "A cera do topo" },
+      { "em": "15:butch", "texto": "Butch wax" }
+    ] },
+    { "tipo": "passos", "de": "16", "titulo": "Resumindo", "passos": [
+      { "em": "16:topo", "texto": "Topo reto" },
+      { "em": "16:laterais", "texto": "Laterais e nuca curtas" },
+      { "em": "17:máquina", "texto": "Máquina na maior parte", "objeto": "maquina" },
+      { "em": "17:tesoura", "texto": "Tesoura no acabamento", "objeto": "tesoura" }
+    ] },
+    { "tipo": "sala", "de": "18", "personagem": "matheus", "cabeloBagunca": "18:cresce",
+      "reacoes": [{ "em": "18:muda", "boca": "aberta", "sacode": true }] },
+    { "tipo": "texto", "de": "19", "linhas": ["Manutenção a cada", "duas ou três semanas."], "destaque": ["três"], "fundo": "claro" },
+    { "tipo": "barbearia", "de": "20", "barbeiro": "rafa", "cliente": "carlos",
+      "reacoes": [{ "em": "20:toda", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "barbearia", "de": "21", "barbeiro": "juninho", "cliente": "davi",
+      "reacoes": [{ "em": "21:volta", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "sala", "de": "22", "personagem": "rafa", "pensamento": { "em": "22:caderno", "rotulo": "Caderno", "titulo": "Quem vinha hoje?" },
+      "reacoes": [{ "em": "22:perder", "boca": "torta", "sacode": true }] },
+    { "tipo": "apresentaFio", "de": "23",
+      "tela": { "nome": "agenda", "clientes": [
+        { "hora": "09:00", "nome": "Davi Rocha", "servico": "Corte masculino" },
+        { "hora": "10:00", "nome": "Matheus Lima", "servico": "Corte + barba" },
+        { "hora": "11:00", "nome": "José Prado", "servico": "Corte masculino" }
+      ], "destaque": { "nome": "José Prado", "em": "24:quem" } },
+      "frases": [
+        { "em": "23:agenda", "texto": "A agenda do seu barbeiro" },
+        { "em": "24:semana", "texto": "O dia e a semana inteira" },
+        { "em": "25:marca", "texto": "Cliente fixo marca pelo link" }
+      ] },
+    { "tipo": "app", "de": "26", "entrada": "subir", "tela": { "nome": "lembretes", "toques": [{ "toque": "26:pronto", "enviar": "26:enviar" }], "todos": "27:avisado" } },
+    { "tipo": "sala", "de": "28", "personagem": "rafa", "reacoes": [{ "em": "29:monta", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "final", "de": "30" }
+  ],
+  "extras": [
+    { "tipo": "zap", "em": "28:manda", "ate": "29:fim", "de": "Você", "texto": "@agendafio, segue minha lista de clientes e serviços." },
+    { "tipo": "zap", "em": "29:monta", "ate": "29:fim", "de": "@agendafio", "texto": "Recebido! Em até 2 dias sua agenda fica pronta." }
+  ]
+}

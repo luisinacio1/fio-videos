@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-09-21h-permanente-de-seis-horas",
+  "tipo": "curiosidade",
+  "tema": "permanente-de-seis-horas",
+  "titulo": "A permanente que levava seis horas",
+  "legenda": "Fazer permanente já foi um dia de trabalho. Seis horas numa cadeira, com rolos pesados e calor. 💈\n\nEm 1872, o francês Marcel Grateau foi o primeiro a criar um método prático de ondular o cabelo com calor. A permanente foi inventada em 1905 pelo cabeleireiro alemão Karl Nessler, que trabalhava na ideia desde 1896, e a primeira demonstração pública foi em 8 de outubro de 1905. O processo usava uns doze rolos de latão de 0,9 quilo cada, o cabelo era aquecido a 100 °C ou mais por bastante tempo e contrapesos mantinham os rolos longe do couro cabeludo. Tudo isso levava seis horas. A máquina elétrica de Nessler foi usada em Londres em 1909.\n\nFonte: verbete \"Perm (hairstyle)\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê toparia ficar seis horas numa cadeira? Conta aqui.",
+  "falas": [
+    { "texto": "Fazer permanente já foi um dia de trabalho." },
+    { "texto": "Seis horas na cadeira, com rolos pesados no cabelo." },
+    { "texto": "E o cabelo esquentando a 100 graus ou mais." },
+    { "texto": "Bora ver como isso nasceu." },
+    { "texto": "Tudo começa em 1872, com o francês Marcel Grateau." },
+    { "texto": "Ele criou o primeiro método prático de ondular o cabelo com calor." },
+    { "texto": "Mas a permanente mesmo veio depois." },
+    { "texto": "Foi inventada em 1905 pelo cabeleireiro alemão Karl Nessler." },
+    { "texto": "Ele já trabalhava nessa ideia desde 1896." },
+    { "texto": "Ou seja: nove anos de trabalho até dar certo." },
+    { "texto": "A primeira demonstração pública foi em 8 de outubro de 1905." },
+    { "texto": "Agora imagina a cena." },
+    { "texto": "O processo usava uns doze rolos de latão." },
+    { "texto": "Cada um pesava 0,9 quilo, quase um quilo inteiro." },
+    { "texto": "O cabelo era aquecido a 100 graus ou mais, por bastante tempo." },
+    { "texto": "E contrapesos seguravam os rolos longe do couro cabeludo." },
+    { "texto": "Tudo isso levava seis horas." },
+    { "texto": "Em 1909, a máquina elétrica de Nessler já foi usada em Londres." },
+    { "texto": "Lenta, pesada e quente: assim nasceu a permanente." },
+    { "texto": "Seis horas numa cadeira só dá certo com a tarde inteira reservada." },
+    { "texto": "Hoje o serviço longo pede o mesmo: horário bloqueado, e ninguém te chamando no meio." },
+    { "texto": "Pra isso existe o Fio, a agenda do barbeiro." },
+    { "texto": "Horário que você bloqueia some do link do cliente." },
+    { "texto": "Só aparecem os horários livres, então ninguém marca em cima." },
+    { "texto": "O cliente não baixa aplicativo nem cria conta." },
+    { "texto": "Folga ou serviço longo: é só bloquear." },
+    { "texto": "Se alguém marcar outro horário, o aviso chega no seu celular." },
+    { "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct." },
+    { "texto": "A gente monta a sua agenda pra você. Sem custo." },
+    { "pausa": 0.3, "texto": "Fio. O horário bloqueado fica fora do link." },
+    { "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro." },
+    { "texto": "Você toparia ficar seis horas numa cadeira? Conta aqui." }
+  ],
+  "chaves": ["calor", "Nessler", "latão", "contrapesos", "bloqueia", "monta"],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    { "tipo": "barbearia", "de": "1", "barbeiro": "rafa", "cliente": "bia",
+      "reacoes": [{ "em": "1:permanente", "boca": "aberta", "olhar": "lado" }, { "em": "1:trabalho", "boca": "torta", "olhar": "frente" }] },
+    { "tipo": "texto", "de": "2", "linhas": ["Seis horas", "na cadeira."], "destaque": ["Seis"], "fundo": "escuro" },
+    { "tipo": "barbearia", "de": "3", "barbeiro": "juninho", "cliente": "bia",
+      "reacoes": [{ "em": "3:esquentando", "boca": "torta", "sacode": true }] },
+    { "tipo": "texto", "de": "4", "linhas": ["Bora ver como", "isso nasceu."], "destaque": ["nasceu."], "fundo": "acento" },
+    { "tipo": "linhaDoTempo", "de": "5", "marcos": [
+      { "em": "5:começa", "ano": "1872", "texto": "Marcel Grateau, na França", "objeto": "pente" },
+      { "em": "6:ondular", "ano": "Calor", "texto": "Ondas feitas com calor", "objeto": "tesoura" }
+    ] },
+    { "tipo": "texto", "de": "7", "linhas": ["A permanente", "mesmo veio depois."], "destaque": ["depois."], "fundo": "claro" },
+    { "tipo": "barbeariaAntiga", "de": "8", "barbeiro": "rafa", "cliente": "bia", "ano": "1905",
+      "reacoes": [{ "em": "8:alemão", "boca": "aberta", "olhar": "lado" }, { "em": "9:ideia", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "texto", "de": "10", "linhas": ["Anos de trabalho", "até dar certo."], "destaque": ["certo."], "fundo": "escuro", "numero": { "de": 0, "ate": 9, "em": "10:nove" } },
+    { "tipo": "linhaDoTempo", "de": "11", "marcos": [
+      { "em": "11:primeira", "ano": "1905", "texto": "Primeira demonstração pública", "objeto": "pente" }
+    ] },
+    { "tipo": "sala", "de": "12", "personagem": "bia", "pensamento": { "em": "13:rolos", "rotulo": "Doze rolos", "titulo": "Bem pesados" },
+      "reacoes": [{ "em": "12:imagina", "boca": "aberta", "olhar": "cima" }] },
+    { "tipo": "passos", "de": "14", "titulo": "Na cabeça da cliente", "passos": [
+      { "em": "14:pesava", "texto": "Cada rolo: 0,9 kg" },
+      { "em": "15:aquecido", "texto": "100 °C ou mais" },
+      { "em": "16:contrapesos", "texto": "Pesos seguram os rolos" }
+    ] },
+    { "tipo": "texto", "de": "17", "linhas": ["Horas", "numa cadeira."], "destaque": ["Horas"], "fundo": "acento", "numero": { "de": 0, "ate": 6, "em": "17:seis" } },
+    { "tipo": "linhaDoTempo", "de": "18", "marcos": [
+      { "em": "18:máquina", "ano": "1909", "texto": "Máquina elétrica em Londres", "objeto": "maquina" }
+    ] },
+    { "tipo": "barbearia", "de": "19", "barbeiro": "rafa", "cliente": "bia",
+      "reacoes": [{ "em": "19:lenta", "boca": "torta", "olhar": "lado" }, { "em": "19:nasceu", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "barbearia", "de": "20", "barbeiro": "juninho", "cliente": "carlos",
+      "reacoes": [{ "em": "20:tarde", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "barbearia", "de": "21", "barbeiro": "rafa", "cliente": "davi",
+      "mensagens": [{ "em": "21:ninguém", "de": "Diego", "texto": "Tem horário agora?" }, { "em": "21:meio", "de": "Lucas", "texto": "Tá livre?" }],
+      "olhaCelular": "21:chamando",
+      "reacoes": [{ "em": "21:bloqueado", "boca": "torta" }] },
+    { "tipo": "apresentaFio", "de": "22",
+      "tela": { "nome": "agendamento", "cliente": "Bia Alves", "hora": "13:20",
+        "toques": { "servico": "23:horário", "dia": "24:aparecem", "horario": "24:livres", "nome": "25:cria", "confirmar": "25:conta" } },
+      "frases": [
+        { "em": "22:agenda", "texto": "A agenda do seu barbeiro" },
+        { "em": "23:bloqueia", "texto": "Horário bloqueado some do link" },
+        { "em": "24:livres", "texto": "Só aparecem os horários livres" }
+      ] },
+    { "tipo": "barbearia", "de": "26", "barbeiro": "juninho", "cliente": "bia",
+      "reacoes": [{ "em": "26:folga", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "app", "de": "27", "entrada": "subir", "tela": { "nome": "bloqueio", "hora": "13:40", "data": "segunda-feira, 2 de novembro",
+      "avisos": [{ "em": "27:aviso", "tipo": "novo", "nome": "Pedro Lima", "servico": "Barba", "quando": "ter 03/11 às 15:00" }] } },
+    { "tipo": "sala", "de": "28", "personagem": "rafa", "reacoes": [{ "em": "29:monta", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "final", "de": "30" }
+  ],
+  "extras": [
+    { "tipo": "zap", "em": "28:manda", "ate": "29:fim", "de": "Você", "texto": "@agendafio, segue minha lista de clientes e serviços." },
+    { "tipo": "zap", "em": "29:monta", "ate": "29:fim", "de": "@agendafio", "texto": "Recebido! Em até 2 dias sua agenda fica pronta." }
+  ]
+}

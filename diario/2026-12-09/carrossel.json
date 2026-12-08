@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-09-carrossel-preco-baixo-vs-preco-justo",
+  "tema": "preco-baixo-vs-preco-justo",
+  "rotulo": "Preço",
+  "legenda": "Preço baixo lota a cadeira, mas não paga as contas. Agenda cheia nem sempre é sinal de lucro.\n\nQuem cobra pouco precisa atender mais gente pra fechar o mês, e a correria cobra no atendimento. Agenda lotada por semanas a fio costuma ser sinal de que o preço ficou para trás. Numa pesquisa da Square com clientes dos Estados Unidos e do Canadá, 53% dos que foram a outro profissional citaram o serviço ter ficado caro demais. Já pro Sebrae Paraná, reajustar o preço de forma inteligente é sinal de maturidade.\n\nFontes: pesquisa da Square (EUA e Canadá) e Sebrae Paraná.\n\nLink na bio pra testar 7 dias grátis.\n\nQuando foi a última vez que você reajustou seu preço?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Preço baixo lota a cadeira, mas não paga as contas", "curiosidade": "Agenda cheia nem sempre é lucro.", "ilustracao": { "personagem": "carlos" } },
+    { "tipo": "compara", "titulo": "Como fica o seu mês?", "a": { "rotulo": "Preço baixo", "linhas": ["Agenda lotada, conta apertada", "O preço ficou pra trás"] }, "b": { "rotulo": "Preço justo", "linhas": ["Menos correria", "Mais sobra no fim do mês"] }, "puxada": "E o atendimento, como fica?" },
+    { "tipo": "compara", "titulo": "Quanta gente você atende?", "a": { "rotulo": "Preço baixo", "linhas": ["Mais gente pra fechar o mês", "A correria cobra no corte"] }, "b": { "rotulo": "Preço justo", "linhas": ["Menos gente pra fechar o mês", "Mais calma em cada corte"] }, "puxada": "E quem senta na cadeira?" },
+    { "tipo": "compara", "titulo": "Quem senta na sua cadeira?", "a": { "rotulo": "Preço baixo", "linhas": ["Cliente que vem pelo preço", "Você atende mais pra fechar"] }, "b": { "rotulo": "Preço justo", "linhas": ["Cliente que vem pelo serviço", "Cobra pelo seu real valor"] }, "puxada": "Mas cobrar demais também pesa." },
+    { "tipo": "compara", "titulo": "53% citaram o preço", "a": { "rotulo": "Caro demais", "linhas": ["53% dos que trocaram citaram", "o preço (pesquisa da Square)"] }, "b": { "rotulo": "Valor real", "linhas": ["Sebrae PR: reajuste inteligente", "é sinal de maturidade"] }, "puxada": "Salve pra lembrar." },
+    { "tipo": "tela", "tela": { "nome": "agenda" }, "frase": "No Fio, o dia e a semana ficam num lugar só. Dá pra ver como a agenda enche." },
+    { "tipo": "fecho", "frase": "Cobrar o preço justo começa por enxergar a agenda. O Fio ajuda nisso." }
+  ]
+}
