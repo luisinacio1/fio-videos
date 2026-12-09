@@ -1,0 +1,482 @@
+{
+  "id": "2026-12-10-08h-bigode-de-guidao",
+  "tipo": "conceito",
+  "tema": "bigode-de-guidao",
+  "titulo": "O que é bigode de guidão (handlebar)",
+  "legenda": "Bigode de guidão: o nome vem da bicicleta. 💈\n\nÉ o bigode com as pontas particularmente longas e curvadas para cima, e o nome vem da semelhança com o guidão de uma bicicleta (em inglês, handlebar moustache). O estilo geralmente é feito com cera de bigode; gel, modelador de cachos ou cacho natural também podem ajudar. Sem cera ou cuidado, ele pode parecer mais um bigode de morsa (walrus).\n\nEm 1972, o arremessador Rollie Fingers, do Oakland A's, deixou crescer um bigode assim para ganhar um prêmio de US$ 300 de melhor pelo facial.\n\nSalva pra pedir certo no próximo corte.\n\nFonte: verbete \"Handlebar moustache\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nE você, teria coragem de usar um bigode desses?",
+  "falas": [
+    {
+      "texto": "Bigode de guidão: o nome vem da bicicleta."
+    },
+    {
+      "texto": "Parece piada, mas é isso mesmo."
+    },
+    {
+      "texto": "Olha o desenho e você entende na hora."
+    },
+    {
+      "texto": "Primeiro: o que é esse bigode?"
+    },
+    {
+      "texto": "É um bigode com as pontas bem longas."
+    },
+    {
+      "texto": "E curvadas pra cima."
+    },
+    {
+      "texto": "Em inglês, ele se chama handlebar moustache."
+    },
+    {
+      "texto": "Handlebar quer dizer guidão de bicicleta."
+    },
+    {
+      "texto": "O nome vem dessa semelhança: as pontas do bigode lembram um guidão."
+    },
+    {
+      "texto": "Agora, como ele fica assim?"
+    },
+    {
+      "texto": "O estilo geralmente é feito com cera de bigode."
+    },
+    {
+      "texto": "Gel também ajuda. Modelador de cachos, também."
+    },
+    {
+      "texto": "E tem quem use o próprio cacho natural."
+    },
+    {
+      "texto": "Sem cera e sem cuidado, o bigode muda de cara."
+    },
+    {
+      "texto": "Ele pode parecer um bigode de morsa. Em inglês, walrus."
+    },
+    {
+      "texto": "Então não basta deixar crescer."
+    },
+    {
+      "texto": "Agora uma história de 1972."
+    },
+    {
+      "texto": "O arremessador Rollie Fingers, do Oakland A's, deixou crescer um bigode assim."
+    },
+    {
+      "texto": "Ele queria ganhar um prêmio de 300 dólares de melhor pelo facial."
+    },
+    {
+      "texto": "Resumindo: bigode de guidão é ponta longa, curvada pra cima, e feita com cera."
+    },
+    {
+      "texto": "Esse bigode pede visita regular. Quem anota no caderno esquece."
+    },
+    {
+      "texto": "O barbeiro precisa da lista de quem lembrar amanhã."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Às seis da tarde, chega o aviso: lembretes de amanhã."
+    },
+    {
+      "texto": "Você abre a lista, e a mensagem já vem pronta."
+    },
+    {
+      "texto": "Aperta enviar no WhatsApp. Um toque por cliente."
+    },
+    {
+      "texto": "E o cliente marca a volta pelo link, só com horário livre."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Lembrete pronto, em um toque."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "E você, teria coragem de usar um bigode desses? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "guidão",
+    "bicicleta",
+    "cera",
+    "morsa",
+    "lembretes",
+    "mensagem"
+  ],
+  "ponte": "21",
+  "fio": "23",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "1:bicicleta",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "2:piada",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Parece piada.",
+        "Mas é isso."
+      ],
+      "destaque": [
+        "piada."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "3",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "3:desenho",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "O que é esse",
+        "bigode?"
+      ],
+      "destaque": [
+        "bigode?"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "5",
+      "titulo": "Bigode de guidão",
+      "passos": [
+        {
+          "em": "5:longas",
+          "texto": "Pontas bem longas"
+        },
+        {
+          "em": "6:curvadas",
+          "texto": "Curvadas pra cima"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "7",
+      "linhas": [
+        "Em inglês:",
+        "handlebar",
+        "moustache."
+      ],
+      "destaque": [
+        "handlebar"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "compara",
+      "de": "8",
+      "esquerda": {
+        "titulo": "Bigode",
+        "itens": [
+          "Pontas longas"
+        ]
+      },
+      "direita": {
+        "titulo": "Guidão",
+        "itens": [
+          "De bicicleta"
+        ]
+      },
+      "revela": [
+        "8:handlebar",
+        "8:guidão"
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "9",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "9:lembram",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "10",
+      "linhas": [
+        "Como fica",
+        "assim?"
+      ],
+      "destaque": [
+        "assim?"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "objeto",
+      "de": "11",
+      "objeto": "pomada",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "11:cera",
+          "texto": "Cera de bigode"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "12",
+      "titulo": "Também ajudam",
+      "passos": [
+        {
+          "em": "12:gel",
+          "texto": "Gel"
+        },
+        {
+          "em": "12:modelador",
+          "texto": "Modelador de cachos"
+        },
+        {
+          "em": "13:cacho",
+          "texto": "Cacho natural"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "Sem cera",
+        "e sem cuidado."
+      ],
+      "destaque": [
+        "sem"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "compara",
+      "de": "15",
+      "esquerda": {
+        "titulo": "Com cera",
+        "itens": [
+          "Pontas pra cima"
+        ]
+      },
+      "direita": {
+        "titulo": "Sem cera",
+        "itens": [
+          "Bigode de morsa"
+        ]
+      },
+      "vencedor": "esquerda",
+      "revela": [
+        "15:parecer",
+        "15:morsa"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "16",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "16:basta",
+          "boca": "torta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "Em 1972,",
+        "um bigode",
+        "valendo prêmio."
+      ],
+      "destaque": [
+        "prêmio."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "passos",
+      "de": "18",
+      "titulo": "Rollie Fingers",
+      "passos": [
+        {
+          "em": "18:arremessador",
+          "texto": "Arremessador do Oakland A's"
+        },
+        {
+          "em": "18:crescer",
+          "texto": "Deixou o bigode crescer"
+        },
+        {
+          "em": "19:prêmio",
+          "texto": "Prêmio de US$ 300"
+        },
+        {
+          "em": "19:facial",
+          "texto": "Melhor pelo facial"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "20",
+      "linhas": [
+        "Ponta longa.",
+        "Curvada pra cima.",
+        "Com cera."
+      ],
+      "destaque": [
+        "cera."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "21",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "mensagens": [
+        {
+          "em": "21:caderno",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        }
+      ],
+      "reacoes": [
+        {
+          "em": "21:esquece",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "23",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:aviso",
+            "tipo": "lembretes",
+            "quantidade": 3
+          }
+        ]
+      },
+      "frases": [
+        {
+          "em": "23:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "24:aviso",
+          "texto": "Aviso às 18h na tela bloqueada"
+        },
+        {
+          "em": "24:amanhã",
+          "texto": "Lista de quem lembrar amanhã"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:lista",
+            "enviar": "26:enviar"
+          }
+        ],
+        "todos": "26:toque"
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "27",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "27:volta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "28",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "29:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "30"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "28:manda",
+      "ate": "29:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "29:monta",
+      "ate": "29:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

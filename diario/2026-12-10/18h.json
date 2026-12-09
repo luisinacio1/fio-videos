@@ -1,0 +1,409 @@
+{
+  "id": "2026-12-10-18h-madam-walker-cabelo-e-negocio",
+  "tipo": "atracao-2d",
+  "tema": "madam-walker-cabelo-e-negocio",
+  "titulo": "Madam C. J. Walker: a filha de gente escravizada que montou uma empresa de cabelo",
+  "legenda": "Ela nasceu livre e criou uma empresa de cabelo. 💈\n\nSarah Breedlove, depois conhecida como Madam C. J. Walker, nasceu em 1867 perto de Delta, na Louisiana, e foi a primeira da família a nascer em liberdade. Sua fortuna veio de desenvolver e vender uma linha de cosméticos e produtos para o cabelo de mulheres negras. Em 1910 ela levou os negócios para Indianápolis, onde fundou a sede da empresa, e entre 1911 e 1919 a empresa empregou vários milhares de mulheres como agentes de vendas. O Guinness World Records a registra como a primeira mulher a se tornar milionária por conta própria nos Estados Unidos.\n\nFonte: verbete \"Madam C. J. Walker\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual história de quem trabalha com cabelo te inspira?",
+  "falas": [
+    {
+      "texto": "Ela nasceu livre e criou uma empresa de cabelo."
+    },
+    {
+      "texto": "Filha de gente escravizada, ela virou milionária."
+    },
+    {
+      "texto": "E o negócio dela era cuidar de cabelo."
+    },
+    {
+      "texto": "Bora ver como isso começou."
+    },
+    {
+      "texto": "Ela se chamava Sarah Breedlove."
+    },
+    {
+      "texto": "Nasceu em 1867, perto de Delta, na Louisiana."
+    },
+    {
+      "texto": "Foi a primeira da família a nascer em liberdade."
+    },
+    {
+      "texto": "Mais tarde, ficou conhecida como Madam C. J. Walker."
+    },
+    {
+      "texto": "A fortuna dela veio de uma linha de cosméticos."
+    },
+    {
+      "texto": "E de produtos pro cabelo de mulheres negras."
+    },
+    {
+      "texto": "Em 1910, ela levou os negócios pra Indianápolis."
+    },
+    {
+      "texto": "Lá, fundou a sede da empresa: a Madam C. J. Walker Manufacturing Company."
+    },
+    {
+      "texto": "Entre 1911 e 1919, a empresa empregou vários milhares de mulheres."
+    },
+    {
+      "texto": "Elas trabalhavam como agentes de vendas."
+    },
+    {
+      "texto": "Ou seja: ela não só vendia. Ela organizava gente."
+    },
+    {
+      "texto": "O Guinness World Records registra uma coisa sobre ela:"
+    },
+    {
+      "texto": "a primeira mulher a se tornar milionária por conta própria nos Estados Unidos."
+    },
+    {
+      "texto": "De uma filha de gente escravizada a uma empresa de cabelo."
+    },
+    {
+      "texto": "Ela cresceu porque vendia e organizava gente."
+    },
+    {
+      "texto": "Na barbearia, o horário vago vira cliente quando o link mostra só os livres."
+    },
+    {
+      "texto": "Esse link é do Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Ninguém te chama no meio do corte."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Horário vago vira cliente."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual história de quem trabalha com cabelo te inspira? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "livre",
+    "milionária",
+    "agentes",
+    "Indianápolis",
+    "lembrar",
+    "monta"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "objeto",
+      "de": "1",
+      "objeto": "pomada",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "1:empresa",
+          "texto": "Produtos pro cabelo"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Milionária",
+        "por conta própria."
+      ],
+      "destaque": [
+        "Milionária"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "3",
+      "barbeiro": "juninho",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "3:cabelo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "5",
+      "marcos": [
+        {
+          "em": "5",
+          "ano": "1867",
+          "texto": "Nasce Sarah Breedlove",
+          "objeto": "pente"
+        },
+        {
+          "em": "6:Delta",
+          "ano": "Louisiana",
+          "texto": "Perto de Delta",
+          "objeto": "pincel"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "7",
+      "linhas": [
+        "A primeira da família",
+        "a nascer livre."
+      ],
+      "destaque": [
+        "livre."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "objeto",
+      "de": "8",
+      "objeto": "pincel",
+      "fundo": "claro",
+      "etiquetas": [
+        {
+          "em": "8:conhecida",
+          "texto": "Madam C. J. Walker"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "9",
+      "titulo": "O negócio dela",
+      "passos": [
+        {
+          "em": "9",
+          "texto": "Linha de cosméticos"
+        },
+        {
+          "em": "10:produtos",
+          "texto": "Produtos pro cabelo"
+        },
+        {
+          "em": "10:mulheres",
+          "texto": "De mulheres negras"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "11",
+      "marcos": [
+        {
+          "em": "11",
+          "ano": "1910",
+          "texto": "Vai pra Indianápolis",
+          "objeto": "pente"
+        },
+        {
+          "em": "12:sede",
+          "ano": "Sede",
+          "texto": "Funda a empresa",
+          "objeto": "tesoura"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "Milhares de",
+        "mulheres."
+      ],
+      "destaque": [
+        "Milhares"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "14",
+      "titulo": "Entre 1911 e 1919",
+      "passos": [
+        {
+          "em": "14",
+          "texto": "Milhares de mulheres"
+        },
+        {
+          "em": "14:agentes",
+          "texto": "Agentes de vendas"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "ano": "1910",
+      "reacoes": [
+        {
+          "em": "15:organizava",
+          "boca": "sorriso"
+        },
+        {
+          "em": "16:Guinness",
+          "boca": "aberta"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "A primeira mulher",
+        "milionária por",
+        "conta própria."
+      ],
+      "destaque": [
+        "milionária"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "objeto",
+      "de": "18",
+      "objeto": "pincel",
+      "fundo": "acento",
+      "etiquetas": [
+        {
+          "em": "18:empresa",
+          "texto": "Empresa de cabelo"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "mensagens": [
+        {
+          "em": "20:horário",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        }
+      ],
+      "olhaCelular": "20:horário",
+      "reacoes": [
+        {
+          "em": "19:vendia",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Tomás Lima",
+        "hora": "16:40",
+        "toques": {
+          "servico": "21:link",
+          "dia": "22:serviço",
+          "horario": "22:livres",
+          "confirmar": "22:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:chama",
+          "texto": "Ninguém te chama no meio do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:véspera",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

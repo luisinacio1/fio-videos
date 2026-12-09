@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-10-carrossel-fidelizacao-cliente-que-corta-com-outro",
+  "tema": "fidelizacao-cliente-que-corta-com-outro",
+  "rotulo": "Fidelização",
+  "legenda": "1 em cada 3 clientes também vai em outro profissional. Isso não é traição: é rotina.\n\nNuma pesquisa da Square com adultos dos Estados Unidos e do Canadá, 1 em cada 3 clientes estava num \"relacionamento aberto\" com quem cuida do cabelo. Dos que experimentaram outro, 61% se arrependeram e 57% voltaram pro de antes. O cliente que volta merece ser bem recebido, sem cobrança.\n\nFonte: pesquisa Square (Silicon UK).\n\nLink na bio pra testar 7 dias grátis.\n\nO que você faz quando um cliente volta depois de cortar com outro?",
+  "slides": [
+    { "tipo": "capa", "titulo": "1 em cada 3 clientes também corta com outro", "curiosidade": "E boa parte volta arrependida.", "ilustracao": { "personagem": "carlos" } },
+    { "tipo": "texto", "titulo": "Fiel nem sempre é exclusivo", "paragrafos": ["Numa pesquisa da Square, 1 em cada 3 clientes estava num \"relacionamento aberto\" com quem cuida do cabelo.", "A pesquisa ouviu adultos dos Estados Unidos e do Canadá."], "puxada": "E o que acontece depois?", "fonte": "Square, pesquisa com adultos (EUA e Canadá)" },
+    { "tipo": "texto", "titulo": "Na sua barbearia, muita gente volta", "paragrafos": ["Dos que experimentaram outro profissional, 61% se arrependeram.", "E 57% voltaram pro de antes.", "Entre os fiéis, 68% iam no mesmo profissional havia 3 anos ou mais."], "puxada": "Então como receber quem volta?", "fonte": "Square, pesquisa com adultos (EUA e Canadá)" },
+    { "tipo": "lista", "titulo": "4 jeitos de manter o cliente", "itens": [
+      { "termo": "Boas-vindas", "texto": "receba bem quem voltou, sem cobrança." },
+      { "termo": "Gosto", "texto": "lembre como cada um gosta do corte." },
+      { "termo": "Próximo", "texto": "facilite marcar o próximo corte." },
+      { "termo": "Horário", "texto": "cumpra o horário marcado." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "compara", "titulo": "Cliente que volta", "a": { "rotulo": "Com cobrança", "linhas": ["Pergunta onde ele foi", "Clima pesado", "Ele fica sem graça"] }, "b": { "rotulo": "Bem recebido", "linhas": ["Sorriso e cadeira", "Corte do jeito dele", "Marca o próximo"] } },
+    { "tipo": "tela", "tela": { "nome": "link" }, "frase": "No link do Fio, ele marca sozinho, a qualquer hora." },
+    { "tipo": "fecho", "frase": "Cliente volta quando é fácil voltar. O Fio deixa o horário a um link." }
+  ]
+}

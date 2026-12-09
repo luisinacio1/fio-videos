@@ -1,0 +1,462 @@
+{
+  "id": "2026-12-10-21h-marque-em-dupla",
+  "tipo": "dica",
+  "tema": "marque-em-dupla",
+  "titulo": "Vai levar o filho ou o amigo? Marque os dois de uma vez",
+  "legenda": "Vai levar o filho? Marque os dois juntos. ✂️\n\nSão 4 coisas pra lembrar antes de marcar:\n\n1. Marque dois horários seguidos, um atrás do outro, para ninguém esperar sem saber.\n2. Diga logo quem é cada um e o que cada um vai fazer, porque corte de criança e barba levam tempos diferentes.\n3. Se for a primeira vez do filho, avise ao barbeiro, que pode reservar um pouco mais de calma.\n4. Chegue com os dois na hora: se um atrasar, o outro também perde o horário.\n\nSalva pra usar na próxima ida.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQuem você já levou junto pro barbeiro?",
+  "falas": [
+    {
+      "texto": "Vai levar o filho? Marque os dois juntos."
+    },
+    {
+      "texto": "Uma marcação só resolve, se for do jeito certo."
+    },
+    {
+      "texto": "São quatro coisas pra lembrar antes de marcar."
+    },
+    {
+      "texto": "Salva esse vídeo pra usar na próxima ida."
+    },
+    {
+      "texto": "Primeira: marque dois horários seguidos."
+    },
+    {
+      "texto": "Um atrás do outro."
+    },
+    {
+      "texto": "Assim ninguém espera sem saber a hora de ser chamado."
+    },
+    {
+      "texto": "Vale pra pai e filho, ou pra dois amigos."
+    },
+    {
+      "texto": "Segunda: diga logo quem é cada um."
+    },
+    {
+      "texto": "E o que cada um vai fazer."
+    },
+    {
+      "texto": "Porque corte de criança e barba levam tempos diferentes."
+    },
+    {
+      "texto": "Com isso, o barbeiro já sabe quanto tempo reservar."
+    },
+    {
+      "texto": "Terceira: vai levar o filho pela primeira vez?"
+    },
+    {
+      "texto": "Avise ao barbeiro."
+    },
+    {
+      "texto": "Ele pode reservar um pouco mais de calma."
+    },
+    {
+      "texto": "Quarta: chegue com os dois na hora."
+    },
+    {
+      "texto": "Se um atrasar, o outro também perde o horário."
+    },
+    {
+      "texto": "Recapitulando: horários seguidos e quem é cada um."
+    },
+    {
+      "texto": "Se for a primeira vez, avisa. E chega com os dois na hora."
+    },
+    {
+      "texto": "Tudo isso começa na hora de marcar."
+    },
+    {
+      "texto": "Dois horários seguidos na mesma tarde é encaixe bom pro barbeiro, desde que a agenda esteja organizada."
+    },
+    {
+      "texto": "Na agenda do dia, ele vê os dois clientes um atrás do outro."
+    },
+    {
+      "texto": "É assim no link do Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, o dia e um horário livre."
+    },
+    {
+      "texto": "Coloca o nome, confirma, e já marca o próximo horário."
+    },
+    {
+      "texto": "Na agenda do dia, aparecem os dois, um atrás do outro."
+    },
+    {
+      "texto": "Quem não puder ir remarca pelo link, e você recebe o aviso."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Dois horários, um atrás do outro."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Quem você já levou junto pro barbeiro? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "horários",
+    "criança",
+    "barba",
+    "calma",
+    "atrasar",
+    "agenda"
+  ],
+  "ponte": "21",
+  "fio": "23",
+  "cenas": [
+    {
+      "tipo": "corte",
+      "de": "1",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "1:filho",
+          "estilo": "degrade-baixo",
+          "rotulo": "O filho"
+        },
+        {
+          "em": "1:juntos",
+          "estilo": "degrade-baixo",
+          "rotulo": "Os dois juntos"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "2:marcação",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Coisas pra lembrar",
+        "ao marcar."
+      ],
+      "destaque": [
+        "marcar."
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 4,
+        "em": "3:quatro"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "4:salva",
+        "rotulo": "Salva o vídeo",
+        "titulo": "4 coisas",
+        "texto": "pra usar ao marcar"
+      },
+      "reacoes": [
+        {
+          "em": "4:próxima",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "5",
+      "titulo": "Dois horários seguidos",
+      "passos": [
+        {
+          "em": "5:primeira",
+          "texto": "Um horário pro primeiro"
+        },
+        {
+          "em": "6:atrás",
+          "texto": "O seguinte, logo depois"
+        },
+        {
+          "em": "7:espera",
+          "texto": "Ninguém espera sem saber"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "8",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "8:pai",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "9",
+      "linhas": [
+        "Quem é",
+        "cada um."
+      ],
+      "destaque": [
+        "cada"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "compara",
+      "de": "11",
+      "esquerda": {
+        "titulo": "Criança",
+        "itens": [
+          "Leva um tempo"
+        ]
+      },
+      "direita": {
+        "titulo": "Barba",
+        "itens": [
+          "Leva outro tempo"
+        ]
+      },
+      "revela": [
+        "11:criança",
+        "11:barba"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "13",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "13:primeira",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "14:Avise",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "15",
+      "objeto": "cadeiraAntiga",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "15:calma",
+          "texto": "Um pouco mais de calma"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16",
+      "linhas": [
+        "Os dois",
+        "na hora."
+      ],
+      "destaque": [
+        "hora."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "17:atrasar",
+          "boca": "torta",
+          "sacode": true
+        },
+        {
+          "em": "17:perde",
+          "boca": "aberta"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "18",
+      "titulo": "Antes de marcar",
+      "passos": [
+        {
+          "em": "18:seguidos",
+          "texto": "Horários seguidos"
+        },
+        {
+          "em": "18:cada",
+          "texto": "Quem é cada um"
+        },
+        {
+          "em": "19:primeira",
+          "texto": "Avisar se é a primeira vez"
+        },
+        {
+          "em": "19:hora",
+          "texto": "Chegar com os dois na hora"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "20",
+      "objeto": "tesoura",
+      "fundo": "acento",
+      "etiquetas": [
+        {
+          "em": "20:marcar",
+          "texto": "Começa ao marcar"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "21",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "21:encaixe",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "23",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Pedro Alves",
+        "hora": "17:30",
+        "toques": {
+          "servico": "24:serviço",
+          "dia": "24:dia",
+          "horario": "24:livre",
+          "nome": "25:nome",
+          "confirmar": "25:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "24:serviço",
+          "texto": "Escolhe o serviço e o dia"
+        },
+        {
+          "em": "24:livre",
+          "texto": "Só aparece horário livre"
+        },
+        {
+          "em": "25:próximo",
+          "texto": "Marca o próximo em seguida"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "entrada": "subir",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "15:00",
+            "nome": "Pedro Alves",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "15:45",
+            "nome": "Davi Alves",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "16:30",
+            "nome": "José Prado",
+            "servico": "Barba"
+          }
+        ],
+        "destaque": {
+          "nome": "Davi Alves",
+          "em": "26:dois"
+        }
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "27",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "09:12",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "27:aviso",
+            "tipo": "cancelado",
+            "nome": "José Prado",
+            "quando": "seg 16:30"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "28",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "29:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "30"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "28:manda",
+      "ate": "29:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "29:monta",
+      "ate": "29:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

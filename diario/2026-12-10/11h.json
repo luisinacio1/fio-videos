@@ -1,0 +1,381 @@
+{
+  "id": "2026-12-10-11h-marcel-grateau-e-a-onda-marcel",
+  "tipo": "atracao-2d",
+  "tema": "marcel-grateau-e-a-onda-marcel",
+  "titulo": "Marcel Grateau e a onda que levava o nome dele",
+  "legenda": "Ele ondulou o cabelo com ferro quente. E o nome dele virou nome de penteado. 💈\n\nMarcel Grateau (1852-1936) é apontado como o inventor, na década de 1870, da técnica de ondular o cabelo conhecida como onda Marcel. Os relatos divergem sobre o ano: 1872 ou 1875. A técnica usa tenazes quentes de frisar para induzir um cacho. Nos anos 1920 o penteado ficou popular, muitas vezes junto com o corte bob, e Josephine Baker foi uma famosa adepta. Grateau se mudou para os Estados Unidos e recebeu uma patente de ferro de frisar em 1905 e outra, em 1918, para um modelo elétrico.\n\nFonte: verbete \"Marcel wave\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nE você, ondularia o cabelo assim?",
+  "falas": [
+    {
+      "texto": "Ele ondulou o cabelo com ferro quente."
+    },
+    {
+      "texto": "E o nome dele virou nome de penteado."
+    },
+    {
+      "texto": "A onda Marcel vem de um homem de verdade."
+    },
+    {
+      "texto": "Bora ver como isso começou."
+    },
+    {
+      "texto": "Marcel Grateau viveu de 1852 a 1936."
+    },
+    {
+      "texto": "Ele é apontado como o inventor da onda Marcel, na década de 1870."
+    },
+    {
+      "texto": "Os relatos divergem: uns dizem 1872, outros dizem 1875."
+    },
+    {
+      "texto": "Mas o método é o mesmo: tenazes quentes de frisar."
+    },
+    {
+      "texto": "O ferro esquenta, e o cabelo ganha cacho."
+    },
+    {
+      "texto": "O penteado parecia a onda feita com os dedos."
+    },
+    {
+      "texto": "Em inglês, finger wave. Mas era feito por outro método."
+    },
+    {
+      "texto": "Nos anos 1920, a onda Marcel ficou muito popular."
+    },
+    {
+      "texto": "Muitas vezes, junto com o corte bob."
+    },
+    {
+      "texto": "E Josephine Baker foi uma famosa adepta."
+    },
+    {
+      "texto": "Grateau se mudou para os Estados Unidos."
+    },
+    {
+      "texto": "Lá, recebeu a patente de um ferro de frisar, em 1905."
+    },
+    {
+      "texto": "E em 1918, veio outra patente: a de um modelo elétrico."
+    },
+    {
+      "texto": "Do ferro quente ao elétrico, o nome dele ficou no penteado."
+    },
+    {
+      "texto": "A onda Marcel tomava um bom pedaço da tarde de cada cliente."
+    },
+    {
+      "texto": "Pro horário não encavalar, o link só mostra o que está livre."
+    },
+    {
+      "texto": "Esse link é do Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Você bloqueia o que está fechado, e esse horário some do link."
+    },
+    {
+      "texto": "O cliente só vê os livres, escolhe e confirma."
+    },
+    {
+      "texto": "No seu celular, chega o aviso: novo agendamento."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Horário bloqueado, sem encavalar."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "E você, ondularia o cabelo assim? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "inventor",
+    "tenazes",
+    "cacho",
+    "finger",
+    "patente",
+    "bloqueia"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "ano": "1870",
+      "reacoes": [
+        {
+          "em": "1:ferro",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "O nome dele",
+        "virou penteado."
+      ],
+      "destaque": [
+        "penteado."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "objeto",
+      "de": "3",
+      "objeto": "pente",
+      "fundo": "acento",
+      "etiquetas": [
+        {
+          "em": "3:onda",
+          "texto": "A onda Marcel"
+        },
+        {
+          "em": "3:homem",
+          "texto": "De um homem de verdade"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "5",
+      "marcos": [
+        {
+          "em": "5",
+          "ano": "1852",
+          "texto": "Nasce Marcel Grateau",
+          "objeto": "navalha"
+        },
+        {
+          "em": "6:inventor",
+          "ano": "1870",
+          "texto": "Inventa a onda Marcel",
+          "objeto": "tesoura"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "7",
+      "linhas": [
+        "Relatos divergem:",
+        "1872 ou 1875."
+      ],
+      "destaque": [
+        "divergem:"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "8",
+      "titulo": "A onda Marcel",
+      "passos": [
+        {
+          "em": "8:tenazes",
+          "texto": "Tenazes quentes de frisar"
+        },
+        {
+          "em": "9:ferro",
+          "texto": "O ferro esquenta"
+        },
+        {
+          "em": "9:cacho",
+          "texto": "O cabelo ganha cacho"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "10",
+      "esquerda": {
+        "titulo": "Onda Marcel",
+        "itens": [
+          "Tenazes quentes"
+        ]
+      },
+      "direita": {
+        "titulo": "Finger wave",
+        "itens": [
+          "Feita com os dedos"
+        ]
+      },
+      "revela": [
+        "10:penteado",
+        "10:dedos"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "Anos 1920:",
+        "muito popular."
+      ],
+      "destaque": [
+        "popular."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "13",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "ano": "1920",
+      "reacoes": [
+        {
+          "em": "14:Josephine",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "15",
+      "marcos": [
+        {
+          "em": "15",
+          "ano": "EUA",
+          "texto": "Grateau se muda pra lá",
+          "objeto": "navalha"
+        },
+        {
+          "em": "16:patente",
+          "ano": "1905",
+          "texto": "Patente do ferro de frisar",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "17:elétrico",
+          "ano": "1918",
+          "texto": "Patente do modelo elétrico",
+          "objeto": "maquina"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "18",
+      "linhas": [
+        "O nome dele",
+        "ficou no penteado."
+      ],
+      "destaque": [
+        "penteado."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "mensagens": [
+        {
+          "em": "20:encavalar",
+          "de": "Diego",
+          "texto": "Tem horário às 15h?"
+        }
+      ],
+      "olhaCelular": "20:encavalar",
+      "reacoes": [
+        {
+          "em": "19:tarde",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Bia Souza",
+        "hora": "15:10",
+        "toques": {
+          "servico": "21:agenda",
+          "dia": "22:bloqueia",
+          "horario": "22:link",
+          "confirmar": "23:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "22:bloqueia",
+          "texto": "Bloqueou? Some do link"
+        },
+        {
+          "em": "23:livres",
+          "texto": "Só horário livre aparece"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "15:12",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:aviso",
+            "tipo": "novo",
+            "nome": "Bia Souza",
+            "servico": "Corte masculino",
+            "quando": "ter 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

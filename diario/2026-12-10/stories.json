@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Lembretes",
+      "quadros": [
+        { "tipo": "dor", "titulo": "Cliente das 15h esqueceu. Cadeira vazia e ninguém avisou.", "destaque": "esqueceu", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "Às 18h, o Fio mostra quem lembrar amanhã. A mensagem já vem pronta.", "destaque": "mensagem já vem pronta", "tela": { "nome": "lembretes" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Amanhã seu lembrete já pode estar pronto.", "destaque": "lembrete" }
+      ]
+    }
+  ]
+}

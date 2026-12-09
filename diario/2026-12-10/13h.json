@@ -1,0 +1,462 @@
+{
+  "id": "2026-12-10-13h-cabelo-visivel-esta-morto",
+  "tipo": "curiosidade",
+  "tema": "cabelo-visivel-esta-morto",
+  "titulo": "O cabelo que você vê já está morto",
+  "legenda": "O barbeiro corta cabelo morto. Sério. 💈\n\nO cabelo é feito principalmente de proteínas chamadas queratinas. A parte visível, a haste, não tem atividade bioquímica e é considerada morta. Por isso cortar não dói. Cada fio é formado por três partes: medula, córtex e cutícula, e o diâmetro do cabelo humano vai de 0,017 a 0,18 milímetro.\n\nFonte: verbete \"Hair\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já tinha ouvido falar disso?",
+  "falas": [
+    {
+      "texto": "O barbeiro corta cabelo morto. Sério."
+    },
+    {
+      "texto": "Calma, não dói nada. E tem um motivo."
+    },
+    {
+      "texto": "Quando você corta o cabelo, ele nem sente."
+    },
+    {
+      "texto": "Porque a parte que você vê já está morta."
+    },
+    {
+      "texto": "Vamos por partes, que essa é boa."
+    },
+    {
+      "texto": "Primeiro: do que o cabelo é feito?"
+    },
+    {
+      "texto": "Principalmente de proteínas chamadas queratinas."
+    },
+    {
+      "texto": "Guarda esse nome: queratinas."
+    },
+    {
+      "texto": "Agora olha o fio. A parte que você vê tem nome: haste."
+    },
+    {
+      "texto": "A haste é a parte visível do cabelo."
+    },
+    {
+      "texto": "E ela não tem atividade bioquímica nenhuma."
+    },
+    {
+      "texto": "Por isso a ciência considera a haste morta."
+    },
+    {
+      "texto": "Ou seja: o cabelo que você vê já está morto."
+    },
+    {
+      "texto": "Mas tem mais. Cada fio é formado por três partes."
+    },
+    {
+      "texto": "Uma se chama medula."
+    },
+    {
+      "texto": "Outra, córtex."
+    },
+    {
+      "texto": "E a última, cutícula."
+    },
+    {
+      "texto": "E o tamanho? O diâmetro vai de 0,017 a 0,18 milímetro."
+    },
+    {
+      "texto": "Ou seja: tem fio bem fininho e tem fio mais grosso. Cada cabeça é de um jeito."
+    },
+    {
+      "texto": "Resumindo: o cabelo é feito de queratina, e a parte que você vê já está morta."
+    },
+    {
+      "texto": "O fio cortado não sente nada. Já o barbeiro sente o celular apitando no meio do corte."
+    },
+    {
+      "texto": "O aviso chega na tela bloqueada, e você vê quando puder."
+    },
+    {
+      "texto": "Quem faz isso é o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca pelo link e vê só os horários livres."
+    },
+    {
+      "texto": "Ninguém te chama no meio do corte, e a conversa segue."
+    },
+    {
+      "texto": "Quando alguém marca, o aviso chega na tela bloqueada do seu celular."
+    },
+    {
+      "texto": "Dá pra ver o nome, o serviço e o horário num olhar."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O aviso chega sem parar o corte."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você já sabia que o cabelo que a gente vê está morto? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "queratinas",
+    "haste",
+    "medula",
+    "córtex",
+    "cutícula",
+    "celular"
+  ],
+  "ponte": "21",
+  "fio": "23",
+  "cenas": [
+    {
+      "tipo": "objeto",
+      "de": "1",
+      "objeto": "tesoura",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "1:cabelo",
+          "texto": "Cabelo morto?"
+        },
+        {
+          "em": "1:sério",
+          "texto": "Sério"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "2:calma",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "2:dói",
+          "boca": "aberta"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "O fio",
+        "nem sente."
+      ],
+      "destaque": [
+        "nem"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "corte",
+      "de": "4",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "4:parte",
+          "estilo": "social",
+          "rotulo": "A parte que você vê"
+        },
+        {
+          "em": "4:morta",
+          "estilo": "social",
+          "rotulo": "Já está morta"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "5",
+      "linhas": [
+        "Vamos por",
+        "partes."
+      ],
+      "destaque": [
+        "partes."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "6",
+      "titulo": "Do que o cabelo é feito",
+      "passos": [
+        {
+          "em": "7:proteínas",
+          "texto": "Proteínas"
+        },
+        {
+          "em": "7:queratinas",
+          "texto": "Chamadas queratinas"
+        },
+        {
+          "em": "8:guarda",
+          "texto": "Guarda o nome"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "9:haste",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "10",
+      "titulo": "A haste",
+      "passos": [
+        {
+          "em": "10:visível",
+          "texto": "A parte visível"
+        },
+        {
+          "em": "11:atividade",
+          "texto": "Sem atividade bioquímica"
+        },
+        {
+          "em": "12:morta",
+          "texto": "Considerada morta"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "13",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "13:vê",
+          "estilo": "topete",
+          "rotulo": "O que você vê"
+        },
+        {
+          "em": "13:morto",
+          "estilo": "topete",
+          "rotulo": "Já está morto"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "Partes",
+        "em cada fio."
+      ],
+      "destaque": [
+        "Partes"
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 3,
+        "em": "14:três"
+      }
+    },
+    {
+      "tipo": "passos",
+      "de": "15",
+      "titulo": "As 3 partes",
+      "passos": [
+        {
+          "em": "15:medula",
+          "texto": "Medula"
+        },
+        {
+          "em": "16:córtex",
+          "texto": "Córtex"
+        },
+        {
+          "em": "17:cutícula",
+          "texto": "Cutícula"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "18",
+      "linhas": [
+        "De 0,017",
+        "a 0,18 mm."
+      ],
+      "destaque": [
+        "0,017"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "compara",
+      "de": "19",
+      "esquerda": {
+        "titulo": "Fio fino",
+        "itens": [
+          "0,017 mm"
+        ]
+      },
+      "direita": {
+        "titulo": "Fio grosso",
+        "itens": [
+          "0,18 mm"
+        ]
+      },
+      "revela": [
+        "19:fininho",
+        "19:grosso"
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "20",
+      "objeto": "tesoura",
+      "fundo": "acento",
+      "etiquetas": [
+        {
+          "em": "20:queratina",
+          "texto": "Queratina"
+        },
+        {
+          "em": "20:morta",
+          "texto": "A parte que você vê: morta"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "21",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "mensagens": [
+        {
+          "em": "21:celular",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        },
+        {
+          "em": "21:corte",
+          "de": "Lucas",
+          "texto": "E amanhã?"
+        }
+      ],
+      "olhaCelular": "21:apitando",
+      "reacoes": [
+        {
+          "em": "21:celular",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "23",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Bia Souza",
+        "hora": "11:20",
+        "toques": {
+          "servico": "24:marca",
+          "dia": "24:link",
+          "horario": "24:livres",
+          "confirmar": "25:segue"
+        }
+      },
+      "frases": [
+        {
+          "em": "23:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "24:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "25:chama",
+          "texto": "Ninguém te chama no meio do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "11:21",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "26:aviso",
+            "tipo": "novo",
+            "nome": "Bia Souza",
+            "servico": "Corte masculino",
+            "quando": "ter 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "27",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "27:olhar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "28",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "29:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "30"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "28:manda",
+      "ate": "29:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "29:monta",
+      "ate": "29:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}
