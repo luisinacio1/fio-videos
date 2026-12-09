@@ -1,0 +1,40 @@
+{
+  "id": "robo-4-e-se-errar",
+  "titulo": "E se o seu robô marcar errado?",
+  "legenda": "E se o seu robô marcar errado? O Fio não deixa.\n\nAs regras que o robô não quebra: só horário livre, no máximo 3 agendamentos futuros por telefone e nada de cancelar ou remarcar a menos de 2 horas. E a chave é do barbeiro: ele gera em Configurações, Robô de agendamento, e apaga quando quiser.\n\nFaz robô de agendamento? Chama no direct que a gente te passa as instruções.\n\nQual regra seu cliente barbeiro mais pede?\n\n#agenteia #automacao #chatbot #whatsappbusiness #ia",
+  "falas": [
+    { "texto": "E se o seu robô marcar errado?" },
+    { "texto": "Seu cliente barbeiro vai perguntar isso. E tem resposta." },
+    { "texto": "Primeiro: o robô só marca em horário livre." },
+    { "texto": "Segundo: no máximo três agendamentos futuros por telefone." },
+    { "texto": "Terceiro: nada de cancelar ou remarcar a menos de duas horas." },
+    { "texto": "E quem gera a chave do robô é o barbeiro. Ele apaga quando quiser." },
+    { "texto": "O barbeiro fica no controle. E você tem a resposta pronta." },
+    { "pausa": 0.3, "texto": "Fio. A agenda com regras que o robô respeita." },
+    { "texto": "Faz robô de agendamento? Chama no direct que a gente te passa as instruções." },
+    { "texto": "Qual regra seu cliente barbeiro mais pede? Conta aqui." }
+  ],
+  "chaves": ["errado", "resposta", "chave", "controle"],
+  "virada": "3",
+  "cenas": [
+    { "tipo": "sala", "de": "1", "personagem": "matheus",
+      "pensamento": { "em": "1:errado", "rotulo": "Pergunta", "titulo": "E se o robô errar?" },
+      "reacoes": [
+        { "em": "1:errado", "boca": "torta", "olhar": "cima" },
+        { "em": "2:resposta", "boca": "sorriso", "olhar": "frente" }
+      ] },
+    { "tipo": "passos", "de": "3", "titulo": "Regras do robô", "passos": [
+      { "em": "3", "texto": "Só horário livre" },
+      { "em": "4:máximo", "texto": "Até 3 futuros por telefone" },
+      { "em": "5:cancelar", "texto": "Nada a menos de 2 horas" }
+    ] },
+    { "tipo": "texto", "de": "6", "linhas": ["A chave é", "do barbeiro."], "destaque": ["barbeiro."], "fundo": "acento" },
+    { "tipo": "barbearia", "de": "7", "barbeiro": "rafa", "cliente": "bia",
+      "reacoes": [{ "em": "7:controle", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "final", "de": "8", "chamada": "Chama no direct", "subchamada": "a gente te passa as instruções" }
+  ],
+  "extras": [
+    { "tipo": "selo", "texto": "Apaga quando quiser", "em": "6:apaga", "ate": "6:fim", "cor": "escuro" },
+    { "tipo": "selo", "texto": "Barbeiro no controle", "em": "7:controle", "ate": "7:fim", "cor": "ok" }
+  ]
+}

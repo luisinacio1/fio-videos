@@ -1,0 +1,38 @@
+{
+  "id": "robo-3-chuta-ou-marca",
+  "titulo": "Seu robô marca ou só chuta?",
+  "legenda": "Seu robô marca horário ou só chuta?\n\nRobô sem agenda responde qualquer horário, marca dois clientes juntos e o barbeiro arruma na mão. Ligado na agenda do Fio, ele vê os horários livres, marca só se ainda estiver livre e remarca e cancela o que ele mesmo marcou.\n\nFaz robô de agendamento? Chama no direct que a gente te passa as instruções.\n\nO seu robô olha a agenda antes de marcar?\n\n#agenteia #automacao #chatbot #whatsappbusiness #ia",
+  "falas": [
+    { "texto": "Seu robô marca horário ou só chuta?" },
+    { "texto": "Tem robô que responde: pode vir às três! Sem olhar agenda nenhuma." },
+    { "texto": "Aí chegam dois clientes no mesmo horário." },
+    { "texto": "E o barbeiro arruma tudo na mão." },
+    { "texto": "Agora, o seu robô pode ligar na agenda do barbeiro, no Fio." },
+    { "texto": "Sem agenda: chuta, marca dois juntos e o barbeiro arruma." },
+    { "texto": "Com o Fio: vê os horários livres e marca só se estiver livre." },
+    { "texto": "E ainda remarca e cancela o que ele mesmo marcou." },
+    { "pausa": 0.3, "texto": "Fio. A agenda que o seu robô enxerga." },
+    { "texto": "Faz robô de agendamento? Chama no direct que a gente te passa as instruções." },
+    { "texto": "O seu robô olha a agenda antes de marcar? Comenta aí." }
+  ],
+  "chaves": ["chuta", "mesmo", "mão", "enxerga"],
+  "virada": "5",
+  "cenas": [
+    { "tipo": "texto", "de": "1", "linhas": ["Seu robô marca", "ou só chuta?"], "destaque": ["chuta?"], "fundo": "acento" },
+    { "tipo": "barbearia", "de": "2", "barbeiro": "juninho", "cliente": "davi",
+      "mensagens": [
+        { "em": "2:responde", "de": "Robô", "texto": "Pode vir às 15:00!" },
+        { "em": "3:dois", "de": "Robô", "texto": "Pode vir às 15:00!" }
+      ],
+      "olhaCelular": "3:mesmo",
+      "reacoes": [{ "em": "3:mesmo", "boca": "torta", "sacode": true }] },
+    { "tipo": "texto", "de": "4", "linhas": ["E o barbeiro", "arruma na mão."], "destaque": ["mão."], "fundo": "claro" },
+    { "tipo": "cidade", "de": "5", "sentido": "ida" },
+    { "tipo": "compara", "de": "6",
+      "esquerda": { "titulo": "Sem agenda", "itens": ["Chuta o horário", "Marca dois juntos", "Arruma na mão"] },
+      "direita": { "titulo": "Com o Fio", "itens": ["Vê os livres", "Marca só se livre", "Remarca e cancela"] },
+      "vencedor": "direita",
+      "revela": ["6:chuta", "6:juntos", "6:arruma", "7:livres", "7:marca", "8:remarca"] },
+    { "tipo": "final", "de": "9", "chamada": "Chama no direct", "subchamada": "a gente te passa as instruções" }
+  ]
+}

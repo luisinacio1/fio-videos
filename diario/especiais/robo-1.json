@@ -1,0 +1,48 @@
+{
+  "id": "robo-1-marca-de-verdade",
+  "titulo": "Seu robô marca de verdade?",
+  "legenda": "Você faz robô de WhatsApp pra barbearia? Responder é fácil. Marcar de verdade é outra história.\n\nAgora o seu robô marca direto na agenda do barbeiro no Fio: vê serviços, preços e horários livres, marca só se o horário ainda estiver livre, e remarca e cancela o que ele mesmo marcou.\n\nFaz robô de agendamento? Chama no direct que a gente te passa as instruções.\n\nHoje o seu robô marca ou só responde?\n\n#agenteia #automacao #chatbot #whatsappbusiness #barbearia",
+  "falas": [
+    { "texto": "Você faz robô de WhatsApp pra barbearia?" },
+    { "texto": "O cliente pede horário, e o seu robô responde rapidinho." },
+    { "texto": "Mas responder é fácil. Marcar de verdade é outra história." },
+    { "texto": "Agora o seu robô marca direto na agenda do barbeiro, no Fio." },
+    { "texto": "Ele vê os serviços, os preços e os horários livres do dia." },
+    { "texto": "Marca só se o horário ainda estiver livre." },
+    { "texto": "E também remarca e cancela o que ele mesmo marcou." },
+    { "pausa": 0.3, "texto": "Fio. A agenda onde o seu robô marca de verdade." },
+    { "texto": "Faz robô de agendamento? Chama no direct que a gente te passa as instruções." },
+    { "texto": "Hoje o seu robô marca ou só responde? Conta aqui." }
+  ],
+  "chaves": ["robô", "verdade", "preços", "livre", "cancela"],
+  "virada": "4",
+  "cenas": [
+    { "tipo": "barbearia", "de": "1", "barbeiro": "juninho", "cliente": "matheus",
+      "mensagens": [
+        { "em": "2:pede", "de": "Diego", "texto": "Tem horário amanhã?" },
+        { "em": "2:responde", "de": "Robô", "texto": "Tenho às 10:00 e às 15:00!" }
+      ],
+      "olhaCelular": "2:robô",
+      "reacoes": [
+        { "em": "1:robô", "boca": "aberta", "olhar": "frente" },
+        { "em": "2:rapidinho", "boca": "sorriso", "olhar": "celular" }
+      ] },
+    { "tipo": "texto", "de": "3", "linhas": ["Responder é fácil.", "Marcar de verdade?"], "destaque": ["Marcar"], "fundo": "escuro" },
+    { "tipo": "app", "de": "4", "tela": { "nome": "agenda", "destaque": { "nome": "Diego Souza", "em": "4:agenda" },
+      "clientes": [
+        { "hora": "09:00", "nome": "Bruno Almeida", "servico": "Corte masculino" },
+        { "hora": "10:00", "nome": "Diego Souza", "servico": "Corte + barba" },
+        { "hora": "14:00", "nome": "Lucas Rocha", "servico": "Barba" }
+      ] } },
+    { "tipo": "texto", "de": "6", "linhas": ["Só marca se", "ainda estiver livre."], "destaque": ["livre."], "fundo": "acento" },
+    { "tipo": "barbearia", "de": "7", "barbeiro": "rafa", "cliente": "carlos",
+      "reacoes": [{ "em": "7:remarca", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "final", "de": "8", "chamada": "Chama no direct", "subchamada": "a gente te passa as instruções" }
+  ],
+  "extras": [
+    { "tipo": "selo", "texto": "Serviços e preços", "em": "5:serviços", "ate": "5:fim", "cor": "escuro" },
+    { "tipo": "selo", "texto": "Horários livres", "em": "5:livres", "ate": "5:fim", "cor": "ok" },
+    { "tipo": "zap", "em": "7:remarca", "ate": "7:fim", "de": "Robô", "texto": "Remarcado para 16:00." },
+    { "tipo": "zap", "em": "7:cancela", "ate": "7:fim", "de": "Robô", "texto": "Prontinho, cancelado." }
+  ]
+}

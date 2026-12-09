@@ -1,0 +1,42 @@
+{
+  "id": "robo-5-tres-passos",
+  "titulo": "Três passos pro seu robô marcar",
+  "legenda": "Três passos pro seu robô marcar na agenda do barbeiro.\n\n1. O barbeiro gera a chave no Fio, em Configurações, Robô de agendamento. 2. O seu robô consulta os serviços e os horários livres. 3. O robô marca, remarca e cancela direto na agenda. Você cobra pelo seu robô, do seu jeito, e o barbeiro paga o plano do Fio. O robô funciona no teste grátis ou no plano pago.\n\nFaz robô de agendamento? Chama no direct que a gente te passa as instruções.\n\nComo você cobra pelo seu robô hoje?\n\n#agenteia #automacao #chatbot #whatsappbusiness #ia",
+  "falas": [
+    { "texto": "Três passos pro seu robô marcar de verdade." },
+    { "texto": "Um: o barbeiro gera a chave nas configurações do Fio." },
+    { "texto": "Dois: o seu robô consulta os serviços e os horários livres." },
+    { "texto": "Três: o robô marca, remarca e cancela direto na agenda." },
+    { "texto": "E o dinheiro? Você cobra pelo seu robô, do seu jeito." },
+    { "texto": "O barbeiro paga o plano do Fio. Cada um no seu." },
+    { "texto": "E o robô funciona no teste grátis ou no plano pago." },
+    { "pausa": 0.3, "texto": "Fio. A agenda pronta pro seu robô." },
+    { "texto": "Faz robô de agendamento? Chama no direct que a gente te passa as instruções." },
+    { "texto": "Como você cobra pelo seu robô hoje? Conta aqui." }
+  ],
+  "chaves": ["chave", "consulta", "dinheiro", "jeito", "grátis"],
+  "virada": "2",
+  "cenas": [
+    { "tipo": "cidade", "de": "1", "sentido": "ida" },
+    { "tipo": "apresentaFio", "de": "2",
+      "tela": { "nome": "agenda", "destaque": { "nome": "Diego Souza", "em": "4:marca" },
+        "clientes": [
+          { "hora": "09:00", "nome": "Bruno Almeida", "servico": "Corte masculino" },
+          { "hora": "10:00", "nome": "Diego Souza", "servico": "Corte + barba" },
+          { "hora": "14:00", "nome": "Lucas Rocha", "servico": "Barba" }
+        ] },
+      "frases": [
+        { "em": "2:chave", "texto": "Barbeiro gera a chave" },
+        { "em": "3:livres", "texto": "Robô vê os horários livres" },
+        { "em": "4:marca", "texto": "Marca, remarca e cancela" }
+      ] },
+    { "tipo": "texto", "de": "5", "linhas": ["Você cobra", "pelo seu robô."], "destaque": ["robô."], "fundo": "escuro" },
+    { "tipo": "sala", "de": "6", "personagem": "rafa",
+      "reacoes": [{ "em": "6:paga", "boca": "sorriso", "olhar": "frente" }] },
+    { "tipo": "final", "de": "8", "chamada": "Chama no direct", "subchamada": "a gente te passa as instruções" }
+  ],
+  "extras": [
+    { "tipo": "selo", "texto": "Barbeiro paga o Fio", "em": "6:paga", "ate": "6:fim", "cor": "ok" },
+    { "tipo": "selo", "texto": "Teste grátis ou plano pago", "em": "7:funciona", "ate": "7:fim", "cor": "escuro" }
+  ]
+}

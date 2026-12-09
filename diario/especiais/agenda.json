@@ -1,0 +1,8 @@
+{
+  "sobre": "Vídeos especiais, além dos 5 do dia. A rotina diária faz o especial marcado para o DIA dela e publica no horário indicado (veja o passo 5b da ROTINA). Roteiros aprovados: não mude o texto.",
+  "dias": {
+    "2026-12-11": { "hora": "20h", "roteiro": "diario/especiais/robo-3.json" },
+    "2026-12-12": { "hora": "20h", "roteiro": "diario/especiais/robo-4.json" },
+    "2026-12-13": { "hora": "20h", "roteiro": "diario/especiais/robo-5.json" }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "robo-2-madrugada",
+  "titulo": "Seu robô marcando de madrugada",
+  "legenda": "Seu cliente barbeiro quer o robô marcando de madrugada? Agora dá.\n\nDuas da manhã, chega mensagem. O seu robô consulta os horários livres na agenda do Fio, o cliente escolhe e o robô já marca. De manhã o barbeiro vê o aviso de novo agendamento.\n\nFaz robô de agendamento? Chama no direct que a gente te passa as instruções.\n\nSeus clientes recebem mensagem de madrugada?\n\n#agenteia #automacao #chatbot #whatsappbusiness #ia",
+  "falas": [
+    { "texto": "Seu cliente barbeiro quer o robô marcando de madrugada?" },
+    { "texto": "Duas da manhã. O barbeiro dormindo, e chega mensagem." },
+    { "texto": "Seu robô responde e consulta os horários livres na agenda do Fio." },
+    { "texto": "O cliente escolhe, e o robô já marca." },
+    { "texto": "E o barbeiro continua dormindo." },
+    { "texto": "De manhã, chega o aviso: novo agendamento." },
+    { "texto": "O horário já está na agenda dele, certinho." },
+    { "pausa": 0.3, "texto": "Fio. A agenda que o seu robô marca de madrugada." },
+    { "texto": "Faz robô de agendamento? Chama no direct que a gente te passa as instruções." },
+    { "texto": "Seus clientes recebem mensagem de madrugada? Conta aqui." }
+  ],
+  "chaves": ["madrugada", "dormindo", "livres", "marca", "certinho"],
+  "virada": "6",
+  "cenas": [
+    { "tipo": "quarto", "de": "1", "personagem": "juninho", "hora": "02:00", "placa": "FECHADO", "comecaNoRelogio": true,
+      "celularAcende": "2:mensagem",
+      "reacoes": [{ "em": "2:mensagem", "olhar": "celular" }] },
+    { "tipo": "texto", "de": "3:consulta", "linhas": ["Ele vê só os", "horários livres."], "destaque": ["livres."], "fundo": "escuro" },
+    { "tipo": "quarto", "de": "4", "personagem": "juninho", "hora": "02:01", "placa": "FECHADO", "amanhece": "6:manhã",
+      "reacoes": [{ "em": "6:aviso", "acorda": true, "boca": "sorriso", "olhar": "celular" }] },
+    { "tipo": "app", "de": "6:aviso", "tela": { "nome": "bloqueio", "hora": "08:00", "data": "segunda-feira, 2 de novembro",
+      "avisos": [{ "em": "6:novo", "tipo": "novo", "nome": "Diego Souza", "servico": "Corte masculino", "quando": "seg 02/11 às 09:00" }] } },
+    { "tipo": "final", "de": "8", "chamada": "Chama no direct", "subchamada": "a gente te passa as instruções" }
+  ],
+  "extras": [
+    { "tipo": "zap", "em": "2:mensagem", "ate": "2:fim", "de": "Diego", "texto": "Tem horário hoje às 9h?" },
+    { "tipo": "zap", "em": "3:responde", "ate": "3:fim", "de": "Robô da barbearia", "texto": "Tenho às 9:00 e às 10:30. Qual prefere?" },
+    { "tipo": "zap", "em": "4:escolhe", "ate": "4:marca", "de": "Diego", "texto": "9:00!" },
+    { "tipo": "zap", "em": "4:marca", "ate": "5:fim", "de": "Robô da barbearia", "texto": "Marcado! Hoje às 9:00." }
+  ]
+}

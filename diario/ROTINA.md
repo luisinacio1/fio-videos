@@ -178,6 +178,22 @@ node scripts/motor/publicar.mjs $DIA 21h:diario/$DIA/21h.json
 - `horário já passou`: aquele horário ficou para trás (acontece quando o GitHub atrasa muito e `DIA` é hoje). Não
   tente outro horário; só conte no resumo.
 
+### 5b. Especial do dia (se houver)
+
+Abra `diario/especiais/agenda.json`. Se `dias` tiver uma entrada para `$DIA`, faça esse vídeo **além** dos 5 do dia
+(vale também quando existe `reels-prontos.txt`). O roteiro já foi aprovado pelo dono: **não mude o texto**, só corrija se
+o motor acusar `✗`. Troque `$DIA`, `<roteiro>`, `<hora>` e `<id>` pelos valores reais (o `<id>` é o campo `id` do
+roteiro):
+
+1. `node scripts/motor/fazer.mjs <roteiro> --so-voz` (confere e gera a voz).
+2. Em segundo plano, como os outros vídeos:
+   `nohup sh -c 'node scripts/motor/fazer.mjs <roteiro> --quadros; echo "FIM: código $?"' > out/log-especial.txt 2>&1 < /dev/null &`
+   e `echo $! > out/pid-especial.txt`; espere como em "Como esperar um trabalho em segundo plano".
+3. Abra os quadros em `out/motor/<id>/` (em lotes) e confira o padrão de qualidade.
+4. Publique no horário da agenda: `node scripts/motor/publicar.mjs $DIA <hora>:<roteiro>`.
+
+No resumo, diga qual especial saiu (ou por que não saiu).
+
 ### 6. Stories
 
 Igual a antes (veja "Stories do dia" no GUIA):
