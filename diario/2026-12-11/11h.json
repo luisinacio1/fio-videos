@@ -1,0 +1,437 @@
+{
+  "id": "2026-12-11-11h-sweeney-todd-lenda-de-fleet-street",
+  "tipo": "atracao-2d",
+  "tema": "sweeney-todd-lenda-de-fleet-street",
+  "titulo": "Sweeney Todd: o barbeiro de Fleet Street que nasceu num folhetim",
+  "legenda": "O barbeiro mais assustador da história nunca existiu? 💈\n\nSweeney Todd apareceu pela primeira vez no folhetim popular The String of Pearls, publicado em 1846 e 1847. Provavelmente foi escrito por James Malcolm Rymer, mas Thomas Peckett Prest também já recebeu o crédito. A história é chamada de lenda londrina, e os estudiosos contestam com força que Todd tenha sido uma pessoa real. Na história, a barbearia ficava no número 186 da Fleet Street, ao lado da igreja de St. Dunstan. Virou peça de teatro em 1847, musical na Broadway em 1979 e filme de Tim Burton em 2007.\n\nFonte: verbete \"Sweeney Todd\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual lenda de barbearia você conhece? Conta aqui.",
+  "falas": [
+    {
+      "texto": "O barbeiro mais assustador da história nunca existiu?"
+    },
+    {
+      "texto": "Sweeney Todd. Você já ouviu esse nome."
+    },
+    {
+      "texto": "Tem peça, tem musical e tem filme."
+    },
+    {
+      "texto": "Mas e se ele nunca tiver existido?"
+    },
+    {
+      "texto": "Bora ver como essa lenda nasceu."
+    },
+    {
+      "texto": "Tudo começou num folhetim, que é uma história contada em capítulos."
+    },
+    {
+      "texto": "A história se chamava The String of Pearls."
+    },
+    {
+      "texto": "Era um folhetim popular, publicado em 1846 e 1847."
+    },
+    {
+      "texto": "E foi ali que Sweeney Todd apareceu pela primeira vez."
+    },
+    {
+      "texto": "Quem escreveu? Provavelmente James Malcolm Rymer."
+    },
+    {
+      "texto": "Mas Thomas Peckett Prest também já recebeu o crédito."
+    },
+    {
+      "texto": "Ou seja: nem o autor é certo."
+    },
+    {
+      "texto": "E o barbeiro? A história é chamada de lenda londrina."
+    },
+    {
+      "texto": "Os estudiosos contestam com força que Todd tenha sido gente de verdade."
+    },
+    {
+      "texto": "Na história, a barbearia ficava no número 186 da Fleet Street, em Londres."
+    },
+    {
+      "texto": "Ao lado da igreja de St. Dunstan."
+    },
+    {
+      "texto": "Um endereço tão certinho que parece real. Mas é lenda."
+    },
+    {
+      "texto": "Em 1847, a história virou peça de teatro."
+    },
+    {
+      "texto": "Em 1979, o musical de Stephen Sondheim e Hugh Wheeler estreou na Broadway."
+    },
+    {
+      "texto": "E em 2007, Tim Burton levou o musical ao cinema."
+    },
+    {
+      "texto": "Um barbeiro que talvez nunca tenha existido, e que virou teatro, musical e filme."
+    },
+    {
+      "texto": "Na lenda, o cliente entra e não sai."
+    },
+    {
+      "texto": "Na vida real, o problema é outro: o cliente marca e simplesmente não aparece."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Quem já foi avisado fica marcado na lista."
+    },
+    {
+      "texto": "E o cliente marca sozinho, pelo link, vendo só os horários livres."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A lista de quem lembrar, já pronta."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual lenda de barbearia você conhece? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "lenda",
+    "folhetim",
+    "Fleet",
+    "musical",
+    "lembretes",
+    "monta"
+  ],
+  "ponte": "22",
+  "fio": "24",
+  "cenas": [
+    {
+      "tipo": "objeto",
+      "de": "1",
+      "objeto": "navalha",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "1:assustador",
+          "texto": "O mais assustador"
+        },
+        {
+          "em": "2:sweeney",
+          "texto": "Sweeney Todd"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "3",
+      "titulo": "Sweeney Todd virou",
+      "passos": [
+        {
+          "em": "3:peça",
+          "texto": "Peça"
+        },
+        {
+          "em": "3:musical",
+          "texto": "Musical"
+        },
+        {
+          "em": "3:filme",
+          "texto": "Filme"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "E se ele nunca",
+        "existiu?"
+      ],
+      "destaque": [
+        "nunca"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "cidade",
+      "de": "5",
+      "sentido": "ida"
+    },
+    {
+      "tipo": "texto",
+      "de": "6",
+      "linhas": [
+        "Folhetim:",
+        "história em capítulos."
+      ],
+      "destaque": [
+        "Folhetim:"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "7",
+      "marcos": [
+        {
+          "em": "7",
+          "ano": "1846",
+          "texto": "The String of Pearls",
+          "objeto": "navalha"
+        },
+        {
+          "em": "8:fim",
+          "ano": "1847",
+          "texto": "O folhetim segue",
+          "objeto": "pente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "10",
+      "titulo": "Quem escreveu?",
+      "passos": [
+        {
+          "em": "10",
+          "texto": "Provavelmente Rymer"
+        },
+        {
+          "em": "11:Prest",
+          "texto": "Prest também levou o crédito"
+        },
+        {
+          "em": "12:autor",
+          "texto": "Nem o autor é certo"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "13",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "13:lenda",
+          "boca": "aberta"
+        },
+        {
+          "em": "14:contestam",
+          "boca": "torta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "15",
+      "linhas": [
+        "Fleet Street,",
+        "Londres."
+      ],
+      "destaque": [
+        "Fleet"
+      ],
+      "fundo": "escuro",
+      "numero": {
+        "de": 0,
+        "ate": 186,
+        "prefixo": "nº ",
+        "em": "15:barbearia"
+      }
+    },
+    {
+      "tipo": "objeto",
+      "de": "16",
+      "objeto": "cadeiraAntiga",
+      "fundo": "acento",
+      "etiquetas": [
+        {
+          "em": "16:igreja",
+          "texto": "Ao lado da igreja St. Dunstan"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "Parece real.",
+        "Mas é lenda."
+      ],
+      "destaque": [
+        "lenda."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "18",
+      "marcos": [
+        {
+          "em": "18",
+          "ano": "1847",
+          "texto": "Peça de teatro",
+          "objeto": "pente"
+        },
+        {
+          "em": "19:Broadway",
+          "ano": "1979",
+          "texto": "Musical na Broadway",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "20:Burton",
+          "ano": "2007",
+          "texto": "Filme de Tim Burton",
+          "objeto": "navalha"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "21",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "21:nunca",
+          "boca": "torta"
+        },
+        {
+          "em": "21:teatro",
+          "boca": "sorriso",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "cidade",
+      "de": "22",
+      "sentido": "volta"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "23",
+      "barbeiro": "juninho",
+      "mensagens": [
+        {
+          "em": "23:marca",
+          "de": "Diego",
+          "texto": "Marquei pras 15h!"
+        }
+      ],
+      "olhaCelular": "23:aparece",
+      "reacoes": [
+        {
+          "em": "23:aparece",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      },
+      "frases": [
+        {
+          "em": "24:agenda",
+          "texto": "A agenda do barbeiro, no celular"
+        },
+        {
+          "em": "25:seis",
+          "texto": "Às 18h chega a lista de lembrar"
+        },
+        {
+          "em": "25:lembrar",
+          "texto": "Você sabe quem avisar amanhã"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "26:pronta",
+            "enviar": "26:enviar"
+          }
+        ],
+        "todos": "27:marcado"
+      }
+    },
+    {
+      "tipo": "texto",
+      "de": "28",
+      "linhas": [
+        "Marca sozinho.",
+        "Só horário livre."
+      ],
+      "destaque": [
+        "livre."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "sala",
+      "de": "29",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "30:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "31"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "29:manda",
+      "ate": "30:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "30:monta",
+      "ate": "30:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

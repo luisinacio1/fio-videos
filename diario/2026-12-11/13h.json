@@ -1,0 +1,444 @@
+{
+  "id": "2026-12-11-13h-avisar-que-tem-hora-para-sair",
+  "tipo": "dica",
+  "tema": "avisar-que-tem-hora-para-sair",
+  "titulo": "Tem hora para sair? Avise ao marcar",
+  "legenda": "Tem hora para sair? Avise antes do corte. ✂️\n\nTrês coisas para fazer na hora de marcar:\n\n1. Se tem compromisso depois do corte, conte ao marcar, para o barbeiro saber quanto tempo tem.\n2. Diga o que quer fazer: corte com acabamento, barba e sobrancelha levam mais tempo que só a máquina.\n3. Chegue no horário. Isso ajuda muito mais do que pedir pressa depois.\n\nAvisar na cadeira, com o corte pela metade, é a pior hora: o barbeiro vai ter que correr.\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já pediu pressa na cadeira? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Tem hora para sair? Avise antes do corte."
+    },
+    {
+      "texto": "Muita gente só lembra disso com o corte pela metade, já na cadeira."
+    },
+    {
+      "texto": "Aí o barbeiro tem que correr. E ninguém sai feliz."
+    },
+    {
+      "texto": "São três coisas pra fazer na hora de marcar."
+    },
+    {
+      "texto": "Salva esse vídeo pra usar no seu próximo corte."
+    },
+    {
+      "texto": "Primeira: se tem compromisso depois, conta ao marcar."
+    },
+    {
+      "texto": "Assim o barbeiro sabe quanto tempo ele tem e se organiza."
+    },
+    {
+      "texto": "Segunda: diga o que você quer fazer."
+    },
+    {
+      "texto": "Só a máquina é rápido. Acabamento, barba e sobrancelha levam mais tempo."
+    },
+    {
+      "texto": "Se o barbeiro sabe, ele encaixa tudo no seu tempo, sem correr."
+    },
+    {
+      "texto": "Terceira: chegue no horário."
+    },
+    {
+      "texto": "Chegar na hora ajuda muito mais do que pedir pressa depois."
+    },
+    {
+      "texto": "Porque a pior hora de avisar é na cadeira, com o corte pela metade."
+    },
+    {
+      "texto": "Aí o barbeiro vai ter que correr."
+    },
+    {
+      "texto": "Recapitulando: conte do compromisso ao marcar."
+    },
+    {
+      "texto": "Diga o serviço que você quer."
+    },
+    {
+      "texto": "E chegue no horário."
+    },
+    {
+      "texto": "Cliente com pressa e agenda apertada é o encontro que dá errado."
+    },
+    {
+      "texto": "Na agenda do barbeiro, cada horário tem começo e fim."
+    },
+    {
+      "texto": "Por isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Ela mostra o seu dia, cada horário do começo ao fim."
+    },
+    {
+      "texto": "Folga ou horário fechado? Você bloqueia, e some do link."
+    },
+    {
+      "texto": "O cliente só vê os horários livres, e escolhe o serviço."
+    },
+    {
+      "texto": "Quando alguém marca, chega o aviso no seu celular."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Cada horário com começo e fim."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você já pediu pressa na cadeira? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "compromisso",
+    "acabamento",
+    "sobrancelha",
+    "cadeira",
+    "bloqueia",
+    "monta"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "sala",
+      "de": "1",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "1:sair",
+        "rotulo": "Compromisso",
+        "titulo": "Hora de sair",
+        "texto": "depois do corte"
+      },
+      "reacoes": [
+        {
+          "em": "1:avise",
+          "boca": "aberta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "2:metade",
+          "boca": "torta",
+          "olhar": "frente"
+        },
+        {
+          "em": "3:correr",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "Coisas pra fazer",
+        "ao marcar."
+      ],
+      "destaque": [
+        "marcar."
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 3,
+        "em": "4:três"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "6",
+      "personagem": "matheus",
+      "mensagem": {
+        "em": "6:conta",
+        "para": "Barbeiro",
+        "texto": "Tenho compromisso depois do corte"
+      },
+      "reacoes": [
+        {
+          "em": "6:compromisso",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "7",
+      "linhas": [
+        "Quanto tempo",
+        "ele tem."
+      ],
+      "destaque": [
+        "tempo"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "corte",
+      "de": "8",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "8:quer",
+          "estilo": "degrade-medio",
+          "rotulo": "O que você quer"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "9",
+      "esquerda": {
+        "titulo": "Só a máquina",
+        "itens": [
+          "Mais rápido"
+        ],
+        "objeto": "maquina"
+      },
+      "direita": {
+        "titulo": "Com extras",
+        "itens": [
+          "Acabamento",
+          "Barba",
+          "Sobrancelha"
+        ],
+        "objeto": "navalha"
+      },
+      "revela": [
+        "9:rápido",
+        "9:acabamento",
+        "9:barba",
+        "9:sobrancelha"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "10:encaixa",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "Chegue",
+        "no horário."
+      ],
+      "destaque": [
+        "horário."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "12:ajuda",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "Na cadeira,",
+        "já é tarde."
+      ],
+      "destaque": [
+        "tarde."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "14",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "14:correr",
+          "boca": "torta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "15",
+      "titulo": "Ao marcar",
+      "passos": [
+        {
+          "em": "15",
+          "texto": "Conte do compromisso"
+        },
+        {
+          "em": "16:serviço",
+          "texto": "Diga o serviço",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "17:chegue",
+          "texto": "Chegue no horário"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "mensagens": [
+        {
+          "em": "18:agenda",
+          "de": "Diego",
+          "texto": "Dá pra encaixar agora?"
+        }
+      ],
+      "olhaCelular": "18:agenda",
+      "reacoes": [
+        {
+          "em": "18:pressa",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Matheus Lima",
+          "em": "21:dia"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "21:começo",
+          "texto": "Cada horário com começo e fim"
+        },
+        {
+          "em": "23:livres",
+          "texto": "Cliente só vê horário livre"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:06",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:aviso",
+            "tipo": "novo",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino",
+            "quando": "seg 02/11 às 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "id": "2026-12-11-18h-jacob-schick-o-oficial-do-barbeador-eletrico",
+  "tipo": "atracao-2d",
+  "tema": "jacob-schick-o-oficial-do-barbeador-eletrico",
+  "titulo": "Jacob Schick: o oficial do exército que patenteou o barbeador elétrico",
+  "legenda": "Um oficial do exército patenteou o barbeador elétrico. 💈\n\nJacob Schick foi militar, inventor e empresário americano. Ele se alistou no 14º Regimento de Infantaria em 1898 e, um ano depois, foi para o Alasca, onde ajudou a instalar linhas de telégrafo. Fez um protótipo da sua primeira navalha em 1921 e a patenteou em 1923. Em 1928 vendeu essa empresa, o que deu o dinheiro para o projeto do barbeador elétrico, patenteado em maio de 1930. Ele morreu em Nova York, em 1937.\n\nFonte: verbete \"Jacob Schick\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual invenção mudou a sua barbearia? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Um oficial do exército patenteou o barbeador elétrico."
+    },
+    {
+      "texto": "Isso mesmo: não foi um barbeiro, foi um militar."
+    },
+    {
+      "texto": "O nome dele: Jacob Schick."
+    },
+    {
+      "texto": "Bora ver como ele chegou lá."
+    },
+    {
+      "texto": "Em 1898, ele se alistou no 14º Regimento de Infantaria."
+    },
+    {
+      "texto": "Um ano depois, foi pro Alasca."
+    },
+    {
+      "texto": "Lá, ajudou a instalar linhas de telégrafo."
+    },
+    {
+      "texto": "Nada de barbearia ainda. Era soldado e inventor."
+    },
+    {
+      "texto": "Em 1921, ele fez o protótipo da sua primeira navalha."
+    },
+    {
+      "texto": "E em 1923 patenteou essa navalha."
+    },
+    {
+      "texto": "Em 1928, ele vendeu essa empresa para a American Chain and Cable Company."
+    },
+    {
+      "texto": "E foi esse dinheiro que pagou o projeto do barbeador elétrico."
+    },
+    {
+      "texto": "Pensa comigo: o soldado do telégrafo virou o homem do barbeador."
+    },
+    {
+      "texto": "Em maio de 1930, Schick patenteou o primeiro barbeador elétrico."
+    },
+    {
+      "texto": "Primeiro a navalha, em 1921 e 1923. Depois o barbeador elétrico, em 1930."
+    },
+    {
+      "texto": "Ele morreu em Nova York, em 1937."
+    },
+    {
+      "texto": "Ideia boa leva tempo."
+    },
+    {
+      "texto": "Schick passou anos testando até a ideia ficar pronta."
+    },
+    {
+      "texto": "Muito barbeiro também testa, no caderno, até desistir da bagunça."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Seu dia inteiro numa tela: quem vem, que horas e qual serviço."
+    },
+    {
+      "texto": "Quando o cliente marca pelo link, o horário já cai na agenda."
+    },
+    {
+      "texto": "Atendeu? Você marca como realizado e escolhe a forma de pagamento."
+    },
+    {
+      "texto": "A receita entra no financeiro."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A agenda do dia num lugar só."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual invenção mudou a sua barbearia? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "militar",
+    "Alasca",
+    "telégrafo",
+    "navalha",
+    "elétrico",
+    "monta"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "objeto",
+      "de": "1",
+      "objeto": "maquina",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "1:oficial",
+          "texto": "Um oficial do exército"
+        },
+        {
+          "em": "1:barbeador",
+          "texto": "Barbeador elétrico"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "2",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "2:barbeiro",
+          "boca": "aberta"
+        },
+        {
+          "em": "2:militar",
+          "boca": "sorriso",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Jacob Schick,",
+        "militar e inventor."
+      ],
+      "destaque": [
+        "inventor."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "cidade",
+      "de": "4",
+      "sentido": "ida"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "5",
+      "marcos": [
+        {
+          "em": "5",
+          "ano": "1898",
+          "texto": "Entra no 14º Regimento",
+          "objeto": "pente"
+        },
+        {
+          "em": "6:alasca",
+          "ano": "Alasca",
+          "texto": "Instala linhas de telégrafo",
+          "objeto": "tesoura"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "8",
+      "linhas": [
+        "Soldado",
+        "e inventor."
+      ],
+      "destaque": [
+        "inventor."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "9",
+      "marcos": [
+        {
+          "em": "9",
+          "ano": "1921",
+          "texto": "Protótipo da navalha",
+          "objeto": "navalha"
+        },
+        {
+          "em": "10:patenteou",
+          "ano": "1923",
+          "texto": "Patente da navalha",
+          "objeto": "navalha"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "Vendeu a empresa.",
+        "Veio o dinheiro."
+      ],
+      "destaque": [
+        "dinheiro."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "objeto",
+      "de": "12",
+      "objeto": "maquina",
+      "fundo": "acento",
+      "etiquetas": [
+        {
+          "em": "12:projeto",
+          "texto": "O projeto do barbeador"
+        },
+        {
+          "em": "12:elétrico",
+          "texto": "Elétrico"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "13",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "13:telégrafo",
+          "boca": "aberta",
+          "sacode": true
+        },
+        {
+          "em": "13:barbeador",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "de": "14",
+      "objeto": "maquina",
+      "fundo": "escuro",
+      "etiquetas": [
+        {
+          "em": "14:maio",
+          "texto": "Maio de 1930"
+        },
+        {
+          "em": "14:primeiro",
+          "texto": "O primeiro elétrico"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "15",
+      "esquerda": {
+        "titulo": "Navalha",
+        "itens": [
+          "Protótipo em 1921",
+          "Patente em 1923"
+        ],
+        "objeto": "navalha"
+      },
+      "direita": {
+        "titulo": "Elétrico",
+        "itens": [
+          "Patente em maio de 1930"
+        ],
+        "objeto": "maquina"
+      },
+      "vencedor": "direita",
+      "revela": [
+        "15:primeiro",
+        "15:navalha",
+        "15:depois"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16",
+      "linhas": [
+        "Nova York,",
+        "1937."
+      ],
+      "destaque": [
+        "1937."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "sala",
+      "de": "17",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "17:boa",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "juninho",
+      "reacoes": [
+        {
+          "em": "18:testando",
+          "boca": "aberta",
+          "olhar": "cima"
+        },
+        {
+          "em": "19:desistir",
+          "boca": "torta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Matheus Lima",
+          "em": "22:cai"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:agenda",
+          "texto": "Seu dia numa tela só"
+        },
+        {
+          "em": "21:quem",
+          "texto": "Quem vem, que horas e qual serviço"
+        },
+        {
+          "em": "22:cai",
+          "texto": "Marcou pelo link? Já está na agenda"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "realizar": {
+          "nome": "Davi Rocha",
+          "em": "23:marca"
+        }
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "id": "2026-12-11-08h-corte-de-remador",
+  "tipo": "curiosidade",
+  "tema": "corte-de-remador",
+  "titulo": "Crew cut: o corte curtinho que veio do remo",
+  "legenda": "O nome do corte militar veio do remo. 💈\n\nO crew cut (corte da tripulação) provavelmente surgiu nas equipes de remo de Harvard, Yale, Princeton e Cornell. O cabelo curto evitava que o vento jogasse o cabelo no rosto dos remadores. Nos anos 1920 e 1930, o corte era popular entre universitários, sobretudo no verão. Na Segunda Guerra, os convocados americanos recebiam o corte do Exército, e muitos continuaram com ele depois.\n\nFonte: verbete \"Crew cut\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual corte curto você já usou? Conta aqui.",
+  "falas": [
+    {
+      "texto": "O nome do corte militar veio do remo."
+    },
+    {
+      "texto": "Crew cut: o corte curtinho que todo mundo conhece."
+    },
+    {
+      "texto": "Muita gente acha que ele nasceu no quartel."
+    },
+    {
+      "texto": "Mas o começo dessa história foi num barco."
+    },
+    {
+      "texto": "Crew quer dizer tripulação. Ou seja, corte da tripulação."
+    },
+    {
+      "texto": "O nome provavelmente surgiu nas equipes de remo de universidades americanas."
+    },
+    {
+      "texto": "Harvard, Yale, Princeton e Cornell."
+    },
+    {
+      "texto": "E por que remador cortava o cabelo curtinho?"
+    },
+    {
+      "texto": "Por causa do vento."
+    },
+    {
+      "texto": "Cabelo comprido voava pro rosto dos remadores."
+    },
+    {
+      "texto": "Com o cabelo curto, o problema acabava. Simples assim."
+    },
+    {
+      "texto": "Nos anos 1920 e 1930, o corte era popular entre universitários."
+    },
+    {
+      "texto": "Principalmente no verão."
+    },
+    {
+      "texto": "Aí veio a Segunda Guerra."
+    },
+    {
+      "texto": "Os convocados americanos recebiam o corte do Exército."
+    },
+    {
+      "texto": "E muitos continuaram com ele depois."
+    },
+    {
+      "texto": "Foi assim que um corte de remador virou corte de soldado."
+    },
+    {
+      "texto": "Então, quando vir um corte curtinho, lembra: ele já foi corte de remo."
+    },
+    {
+      "texto": "Corte curto é prático, mas cresce rápido."
+    },
+    {
+      "texto": "Toda volta ao barbeiro começa com a mesma pergunta: tem horário?"
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente abre o link, escolhe o serviço e vê só os horários livres."
+    },
+    {
+      "texto": "Coloca o nome, confirma, e o horário cai na sua agenda."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Na véspera, a mensagem do lembrete vem pronta. Você aperta enviar. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A volta ao barbeiro já marcada."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual corte curto você já usou? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "tripulação",
+    "remo",
+    "vento",
+    "Exército",
+    "horário",
+    "monta"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "corte",
+      "de": "1",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "1:militar",
+          "estilo": "social",
+          "rotulo": "Crew cut"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "3",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "3:quartel",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "4:barco",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "Começou",
+        "num barco."
+      ],
+      "destaque": [
+        "barco."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "5",
+      "titulo": "Crew cut",
+      "passos": [
+        {
+          "em": "5",
+          "texto": "Crew = tripulação"
+        },
+        {
+          "em": "5:corte",
+          "texto": "O corte da tripulação"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "6",
+      "linhas": [
+        "Equipes de remo",
+        "de universidades."
+      ],
+      "destaque": [
+        "remo"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "7",
+      "titulo": "As equipes",
+      "passos": [
+        {
+          "em": "7",
+          "texto": "Harvard"
+        },
+        {
+          "em": "7:yale",
+          "texto": "Yale"
+        },
+        {
+          "em": "7:princeton",
+          "texto": "Princeton"
+        },
+        {
+          "em": "7:cornell",
+          "texto": "Cornell"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "8",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "8:cabelo",
+        "rotulo": "Pergunta",
+        "titulo": "Por quê?",
+        "texto": "remador de cabelo curto"
+      },
+      "reacoes": [
+        {
+          "em": "8:remador",
+          "boca": "aberta",
+          "olhar": "cima"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "10",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "10:comprido",
+          "estilo": "topete",
+          "rotulo": "Cabelo comprido"
+        },
+        {
+          "em": "11:curto",
+          "estilo": "social",
+          "rotulo": "Cabelo curto"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "12",
+      "marcos": [
+        {
+          "em": "12",
+          "ano": "Anos 1920",
+          "texto": "Moda entre universitários",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "13",
+          "ano": "Verão",
+          "texto": "Sucesso na estação quente",
+          "objeto": "pente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "Aí veio a",
+        "Segunda Guerra."
+      ],
+      "destaque": [
+        "Guerra."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "objeto",
+      "de": "15",
+      "objeto": "maquina",
+      "fundo": "acento",
+      "etiquetas": [
+        {
+          "em": "15:convocados",
+          "texto": "Os convocados"
+        },
+        {
+          "em": "15:corte",
+          "texto": "Corte do Exército"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "16",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "16:continuaram",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "Corte de remador",
+        "virou corte de soldado."
+      ],
+      "destaque": [
+        "remador"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "corte",
+      "de": "18",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "18:curtinho",
+          "estilo": "social",
+          "rotulo": "Corte de remo"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "mensagens": [
+        {
+          "em": "20:horário",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        }
+      ],
+      "olhaCelular": "20:horário",
+      "reacoes": [
+        {
+          "em": "19:prático",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "10:05",
+        "toques": {
+          "servico": "22:serviço",
+          "dia": "22:horários",
+          "horario": "22:livres",
+          "nome": "23:nome",
+          "confirmar": "23:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:link",
+          "texto": "Cliente marca sozinho pelo link"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "24:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

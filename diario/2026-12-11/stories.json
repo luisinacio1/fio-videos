@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Caderno",
+      "quadros": [
+        { "tipo": "dor", "titulo": "23h, cliente marcou. O caderno não te avisou.", "destaque": "caderno não te avisou", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "No Fio, quando alguém marca, chega o aviso no seu celular.", "destaque": "chega o aviso", "tela": { "nome": "aviso", "aviso": { "tipo": "novo", "nome": "Davi Rocha", "servico": "Corte masculino", "quando": "seg 02/11 às 15:00" }, "hora": "23:05", "data": "segunda-feira, 2 de novembro" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Amanhã seu caderno já pode virar link.", "destaque": "link" }
+      ]
+    }
+  ]
+}

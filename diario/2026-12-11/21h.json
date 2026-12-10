@@ -1,0 +1,372 @@
+{
+  "id": "2026-12-11-21h-corte-tigela",
+  "tipo": "conceito",
+  "tema": "corte-tigela",
+  "titulo": "O que é corte tigela (bowl cut)",
+  "legenda": "Corte tigela: já usaram uma tigela de verdade. 💈\n\nO bowl cut é um corte simples, com a franja reta na frente. O nome vem de uma prática medieval, em que uma tigela era posta na cabeça como guia de corte. Na Europa medieval, era fácil de fazer em casa; em algumas culturas era comum e em outras indicava pobreza. Foi especialmente popular entre os homens europeus na primeira metade do século 15. Em fevereiro de 1429, Joana d'Arc cortou o cabelo nesse estilo e passou a usar roupas masculinas.\n\nSalva pra lembrar do nome no próximo corte.\n\nFonte: verbete \"Bowl cut\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já cortou o cabelo em casa? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Corte tigela: já usaram uma tigela de verdade."
+    },
+    {
+      "texto": "É isso mesmo. O nome não é brincadeira, ele vem da tigela mesmo."
+    },
+    {
+      "texto": "Mas calma, vamos por partes."
+    },
+    {
+      "texto": "Primeiro: o que é corte tigela?"
+    },
+    {
+      "texto": "É um corte simples, com a franja reta na frente."
+    },
+    {
+      "texto": "Em inglês, bowl cut. Bowl quer dizer tigela."
+    },
+    {
+      "texto": "Agora, de onde vem o nome?"
+    },
+    {
+      "texto": "De uma prática medieval."
+    },
+    {
+      "texto": "Uma tigela era posta na cabeça, e ela servia de guia pro corte."
+    },
+    {
+      "texto": "Na Europa medieval, era fácil de fazer em casa."
+    },
+    {
+      "texto": "Em algumas culturas, era comum."
+    },
+    {
+      "texto": "Em outras, indicava pobreza."
+    },
+    {
+      "texto": "O corte foi especialmente popular entre os homens europeus na primeira metade do século 15."
+    },
+    {
+      "texto": "Em fevereiro de 1429, Joana d'Arc cortou o cabelo nesse estilo."
+    },
+    {
+      "texto": "E passou a usar roupas masculinas."
+    },
+    {
+      "texto": "Então, quando falarem em corte tigela, lembra:"
+    },
+    {
+      "texto": "É a franja reta, e o nome vem de uma tigela de verdade, usada como guia."
+    },
+    {
+      "texto": "Hoje ninguém corta com tigela, mas muita gente ainda deixa o corte para a última hora."
+    },
+    {
+      "texto": "O cliente marca pelo link, e só aparecem os horários livres."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente abre o link e escolhe o serviço."
+    },
+    {
+      "texto": "Escolhe o dia e vê só os horários livres."
+    },
+    {
+      "texto": "Coloca o nome, confirma, e já cai na sua agenda."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Não deu pra ir? Ele mesmo remarca pelo link, e você recebe o aviso."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O horário marcado antes da última hora."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você já cortou o cabelo em casa? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "tigela",
+    "franja",
+    "medieval",
+    "Joana",
+    "horários",
+    "monta"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "corte",
+      "de": "1",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "1:tigela",
+          "estilo": "social",
+          "rotulo": "Corte tigela"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "2:nome",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "2:brincadeira",
+          "boca": "torta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Vamos",
+        "por partes."
+      ],
+      "destaque": [
+        "partes."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "4",
+      "titulo": "Corte tigela",
+      "passos": [
+        {
+          "em": "4",
+          "texto": "Um corte simples"
+        },
+        {
+          "em": "5:franja",
+          "texto": "Franja reta na frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "6",
+      "linhas": [
+        "Bowl",
+        "= tigela."
+      ],
+      "destaque": [
+        "tigela."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "7",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "7:nome",
+        "rotulo": "Pergunta",
+        "titulo": "O nome",
+        "texto": "de onde vem?"
+      },
+      "reacoes": [
+        {
+          "em": "7:onde",
+          "boca": "aberta",
+          "olhar": "cima"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "8",
+      "marcos": [
+        {
+          "em": "8:medieval",
+          "ano": "Medieval",
+          "texto": "Tigela como guia de corte",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "10:fácil",
+          "ano": "Europa",
+          "texto": "Fácil de fazer em casa",
+          "objeto": "pente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "11",
+      "esquerda": {
+        "titulo": "Em algumas",
+        "itens": [
+          "Corte comum"
+        ]
+      },
+      "direita": {
+        "titulo": "Em outras",
+        "itens": [
+          "Sinal de pobreza"
+        ]
+      },
+      "revela": [
+        "11:comum",
+        "12:pobreza"
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "13",
+      "marcos": [
+        {
+          "em": "13",
+          "ano": "Século 15",
+          "texto": "Popular entre homens europeus",
+          "objeto": "pente"
+        },
+        {
+          "em": "14:fevereiro",
+          "ano": "Fev. 1429",
+          "texto": "Joana d'Arc adota o corte",
+          "objeto": "tesoura"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "16",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "17:franja",
+          "boca": "sorriso"
+        },
+        {
+          "em": "17:tigela",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "mensagens": [
+        {
+          "em": "18:última",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        }
+      ],
+      "olhaCelular": "18:última",
+      "reacoes": [
+        {
+          "em": "18:ninguém",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "17:30",
+        "toques": {
+          "servico": "21:serviço",
+          "dia": "22:dia",
+          "horario": "22:livres",
+          "nome": "23:nome",
+          "confirmar": "23:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:link",
+          "texto": "Cliente marca pelo link"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "24:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "09:12",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:remarca",
+            "tipo": "cancelado",
+            "nome": "Davi Rocha",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

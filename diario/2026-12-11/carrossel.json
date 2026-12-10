@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-11-carrossel-primeira-impressao-antes-da-cadeira",
+  "tema": "primeira-impressao-antes-da-cadeira",
+  "rotulo": "Atendimento",
+  "legenda": "A primeira impressão do cliente não começa na cadeira. Começa quando ele pede horário.\n\nO estudioso de filas e atendimento David Maister diz que as pessoas querem sentir que o atendimento já começou, e que os primeiros momentos são os que mais marcam. Numa pesquisa norte-americana da Zenoti, 73% dos clientes frequentes disseram ter mais chance de marcar de novo quando dá pra agendar 24 horas por dia.\n\nFontes: David Maister, \"The Psychology of Waiting Lines\"; pesquisa Zenoti.\n\nLink na bio pra testar 7 dias grátis.\n\nQuanto tempo você leva pra responder quem pede horário?",
+  "slides": [
+    { "tipo": "capa", "titulo": "A primeira impressão começa antes da cadeira", "curiosidade": "E o cliente já está julgando.", "ilustracao": { "personagem": "juninho" } },
+    { "tipo": "texto", "titulo": "O atendimento começa antes de você pegar a tesoura", "paragrafos": ["Segundo David Maister, estudioso de filas e atendimento, as pessoas querem sentir que o atendimento já começou.", "E os primeiros momentos são os que mais marcam a impressão do cliente."], "puxada": "E onde começa esse primeiro momento?", "fonte": "David Maister, The Psychology of Waiting Lines" },
+    { "tipo": "texto", "titulo": "Na sua barbearia, começa no WhatsApp", "paragrafos": ["Cliente novo que espera horas por resposta já chega com má impressão.", "Numa pesquisa da Zenoti, 73% dos clientes frequentes tinham mais chance de marcar de novo quando dava pra agendar 24 horas por dia."], "puxada": "O que fazer, então?", "fonte": "Zenoti, pesquisa norte-americana" },
+    { "tipo": "lista", "titulo": "4 jeitos de começar bem o atendimento", "itens": [
+      { "termo": "Resposta", "texto": "responda rápido quem pede horário." },
+      { "termo": "Porta", "texto": "receba o cliente pelo nome." },
+      { "termo": "Conforto", "texto": "ofereça água ou café." },
+      { "termo": "Corte", "texto": "pergunte como ele quer o corte." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "compara", "titulo": "Primeiros minutos", "a": { "rotulo": "Sem cuidado", "linhas": ["Horas sem resposta", "Cliente sem nome", "Senta sem conversa"] }, "b": { "rotulo": "Com cuidado", "linhas": ["Resposta rápida", "Recebido pelo nome", "Conta como quer o corte"] } },
+    { "tipo": "tela", "tela": { "nome": "link" }, "frase": "No link do Fio, o cliente marca sozinho, sem baixar nada nem criar conta." },
+    { "tipo": "fecho", "frase": "O atendimento começa na marcação. O Fio deixa o horário a um link." }
+  ]
+}
