@@ -1,0 +1,470 @@
+{
+  "id": "2026-12-12-13h-muse-2026-12-11-4",
+  "tipo": "atracao-2d",
+  "tema": "muse-2026-12-11-4",
+  "titulo": "Caixinha ou preço novo",
+  "legenda": "Dezembro pede caixinha ou preço novo? 💈\n\nChega dezembro e o barbeiro pensa no dinheiro extra. Uma saída é a caixinha de Natal, a outra é aumentar o preço do corte. Uma conta simples, só de exemplo: com o corte a R$ 40, vinte clientes deixando R$ 5 na caixinha dão R$ 100 no mês. Subir o preço em R$ 5 pra os mesmos vinte clientes dá os mesmos R$ 100.\n\nA diferença é o depois: a caixinha some quando o Natal acaba, o preço novo fica valendo o ano inteiro. Só que preço novo pede coragem e pede aviso antes. Cliente avisado com calma entende.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nNa sua barbearia, dezembro é caixinha, preço novo ou os dois? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Dezembro pede caixinha ou preço novo?"
+    },
+    {
+      "texto": "Chega dezembro e o barbeiro pensa no dinheiro extra."
+    },
+    {
+      "texto": "Uma saída é a caixinha de Natal no balcão."
+    },
+    {
+      "texto": "Outra saída é aumentar o preço do corte."
+    },
+    {
+      "texto": "Vamos fazer uma conta simples, só de exemplo."
+    },
+    {
+      "texto": "Se o corte é quarenta reais, pensa comigo."
+    },
+    {
+      "texto": "Se vinte clientes deixam cinco reais na caixinha."
+    },
+    {
+      "texto": "Isso dá cem reais a mais no mês."
+    },
+    {
+      "texto": "Agora imagina o preço subindo cinco reais pra todos."
+    },
+    {
+      "texto": "Com os mesmos vinte clientes, dá os mesmos cem."
+    },
+    {
+      "texto": "A diferença tá no que acontece depois de dezembro."
+    },
+    {
+      "texto": "A caixinha some quando o Natal acaba de vez."
+    },
+    {
+      "texto": "O preço novo fica valendo o ano inteiro."
+    },
+    {
+      "texto": "Mas preço novo pede coragem e pede aviso antes."
+    },
+    {
+      "texto": "Cliente avisado com calma entende o motivo do aumento."
+    },
+    {
+      "texto": "Cliente pego de surpresa reclama e pode sumir."
+    },
+    {
+      "texto": "Caixinha é presente, e presente não paga conta fixa todo mês."
+    },
+    {
+      "texto": "Preço justo, cobrado o ano todo, paga com muito mais calma."
+    },
+    {
+      "texto": "Dezembro cheio só vira dinheiro de verdade com o dia organizado."
+    },
+    {
+      "texto": "Cadeira vazia em mês cheio é prejuízo dobrado."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro. Você abre e vê o dia inteiro."
+    },
+    {
+      "texto": "O cliente marca pelo link e só vê os horários livres."
+    },
+    {
+      "texto": "Quando alguém marca, chega o aviso no seu celular."
+    },
+    {
+      "texto": "Às seis da tarde, chega o aviso de quem lembrar amanhã."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. A agenda que diminui as faltas.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Na sua barbearia, dezembro é caixinha, preço novo ou os dois? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "caixinha",
+    "preço",
+    "Natal",
+    "aviso",
+    "calma",
+    "prejuízo"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "1:caixinha",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "1:preço",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "2:dinheiro",
+        "rotulo": "Dezembro",
+        "titulo": "Dinheiro extra",
+        "texto": "no fim do ano"
+      }
+    },
+    {
+      "tipo": "passos",
+      "de": "3",
+      "titulo": "Duas saídas",
+      "passos": [
+        {
+          "em": "3:caixinha",
+          "texto": "Caixinha de Natal no balcão"
+        },
+        {
+          "em": "4:aumentar",
+          "texto": "Aumentar o preço do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "5",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "5:conta",
+        "rotulo": "Conta",
+        "titulo": "Só de exemplo",
+        "texto": "bem simples"
+      }
+    },
+    {
+      "tipo": "texto",
+      "de": "6",
+      "linhas": [
+        "Corte de exemplo,",
+        "em reais:"
+      ],
+      "destaque": [
+        "exemplo,"
+      ],
+      "fundo": "claro",
+      "numero": {
+        "de": 0,
+        "ate": 40,
+        "prefixo": "R$ ",
+        "em": "6:quarenta"
+      }
+    },
+    {
+      "tipo": "compara",
+      "de": "7",
+      "esquerda": {
+        "titulo": "Caixinha",
+        "itens": [
+          "20 clientes",
+          "R$ 5 cada um",
+          "R$ 100 no mês"
+        ],
+        "objeto": "toalha"
+      },
+      "direita": {
+        "titulo": "Preço novo",
+        "itens": [
+          "Sobe R$ 5",
+          "Para todos",
+          "R$ 100 no mês"
+        ],
+        "objeto": "tesoura"
+      },
+      "revela": [
+        "7:vinte",
+        "7:cinco",
+        "8:cem",
+        "9:preço",
+        "9:todos",
+        "10:cem"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "11",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "11:diferença",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "A caixinha some",
+        "quando o Natal acaba."
+      ],
+      "destaque": [
+        "some"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "13",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "13:valendo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "14",
+      "titulo": "Preço novo pede",
+      "passos": [
+        {
+          "em": "14:coragem",
+          "texto": "Coragem"
+        },
+        {
+          "em": "14:aviso",
+          "texto": "Aviso antes"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "15",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "15:entende",
+        "rotulo": "Cliente avisado",
+        "titulo": "Entende o motivo",
+        "texto": "do aumento"
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "16",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "16:reclama",
+          "boca": "torta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "Caixinha é presente.",
+        "Conta fixa é todo mês."
+      ],
+      "destaque": [
+        "presente."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "18:justo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "19:cheio",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "20:vazia",
+          "boca": "torta"
+        }
+      ],
+      "mensagens": [
+        {
+          "em": "19:dezembro",
+          "de": "Lucas",
+          "texto": "Tem horário hoje?"
+        },
+        {
+          "em": "20:cadeira",
+          "de": "Pedro",
+          "texto": "E amanhã?"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Matheus Lima",
+          "em": "21:dia"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "O dia inteiro numa tela só"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Cliente só vê horário livre"
+        },
+        {
+          "em": "23:aviso",
+          "texto": "Aviso quando alguém marca"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:06",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "23:aviso",
+            "tipo": "novo",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino",
+            "quando": "seg 02/11 às 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

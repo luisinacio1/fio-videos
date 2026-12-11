@@ -1,0 +1,473 @@
+{
+  "id": "2026-12-12-18h-muse-2026-12-11-6",
+  "tipo": "atracao-2d",
+  "tema": "muse-2026-12-11-6",
+  "titulo": "O cliente do espelho",
+  "legenda": "Ele levanta pro espelho toda hora. ✂️\n\nO corte mal começou e ele já levantou. Olha de frente, olha de lado, aperta os olhos, senta de novo e pede pra tirar mais um pouco. Dois minutos depois, levanta outra vez. Cada levantada come minutos do horário dele e do próximo cliente.\n\nQuase sempre esse cliente está inseguro, com medo de sair diferente do que imaginou. Combinar o corte antes, mostrar o caminho e marcar uma olhada no meio acalma. Cliente calmo senta, confia e deixa cortar em paz.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQuantas vezes o cliente mais inquieto já levantou da sua cadeira? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Ele levanta pro espelho toda hora."
+    },
+    {
+      "texto": "O corte mal começou e ele já levantou."
+    },
+    {
+      "texto": "Olha de frente, olha de lado, aperta os olhos."
+    },
+    {
+      "texto": "Senta de novo e pede pra tirar mais um pouco."
+    },
+    {
+      "texto": "Dois minutos depois, levanta pra olhar outra vez."
+    },
+    {
+      "texto": "O barbeiro para, espera, respira e recomeça o corte."
+    },
+    {
+      "texto": "Cada levantada dessa come minutos do horário dele."
+    },
+    {
+      "texto": "E come minutos do próximo cliente também, coitado."
+    },
+    {
+      "texto": "No fim, o corte de meia hora vira quase uma."
+    },
+    {
+      "texto": "Quem tá esperando na fila começa a olhar o relógio."
+    },
+    {
+      "texto": "O barbeiro fica entre a pressa e o capricho."
+    },
+    {
+      "texto": "Quase sempre esse cliente tá inseguro com o corte."
+    },
+    {
+      "texto": "Ele tem medo de sair diferente do que imaginou."
+    },
+    {
+      "texto": "Por isso o combinado antes ajuda tanto aqui."
+    },
+    {
+      "texto": "Mostrar o caminho do corte acalma o cliente."
+    },
+    {
+      "texto": "E combinar uma olhada no meio resolve o resto."
+    },
+    {
+      "texto": "Cliente calmo senta, confia e deixa cortar em paz."
+    },
+    {
+      "texto": "Espelho bom é o do final, com tudo pronto."
+    },
+    {
+      "texto": "Um cliente que atrasa empurra o dia inteiro pra frente."
+    },
+    {
+      "texto": "Com os horários certos, um atraso não vira bola de neve."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro. Você abre e vê o dia inteiro."
+    },
+    {
+      "texto": "O cliente marca pelo link e só vê os horários livres."
+    },
+    {
+      "texto": "Quando alguém marca, chega o aviso no seu celular."
+    },
+    {
+      "texto": "Às seis da tarde, chega o aviso de quem lembrar amanhã."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. O dia organizado, sem bola de neve.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Quantas vezes o cliente mais inquieto já levantou da sua cadeira? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "espelho",
+    "levanta",
+    "relógio",
+    "inseguro",
+    "combinado",
+    "atraso"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:levanta",
+          "boca": "aberta",
+          "olhar": "lado",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Mal começou",
+        "e já levantou."
+      ],
+      "destaque": [
+        "levantou."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "3",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "3:frente",
+          "boca": "neutra",
+          "olhar": "frente"
+        },
+        {
+          "em": "3:lado",
+          "boca": "neutra",
+          "olhar": "lado"
+        },
+        {
+          "em": "3:aperta",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "4",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "4:senta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "4:pouco",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "5",
+      "linhas": [
+        "minutos depois,",
+        "levanta de novo."
+      ],
+      "destaque": [
+        "novo."
+      ],
+      "fundo": "claro",
+      "numero": {
+        "de": 0,
+        "ate": 2,
+        "em": "5:dois"
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "6",
+      "barbeiro": "juninho",
+      "reacoes": [
+        {
+          "em": "6:respira",
+          "boca": "neutra",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "7",
+      "titulo": "Cada levantada come",
+      "passos": [
+        {
+          "em": "7:minutos",
+          "texto": "Minutos do horário dele"
+        },
+        {
+          "em": "8:próximo",
+          "texto": "Minutos do próximo cliente"
+        },
+        {
+          "em": "9:meia",
+          "texto": "Meia hora vira quase uma"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "10:relógio",
+          "boca": "torta",
+          "olhar": "cima"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "11",
+      "esquerda": {
+        "titulo": "Pressa",
+        "itens": [
+          "Termina logo"
+        ],
+        "objeto": "maquina"
+      },
+      "direita": {
+        "titulo": "Capricho",
+        "itens": [
+          "Acabamento bom"
+        ],
+        "objeto": "navalha"
+      },
+      "revela": [
+        "11:pressa",
+        "11:capricho"
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "12",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "12:inseguro",
+        "rotulo": "Cliente",
+        "titulo": "Inseguro",
+        "texto": "com o corte"
+      },
+      "reacoes": [
+        {
+          "em": "13:medo",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "14",
+      "titulo": "O combinado antes",
+      "passos": [
+        {
+          "em": "14:combinado",
+          "texto": "Combinar o corte"
+        },
+        {
+          "em": "15:caminho",
+          "texto": "Mostrar o caminho"
+        },
+        {
+          "em": "16:meio",
+          "texto": "Uma olhada no meio"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "17:calmo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "17:confia",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "18",
+      "linhas": [
+        "Espelho bom",
+        "é o do final."
+      ],
+      "destaque": [
+        "final."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "19:atrasa",
+          "boca": "torta"
+        }
+      ],
+      "mensagens": [
+        {
+          "em": "19:atrasa",
+          "de": "Lucas",
+          "texto": "Vou atrasar um pouco"
+        }
+      ],
+      "olhaCelular": "19:atrasa"
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Matheus Lima",
+          "em": "21:dia"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "O dia inteiro numa tela só"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Cliente só vê horário livre"
+        },
+        {
+          "em": "23:aviso",
+          "texto": "Aviso quando alguém marca"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:06",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "23:aviso",
+            "tipo": "novo",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino",
+            "quando": "seg 02/11 às 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

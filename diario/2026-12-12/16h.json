@@ -1,0 +1,419 @@
+{
+  "id": "2026-12-12-16h-muse-2026-12-11-5",
+  "tipo": "atracao-2d",
+  "tema": "muse-2026-12-11-5",
+  "titulo": "Foto não é promessa",
+  "legenda": "A foto não corta cabelo sozinha. ✂️\n\nO cliente chega com a foto salva no celular e quer o corte igualzinho. Mas a foto mostra outra cabeça e outro cabelo: liso ou crespo, testa alta, redemoinho na frente, e ainda tem luz boa e filtro por cima. Na vida real, ninguém anda com filtro na cabeça.\n\nIsso não quer dizer que a foto não ajuda: ela mostra o estilo que ele quer. O trabalho do barbeiro é adaptar pra aquela cabeça e combinar antes o que dá e o que não dá. Foto é referência, não é promessa de cópia perfeita.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual foi a foto de referência mais impossível que já te mostraram? Conta aqui.",
+  "falas": [
+    {
+      "texto": "A foto não corta cabelo sozinha."
+    },
+    {
+      "texto": "O cliente chega com a foto salva no celular."
+    },
+    {
+      "texto": "Ele quer exatamente aquele corte, igualzinho ao da foto."
+    },
+    {
+      "texto": "Mas a foto mostra outra cabeça e outro cabelo."
+    },
+    {
+      "texto": "Cabelo liso cai de um jeito, cabelo crespo de outro."
+    },
+    {
+      "texto": "Testa alta muda o desenho inteiro do corte."
+    },
+    {
+      "texto": "Redemoinho na frente muda a franja todinha também."
+    },
+    {
+      "texto": "E tem foto com luz boa e filtro por cima."
+    },
+    {
+      "texto": "Na vida real, ninguém anda com filtro na cabeça."
+    },
+    {
+      "texto": "Isso não quer dizer que a foto não ajuda."
+    },
+    {
+      "texto": "Ela ajuda a entender o estilo que ele quer."
+    },
+    {
+      "texto": "O trabalho do barbeiro é adaptar pra aquela cabeça."
+    },
+    {
+      "texto": "Mostrar o que dá e o que não dá."
+    },
+    {
+      "texto": "Combinar antes evita a cara de decepção depois."
+    },
+    {
+      "texto": "Cliente bem avisado sai feliz com o resultado."
+    },
+    {
+      "texto": "Cliente iludido sai achando que foi enganado."
+    },
+    {
+      "texto": "Foto é referência, não é promessa de cópia perfeita."
+    },
+    {
+      "texto": "Quem combina antes do corte evita o susto no espelho."
+    },
+    {
+      "texto": "Combinado vale pro corte e vale pro horário."
+    },
+    {
+      "texto": "Quem combina o dia e a hora certos não aparece de surpresa."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro. O cliente marca sozinho, pelo seu link."
+    },
+    {
+      "texto": "Escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Ninguém te chama no meio do corte."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. Dia e hora combinados, sem susto.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual foi a foto de referência mais impossível que já te mostraram? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "foto",
+    "filtro",
+    "redemoinho",
+    "adaptar",
+    "referência",
+    "combinado"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "sala",
+      "de": "1",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "1:foto",
+          "boca": "sorriso",
+          "olhar": "celular"
+        },
+        {
+          "em": "1:corta",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "2:foto",
+          "boca": "sorriso",
+          "olhar": "celular"
+        },
+        {
+          "em": "2:celular",
+          "boca": "neutra",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Igualzinho",
+        "ao da foto."
+      ],
+      "destaque": [
+        "igualzinho"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "4",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "4:outra",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "5",
+      "titulo": "O que muda o corte",
+      "passos": [
+        {
+          "em": "5:liso",
+          "texto": "Cabelo liso ou crespo"
+        },
+        {
+          "em": "6:testa",
+          "texto": "Testa alta"
+        },
+        {
+          "em": "7:redemoinho",
+          "texto": "Redemoinho na frente"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "8",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "8:luz",
+          "estilo": "topete",
+          "rotulo": "Na foto, com filtro"
+        },
+        {
+          "em": "9:vida",
+          "estilo": "social",
+          "rotulo": "Na vida real"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10",
+      "barbeiro": "juninho",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "10:ajuda",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "12",
+      "titulo": "Trabalho do barbeiro",
+      "passos": [
+        {
+          "em": "12:adaptar",
+          "texto": "Adaptar pra aquela cabeça"
+        },
+        {
+          "em": "13:mostrar",
+          "texto": "Mostrar o que dá"
+        },
+        {
+          "em": "13:não",
+          "texto": "E o que não dá"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "14",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "14:decepção",
+          "boca": "torta",
+          "olhar": "frente"
+        },
+        {
+          "em": "14:combinar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "15",
+      "esquerda": {
+        "titulo": "Bem avisado",
+        "itens": [
+          "Sai feliz"
+        ],
+        "objeto": "pente"
+      },
+      "direita": {
+        "titulo": "Iludido",
+        "itens": [
+          "Acha que foi enganado"
+        ],
+        "objeto": "navalha"
+      },
+      "vencedor": "esquerda",
+      "revela": [
+        "15:feliz",
+        "16:enganado"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "Foto é referência,",
+        "não é promessa."
+      ],
+      "destaque": [
+        "promessa."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "18",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "18:susto",
+          "boca": "aberta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "19:combinado",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ],
+      "mensagens": [
+        {
+          "em": "20:dia",
+          "de": "Diego",
+          "texto": "Posso ir quinta?"
+        }
+      ],
+      "olhaCelular": "20:dia"
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "10:15",
+        "toques": {
+          "servico": "21:marca",
+          "dia": "22:escolhe",
+          "horario": "22:livres",
+          "confirmar": "22:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:marca",
+          "texto": "Cliente marca sozinho pelo link"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:chama",
+          "texto": "Ninguém te chama no meio do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

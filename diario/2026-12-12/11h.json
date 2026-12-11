@@ -1,0 +1,453 @@
+{
+  "id": "2026-12-12-11h-muse-2026-12-11-3",
+  "tipo": "atracao-2d",
+  "tema": "muse-2026-12-11-3",
+  "titulo": "A conversa que segura cliente",
+  "legenda": "Ele volta pelo corte e pela conversa. 💈\n\nTem cliente que atravessa a cidade pra cortar no mesmo lugar, e nem sempre é só pelo degradê. É pela resenha boa que acontece naquela cadeira: o barbeiro lembra do time, da família, do filho pequeno. O cliente senta cansado e levanta leve.\n\nCorte bom muita barbearia sabe fazer. Conversa boa do seu jeito, só você faz, e é isso que transforma cliente de passagem em cliente fiel. Só não deixa a conversa comer o horário todo: resenha boa cabe dentro do tempo do corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual assunto de conversa mais rende risada na sua cadeira? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Ele volta pelo corte e pela conversa."
+    },
+    {
+      "texto": "Tem cliente que atravessa a cidade pra cortar no mesmo lugar."
+    },
+    {
+      "texto": "E nem sempre é só pelo degradê bem feito."
+    },
+    {
+      "texto": "É pela resenha boa que acontece naquela cadeira."
+    },
+    {
+      "texto": "O barbeiro lembra do time dele e da família dele."
+    },
+    {
+      "texto": "Pergunta do trabalho, da viagem e do filho pequeno."
+    },
+    {
+      "texto": "O cliente senta cansado e levanta leve da cadeira."
+    },
+    {
+      "texto": "Corte bom muita barbearia da cidade sabe fazer."
+    },
+    {
+      "texto": "Mas conversa boa do seu jeito, só você faz."
+    },
+    {
+      "texto": "É isso que transforma cliente de passagem em cliente fiel."
+    },
+    {
+      "texto": "Cliente fiel volta sempre, sem precisar de convite."
+    },
+    {
+      "texto": "Cliente fiel indica o irmão, o primo e o colega."
+    },
+    {
+      "texto": "E cliente fiel perdoa até o dia mais cheio."
+    },
+    {
+      "texto": "Só não pode a conversa comer o horário todo."
+    },
+    {
+      "texto": "Resenha boa cabe dentro do tempo do corte."
+    },
+    {
+      "texto": "Quem conversa e corta junto não atrasa ninguém."
+    },
+    {
+      "texto": "No fim, a cadeira guarda mais que cabelo cortado."
+    },
+    {
+      "texto": "Guarda a conversa que faz o cliente voltar."
+    },
+    {
+      "texto": "Cliente fiel marca o próximo horário antes de sair."
+    },
+    {
+      "texto": "Sem isso, a resenha boa vira só uma boa lembrança."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro. O cliente marca sozinho, pelo seu link."
+    },
+    {
+      "texto": "Escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Pode marcar o próximo antes de sair."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. O próximo horário já marcado.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual assunto de conversa mais rende risada na sua cadeira? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "resenha",
+    "conversa",
+    "cliente fiel",
+    "indica",
+    "horário",
+    "lembrança"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "1:conversa",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "1:corte",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Atravessa a cidade",
+        "pelo mesmo corte."
+      ],
+      "destaque": [
+        "cidade"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "3",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "3:nem",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "3:bem",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "A resenha boa",
+        "acontece ali."
+      ],
+      "destaque": [
+        "resenha"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "5",
+      "titulo": "O barbeiro lembra",
+      "passos": [
+        {
+          "em": "5:time",
+          "texto": "Do time dele"
+        },
+        {
+          "em": "5:família",
+          "texto": "Da família dele"
+        },
+        {
+          "em": "6:trabalho",
+          "texto": "Do trabalho"
+        },
+        {
+          "em": "6:viagem",
+          "texto": "Da viagem"
+        },
+        {
+          "em": "6:filho",
+          "texto": "Do filho pequeno"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "7",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "7:cansado",
+          "boca": "torta",
+          "olhar": "lado"
+        },
+        {
+          "em": "7:leve",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "8",
+      "esquerda": {
+        "titulo": "Corte bom",
+        "itens": [
+          "Muita barbearia faz"
+        ],
+        "objeto": "tesoura"
+      },
+      "direita": {
+        "titulo": "Conversa boa",
+        "itens": [
+          "Só você faz"
+        ],
+        "objeto": "pente"
+      },
+      "vencedor": "direita",
+      "revela": [
+        "8:muita",
+        "9:só"
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "10",
+      "personagem": "bia",
+      "pensamento": {
+        "em": "10:fiel",
+        "rotulo": "Cliente fiel",
+        "titulo": "Volta sempre",
+        "texto": "sem convite"
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "11",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "11:volta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "Fiel indica",
+        "irmão, primo e colega."
+      ],
+      "destaque": [
+        "indica"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "13",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "13:perdoa",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "13:cheio",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "14",
+      "titulo": "Resenha com horário",
+      "passos": [
+        {
+          "em": "14:comer",
+          "texto": "Não come o horário todo"
+        },
+        {
+          "em": "15:cabe",
+          "texto": "Cabe dentro do corte"
+        },
+        {
+          "em": "16:junto",
+          "texto": "Conversa e corta junto"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "17:guarda",
+          "boca": "neutra",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "18",
+      "linhas": [
+        "A conversa faz",
+        "o cliente voltar."
+      ],
+      "destaque": [
+        "voltar."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "19:próximo",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "20",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "20:lembrança",
+        "rotulo": "Sem horário",
+        "titulo": "Só lembrança",
+        "texto": "a resenha boa"
+      }
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "José Prado",
+        "hora": "16:40",
+        "toques": {
+          "servico": "21:marca",
+          "dia": "22:escolhe",
+          "horario": "22:livres",
+          "confirmar": "22:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:marca",
+          "texto": "Cliente marca sozinho pelo link"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:próximo",
+          "texto": "Próximo horário antes de sair"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

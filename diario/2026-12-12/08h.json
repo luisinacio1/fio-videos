@@ -1,0 +1,424 @@
+{
+  "id": "2026-12-12-08h-muse-2026-12-11-1",
+  "tipo": "atracao-2d",
+  "tema": "muse-2026-12-11-1",
+  "titulo": "Corte no dia vinte e três",
+  "legenda": "Dia vinte e três não tem milagre. 💈\n\nTodo ano é a mesma cena: o cliente some o mês inteiro, aparece na véspera e pede um encaixe rapidinho. Só que dezembro é o mês mais cheio do ano, e cada horário já tem nome e compromisso marcado. Encaixar um é atrasar todo mundo.\n\nQuem se planeja corta sem correria. Quem deixa pra última hora disputa a sobra, e quase sempre ela não existe. Dezembro premia quem marca antes da pressa chegar.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual foi o pedido de encaixe mais absurdo que você já recebeu em dezembro? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Dia vinte e três não tem milagre."
+    },
+    {
+      "texto": "Todo ano acontece a mesma cena dentro da barbearia em dezembro."
+    },
+    {
+      "texto": "O cliente some o mês inteiro e aparece só na véspera."
+    },
+    {
+      "texto": "Ele entra sorrindo e pede um encaixe rapidinho, como sempre."
+    },
+    {
+      "texto": "Como se a cadeira ficasse guardada esperando só por ele."
+    },
+    {
+      "texto": "Mas dezembro é o mês mais cheio do ano inteiro."
+    },
+    {
+      "texto": "Todo mundo quer sair bonito pra foto com a família."
+    },
+    {
+      "texto": "O dia vinte e três já tá cheio faz tempo."
+    },
+    {
+      "texto": "Cada horário tem nome, rosto e um compromisso marcado."
+    },
+    {
+      "texto": "Encaixar um cliente significa atrasar todos os outros da fila."
+    },
+    {
+      "texto": "E quem marcou cedo não merece esperar por causa disso."
+    },
+    {
+      "texto": "O barbeiro também quer chegar em casa no horário certo."
+    },
+    {
+      "texto": "Natal também é tempo de família pra quem corta cabelo."
+    },
+    {
+      "texto": "Quem se planeja consegue cortar sem correria nenhuma."
+    },
+    {
+      "texto": "Quem deixa pra última hora disputa só a sobra."
+    },
+    {
+      "texto": "E quase sempre essa sobra simplesmente não existe."
+    },
+    {
+      "texto": "Aí sobra a foto de Natal com o cabelo grande."
+    },
+    {
+      "texto": "Dezembro premia quem marca antes da pressa chegar."
+    },
+    {
+      "texto": "É o famoso \"me encaixa aí?\" de dezembro."
+    },
+    {
+      "texto": "Quem vê os horários livres antes não precisa pedir milagre na véspera."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro. O cliente marca sozinho, pelo seu link."
+    },
+    {
+      "texto": "Escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Ninguém te chama no meio do corte."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. Seu link mostra os horários livres.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual foi o pedido de encaixe mais absurdo que você já recebeu em dezembro? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "encaixe",
+    "véspera",
+    "sobra",
+    "Natal",
+    "milagre",
+    "horários"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:milagre",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "2:cena",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Some o mês inteiro.",
+        "Volta na véspera."
+      ],
+      "destaque": [
+        "véspera."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "4",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "4:encaixe",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "4:sempre",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "5",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "5:guardada",
+          "boca": "neutra",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "6",
+      "linhas": [
+        "Dezembro:",
+        "o mês mais cheio."
+      ],
+      "destaque": [
+        "cheio."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "7",
+      "titulo": "Em dezembro",
+      "passos": [
+        {
+          "em": "7:foto",
+          "texto": "Foto com a família"
+        },
+        {
+          "em": "8:cheio",
+          "texto": "Dia vinte e três lotado"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "9:nome",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "10",
+      "esquerda": {
+        "titulo": "Encaixe",
+        "itens": [
+          "Entra mais um"
+        ],
+        "objeto": "pente"
+      },
+      "direita": {
+        "titulo": "A fila",
+        "itens": [
+          "Todo mundo atrasa",
+          "Quem marcou cedo espera"
+        ],
+        "objeto": "tesoura"
+      },
+      "revela": [
+        "10:encaixar",
+        "10:atrasar",
+        "11:marcou"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "juninho",
+      "reacoes": [
+        {
+          "em": "12:casa",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "13",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "13:família",
+        "rotulo": "Natal",
+        "titulo": "Em casa, a tempo",
+        "texto": "com a família"
+      }
+    },
+    {
+      "tipo": "compara",
+      "de": "14",
+      "esquerda": {
+        "titulo": "Planeja",
+        "itens": [
+          "Corta sem correria"
+        ],
+        "objeto": "maquina"
+      },
+      "direita": {
+        "titulo": "Última hora",
+        "itens": [
+          "Disputa a sobra",
+          "A sobra não existe"
+        ],
+        "objeto": "toalha"
+      },
+      "vencedor": "esquerda",
+      "revela": [
+        "14:correria",
+        "15:disputa",
+        "16:existe"
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "17",
+      "personagem": "matheus",
+      "cabeloBagunca": "17:cabelo",
+      "reacoes": [
+        {
+          "em": "17:grande",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "18",
+      "linhas": [
+        "Dezembro premia",
+        "quem marca antes."
+      ],
+      "destaque": [
+        "antes."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "19:famoso",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "20:milagre",
+          "boca": "torta"
+        }
+      ],
+      "mensagens": [
+        {
+          "em": "19:encaixa",
+          "de": "Diego",
+          "texto": "Me encaixa aí?"
+        }
+      ],
+      "olhaCelular": "19:encaixa"
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "09:30",
+        "toques": {
+          "servico": "21:marca",
+          "dia": "22:escolhe",
+          "horario": "22:livres",
+          "confirmar": "22:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:marca",
+          "texto": "Cliente marca sozinho pelo link"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:chama",
+          "texto": "Ninguém te chama no meio do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

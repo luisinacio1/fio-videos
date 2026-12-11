@@ -1,0 +1,467 @@
+{
+  "id": "2026-12-12-10h-muse-2026-12-11-2",
+  "tipo": "atracao-2d",
+  "tema": "muse-2026-12-11-2",
+  "titulo": "Corte rápido ou corte apressado",
+  "legenda": "Corte rápido: rapidez ou pressa? ✂️\n\nTem barbeiro que termina o corte antes do cliente sentar direito, e quem vê de fora fica impressionado. Mas velocidade sozinha não conta a história inteira.\n\nRapidez de verdade tem ordem e método: o barbeiro sabe onde começa e onde termina cada parte. Já a pressa deixa o acabamento pra depois, o pezinho sai torto e o cliente percebe em casa. Aí ele só some e procura outra barbearia. O relógio importa, mas o espelho importa muito mais.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nPra você, corte rápido é talento ou é pressa? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Corte rápido. Rapidez ou pressa?"
+    },
+    {
+      "texto": "Tem barbeiro que termina o corte antes do cliente sentar direito."
+    },
+    {
+      "texto": "A máquina voa, a tesoura voa, e o degradê aparece."
+    },
+    {
+      "texto": "Quem vê de fora fica impressionado com tanta velocidade."
+    },
+    {
+      "texto": "Mas velocidade sozinha não conta a história inteira do corte."
+    },
+    {
+      "texto": "Corte rápido de verdade tem ordem e tem método."
+    },
+    {
+      "texto": "O barbeiro sabe onde começa e onde termina cada parte."
+    },
+    {
+      "texto": "Ele não volta mil vezes pro mesmo lugar da cabeça."
+    },
+    {
+      "texto": "Já a pressa é outra coisa bem diferente disso."
+    },
+    {
+      "texto": "Na pressa, o acabamento fica pra depois e nunca vem."
+    },
+    {
+      "texto": "O pezinho sai torto e o cliente percebe em casa."
+    },
+    {
+      "texto": "Aí ele não volta, e nem reclama pra ninguém."
+    },
+    {
+      "texto": "Só some e procura outra barbearia no mês seguinte."
+    },
+    {
+      "texto": "Rapidez boa nasce de prática e de repetição diária."
+    },
+    {
+      "texto": "Pressa nasce de dia cheio e de horário apertado."
+    },
+    {
+      "texto": "Um corte bem feito, com calma, vale mais."
+    },
+    {
+      "texto": "Vale mais que dois cortes corridos e mal acabados."
+    },
+    {
+      "texto": "O relógio importa, mas o espelho importa muito mais."
+    },
+    {
+      "texto": "Horário apertado o dia todo vira pressa em cada cadeira."
+    },
+    {
+      "texto": "Com o dia organizado, cada corte ganha o tempo que precisa."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro. Você abre e vê o dia inteiro."
+    },
+    {
+      "texto": "O cliente marca pelo link e só vê os horários livres."
+    },
+    {
+      "texto": "Quando alguém marca, chega o aviso no seu celular."
+    },
+    {
+      "texto": "Às seis da tarde, chega o aviso de quem lembrar amanhã."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. O dia organizado, corte sem pressa.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Pra você, corte rápido é talento ou é pressa? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "rapidez",
+    "método",
+    "acabamento",
+    "pezinho",
+    "espelho",
+    "relógio"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "1:rapidez",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "1:pressa",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "2:termina",
+          "boca": "aberta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "3",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "3:máquina",
+          "estilo": "degrade-medio",
+          "rotulo": "O acabamento aparece"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "4",
+      "barbeiro": "juninho",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "4:impressionado",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "5",
+      "linhas": [
+        "Velocidade sozinha",
+        "não conta tudo."
+      ],
+      "destaque": [
+        "sozinha"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "6",
+      "titulo": "Rápido de verdade",
+      "passos": [
+        {
+          "em": "6:ordem",
+          "texto": "Tem ordem"
+        },
+        {
+          "em": "6:método",
+          "texto": "Tem método"
+        },
+        {
+          "em": "7:começa",
+          "texto": "Sabe onde começa e termina"
+        },
+        {
+          "em": "8:volta",
+          "texto": "Não volta ao mesmo lugar"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "9:pressa",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "10",
+      "titulo": "Na pressa",
+      "passos": [
+        {
+          "em": "10:acabamento",
+          "texto": "Acabamento fica pra depois"
+        },
+        {
+          "em": "11:pezinho",
+          "texto": "Pezinho sai torto"
+        },
+        {
+          "em": "11:percebe",
+          "texto": "Cliente percebe em casa"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "12",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "13:procura",
+        "rotulo": "Cliente",
+        "titulo": "Outra barbearia",
+        "texto": "no mês seguinte"
+      },
+      "reacoes": [
+        {
+          "em": "12:reclama",
+          "boca": "neutra",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "14",
+      "esquerda": {
+        "titulo": "Rapidez boa",
+        "itens": [
+          "Prática",
+          "Repetição diária"
+        ],
+        "objeto": "maquina"
+      },
+      "direita": {
+        "titulo": "Pressa",
+        "itens": [
+          "Dia cheio",
+          "Horário apertado"
+        ],
+        "objeto": "tesoura"
+      },
+      "revela": [
+        "14:prática",
+        "14:repetição",
+        "15:dia",
+        "15:apertado"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "16",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "16:calma",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "Dois cortes corridos",
+        "valem menos."
+      ],
+      "destaque": [
+        "menos."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "juninho",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "18:espelho",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "19:pressa",
+          "boca": "torta"
+        }
+      ],
+      "mensagens": [
+        {
+          "em": "19:horário",
+          "de": "Lucas",
+          "texto": "Tem vaga agora?"
+        },
+        {
+          "em": "20:dia",
+          "de": "Pedro",
+          "texto": "E mais tarde?"
+        }
+      ],
+      "olhaCelular": "19:horário"
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Matheus Lima",
+          "em": "21:dia"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "O dia inteiro numa tela só"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Cliente só vê horário livre"
+        },
+        {
+          "em": "23:aviso",
+          "texto": "Aviso quando alguém marca"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:06",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "23:aviso",
+            "tipo": "novo",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino",
+            "quando": "seg 02/11 às 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

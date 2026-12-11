@@ -1,0 +1,468 @@
+{
+  "id": "2026-12-12-21h-muse-2026-12-11-7",
+  "tipo": "atracao-2d",
+  "tema": "muse-2026-12-11-7",
+  "titulo": "Fiado vira problema depois",
+  "legenda": "Fiado hoje, dor de cabeça amanhã. 💈\n\nO cliente corta, levanta e fala que paga depois, sem falta. Parece pouco dinheiro, mas vamos fazer a conta, só como exemplo: com o corte a R$ 40, dez clientes no fiado são R$ 400 parados. O produto foi gasto, o tempo também, e o dinheiro não entrou no caixa. A conta da luz e o aluguel não esperam.\n\nE cobrar depois é a parte mais chata: o cliente some, muda de rua, muda de número. Fiado sem limite vira salário atrasado do barbeiro. Corte feito merece pagamento feito.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nNa sua barbearia, fiado é proibido ou ainda rola pra cliente fiel? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Fiado hoje, dor de cabeça amanhã."
+    },
+    {
+      "texto": "O cliente corta, levanta e fala que paga depois, sem falta."
+    },
+    {
+      "texto": "Parece pouco dinheiro e o barbeiro deixa passar sem pensar muito."
+    },
+    {
+      "texto": "Vamos fazer a conta, só como exemplo mesmo."
+    },
+    {
+      "texto": "Se o corte é quarenta reais, pensa comigo."
+    },
+    {
+      "texto": "Dez clientes no fiado são quatrocentos reais parados."
+    },
+    {
+      "texto": "Quatrocentos reais que já saíram da sua cadeira."
+    },
+    {
+      "texto": "O produto foi gasto e o tempo também foi."
+    },
+    {
+      "texto": "Mas o dinheiro mesmo não entrou no caixa."
+    },
+    {
+      "texto": "A conta da luz não espera o fiado cair."
+    },
+    {
+      "texto": "O aluguel também não aceita promessa de pagamento."
+    },
+    {
+      "texto": "E cobrar depois é a parte mais chata."
+    },
+    {
+      "texto": "O cliente some, muda de rua, muda de número."
+    },
+    {
+      "texto": "Tem gente honesta que paga na semana seguinte."
+    },
+    {
+      "texto": "Mas tem gente que só aparece no próximo corte."
+    },
+    {
+      "texto": "Aí pede fiado de novo, como se nada fosse."
+    },
+    {
+      "texto": "Fiado sem limite vira salário atrasado do barbeiro no fim do mês."
+    },
+    {
+      "texto": "Corte feito merece pagamento feito, na hora certa e sem desculpa."
+    },
+    {
+      "texto": "Cliente que some devendo é parente do cliente que falta."
+    },
+    {
+      "texto": "Quem marca com nome e horário certo tem mais motivo pra aparecer."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro. O cliente marca sozinho, pelo seu link."
+    },
+    {
+      "texto": "Escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Cliente com nome, dia e horário marcados."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "texto": "Fio. Cada cliente com nome e horário.",
+      "pausa": 0.3
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Na sua barbearia, fiado é proibido ou ainda rola pra cliente fiel? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "fiado",
+    "quatrocentos",
+    "aluguel",
+    "cobrar",
+    "caixa",
+    "pagamento"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "1:fiado",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "2:levanta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "2:depois",
+          "boca": "sorriso",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Parece pouco",
+        "dinheiro."
+      ],
+      "destaque": [
+        "pouco"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "4:conta",
+        "rotulo": "Conta",
+        "titulo": "Só de exemplo",
+        "texto": "bem simples"
+      }
+    },
+    {
+      "tipo": "texto",
+      "de": "5",
+      "linhas": [
+        "Corte de exemplo,",
+        "em reais:"
+      ],
+      "destaque": [
+        "exemplo,"
+      ],
+      "fundo": "claro",
+      "numero": {
+        "de": 0,
+        "ate": 40,
+        "prefixo": "R$ ",
+        "em": "5:quarenta"
+      }
+    },
+    {
+      "tipo": "passos",
+      "de": "6",
+      "titulo": "No fiado",
+      "passos": [
+        {
+          "em": "6:dez",
+          "texto": "Dez clientes"
+        },
+        {
+          "em": "6:quatrocentos",
+          "texto": "R$ 400 parados"
+        },
+        {
+          "em": "7:saíram",
+          "texto": "Já saíram da cadeira"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "8",
+      "esquerda": {
+        "titulo": "Já foi",
+        "itens": [
+          "Produto gasto",
+          "Tempo gasto"
+        ],
+        "objeto": "toalha"
+      },
+      "direita": {
+        "titulo": "No caixa",
+        "itens": [
+          "Nada entrou"
+        ],
+        "objeto": "pente"
+      },
+      "revela": [
+        "8:produto",
+        "8:tempo",
+        "9:dinheiro"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "10",
+      "linhas": [
+        "A conta da luz",
+        "não espera."
+      ],
+      "destaque": [
+        "luz"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "sala",
+      "de": "11",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "11:aluguel",
+        "rotulo": "Aluguel",
+        "titulo": "Não aceita promessa",
+        "texto": "de pagamento"
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "12:cobrar",
+          "boca": "torta",
+          "olhar": "lado"
+        },
+        {
+          "em": "12:chata",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "13",
+      "titulo": "O cliente some",
+      "passos": [
+        {
+          "em": "13:some",
+          "texto": "Some"
+        },
+        {
+          "em": "13:rua",
+          "texto": "Muda de rua"
+        },
+        {
+          "em": "13:número",
+          "texto": "Muda de número"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "14",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "14:honesta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "15:aparece",
+          "boca": "neutra",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "16",
+      "personagem": "matheus",
+      "mensagem": {
+        "em": "16:fiado",
+        "para": "Barbeiro",
+        "texto": "Anota aí de novo?"
+      },
+      "reacoes": [
+        {
+          "em": "16:nada",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "Fiado sem limite",
+        "vira salário atrasado."
+      ],
+      "destaque": [
+        "atrasado."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "18:pagamento",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "19:some",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ],
+      "mensagens": [
+        {
+          "em": "20:nome",
+          "de": "Diego",
+          "texto": "Marquei pra sexta"
+        }
+      ],
+      "olhaCelular": "20:nome"
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "José Prado",
+        "hora": "17:30",
+        "toques": {
+          "servico": "21:marca",
+          "dia": "22:escolhe",
+          "horario": "22:livres",
+          "confirmar": "22:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:marca",
+          "texto": "Cliente marca sozinho pelo link"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:nome",
+          "texto": "Cada cliente com nome e horário"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}
