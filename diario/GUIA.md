@@ -525,6 +525,14 @@ Na ordem, em parágrafos curtos e com no máximo 2 emojis:
 
 Sem hashtags (entram sozinhas). Sem palavras proibidas.
 
+## Estilo visual: "Adesivo" (desde 10/12/2026)
+
+O dono escolheu o estilo "Adesivo" para todos os posts: personagens com contorno escuro e grosso, borda branca de
+figurinha, cores lisas e olhos grandes; legenda com pílula dourada na palavra dita; cartão de texto palavra por palavra
+com marca-texto no destaque; grão de filme e vinheta. **Já está no motor**: o roteiro não muda em nada. Só escolha bem
+as `reacoes` (boca e olhar) para a expressão acompanhar a fala, e marque em `destaque` a palavra que merece o
+marca-texto.
+
 ## Padrão de qualidade
 
 Antes de escrever, pense como quem rola o feed: por que essa pessoa pararia aqui? E por que mandaria pro barbeiro?

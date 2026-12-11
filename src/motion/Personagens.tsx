@@ -43,6 +43,9 @@ export type PropsCabeca = {
 };
 
 const LABIO = "#4a2a20";
+/** estilo adesivo (escolhido pelo dono em 10/12/2026): contorno escuro e grosso em tudo */
+export const TINTA = "#1a1511";
+const TRACO = { stroke: TINTA, strokeWidth: 6, strokeLinejoin: "round" as const };
 
 function Espinhos({ caos, t, cor }: { caos: number; t: number; cor: string }) {
   const cx = 150;
@@ -58,7 +61,7 @@ function Espinhos({ caos, t, cor }: { caos: number; t: number; cor: string }) {
   return (
     <g fill={cor}>
       {caminhos.map((d, i) => (
-        <path key={i} d={d} strokeLinejoin="round" stroke={cor} strokeWidth={6} />
+        <path key={i} d={d} {...TRACO} />
       ))}
     </g>
   );
@@ -73,8 +76,6 @@ function tom(a: string, b: string, t: number) {
 const claro = (cor: string) => [1, 3, 5].reduce((s, i) => s + parseInt(cor.slice(i, i + 2), 16), 0) > 560;
 /** cor dos fios desenhados por cima do cabelo (mais clara no cabelo escuro, mais escura no branco) */
 const fios = (cor: string) => (claro(cor) ? tom(cor, "#000000", 0.16) : tom(cor, "#ffffff", 0.2));
-/** reflexo de luz no cabelo */
-const brilho = (cor: string) => tom(cor, "#ffffff", claro(cor) ? 0.55 : 0.3);
 
 // ---------- cortes (vista de frente) ----------
 
@@ -211,15 +212,15 @@ function Costas(p: PropsCabeca & { id: string }) {
   return (
     <g>
       {/* pescoço */}
-      <rect x={100} y={240} width={100} height={130} rx={30} fill={p.pele} />
+      <rect x={100} y={240} width={100} height={130} rx={30} fill={p.pele} {...TRACO} />
       <path d="M150 300 L150 372" stroke={p.sombra} strokeWidth={6} strokeLinecap="round" opacity={0.45} />
       {/* orelhas (por trás) */}
-      <ellipse cx={44} cy={198} rx={20} ry={31} fill={p.pele} />
-      <ellipse cx={256} cy={198} rx={20} ry={31} fill={p.pele} />
+      <ellipse cx={44} cy={198} rx={20} ry={31} fill={p.pele} {...TRACO} />
+      <ellipse cx={256} cy={198} rx={20} ry={31} fill={p.pele} {...TRACO} />
       <ellipse cx={56} cy={202} rx={8} ry={18} fill={p.sombra} />
       <ellipse cx={244} cy={202} rx={8} ry={18} fill={p.sombra} />
       {/* parte de trás da cabeça */}
-      <path d={CRANIO_COSTAS} fill={p.pele} />
+      <path d={CRANIO_COSTAS} fill={p.pele} {...TRACO} />
       {pezinho ? (
         <>
           <defs>
@@ -228,12 +229,12 @@ function Costas(p: PropsCabeca & { id: string }) {
               <stop offset={1} stopColor={p.corCabelo} stopOpacity={0.72} />
             </linearGradient>
           </defs>
-          <path d={NUCA_PEZINHO} fill={`url(#${p.id}nc)`} />
+          <path d={NUCA_PEZINHO} fill={`url(#${p.id}nc)`} {...TRACO} />
           {/* a linha do acabamento */}
           <path d="M100 282 L200 282" stroke={p.sombra} strokeWidth={3} opacity={0.5} />
         </>
       ) : (
-        <path d={NUCA_CRESCIDA} fill={p.corCabelo} />
+        <path d={NUCA_CRESCIDA} fill={p.corCabelo} {...TRACO} />
       )}
       {/* redemoinho */}
       <path d="M150 98 m-12 0 a12 12 0 1 1 12 12 a22 22 0 0 1 -24 -16" stroke={f} strokeWidth={4} strokeLinecap="round" fill="none" opacity={0.7} />
@@ -270,57 +271,39 @@ export function Cabeca(p: PropsCabeca) {
           <ellipse cx={150} cy={190} rx={106} ry={128} />
         </clipPath>
         <clipPath id={`olhoE${id}`}>
-          <ellipse cx={110} cy={194} rx={19} ry={17} />
+          <ellipse cx={110} cy={194} rx={21} ry={23} />
         </clipPath>
         <clipPath id={`olhoD${id}`}>
-          <ellipse cx={190} cy={194} rx={19} ry={17} />
+          <ellipse cx={190} cy={194} rx={21} ry={23} />
         </clipPath>
-        <linearGradient id={`sombraRosto${id}`} x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0.45" stopColor={p.sombra} stopOpacity={0} />
-          <stop offset="1" stopColor={p.sombra} stopOpacity={0.75} />
-        </linearGradient>
-        <linearGradient id={`queixo${id}`} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0.7" stopColor={p.sombra} stopOpacity={0} />
-          <stop offset="1" stopColor={p.sombra} stopOpacity={0.6} />
-        </linearGradient>
-        <radialGradient id={`luzTesta${id}`}>
-          <stop offset="0" stopColor="#fff" stopOpacity={0.16} />
-          <stop offset="1" stopColor="#fff" stopOpacity={0} />
-        </radialGradient>
-        <radialGradient id={`rubor${id}`}>
-          <stop offset="0" stopColor="#e0734f" stopOpacity={0.32} />
-          <stop offset="1" stopColor="#e0734f" stopOpacity={0} />
-        </radialGradient>
       </defs>
-      {longo && <path d={LONGO_ATRAS} fill={p.corCabelo} />}
+      {longo && <path d={LONGO_ATRAS} fill={p.corCabelo} {...TRACO} />}
       {/* orelhas (o cabelo longo cobre) */}
       {!longo && (
         <>
-          <ellipse cx={46} cy={198} rx={21} ry={31} fill={p.pele} />
-          <ellipse cx={254} cy={198} rx={21} ry={31} fill={p.pele} />
-          <ellipse cx={48} cy={200} rx={9} ry={15} fill={p.sombra} />
-          <ellipse cx={252} cy={200} rx={9} ry={15} fill={p.sombra} />
+          <ellipse cx={46} cy={198} rx={21} ry={31} fill={p.pele} {...TRACO} />
+          <ellipse cx={254} cy={198} rx={21} ry={31} fill={p.pele} {...TRACO} />
+          <path d="M42 186 Q54 198 44 212" stroke={p.sombra} strokeWidth={5} strokeLinecap="round" fill="none" />
+          <path d="M258 186 Q246 198 256 212" stroke={p.sombra} strokeWidth={5} strokeLinecap="round" fill="none" />
         </>
       )}
-      {p.corte && <path d={CRANIO} fill={p.pele} />}
+      {p.corte && <path d={CRANIO} fill={p.pele} {...TRACO} />}
       {/* rosto */}
-      <ellipse cx={150} cy={190} rx={106} ry={128} fill={p.pele} />
-      {/* volume do rosto: sombra suave do lado direito, luz na testa do lado esquerdo */}
+      <ellipse cx={150} cy={190} rx={106} ry={128} fill={p.pele} {...TRACO} />
+      {/* sombra chapada do lado direito (adesivo: cor lisa, sem degradê) */}
       <g clipPath={`url(#rosto${id})`}>
-        <rect x={44} y={62} width={212} height={256} fill={`url(#sombraRosto${id})`} />
-        <rect x={44} y={62} width={212} height={256} fill={`url(#queixo${id})`} />
-        <ellipse cx={112} cy={140} rx={70} ry={52} fill={`url(#luzTesta${id})`} />
+        <path d="M211 56 C264 120 276 242 211 326 L264 326 L264 56 Z" fill={p.sombra} opacity={0.6} />
       </g>
       {p.rugas && (
-        <g stroke={p.sombra} strokeWidth={4} strokeLinecap="round" fill="none" opacity={0.6}>
+        <g stroke={p.sombra} strokeWidth={4} strokeLinecap="round" fill="none" opacity={0.85}>
           <path d="M106 130 Q150 120 194 130" />
           <path d="M118 116 Q150 108 182 116" />
-          <path d="M74 184 l-10 -5 M74 196 l-11 2 M226 184 l10 -5 M226 196 l11 2" />
+          <path d="M70 184 l-10 -5 M70 198 l-11 2 M230 184 l10 -5 M230 198 l11 2" />
           <path d="M108 238 Q98 258 110 274 M192 238 Q202 258 190 274" />
         </g>
       )}
       {p.sardas && (
-        <g fill={p.sombra} opacity={0.75}>
+        <g fill={p.sombra} opacity={0.85}>
           {[[98, 226], [112, 234], [90, 238], [104, 244], [202, 226], [188, 234], [210, 238], [196, 244]].map(([x, y], i) => (
             <circle key={i} cx={x} cy={y} r={3.4} />
           ))}
@@ -328,58 +311,54 @@ export function Cabeca(p: PropsCabeca) {
       )}
       {/* cabelo */}
       {p.corte && <CorteFrente corte={p.corte} cor={p.corCabelo} pele={p.pele} id={id} />}
-      {longo && <path d={LONGO_FRENTE} fill={p.corCabelo} />}
-      {longo && <path d="M126 46 C172 42 214 66 234 116 M140 70 C178 74 210 92 226 124 M100 50 C78 72 64 104 60 152 M244 160 C250 210 248 250 242 290 M56 180 C54 220 56 256 60 290" stroke={fios(p.corCabelo)} strokeWidth={4} strokeLinecap="round" fill="none" opacity={0.7} />}
+      {longo && <path d={LONGO_FRENTE} fill={p.corCabelo} {...TRACO} />}
+      {longo && <path d="M126 46 C172 42 214 66 234 116 M140 70 C178 74 210 92 226 124 M100 50 C78 72 64 104 60 152" stroke={fios(p.corCabelo)} strokeWidth={4} strokeLinecap="round" fill="none" opacity={0.7} />}
       {!p.corte && p.cabelo === "curto" && (
-        <>
-          <path d="M46 182 C38 78 96 36 150 36 C204 36 262 78 254 182 C248 140 232 112 208 104 C178 95 122 95 92 104 C68 112 52 140 46 182 Z" fill={p.corCabelo} />
-          <path d="M84 96 C104 64 136 52 172 56" stroke={brilho(p.corCabelo)} strokeWidth={9} strokeLinecap="round" fill="none" opacity={0.55} />
-        </>
+        <path d="M46 182 C38 78 96 36 150 36 C204 36 262 78 254 182 C248 140 232 112 208 104 C178 95 122 95 92 104 C68 112 52 140 46 182 Z" fill={p.corCabelo} {...TRACO} />
       )}
       {!p.corte && p.cabelo === "baguncado" && (
         <>
           <Espinhos caos={p.caos ?? 0} t={p.t ?? 0} cor={p.corCabelo} />
-          <path d="M44 186 C36 74 96 30 150 30 C204 30 264 74 256 186 C250 136 232 110 206 102 C176 92 124 92 94 102 C68 110 50 136 44 186 Z" fill={p.corCabelo} />
-          <path d="M82 92 C102 60 134 46 170 50" stroke={brilho(p.corCabelo)} strokeWidth={9} strokeLinecap="round" fill="none" opacity={0.5} />
+          <path d="M44 186 C36 74 96 30 150 30 C204 30 264 74 256 186 C250 136 232 110 206 102 C176 92 124 92 94 102 C68 110 50 136 44 186 Z" fill={p.corCabelo} {...TRACO} />
         </>
       )}
       {!p.corte && p.cabelo === "calvo" && (
         <>
-          <path d="M46 200 C40 160 44 132 58 112 C70 140 66 170 70 206 Z" fill={p.corCabelo} />
-          <path d="M254 200 C260 160 256 132 242 112 C230 140 234 170 230 206 Z" fill={p.corCabelo} />
-          <ellipse cx={118} cy={92} rx={26} ry={12} fill="#fff" opacity={0.18} transform="rotate(-20 118 92)" />
+          <path d="M46 200 C40 160 44 132 58 112 C70 140 66 170 70 206 Z" fill={p.corCabelo} {...TRACO} />
+          <path d="M254 200 C260 160 256 132 242 112 C230 140 234 170 230 206 Z" fill={p.corCabelo} {...TRACO} />
+          <ellipse cx={112} cy={96} rx={24} ry={10} fill="#fff" opacity={0.35} transform="rotate(-20 112 96)" />
         </>
       )}
       {!p.corte && p.cabelo === "bone" && (
         <>
-          <path d="M48 190 C44 160 50 140 62 128 L238 128 C250 140 256 160 252 190 C246 160 236 146 220 140 L80 140 C64 146 54 160 48 190 Z" fill={p.corCabelo} />
-          <path d="M50 142 C46 64 100 26 150 26 C200 26 254 64 250 142 Z" fill={p.corBone ?? "#b0513a"} />
-          <path d="M150 26 L150 142" stroke="rgba(0,0,0,0.15)" strokeWidth={4} />
-          <circle cx={150} cy={30} r={8} fill={p.corBone ?? "#b0513a"} stroke="rgba(0,0,0,0.2)" strokeWidth={3} />
-          <path d="M42 136 C80 124 220 124 258 136 C266 150 250 160 236 156 C200 146 100 146 64 156 C50 160 34 150 42 136 Z" fill="#1f1b17" opacity={0.9} />
+          <path d="M48 190 C44 160 50 140 62 128 L238 128 C250 140 256 160 252 190 C246 160 236 146 220 140 L80 140 C64 146 54 160 48 190 Z" fill={p.corCabelo} {...TRACO} />
+          <path d="M50 142 C46 64 100 26 150 26 C200 26 254 64 250 142 Z" fill={p.corBone ?? "#b0513a"} {...TRACO} />
+          <path d="M150 30 L150 140" stroke={TINTA} strokeWidth={4} opacity={0.5} />
+          <circle cx={150} cy={30} r={9} fill={p.corBone ?? "#b0513a"} {...TRACO} />
+          <path d="M42 136 C80 124 220 124 258 136 C266 150 250 160 236 156 C200 146 100 146 64 156 C50 160 34 150 42 136 Z" fill="#1f1b17" {...TRACO} />
         </>
       )}
       {/* barba */}
       {p.barba && (
         <>
-          <path d="M50 196 C52 290 100 326 150 326 C200 326 248 290 250 196 C242 240 226 254 210 258 C190 240 110 240 90 258 C74 254 58 240 50 196 Z" fill={p.barba} />
-          <path d="M106 250 C120 234 140 238 150 245 C160 238 180 234 194 250 C178 255 160 254 150 250 C140 254 122 255 106 250 Z" fill={p.barba} />
+          <path d="M50 196 C52 290 100 326 150 326 C200 326 248 290 250 196 C242 240 226 254 210 258 C190 240 110 240 90 258 C74 254 58 240 50 196 Z" fill={p.barba} {...TRACO} />
+          <path d="M106 250 C120 234 140 238 150 245 C160 238 180 234 194 250 C178 255 160 254 150 250 C140 254 122 255 106 250 Z" fill={p.barba} {...TRACO} />
         </>
       )}
-      {p.bigode && <path d="M100 252 C116 232 138 236 150 246 C162 236 184 232 200 252 C182 262 164 258 150 252 C136 258 118 262 100 252 Z" fill={p.bigode} />}
-      {/* bochechas (rubor esfumado) */}
-      <ellipse cx={92} cy={242} rx={30} ry={22} fill={`url(#rubor${id})`} />
-      <ellipse cx={208} cy={242} rx={30} ry={22} fill={`url(#rubor${id})`} />
-      {/* sobrancelhas: mais grossas no começo, afinando na ponta */}
-      <g transform={`translate(0 ${-sob})`} fill={p.corCabelo}>
-        <path d="M84 162 C92 148 112 142 132 152 C133 157 130 160 126 159 C112 153 98 156 88 166 C84 168 82 165 84 162 Z" />
-        <path d="M216 162 C208 148 188 142 168 152 C167 157 170 160 174 159 C188 153 202 156 212 166 C216 168 218 165 216 162 Z" />
+      {p.bigode && <path d="M100 252 C116 232 138 236 150 246 C162 236 184 232 200 252 C182 262 164 258 150 252 C136 258 118 262 100 252 Z" fill={p.bigode} {...TRACO} />}
+      {/* bochechas */}
+      <circle cx={86} cy={246} r={17} fill="#e0734f" opacity={0.35} />
+      <circle cx={214} cy={246} r={17} fill="#e0734f" opacity={0.35} />
+      {/* sobrancelhas: traço grosso e escuro */}
+      <g transform={`translate(0 ${-sob})`} stroke={TINTA} strokeWidth={11} strokeLinecap="round" fill="none">
+        <path d="M86 158 Q108 145 132 154" />
+        <path d="M168 154 Q192 145 214 158" />
       </g>
-      {/* olhos */}
+      {/* olhos: branco com contorno, pupila preta e brilho; a pálpebra desce para piscar */}
       {fechados ? (
-        <g stroke={LABIO} strokeWidth={6} strokeLinecap="round" fill="none">
-          <path d="M94 196 Q110 206 126 196" />
-          <path d="M174 196 Q190 206 206 196" />
+        <g stroke={TINTA} strokeWidth={7} strokeLinecap="round" fill="none">
+          <path d="M90 196 Q110 210 130 196" />
+          <path d="M170 196 Q190 210 210 196" />
         </g>
       ) : (
         ([
@@ -387,58 +366,46 @@ export function Cabeca(p: PropsCabeca) {
           [190, `olhoD${id}`],
         ] as const).map(([cx, clip]) => (
           <g key={cx}>
-            <ellipse cx={cx} cy={194} rx={19} ry={17} fill="#fbf6ef" />
+            <ellipse cx={cx} cy={194} rx={21} ry={23} fill="#fff" />
             <g clipPath={`url(#${clip})`}>
-              <circle cx={cx + ix} cy={195 + iy} r={11.5} fill="#3b2618" />
-              <circle cx={cx + ix} cy={195 + iy} r={6} fill="#120c09" />
-              <circle cx={cx + ix + 4} cy={190 + iy} r={3.6} fill="#fff" />
-              <circle cx={cx + ix - 4} cy={199 + iy} r={1.6} fill="#fff" opacity={0.8} />
-              {/* sombra da pálpebra em cima do olho */}
-              <rect x={cx - 20} y={176} width={40} height={7} fill={p.sombra} opacity={0.35} />
-              {/* pálpebra: desce para piscar */}
-              <rect x={cx - 20} y={176} width={40} height={36 * piscar} fill={p.pele} />
+              <circle cx={cx + ix + 2} cy={198 + iy} r={10.5} fill={TINTA} />
+              <circle cx={cx + ix + 6} cy={193 + iy} r={3.8} fill="#fff" />
+              <rect x={cx - 22} y={168} width={44} height={52 * piscar} fill={p.pele} />
             </g>
-            {/* linha da pálpebra de cima (desce junto quando pisca) */}
-            <path d={`M${cx - 20} 194 Q${cx} ${160 + 50 * piscar} ${cx + 20} 194`} stroke="#1f1612" strokeWidth={4.5} strokeLinecap="round" fill="none" />
+            <ellipse cx={cx} cy={194} rx={21} ry={23} fill="none" stroke={TINTA} strokeWidth={5} />
+            {piscar > 0.05 && <path d={`M${cx - 20} ${171 + 46 * piscar} Q${cx} ${177 + 46 * piscar} ${cx + 20} ${171 + 46 * piscar}`} stroke={TINTA} strokeWidth={5} strokeLinecap="round" fill="none" />}
           </g>
         ))
       )}
       {p.cilios && !fechados && piscar < 0.5 && (
-        <g stroke="#1f1612" strokeWidth={4.5} strokeLinecap="round" fill="none">
-          <path d="M93 186 l-10 -7 M98 180 l-6 -9" />
-          <path d="M207 186 l10 -7 M202 180 l6 -9" />
+        <g stroke={TINTA} strokeWidth={4.5} strokeLinecap="round" fill="none">
+          <path d="M90 184 l-10 -7 M95 176 l-6 -9" />
+          <path d="M210 184 l10 -7 M205 176 l6 -9" />
         </g>
       )}
       {p.oculos && (
-        <g stroke="#2a211b" strokeWidth={6} fill="rgba(255,255,255,0.12)">
-          <rect x={78} y={168} width={64} height={52} rx={18} />
-          <rect x={158} y={168} width={64} height={52} rx={18} />
-          <path d="M142 186 Q150 180 158 186" fill="none" />
+        <g stroke={TINTA} strokeWidth={6} fill="rgba(255,255,255,0.12)">
+          <rect x={76} y={166} width={68} height={56} rx={18} />
+          <rect x={156} y={166} width={68} height={56} rx={18} />
+          <path d="M144 186 Q150 180 156 186" fill="none" />
         </g>
       )}
-      {/* nariz, com a sombra embaixo */}
-      <ellipse cx={152} cy={243} rx={15} ry={5} fill={p.sombra} opacity={0.55} />
-      <path d="M150 204 Q138 236 153 240" stroke={p.sombra} strokeWidth={6} strokeLinecap="round" fill="none" />
+      {/* nariz */}
+      <path d="M150 206 Q136 238 155 242" stroke={TINTA} strokeWidth={5} strokeLinecap="round" fill="none" />
       {/* boca */}
       {boca === "sorriso" && (
         <>
-          <path d="M116 266 Q150 306 184 266 Q150 276 116 266 Z" fill={LABIO} />
-          <path d="M122 268 Q150 276 178 268 L175 276 Q150 284 125 276 Z" fill="#fff" />
-          {!p.barba && <path d="M136 290 Q150 296 164 290" stroke={p.sombra} strokeWidth={4} strokeLinecap="round" fill="none" opacity={0.6} />}
+          <path d="M114 264 Q150 310 186 264 Z" fill={LABIO} stroke={TINTA} strokeWidth={5} strokeLinejoin="round" />
+          <path d="M121 267 Q150 276 179 267 L175 276 Q150 284 125 276 Z" fill="#fff" />
         </>
       )}
-      {boca === "neutra" && (
-        <>
-          <path d="M130 274 Q150 279 170 274" stroke={corBoca} strokeWidth={7} strokeLinecap="round" fill="none" />
-          {!p.barba && <path d="M140 288 Q150 291 160 288" stroke={p.sombra} strokeWidth={4} strokeLinecap="round" fill="none" opacity={0.55} />}
-        </>
-      )}
-      {boca === "torta" && <path d="M128 278 Q148 268 174 272" stroke={corBoca} strokeWidth={7} strokeLinecap="round" fill="none" />}
+      {boca === "neutra" && <path d="M128 274 Q150 281 172 274" stroke={corBoca} strokeWidth={7} strokeLinecap="round" fill="none" />}
+      {boca === "torta" && <path d="M126 280 Q148 268 176 272" stroke={corBoca} strokeWidth={7} strokeLinecap="round" fill="none" />}
       {boca === "aberta" && (
         <>
-          <ellipse cx={150} cy={278} rx={17} ry={15} fill={LABIO} />
-          <ellipse cx={150} cy={288} rx={11} ry={6} fill="#c8604f" />
-          <path d="M138 268 Q150 265 162 268 L161 272 Q150 270 139 272 Z" fill="#fff" />
+          <ellipse cx={150} cy={278} rx={18} ry={17} fill={LABIO} stroke={TINTA} strokeWidth={5} />
+          <ellipse cx={150} cy={288} rx={10} ry={5} fill="#c8604f" />
+          <path d="M138 266 Q150 263 162 266 L161 271 Q150 269 139 271 Z" fill="#fff" />
         </>
       )}
     </g>
@@ -465,3 +432,41 @@ export const ELENCO: Record<NomeElenco, { nome: string; papel: "barbeiro" | "cli
   ze: { nome: "Seu Zé", papel: "cliente", cabeca: { pele: "#c99a77", sombra: "#ad7f5e", cabelo: "curto", corCabelo: "#ebe6de", bigode: "#e0d9ce", rugas: true }, roupa: "#6b4a36", sombraRoupa: "#5a3d2c" },
   davi: { nome: "Davi", papel: "cliente", cabeca: { pele: "#e3b089", sombra: "#c89069", cabelo: "curto", corCabelo: "#7a4526", sardas: true }, roupa: "#3a5f9a", sombraRoupa: "#30507f" },
 };
+
+/**
+ * Estilo adesivo no personagem inteiro (cabeça, corpo, braços): contorno escuro em volta da silhueta
+ * e uma borda branca por fora, como figurinha. Use só em volta das partes do personagem (não do cenário).
+ */
+export function Figurinha({ children, borda = true, grossura = 5 }: { children: React.ReactNode; borda?: boolean; grossura?: number }) {
+  const id = useId().replace(/[^a-zA-Z0-9]/g, "");
+  return (
+    <>
+      <defs>
+        {/* engrossa a silhueta com desfoque + corte (bem mais rápido de renderizar que feMorphology,
+            que deixava o vídeo 3x mais lento): o corte em 5% de opacidade cai a ~1,65 desvio da borda */}
+        <filter id={`fig${id}`} x="-20%" y="-20%" width="140%" height="140%" colorInterpolationFilters="sRGB">
+          <feGaussianBlur in="SourceAlpha" stdDeviation={grossura / 1.65} result="pertoMole" />
+          <feComponentTransfer in="pertoMole" result="perto">
+            <feFuncA type="linear" slope={30} intercept={-1} />
+          </feComponentTransfer>
+          <feFlood floodColor={TINTA} result="tinta" />
+          <feComposite in="tinta" in2="perto" operator="in" result="escuro" />
+          {borda && <feGaussianBlur in="SourceAlpha" stdDeviation={(grossura + 11) / 1.65} result="longeMole" />}
+          {borda && (
+            <feComponentTransfer in="longeMole" result="longe">
+              <feFuncA type="linear" slope={30} intercept={-1} />
+            </feComponentTransfer>
+          )}
+          {borda && <feFlood floodColor="#ffffff" result="papel" />}
+          {borda && <feComposite in="papel" in2="longe" operator="in" result="branco" />}
+          <feMerge>
+            {borda && <feMergeNode in="branco" />}
+            <feMergeNode in="escuro" />
+            <feMergeNode in="SourceGraphic" />
+          </feMerge>
+        </filter>
+      </defs>
+      <g filter={`url(#fig${id})`}>{children}</g>
+    </>
+  );
+}
