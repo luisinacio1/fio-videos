@@ -1,6 +1,6 @@
-# Rotina diária: os 5 vídeos, os stories e o carrossel do DIA
+# Rotina diária: os 7 vídeos, os stories e o carrossel do DIA
 
-Você está rodando sozinho (GitHub Actions), sem ninguém para perguntar. Faça os 5 vídeos, o bloco de stories e o carrossel do
+Você está rodando sozinho (GitHub Actions), sem ninguém para perguntar. Faça os 7 vídeos, o bloco de stories e o carrossel do
 dia `DIA` e ponha tudo na fila do Instagram. Quem posta é a função do Supabase, na hora marcada.
 
 **Onde trabalhar.** Rode todos os comandos de dentro da pasta dos vídeos, a que tem `diario/`, `scripts/` e `src/`. No
@@ -14,20 +14,23 @@ sempre é **amanhã** (a rotina prepara o dia seguinte). Nos comandos abaixo, **
 **Os ids nos comandos.** Onde um comando tiver `<tema>` ou `<id>`, troque pelo valor real antes de rodar: `<tema>` é o
 id do tema (ex.: `poste-por-dentro`) e `<id>` é o id do vídeo (ex.: `2026-11-20-18h-poste-por-dentro`).
 
-**O tempo.** O trabalho inteiro tem um limite de 3 horas, contando a instalação. Os vídeos renderizam em segundo plano
-enquanto você faz os stories e o carrossel. **Passadas 2 horas e 10 minutos do começo**, pare as revisões e publique o que estiver pronto (veja "Se algo der errado").
+**O tempo.** O trabalho inteiro tem um limite de 5 horas, contando a instalação. Os vídeos renderizam em segundo plano
+enquanto você faz os stories e o carrossel. **Passadas 3 horas e 50 minutos do começo**, pare as revisões e publique o que estiver pronto (veja "Se algo der errado").
 
 ## O dia
 
 | Hora | Arquivo | Tipo | Formato | id do vídeo |
 |---|---|---|---|---|
 | 8h | `diario/$DIA/08h.json` | informativo A | 2D | `$DIA-08h-<tema>` |
+| 10h | `diario/$DIA/10h.json` | `atracao-2d` com o **1º roteiro da Muse** | 2D | `$DIA-10h-<tema>` |
 | 11h | `diario/$DIA/11h.json` | `atracao-2d` | 2D | `$DIA-11h-<tema>` |
 | 13h | `diario/$DIA/13h.json` | informativo B | 2D | `$DIA-13h-<tema>` |
+| 16h | `diario/$DIA/16h.json` | `atracao-2d` com o **2º roteiro da Muse** | 2D | `$DIA-16h-<tema>` |
 | 18h | `diario/$DIA/18h.json` | `atracao-2d` (a segunda do dia) | 2D | `$DIA-18h-<tema>` |
 | 21h | `diario/$DIA/21h.json` | informativo C | 2D | `$DIA-21h-<tema>` |
 
-`<tema>` é o `id` do tema no banco, igualzinho. O roteiro também leva `"tema": "<id do tema>"`.
+`<tema>` é o `id` do tema no banco, igualzinho. O roteiro também leva `"tema": "<id do tema>"`. Nos horários da Muse,
+`<tema>` é o id do roteiro dela (ex.: `muse-2026-12-11-3`), também em `"tema"` (veja o passo 2b).
 
 **Os informativos A, B e C** giram pelo dia do ano. Rode (com a data no lugar de `$DIA`):
 
@@ -43,8 +46,8 @@ node -e 'const [a,m,d]=process.argv[1].split("-").map(Number);const n=(Date.UTC(
 
 Exemplo: 2026-11-20 é o dia 324 do ano, resto 0: 8h curiosidade, 13h dica, 21h conceito.
 
-**Cada tipo sai uma vez só no dia**, menos a atração 2D, que sai duas vezes (11h e 18h) com **temas diferentes**. Nunca
-repita um tipo para cobrir outro horário.
+**Cada tipo sai uma vez só no dia**, menos a atração 2D, que sai duas vezes do banco (11h e 18h) com **temas
+diferentes**, além dos 2 roteiros da Muse (10h e 16h). Nunca repita um tipo para cobrir outro horário.
 
 **Sem 3D.** O dono pediu para parar os vídeos 3D (não estavam bons nem performando). Não use `fazer-3d.mjs`, os temas
 `atracao-3d` nem a seção "Vídeo 3D" do GUIA.
@@ -56,7 +59,7 @@ repita um tipo para cobrir outro horário.
 
 ### 1. Prepare e leia
 
-0. **Reels já feitos:** se existir o arquivo `diario/$DIA/reels-prontos.txt`, os 5 reels desse dia já foram feitos e
+0. **Reels já feitos:** se existir o arquivo `diario/$DIA/reels-prontos.txt`, os reels desse dia já foram feitos e
    agendados à mão. Não escreva, não renderize e não publique nenhum reel: pule os passos 2 a 5 e faça só os stories
    (passo 6) e o carrossel (passo 7). No resumo, diga que os reels vieram prontos.
 1. Marque a hora do começo: `mkdir -p out && date +%s > out/inicio.txt`. Para ver quanto tempo passou:
@@ -69,7 +72,7 @@ repita um tipo para cobrir outro horário.
    parte do Fio e o fecho.
 5. Veja o que já saiu: `node scripts/motor/historico.mjs 40`.
 
-### 2. Escolha os 5 temas
+### 2. Escolha os 5 temas do banco (8h, 11h, 13h, 18h e 21h)
 
 Para cada tipo do dia, liste os temas livres:
 
@@ -95,15 +98,40 @@ pela fila do Instagram e pelos temas dos pilotos, presos até 12/01/2027). Regra
 - Varie as telas do Fio entre os vídeos do dia (o campo `tela` dos temas).
 - As duas atrações (11h e 18h) saem da mesma lista `atracao-2d`, com temas e assuntos diferentes.
 
-### 3. Os 5 vídeos 2D
+### 2b. Os 2 roteiros da Muse (10h e 16h)
+
+A Muse escreve roteiros a partir dos reels que viralizaram no nicho de barbearia na última semana. Eles chegam em
+`diario/muse/*.md`. Pegue os próximos 2:
+
+```sh
+node scripts/motor/muse.mjs proximos 2
+```
+
+Cada roteiro vem com a linha `=== <id> ===`. O 1º vai para as 10h e o 2º para as 16h. Para cada um:
+
+- `"tipo": "atracao-2d"` e `"tema": "<id>"` (é assim que a rotina sabe que ele já foi usado; não invente outro id).
+- **O gancho e o conteúdo são da Muse.** Use as falas dela, na ordem. Só mexa para cumprir as regras: palavra
+  proibida, gancho com mais de 9 palavras, "Fio" antes da ponte, número sem fonte (tire o número), promessa que o Fio não
+  cumpre, fala longa demais para a voz. Se o conteúdo ficar abaixo de 45 s, acrescente falas que desenvolvam a mesma
+  ideia **sem fato novo** (exemplo, cena do dia a dia, consequência).
+- **A ponte** parte da sugestão da Muse. **A parte do Fio e o fecho** são seus, como nos pilotos (molde do GUIA). A
+  pergunta para comentar vem da Muse, se ela escreveu uma.
+- **As cenas são suas:** escolha as peças do GUIA que contam aquela história (o reel viral que inspirou só serve de
+  referência de assunto e tom; não copie o vídeo de ninguém).
+- **Fatos:** valem os da própria Muse, só com fonte. Se um fato parecer errado ou não tiver fonte, tire-o; se o
+  roteiro depender dele, pule esse roteiro (pegue o próximo com `proximos 3`) e conte no resumo.
+- Faltou roteiro da Muse (a lista veio vazia ou com 1 só): complete o horário com outro tema da lista `atracao-2d`
+  do banco, diferente dos das 11h e 18h. Conte no resumo.
+
+### 3. Os 7 vídeos 2D
 
 1. Leia `src/motor/roteiro.ts`.
-2. Escreva `diario/$DIA/08h.json`, `11h.json`, `13h.json`, `18h.json` e `21h.json`, cada um com o `tipo` do seu horário, seguindo
+2. Escreva `diario/$DIA/08h.json`, `10h.json`, `11h.json`, `13h.json`, `16h.json`, `18h.json` e `21h.json`, cada um com o `tipo` do seu horário, seguindo
    o piloto do mesmo tipo e o GUIA. Para cada um, escreva 3 ganchos e fique com o mais forte.
-3. Confira a voz e os tempos dos 5 de uma vez:
+3. Confira a voz e os tempos dos 7 de uma vez:
 
    ```sh
-   node scripts/motor/fazer.mjs diario/$DIA/08h.json diario/$DIA/11h.json diario/$DIA/13h.json diario/$DIA/18h.json diario/$DIA/21h.json --so-voz
+   node scripts/motor/fazer.mjs diario/$DIA/08h.json diario/$DIA/10h.json diario/$DIA/11h.json diario/$DIA/13h.json diario/$DIA/16h.json diario/$DIA/18h.json diario/$DIA/21h.json --so-voz
    ```
 
    Para cada roteiro, ele mostra o tempo de cada fala e, no fim, a linha `conteúdo … s · ponte … s · Fio … s · total
@@ -114,14 +142,14 @@ pela fila do Instagram e pelos temas dos pilotos, presos até 12/01/2027). Regra
    quebrar, os outros continuam. Troque cada `<id>` pelo id do vídeo:
 
    ```sh
-   rm -rf out/motor/<id do 08h> out/motor/<id do 11h> out/motor/<id do 13h> out/motor/<id do 18h> out/motor/<id do 21h>
-   nohup sh -c 'for h in 08h 11h 13h 18h 21h; do echo "▶▶ $h"; node scripts/motor/fazer.mjs diario/$DIA/$h.json --quadros; echo "FIM $h: código $?"; done; echo "FIM: tudo"' > out/log-2d.txt 2>&1 < /dev/null &
+   rm -rf out/motor/<id do 08h> out/motor/<id do 10h> out/motor/<id do 11h> out/motor/<id do 13h> out/motor/<id do 16h> out/motor/<id do 18h> out/motor/<id do 21h>
+   nohup sh -c 'for h in 08h 10h 11h 13h 16h 18h 21h; do echo "▶▶ $h"; node scripts/motor/fazer.mjs diario/$DIA/$h.json --quadros; echo "FIM $h: código $?"; done; echo "FIM: tudo"' > out/log-2d.txt 2>&1 < /dev/null &
    echo $! > out/pid-2d.txt
    ```
 
    Nesse comando, troque `$DIA` pela data escrita (ex.: `diario/2026-11-20/$h.json`); o `$h` fica como está.
 
-   Tire da lista `08h 11h 13h 18h 21h` o horário que ficou sem tema.
+   Tire da lista `08h 10h 11h 13h 16h 18h 21h` o horário que ficou sem tema.
 
 ### Como esperar um trabalho em segundo plano
 
@@ -170,8 +198,10 @@ Um comando por vídeo pronto (o `.mp4` precisa existir em `out/motor/<id>.mp4`):
 
 ```sh
 node scripts/motor/publicar.mjs $DIA 8h:diario/$DIA/08h.json
+node scripts/motor/publicar.mjs $DIA 10h:diario/$DIA/10h.json
 node scripts/motor/publicar.mjs $DIA 11h:diario/$DIA/11h.json
 node scripts/motor/publicar.mjs $DIA 13h:diario/$DIA/13h.json
+node scripts/motor/publicar.mjs $DIA 16h:diario/$DIA/16h.json
 node scripts/motor/publicar.mjs $DIA 18h:diario/$DIA/18h.json
 node scripts/motor/publicar.mjs $DIA 21h:diario/$DIA/21h.json
 ```
@@ -183,7 +213,7 @@ node scripts/motor/publicar.mjs $DIA 21h:diario/$DIA/21h.json
 
 ### 5b. Especial do dia (se houver)
 
-Abra `diario/especiais/agenda.json`. Se `dias` tiver uma entrada para `$DIA`, faça esse vídeo **além** dos 5 do dia
+Abra `diario/especiais/agenda.json`. Se `dias` tiver uma entrada para `$DIA`, faça esse vídeo **além** dos 7 do dia
 (vale também quando existe `reels-prontos.txt`). O roteiro já foi aprovado pelo dono: **não mude o texto**, só corrija se
 o motor acusar `✗`. Troque `$DIA`, `<roteiro>`, `<hora>` e `<id>` pelos valores reais (o `<id>` é o campo `id` do
 roteiro):
@@ -226,7 +256,9 @@ Um carrossel por dia, às 15h, que **ensina o barbeiro** a cuidar do negócio (v
 ### 8. Resumo
 
 Termine com um resumo curto:
-- os 5 horários, com o tema, o gancho escolhido e os tempos (conteúdo, ponte, Fio e total) de cada um;
+- os 7 horários, com o tema, o gancho escolhido e os tempos (conteúdo, ponte, Fio e total) de cada um (nos da Muse,
+  o id do roteiro e o que você precisou mudar nele);
+- quantos roteiros da Muse ainda estão livres (`node scripts/motor/muse.mjs restantes`);
 - o tema do bloco de stories;
 - o tema do carrossel e a capa;
 - o que foi agendado;
@@ -242,7 +274,7 @@ Termine com um resumo curto:
 - **Referência que não existe** (`a palavra "…" não está na fala N`): use uma das palavras que a mensagem mostra.
   Lembre que ano depois de preposição ("em 1935") vira uma palavra só.
 - **Palavra proibida** (`usa palavra proibida` ou `chama o Fio de "ferramenta"`): reescreva a fala ou a legenda.
-- **O tempo está acabando:** passadas **2 horas e 10 minutos** do começo (veja `out/inicio.txt`), pare as voltas de
+- **O tempo está acabando:** passadas **3 horas e 50 minutos** do começo (veja `out/inicio.txt`), pare as voltas de
   revisão, não comece render novo, publique o que estiver pronto e aprovado, faça os stories e escreva o resumo. Um
   render que ainda está rodando só é publicado se terminar antes de você escrever o resumo.
 - **`banco.mjs livres` sem a chave do Supabase** só enxerga os roteiros em `diario/` (e os pilotos). Na nuvem a chave
@@ -251,9 +283,10 @@ Termine com um resumo curto:
 ## Regras
 
 - Mude só os roteiros, os stories e o carrossel do dia (`diario/$DIA/`). Não mexa nos bancos de temas (`diario/banco/`), nos
-  pilotos, no GUIA, nesta rotina nem no código do motor ou do app.
+  roteiros da Muse (`diario/muse/`), nos pilotos, no GUIA, nesta rotina nem no código do motor ou do app.
 - **Não faça commit nem push.** Um passo do próprio workflow salva `diario/` no repositório depois que você termina.
 - Nunca mostre nem escreva chaves ou senhas (nem em log, nem no resumo, nem nos arquivos).
 - Nenhuma fala ou legenda usa "sistema", "gestão", "plataforma", "software" ou "solução", nem chama o Fio de
   "ferramenta".
-- Fatos só do tema do banco. Se um fato parecer errado, troque de tema (do mesmo tipo) e conte no resumo.
+- Fatos só do tema do banco (nos horários da Muse, só os fatos com fonte do roteiro dela). Se um fato parecer errado,
+  troque de tema (do mesmo tipo) e conte no resumo.

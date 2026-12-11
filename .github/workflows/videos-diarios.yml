@@ -1,4 +1,5 @@
-# Todo dia: o Claude escreve os 5 roteiros de amanhã (8h, 11h, 13h, 18h 3D e 21h), o motor faz os vídeos e os stories
+# Todo dia: o Claude escreve os 7 roteiros de amanhã (8h, 10h, 11h, 13h, 16h, 18h e 21h; 10h e 16h a partir dos roteiros
+# da Muse em diario/muse/), o motor faz os vídeos e os stories
 # e tudo entra na fila do Instagram. Quem posta é a função instagram-postar do Supabase.
 # Segredos: CLAUDE_CODE_OAUTH_TOKEN (claude setup-token) e FIO_SUPABASE_SERVICE_KEY (service_role da produção).
 # Pull requests de cópias do repositório não rodam este workflow (só agenda e disparo manual).
@@ -29,7 +30,7 @@ concurrency:
 jobs:
   videos:
     runs-on: ubuntu-24.04
-    timeout-minutes: 180
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
 
@@ -82,7 +83,7 @@ jobs:
           echo "Vídeos para $DIA"
           claude -p "Siga a rotina em diario/ROTINA.md. DIA=$DIA" \
             --dangerously-skip-permissions \
-            --max-turns 400 \
+            --max-turns 600 \
             --output-format text
 
       - name: Guarda roteiros e quadros (3 dias)
