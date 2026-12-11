@@ -1,6 +1,7 @@
 import React, { useMemo } from "react";
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { C, F, Laco } from "../base";
+import { Acabamento } from "../motion/Acabamento";
 import { LegendaDinamica, montarBlocos } from "../motion/LegendaDinamica";
 import { App, aviso } from "./cenas/App";
 import { ApresentaFio } from "./cenas/ApresentaFio";
@@ -200,8 +201,9 @@ export function Motor({ roteiro, tempos, voz, musica }: PropsMotor) {
           </Sequence>
         );
       })}
+      <Acabamento f={f} />
       <Extras roteiro={roteiro} tempos={tempos} />
-      {!semLegenda && <LegendaDinamica f={f} blocos={blocos} chaves={roteiro.chaves ?? []} topo={noApp ? 1500 : 1330} />}
+      {!semLegenda && <LegendaDinamica f={f} blocos={blocos} chaves={roteiro.chaves ?? []} topo={noApp ? 1500 : 1330} pilula />}
       {voz && <Audio src={staticFile(voz)} />}
       {musica && <Audio src={staticFile(musica)} volume={(q) => 0.7 * (curva[Math.min(curva.length - 1, Math.max(0, q))] ?? 1)} />}
     </AbsoluteFill>

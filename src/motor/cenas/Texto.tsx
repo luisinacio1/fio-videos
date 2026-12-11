@@ -2,16 +2,37 @@ import React from "react";
 import { AbsoluteFill, Easing } from "remotion";
 import { C, F, Fundo, Laco } from "../../base";
 import { CHAMADA_DUPLA, limpa, type Cena } from "../roteiro";
-import { Som, entre, mola, useCena } from "../util";
+import { Som, entre, mola, sai, useCena } from "../util";
 
 type CenaDe<T extends Cena["tipo"]> = Extract<Cena, { tipo: T }>;
 
-/** Frase grande na tela (com palavras em destaque) e, se quiser, um número que sobe. */
+/**
+ * Quando cada palavra do cartão entra (quadro local): no tempo em que a narração diz a mesma palavra, na ordem.
+ * Palavra que a narração não diz entra 3 quadros depois da anterior. Tudo entra antes do fim da cena.
+ */
+export function tempoDasPalavras(palavras: string[], narracao: { p: string; a: number }[], inicio: number, dur: number): number[] {
+  const janela = narracao.filter((w) => Math.round(w.a * 30) >= inicio - 6 && Math.round(w.a * 30) < inicio + dur);
+  let k = 0;
+  let ultimo = 0;
+  return palavras.map((p, i) => {
+    const alvo = limpa(p);
+    const achou = alvo ? janela.findIndex((w, j) => j >= k && limpa(w.p) === alvo) : -1;
+    if (achou >= 0) {
+      k = achou + 1;
+      ultimo = Math.max(i ? ultimo + 1 : 0, Math.round(janela[achou].a * 30) - inicio - 2);
+    } else ultimo = i ? ultimo + 3 : 2;
+    return Math.min(ultimo, Math.max(0, dur - 24));
+  });
+}
+
+/** Frase grande na tela, palavra por palavra no tempo da voz (as de destaque ganham um marca-texto) e, se quiser, um número que sobe. */
 export function Texto({ c }: { c: CenaDe<"texto"> }) {
-  const { f, dur, em } = useCena();
+  const { f, dur, em, tempos, inicio } = useCena();
   const fundo = c.fundo ?? "escuro";
   const corTexto = fundo === "claro" ? C.texto : "#f3ece4";
   const corDestaque = fundo === "claro" ? C.acento : fundo === "acento" ? "#f2c063" : "#e0734f";
+  // marca-texto: a cor do destaque vira o fundo da palavra, e a palavra fica na cor do fundo da cena
+  const corSobreMarca = fundo === "claro" ? "#fff" : C.escuro;
   const maior = Math.max(...c.linhas.map((l) => l.length));
   const tamanho = maior > 22 ? 74 : maior > 15 ? 92 : 112;
   const destaques = new Set((c.destaque ?? []).map(limpa));
@@ -19,24 +40,47 @@ export function Texto({ c }: { c: CenaDe<"texto"> }) {
   const nq = n ? em(n.em, 10) : 0;
   const valor = n ? Math.round(n.de + (n.ate - n.de) * entre(f, nq, nq + 30, [0, 1], Easing.out(Easing.cubic))) : 0;
   const pulo = n ? mola(f, nq + 30, { damping: 8, stiffness: 220 }) : 0;
-  const deriva = entre(f, 0, dur, [1.04, 1], Easing.linear);
+  const deriva = entre(f, 0, dur, [1.05, 1], Easing.linear);
+  const sobe = entre(f, 0, dur, [0, -18], Easing.linear);
+  const linhas = c.linhas.map((l) => l.split(" ").filter(Boolean));
+  const quando = tempoDasPalavras(linhas.flat(), tempos.palavras, inicio, dur);
+  let k = 0;
+  const comTempo = linhas.map((ps) => ps.map((p) => ({ p, q: quando[k++] })));
+  const marcas = comTempo.flat().filter((w) => destaques.has(limpa(w.p)));
   return (
     <AbsoluteFill style={{ background: fundo === "acento" ? C.acento : undefined }}>
       {fundo !== "acento" && <Fundo escuro={fundo === "escuro"} />}
       {fundo === "acento" && <AbsoluteFill style={{ background: "radial-gradient(1200px 900px at 80% 10%, rgba(255,255,255,0.14), transparent 60%)" }} />}
-      <div style={{ position: "absolute", left: 80, right: 80, top: n ? 330 : 470, transform: `scale(${deriva})`, transformOrigin: "50% 0" }}>
-        {c.linhas.map((linha, i) => {
-          const e = mola(f, 3 + i * 7, { damping: 13, stiffness: 180 });
-          return (
-            <div key={i} style={{ fontFamily: F.serif, fontWeight: 700, fontSize: tamanho, lineHeight: 1.08, letterSpacing: "-0.02em", color: corTexto, opacity: e, transform: `translateY(${(1 - e) * 50}px)` }}>
-              {linha.split(" ").map((p, k) => (
-                <span key={k} style={destaques.has(limpa(p)) ? { color: corDestaque, fontStyle: "italic" } : undefined}>
-                  {p}{" "}
+      <div style={{ position: "absolute", left: 80, right: 80, top: n ? 330 : 470, transform: `translateY(${sobe}px) scale(${deriva})`, transformOrigin: "50% 0" }}>
+        {comTempo.map((ps, i) => (
+          <div key={i} style={{ fontFamily: F.serif, fontWeight: 700, fontSize: tamanho, lineHeight: 1.14, letterSpacing: "-0.02em", color: corTexto, display: "flex", flexWrap: "wrap", columnGap: "0.24em" }}>
+            {ps.map(({ p, q }, j) => {
+              const e = mola(f, q, { damping: 12, stiffness: 210, mass: 0.7 });
+              const marca = destaques.has(limpa(p));
+              const pinta = marca ? entre(f, q + 4, q + 13, [0, 1], sai) : 0;
+              const soco = marca ? 1 + 0.1 * Math.sin(Math.PI * entre(f, q + 4, q + 16, [0, 1], Easing.linear)) : 1;
+              return (
+                <span
+                  key={j}
+                  style={{
+                    position: "relative",
+                    display: "inline-block",
+                    opacity: f >= q - 1 ? Math.min(1, e * 1.6) : 0,
+                    transform: `translateY(${(1 - e) * 44}px) rotate(${(1 - e) * -5}deg) scale(${(0.9 + 0.1 * e) * soco})`,
+                    transformOrigin: "50% 80%",
+                    filter: e < 0.98 ? `blur(${(1 - e) * 6}px)` : undefined,
+                    color: marca && pinta > 0.5 ? corSobreMarca : marca ? corDestaque : corTexto,
+                    fontStyle: marca ? "italic" : "normal",
+                    padding: marca ? "0 0.12em" : 0,
+                  }}
+                >
+                  {marca && <span style={{ position: "absolute", left: 0, right: 0, top: "0.14em", bottom: "0.02em", background: corDestaque, borderRadius: 14, transform: `scaleX(${pinta}) skewX(-6deg)`, transformOrigin: "0 50%", zIndex: -1, boxShadow: `0 16px 34px -14px ${corDestaque}` }} />}
+                  <span style={{ position: "relative" }}>{p}</span>
                 </span>
-              ))}
-            </div>
-          );
-        })}
+              );
+            })}
+          </div>
+        ))}
       </div>
       {n && f >= nq - 2 && (
         <div style={{ position: "absolute", left: 0, right: 0, top: 880, textAlign: "center", fontFamily: F.sans, fontWeight: 900, fontSize: 210, letterSpacing: "-0.04em", color: corDestaque, fontVariantNumeric: "tabular-nums", transform: `scale(${1 + (1 - pulo) * 0.12})` }}>
@@ -45,8 +89,11 @@ export function Texto({ c }: { c: CenaDe<"texto"> }) {
           {n.sufixo ?? ""}
         </div>
       )}
-      {c.linhas.map((_, i) => (
-        <Som key={i} em={3 + i * 7} tipo="pop" vol={0.7} />
+      {comTempo.map((ps, i) => (
+        <Som key={i} em={ps[0]?.q ?? 3} tipo="pop" vol={0.7} />
+      ))}
+      {marcas.map((w, i) => (
+        <Som key={`m${i}`} em={w.q + 4} tipo="pop" vol={0.5} />
       ))}
       {n && <Som em={nq + 30} tipo="bumbo" />}
     </AbsoluteFill>

@@ -65,10 +65,68 @@ const CONTORNO = (() => {
  * `firme` (vídeos 3D): mais espaço entre as palavras e a mola só cresce até o tamanho final (sem passar dele), para
  * uma palavra longa entrando não encostar na anterior ("da barbearia" virava "dabarbearia").
  */
-export function LegendaDinamica({ f, blocos, chaves, topo = 1330, firme = false }: { f: number; blocos: Bloco[]; chaves: string[]; topo?: number; firme?: boolean }) {
+/** contorno mais fino da legenda em pílula */
+const CONTORNO_FINO = (() => {
+  const s: string[] = [];
+  for (let i = 0; i < 12; i++) {
+    const a = (i / 12) * Math.PI * 2;
+    s.push(`${(Math.cos(a) * 4).toFixed(1)}px ${(Math.sin(a) * 4).toFixed(1)}px 0 ${C.escuro}`);
+  }
+  s.push(`0 8px 22px rgba(0,0,0,0.5)`);
+  return s.join(", ");
+})();
+
+/**
+ * Legenda em pílula (vídeos 2D): a palavra que está sendo dita ganha uma pílula dourada que pula de palavra em palavra;
+ * as outras ficam brancas com contorno fino. Toda palavra tem o mesmo recuo, então nada muda de lugar quando a pílula
+ * passa, e a entrada é curta (sem encolher demais), para as palavras não abrirem buraco entre si.
+ */
+function LegendaPilula({ f, b, especiais, topo }: { f: number; b: Bloco; especiais: Set<string>; topo: number }) {
+  const saida = Math.min(1, Math.max(0, (b.ate - f) / 4));
+  // só uma palavra acesa por vez: a última que já começou (e só enquanto é dita)
+  const atual = b.palavras.reduce((k, p, i) => (f >= q(p.a) - 2 ? i : k), -1);
+  return (
+    <div style={{ position: "absolute", left: 50, right: 50, top: topo, display: "flex", flexWrap: "wrap", justifyContent: "center", alignItems: "center", columnGap: 6, rowGap: 6, opacity: saida, transform: `scale(${0.94 + saida * 0.06})` }}>
+      {b.palavras.map((p, i) => {
+        const entra = spring({ frame: f - (q(p.a) - 2), fps: FPS, config: { damping: 13, stiffness: 300, mass: 0.5 } });
+        const visivel = f >= q(p.a) - 2;
+        const falando = i === atual && f < q(p.z) + 6;
+        const chave = especiais.has(limpa(p.p));
+        const pilula = falando ? spring({ frame: f - (q(p.a) - 2), fps: FPS, config: { damping: 14, stiffness: 380, mass: 0.4 } }) : 0;
+        return (
+          <span
+            key={i}
+            style={{
+              position: "relative",
+              display: "inline-block",
+              fontFamily: F.sans,
+              fontWeight: 900,
+              fontSize: 80,
+              lineHeight: 1.12,
+              letterSpacing: "-0.025em",
+              padding: "2px 16px 8px",
+              color: chave ? "#fff" : falando ? C.escuro : "#fff",
+              textShadow: chave || falando ? "none" : CONTORNO_FINO,
+              opacity: visivel ? Math.min(1, entra * 1.5) : 0,
+              transform: `translateY(${(1 - entra) * 22}px) scale(${(0.86 + entra * 0.14) * (falando ? 1.03 : 1)}) rotate(${chave ? -2.5 : 0}deg)`,
+            }}
+          >
+            {(chave || falando) && (
+              <span style={{ position: "absolute", inset: 0, borderRadius: 20, background: chave ? C.acento : "#f2c063", transform: `scale(${chave ? 1 : pilula})`, boxShadow: `0 0 0 4px ${C.escuro}, 0 14px 30px -10px rgba(0,0,0,0.6)`, zIndex: -1 }} />
+            )}
+            <span style={{ position: "relative" }}>{p.p}</span>
+          </span>
+        );
+      })}
+    </div>
+  );
+}
+
+export function LegendaDinamica({ f, blocos, chaves, topo = 1330, firme = false, pilula = false }: { f: number; blocos: Bloco[]; chaves: string[]; topo?: number; firme?: boolean; pilula?: boolean }) {
   const b = blocos.find((x) => f >= x.de && f < x.ate);
   if (!b) return null;
   const especiais = new Set(chaves.map(limpa));
+  if (pilula) return <LegendaPilula f={f} b={b} especiais={especiais} topo={topo} />;
   const saida = Math.min(1, Math.max(0, (b.ate - f) / 4));
   return (
     <div

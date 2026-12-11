@@ -306,10 +306,13 @@ export function Sala({ c }: { c: CenaDe<"sala"> }) {
         <g transform={`translate(0 ${respira})`}>
           <rect x={490} y={990} width={100} height={140} rx={34} fill={p.cabeca.sombra} />
           <path d="M300 1920 L300 1300 C300 1180 400 1112 480 1100 L600 1100 C680 1112 780 1180 780 1300 L780 1920 Z" fill={p.roupa} />
+          {/* volume: lado direito do corpo na sombra, sombra do queixo no pescoço */}
+          <path d="M640 1104 C720 1130 780 1200 780 1300 L780 1920 L720 1920 C744 1600 724 1300 640 1104 Z" fill="#000" opacity={0.2} />
+          <ellipse cx={540} cy={1100} rx={62} ry={22} fill="#000" opacity={0.25} />
           <path d="M480 1100 Q540 1150 600 1100" stroke={p.sombraRoupa} strokeWidth={10} fill="none" strokeLinecap="round" />
           <path d="M352 1210 C300 1360 296 1500 360 1570" stroke={p.sombraRoupa} strokeWidth={84} strokeLinecap="round" fill="none" />
           <path d="M728 1210 C780 1360 784 1500 720 1570" stroke={p.sombraRoupa} strokeWidth={84} strokeLinecap="round" fill="none" />
-          <g transform={`translate(540 872) rotate(${ex.sacode}) scale(1.25) translate(-150 -190)`}>
+          <g transform={`translate(540 872) rotate(${ex.sacode + Math.sin(f / 29) * 1.5}) scale(1.25) translate(-150 -190)`}>
             <Cabeca {...p.cabeca} olhar={olhar} piscar={piscada(f, 12)} boca={ex.boca} sobrancelha={sob} caos={caos} t={f} />
           </g>
           <ellipse cx={540} cy={970} rx={190} ry={160} fill="url(#mLuzTela)" />
@@ -379,10 +382,20 @@ export function Barbearia({ c }: { c: CenaDe<"barbearia"> }) {
     { f: dur, x: 560, y: 960, s: 1.14, e: Easing.linear },
   ];
   const listra = (f * 3) % 120;
+  // vida: o barbeiro respira e balança a cabeça de leve; o cliente também mexe a cabeça
+  const respira = Math.sin(f / 22) * 3;
+  const balanca = Math.sin(f / 31) * 1.6;
   return (
     <Camera f={f} chaves={chaves}>
       <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
         <defs>
+          <filter id="mSombraMole" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation={38} />
+          </filter>
+          <linearGradient id="mLuzParede" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#fff" stopOpacity={0.18} />
+            <stop offset="1" stopColor="#000" stopOpacity={0.06} />
+          </linearGradient>
           <linearGradient id="mEspelho" x1="0" y1="0" x2="1" y2="1">
             <stop offset="0" stopColor="#dfe4e3" />
             <stop offset="1" stopColor="#b7c0c0" />
@@ -399,8 +412,10 @@ export function Barbearia({ c }: { c: CenaDe<"barbearia"> }) {
           </pattern>
         </defs>
         <rect width={1080} height={1920} fill="#ece0cf" />
+        <rect width={1080} height={1150} fill="url(#mLuzParede)" />
         <rect y={1150} width={1080} height={610} fill="#6b3a2b" />
         <rect y={1150} width={1080} height={16} fill="#5a3024" />
+        <rect y={1166} width={1080} height={40} fill="#000" opacity={0.12} />
         <rect y={1760} width={1080} height={160} fill="url(#mPiso)" />
         {/* espelho */}
         <rect x={130} y={250} width={780} height={720} rx={30} fill="#4a3426" />
@@ -421,6 +436,8 @@ export function Barbearia({ c }: { c: CenaDe<"barbearia"> }) {
           <rect x={766} y={856} width={68} height={118} rx={8} fill={ultimaMsg ? "#f3ece4" : "#1d1916"} />
           {ultimaMsg > 0 && <rect x={772} y={870} width={56} height={22} rx={5} fill={C.whats} opacity={0.85} />}
         </g>
+        {/* sombra mole do barbeiro e da cadeira na parede */}
+        <ellipse cx={640} cy={1240} rx={330} ry={500} fill="#2a1a12" opacity={0.2} filter="url(#mSombraMole)" />
         {/* cadeira e cliente */}
         <rect x={330} y={1000} width={340} height={420} rx={50} fill="#2a211b" />
         <rect x={290} y={1380} width={420} height={140} rx={40} fill="#1f1915" />
@@ -428,22 +445,30 @@ export function Barbearia({ c }: { c: CenaDe<"barbearia"> }) {
         <ellipse cx={500} cy={1740} rx={170} ry={26} fill="#5f5a55" />
         {cl && (
           <>
-            <g transform="translate(500 1010) scale(0.95) translate(-150 -190)">
+            <g transform={`translate(500 1010) rotate(${2 + Math.sin(f / 37) * 1.2}) scale(0.95) translate(-150 -190)`}>
               <Cabeca {...cl.cabeca} olhar={[6, -2]} piscar={piscada(f, 40)} boca="neutra" caos={0} t={f} />
             </g>
             <path d="M290 1620 L330 1250 C360 1180 430 1145 500 1145 C570 1145 640 1180 670 1250 L710 1620 Z" fill={C.acento} />
+            {/* volume da capa: lado direito na sombra e duas dobras */}
+            <path d="M560 1150 C610 1160 650 1195 670 1250 L710 1620 L600 1620 Z" fill="#000" opacity={0.14} />
+            <path d="M420 1300 Q400 1460 380 1610 M520 1320 Q530 1470 540 1615" stroke="#000" strokeWidth={10} strokeLinecap="round" fill="none" opacity={0.08} />
             <path d="M330 1250 C360 1180 430 1145 500 1145 C570 1145 640 1180 670 1250" stroke="#f3ece4" strokeWidth={14} fill="none" />
           </>
         )}
-        {/* barbeiro */}
-        <rect x={760} y={880} width={80} height={90} rx={30} fill={b.cabeca.sombra} />
-        <path d="M670 1920 L670 1070 C670 975 725 925 800 920 C875 925 930 975 930 1070 L930 1920 Z" fill={b.roupa} />
-        <path d="M710 1080 Q800 1120 890 1080 L905 1760 L695 1760 Z" fill={C.acento} opacity={0.92} />
-        <path d="M740 1080 L740 1000 M860 1080 L860 1000" stroke={C.acento} strokeWidth={10} strokeLinecap="round" />
-        <g transform={`translate(800 770) rotate(${exB.sacode}) scale(0.95) translate(-150 -190)`}>
-          <Cabeca {...b.cabeca} olhar={olhandoCel ? [6, 12] : exB.olhar} piscar={piscada(f, 7)} boca={exB.boca} sobrancelha={olhandoCel ? 8 : 0} />
+        {/* barbeiro (respira) */}
+        <g transform={`translate(0 ${respira})`}>
+          <rect x={760} y={880} width={80} height={90} rx={30} fill={b.cabeca.sombra} />
+          <path d="M670 1920 L670 1070 C670 975 725 925 800 920 C875 925 930 975 930 1070 L930 1920 Z" fill={b.roupa} />
+          <path d="M710 1080 Q800 1120 890 1080 L905 1760 L695 1760 Z" fill={C.acento} opacity={0.92} />
+          {/* volume: lado direito do corpo na sombra, sombra do queixo no pescoço */}
+          <path d="M850 926 C900 946 930 1000 930 1070 L930 1920 L850 1920 Z" fill="#000" opacity={0.2} />
+          <ellipse cx={800} cy={918} rx={48} ry={18} fill="#000" opacity={0.22} />
+          <path d="M740 1080 L740 1000 M860 1080 L860 1000" stroke={C.acento} strokeWidth={10} strokeLinecap="round" />
+          <g transform={`translate(800 770) rotate(${exB.sacode - 4 + balanca}) scale(0.95) translate(-150 -190)`}>
+            <Cabeca {...b.cabeca} olhar={olhandoCel ? [6, 12] : exB.olhar} piscar={piscada(f, 7)} boca={exB.boca} sobrancelha={olhandoCel ? 8 : 0} />
+          </g>
+          <BracoTesoura pele={b.cabeca.pele} manga={b.sombraRoupa} corta={corta} desloca={olhandoCel ? "translate(40 120)" : undefined} />
         </g>
-        <BracoTesoura pele={b.cabeca.pele} manga={b.sombraRoupa} corta={corta} desloca={olhandoCel ? "translate(40 120)" : undefined} />
       </svg>
       {/* mensagens chegando no celular */}
       <div style={{ position: "absolute", left: 120, right: 260, top: 300, display: "flex", flexDirection: "column", gap: 18 }}>

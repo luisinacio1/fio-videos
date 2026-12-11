@@ -73,6 +73,8 @@ function tom(a: string, b: string, t: number) {
 const claro = (cor: string) => [1, 3, 5].reduce((s, i) => s + parseInt(cor.slice(i, i + 2), 16), 0) > 560;
 /** cor dos fios desenhados por cima do cabelo (mais clara no cabelo escuro, mais escura no branco) */
 const fios = (cor: string) => (claro(cor) ? tom(cor, "#000000", 0.16) : tom(cor, "#ffffff", 0.2));
+/** reflexo de luz no cabelo */
+const brilho = (cor: string) => tom(cor, "#ffffff", claro(cor) ? 0.55 : 0.3);
 
 // ---------- cortes (vista de frente) ----------
 
@@ -257,8 +259,39 @@ export function Cabeca(p: PropsCabeca) {
   const sob = p.sobrancelha ?? 0;
   const fechados = p.olhos === "fechados";
   const boca = p.boca ?? "neutra";
+  const corBoca = p.barba ? "#f0d9c8" : LABIO;
+  // olhos: a íris anda dentro do branco do olho (menos que o deslocamento pedido, para não sair dele)
+  const ix = ox * 0.6;
+  const iy = oy * 0.55;
   return (
     <g>
+      <defs>
+        <clipPath id={`rosto${id}`}>
+          <ellipse cx={150} cy={190} rx={106} ry={128} />
+        </clipPath>
+        <clipPath id={`olhoE${id}`}>
+          <ellipse cx={110} cy={194} rx={19} ry={17} />
+        </clipPath>
+        <clipPath id={`olhoD${id}`}>
+          <ellipse cx={190} cy={194} rx={19} ry={17} />
+        </clipPath>
+        <linearGradient id={`sombraRosto${id}`} x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0.45" stopColor={p.sombra} stopOpacity={0} />
+          <stop offset="1" stopColor={p.sombra} stopOpacity={0.75} />
+        </linearGradient>
+        <linearGradient id={`queixo${id}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0.7" stopColor={p.sombra} stopOpacity={0} />
+          <stop offset="1" stopColor={p.sombra} stopOpacity={0.6} />
+        </linearGradient>
+        <radialGradient id={`luzTesta${id}`}>
+          <stop offset="0" stopColor="#fff" stopOpacity={0.16} />
+          <stop offset="1" stopColor="#fff" stopOpacity={0} />
+        </radialGradient>
+        <radialGradient id={`rubor${id}`}>
+          <stop offset="0" stopColor="#e0734f" stopOpacity={0.32} />
+          <stop offset="1" stopColor="#e0734f" stopOpacity={0} />
+        </radialGradient>
+      </defs>
       {longo && <path d={LONGO_ATRAS} fill={p.corCabelo} />}
       {/* orelhas (o cabelo longo cobre) */}
       {!longo && (
@@ -272,6 +305,12 @@ export function Cabeca(p: PropsCabeca) {
       {p.corte && <path d={CRANIO} fill={p.pele} />}
       {/* rosto */}
       <ellipse cx={150} cy={190} rx={106} ry={128} fill={p.pele} />
+      {/* volume do rosto: sombra suave do lado direito, luz na testa do lado esquerdo */}
+      <g clipPath={`url(#rosto${id})`}>
+        <rect x={44} y={62} width={212} height={256} fill={`url(#sombraRosto${id})`} />
+        <rect x={44} y={62} width={212} height={256} fill={`url(#queixo${id})`} />
+        <ellipse cx={112} cy={140} rx={70} ry={52} fill={`url(#luzTesta${id})`} />
+      </g>
       {p.rugas && (
         <g stroke={p.sombra} strokeWidth={4} strokeLinecap="round" fill="none" opacity={0.6}>
           <path d="M106 130 Q150 120 194 130" />
@@ -292,12 +331,16 @@ export function Cabeca(p: PropsCabeca) {
       {longo && <path d={LONGO_FRENTE} fill={p.corCabelo} />}
       {longo && <path d="M126 46 C172 42 214 66 234 116 M140 70 C178 74 210 92 226 124 M100 50 C78 72 64 104 60 152 M244 160 C250 210 248 250 242 290 M56 180 C54 220 56 256 60 290" stroke={fios(p.corCabelo)} strokeWidth={4} strokeLinecap="round" fill="none" opacity={0.7} />}
       {!p.corte && p.cabelo === "curto" && (
-        <path d="M46 182 C38 78 96 36 150 36 C204 36 262 78 254 182 C248 140 232 112 208 104 C178 95 122 95 92 104 C68 112 52 140 46 182 Z" fill={p.corCabelo} />
+        <>
+          <path d="M46 182 C38 78 96 36 150 36 C204 36 262 78 254 182 C248 140 232 112 208 104 C178 95 122 95 92 104 C68 112 52 140 46 182 Z" fill={p.corCabelo} />
+          <path d="M84 96 C104 64 136 52 172 56" stroke={brilho(p.corCabelo)} strokeWidth={9} strokeLinecap="round" fill="none" opacity={0.55} />
+        </>
       )}
       {!p.corte && p.cabelo === "baguncado" && (
         <>
           <Espinhos caos={p.caos ?? 0} t={p.t ?? 0} cor={p.corCabelo} />
           <path d="M44 186 C36 74 96 30 150 30 C204 30 264 74 256 186 C250 136 232 110 206 102 C176 92 124 92 94 102 C68 110 50 136 44 186 Z" fill={p.corCabelo} />
+          <path d="M82 92 C102 60 134 46 170 50" stroke={brilho(p.corCabelo)} strokeWidth={9} strokeLinecap="round" fill="none" opacity={0.5} />
         </>
       )}
       {!p.corte && p.cabelo === "calvo" && (
@@ -324,13 +367,13 @@ export function Cabeca(p: PropsCabeca) {
         </>
       )}
       {p.bigode && <path d="M100 252 C116 232 138 236 150 246 C162 236 184 232 200 252 C182 262 164 258 150 252 C136 258 118 262 100 252 Z" fill={p.bigode} />}
-      {/* bochechas */}
-      <circle cx={92} cy={244} r={17} fill="#e0734f" opacity={0.22} />
-      <circle cx={208} cy={244} r={17} fill="#e0734f" opacity={0.22} />
-      {/* sobrancelhas */}
-      <g transform={`translate(0 ${-sob})`} stroke={p.corCabelo} strokeWidth={10} strokeLinecap="round" fill="none">
-        <path d="M86 160 Q108 148 130 157" />
-        <path d="M170 157 Q192 148 214 160" />
+      {/* bochechas (rubor esfumado) */}
+      <ellipse cx={92} cy={242} rx={30} ry={22} fill={`url(#rubor${id})`} />
+      <ellipse cx={208} cy={242} rx={30} ry={22} fill={`url(#rubor${id})`} />
+      {/* sobrancelhas: mais grossas no começo, afinando na ponta */}
+      <g transform={`translate(0 ${-sob})`} fill={p.corCabelo}>
+        <path d="M84 162 C92 148 112 142 132 152 C133 157 130 160 126 159 C112 153 98 156 88 166 C84 168 82 165 84 162 Z" />
+        <path d="M216 162 C208 148 188 142 168 152 C167 157 170 160 174 159 C188 153 202 156 212 166 C216 168 218 165 216 162 Z" />
       </g>
       {/* olhos */}
       {fechados ? (
@@ -339,17 +382,31 @@ export function Cabeca(p: PropsCabeca) {
           <path d="M174 196 Q190 206 206 196" />
         </g>
       ) : (
-        <g fill="#1f1612">
-          <ellipse cx={110 + ox} cy={194 + oy} rx={11} ry={Math.max(1.5, 13 * (1 - piscar))} />
-          <ellipse cx={190 + ox} cy={194 + oy} rx={11} ry={Math.max(1.5, 13 * (1 - piscar))} />
-          <circle cx={113 + ox} cy={190 + oy} r={3.2} fill="#fff" opacity={piscar > 0.5 ? 0 : 0.85} />
-          <circle cx={193 + ox} cy={190 + oy} r={3.2} fill="#fff" opacity={piscar > 0.5 ? 0 : 0.85} />
-        </g>
+        ([
+          [110, `olhoE${id}`],
+          [190, `olhoD${id}`],
+        ] as const).map(([cx, clip]) => (
+          <g key={cx}>
+            <ellipse cx={cx} cy={194} rx={19} ry={17} fill="#fbf6ef" />
+            <g clipPath={`url(#${clip})`}>
+              <circle cx={cx + ix} cy={195 + iy} r={11.5} fill="#3b2618" />
+              <circle cx={cx + ix} cy={195 + iy} r={6} fill="#120c09" />
+              <circle cx={cx + ix + 4} cy={190 + iy} r={3.6} fill="#fff" />
+              <circle cx={cx + ix - 4} cy={199 + iy} r={1.6} fill="#fff" opacity={0.8} />
+              {/* sombra da pálpebra em cima do olho */}
+              <rect x={cx - 20} y={176} width={40} height={7} fill={p.sombra} opacity={0.35} />
+              {/* pálpebra: desce para piscar */}
+              <rect x={cx - 20} y={176} width={40} height={36 * piscar} fill={p.pele} />
+            </g>
+            {/* linha da pálpebra de cima (desce junto quando pisca) */}
+            <path d={`M${cx - 20} 194 Q${cx} ${160 + 50 * piscar} ${cx + 20} 194`} stroke="#1f1612" strokeWidth={4.5} strokeLinecap="round" fill="none" />
+          </g>
+        ))
       )}
       {p.cilios && !fechados && piscar < 0.5 && (
         <g stroke="#1f1612" strokeWidth={4.5} strokeLinecap="round" fill="none">
-          <path d={`M${100 + ox} ${186 + oy} l-10 -7 M${104 + ox} ${182 + oy} l-6 -9`} />
-          <path d={`M${200 + ox} ${186 + oy} l10 -7 M${196 + ox} ${182 + oy} l6 -9`} />
+          <path d="M93 186 l-10 -7 M98 180 l-6 -9" />
+          <path d="M207 186 l10 -7 M202 180 l6 -9" />
         </g>
       )}
       {p.oculos && (
@@ -359,13 +416,31 @@ export function Cabeca(p: PropsCabeca) {
           <path d="M142 186 Q150 180 158 186" fill="none" />
         </g>
       )}
-      {/* nariz */}
+      {/* nariz, com a sombra embaixo */}
+      <ellipse cx={152} cy={243} rx={15} ry={5} fill={p.sombra} opacity={0.55} />
       <path d="M150 204 Q138 236 153 240" stroke={p.sombra} strokeWidth={6} strokeLinecap="round" fill="none" />
       {/* boca */}
-      {boca === "sorriso" && <path d="M120 270 Q150 296 180 270" stroke={p.barba ? "#f0d9c8" : LABIO} strokeWidth={7} strokeLinecap="round" fill="none" />}
-      {boca === "neutra" && <path d="M130 274 Q150 279 170 274" stroke={p.barba ? "#f0d9c8" : LABIO} strokeWidth={7} strokeLinecap="round" fill="none" />}
-      {boca === "torta" && <path d="M128 278 Q148 268 174 272" stroke={p.barba ? "#f0d9c8" : LABIO} strokeWidth={7} strokeLinecap="round" fill="none" />}
-      {boca === "aberta" && <ellipse cx={150} cy={276} rx={15} ry={13} fill={LABIO} />}
+      {boca === "sorriso" && (
+        <>
+          <path d="M116 266 Q150 306 184 266 Q150 276 116 266 Z" fill={LABIO} />
+          <path d="M122 268 Q150 276 178 268 L175 276 Q150 284 125 276 Z" fill="#fff" />
+          {!p.barba && <path d="M136 290 Q150 296 164 290" stroke={p.sombra} strokeWidth={4} strokeLinecap="round" fill="none" opacity={0.6} />}
+        </>
+      )}
+      {boca === "neutra" && (
+        <>
+          <path d="M130 274 Q150 279 170 274" stroke={corBoca} strokeWidth={7} strokeLinecap="round" fill="none" />
+          {!p.barba && <path d="M140 288 Q150 291 160 288" stroke={p.sombra} strokeWidth={4} strokeLinecap="round" fill="none" opacity={0.55} />}
+        </>
+      )}
+      {boca === "torta" && <path d="M128 278 Q148 268 174 272" stroke={corBoca} strokeWidth={7} strokeLinecap="round" fill="none" />}
+      {boca === "aberta" && (
+        <>
+          <ellipse cx={150} cy={278} rx={17} ry={15} fill={LABIO} />
+          <ellipse cx={150} cy={288} rx={11} ry={6} fill="#c8604f" />
+          <path d="M138 268 Q150 265 162 268 L161 272 Q150 270 139 272 Z" fill="#fff" />
+        </>
+      )}
     </g>
   );
 }
