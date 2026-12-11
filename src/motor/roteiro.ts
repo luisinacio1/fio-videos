@@ -234,8 +234,9 @@ export function conferir(r: Roteiro, t?: Tempos): string[] {
       const itens = c.esquerda.itens.length + c.direita.itens.length;
       if (c.revela.length > itens) erros.push(`a cena ${i + 1} (compara) tem ${c.revela.length} tempos em "revela" e só ${itens} itens`);
     }
-    if (c.tipo === "objeto" && c.variante && !VARIANTES[c.objeto]?.includes(c.variante))
-      erros.push(`a cena ${i + 1} (objeto) usa a variante "${c.variante}", que não existe para "${c.objeto}"`);
+    // o dono pediu em 10/12/2026: os vídeos com a cena objeto floparam, ela foi tirada
+    if (c.tipo === "objeto")
+      erros.push(`a cena ${i + 1} (objeto) foi tirada dos vídeos: troque por passos, corte, compara ou uma cena com personagem`);
     if (c.tipo === "apresentaFio") {
       const frases = c.frases ?? [];
       if (frases.length !== FRASES_FIO.quantas) erros.push(`a cena ${i + 1} (apresentaFio) tem ${frases.length} frases e precisa ter exatamente ${FRASES_FIO.quantas}`);

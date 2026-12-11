@@ -105,6 +105,12 @@ test("conferir exige ponte e fio quando tipo está presente", () => {
   assert.deepEqual(conferir(fazRoteiro()), [], "sem tipo, o roteiro antigo continua valendo");
 });
 
+test("conferir recusa a cena objeto (foi tirada dos vídeos)", () => {
+  const cenas = [{ tipo: "objeto", de: "1", objeto: "poste", etiquetas: [] }, { tipo: "final", de: "6" }] as Roteiro["cenas"];
+  const erros = conferir(fazRoteiro({ cenas }));
+  assert.ok(erros.some((e) => e.includes("objeto") && e.includes("tirada")), erros.join(" | "));
+});
+
 test("conferir confere os marcos usando a cena final", () => {
   const completo = fazRoteiro({ tipo: "atracao-2d", tema: "teste", ponte: "4", fio: "5" });
   assert.deepEqual(conferir(completo, fazVideo(60, 8, 25)), []);
@@ -153,14 +159,6 @@ test("conferir recusa apresentaFio com 2 frases e frase de 41 letras", () => {
   const tempos = fazTempos([[0, 5], [5, 10], [10, 15], [15, 20], [20, 25], [25, 28]]);
   const ref = conferir(comCenas([{ tipo: "apresentaFio", de: "1", tela, frases: [...certas.slice(0, 2), { em: "9", texto: "Comissão" }] }]), tempos);
   assert.ok(ref.some((e) => e.includes("fala 9")), ref.join(" | "));
-});
-
-test("conferir aceita o poste vermelho e branco e recusa a variante em outro objeto", () => {
-  const comCenas = (cenas: Roteiro["cenas"]) => fazRoteiro({ cenas: [...cenas, { tipo: "final", de: "6" }] });
-  assert.deepEqual(conferir(comCenas([{ tipo: "objeto", de: "1", objeto: "poste", variante: "vermelhoBranco" }])), []);
-  assert.deepEqual(conferir(comCenas([{ tipo: "objeto", de: "1", objeto: "poste" }])), []);
-  const errada = conferir(comCenas([{ tipo: "objeto", de: "1", objeto: "navalha", variante: "vermelhoBranco" }]));
-  assert.ok(errada.some((e) => e.includes("objeto") && e.includes("vermelhoBranco") && e.includes("navalha")), errada.join(" | "));
 });
 
 test("conferir recusa palavra proibida na fala e na legenda (com ou sem tipo)", () => {

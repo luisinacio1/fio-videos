@@ -9,7 +9,7 @@ import type { TipoVideo } from "./roteiro.ts";
 export const TELAS = ["agendamento", "lembretes", "agenda", "bloqueio", "equipe"] as const;
 
 /** as peças 2D do motor (as cenas de src/motor/cenas) que um tema pode pedir */
-export const PECAS_2D = ["quarto", "sala", "barbearia", "cidade", "app", "texto", "final", "corte", "objeto", "linhaDoTempo", "compara", "passos", "barbeariaAntiga", "apresentaFio"] as const;
+export const PECAS_2D = ["quarto", "sala", "barbearia", "cidade", "app", "texto", "final", "corte", "linhaDoTempo", "compara", "passos", "barbeariaAntiga", "apresentaFio"] as const;
 
 /** os modos do palco 3D (src/custo3d) que um tema pode pedir */
 export const PECAS_3D = ["vitrine", "porDentro", "viagemNoTempo", "montar"] as const;

@@ -17,7 +17,7 @@ function tema(troca: Partial<Tema> = {}): Tema {
     fatos: [{ texto: "Os barbeiros também faziam sangrias.", fonte: "https://pt.wikipedia.org/wiki/Poste_de_barbeiro" }],
     ponte: "Cuidar de quem senta na cadeira continua sendo o centro do trabalho.",
     tela: "agenda",
-    pecas: ["barbearia", "objeto"],
+    pecas: ["barbearia", "passos"],
     ...troca,
   };
 }
@@ -90,8 +90,13 @@ test("conferirBanco aceita todas as peças 2D nos tipos 2D e as 3D em atracao-3d
 test("conferirBanco recusa misturar peça 2D com 3D (o vídeo é 2D ou 3D)", () => {
   const e3d = conferirBanco([tema({ tipo: "atracao-3d", pecas: ["vitrine", "barbearia"] })]);
   assert.ok(tem(e3d, "barbearia"), e3d.join("\n"));
-  const e2d = conferirBanco([tema({ tipo: "atracao-2d", pecas: ["objeto", "vitrine"] })]);
+  const e2d = conferirBanco([tema({ tipo: "atracao-2d", pecas: ["passos", "vitrine"] })]);
   assert.ok(tem(e2d, "vitrine"), e2d.join("\n"));
+});
+
+test("a peça objeto foi tirada: o banco não aceita mais", () => {
+  const e = conferirBanco([tema({ pecas: ["barbearia", "objeto"] })]);
+  assert.ok(tem(e, '"objeto"'), e.join("\n"));
 });
 
 test('conferirBanco recusa "sistema" na ponte', () => {

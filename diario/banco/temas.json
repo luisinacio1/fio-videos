@@ -26,7 +26,6 @@
     "tela": "agendamento",
     "pecas": [
       "barbeariaAntiga",
-      "objeto",
       "linhaDoTempo"
     ]
   },
@@ -88,7 +87,6 @@
     "tela": "agendamento",
     "pecas": [
       "texto",
-      "objeto",
       "sala"
     ]
   },
@@ -181,8 +179,7 @@
     "tela": "agendamento",
     "pecas": [
       "corte",
-      "linhaDoTempo",
-      "objeto"
+      "linhaDoTempo"
     ]
   },
   {
@@ -278,7 +275,6 @@
     "ponte": "Do pincel à lata, tudo mudou pra barba ficar mais rápida. Marcar o horário também pode ser rápido: um link, sem troca de mensagem.",
     "tela": "agendamento",
     "pecas": [
-      "objeto",
       "linhaDoTempo",
       "texto"
     ]
@@ -310,8 +306,7 @@
     "tela": "agenda",
     "pecas": [
       "linhaDoTempo",
-      "texto",
-      "objeto"
+      "texto"
     ]
   },
   {
@@ -465,7 +460,6 @@
     "tela": "lembretes",
     "pecas": [
       "texto",
-      "objeto",
       "passos"
     ]
   },
@@ -526,7 +520,6 @@
     "ponte": "A listra do poste virou sinal até no espaço. Na barbearia, o sinal que o barbeiro quer ver é outro: novo agendamento.",
     "tela": "bloqueio",
     "pecas": [
-      "objeto",
       "texto",
       "linhaDoTempo"
     ]
@@ -611,7 +604,6 @@
     "ponte": "A pomada fecha o corte. O que fecha o dia do barbeiro em paz é saber que amanhã ninguém vai esquecer o horário.",
     "tela": "lembretes",
     "pecas": [
-      "objeto",
       "linhaDoTempo",
       "compara"
     ]
@@ -808,7 +800,6 @@
     "tela": "agendamento",
     "pecas": [
       "barbeariaAntiga",
-      "objeto",
       "texto"
     ]
   },
@@ -906,7 +897,6 @@
     "tela": "agendamento",
     "pecas": [
       "barbeariaAntiga",
-      "objeto",
       "linhaDoTempo",
       "texto"
     ]
@@ -977,7 +967,6 @@
     "tela": "lembretes",
     "pecas": [
       "barbeariaAntiga",
-      "objeto",
       "texto",
       "linhaDoTempo"
     ]
@@ -1113,8 +1102,7 @@
     "pecas": [
       "barbeariaAntiga",
       "linhaDoTempo",
-      "texto",
-      "objeto"
+      "texto"
     ]
   },
   {
@@ -1291,7 +1279,6 @@
     "pecas": [
       "barbeariaAntiga",
       "linhaDoTempo",
-      "objeto",
       "texto"
     ]
   },
@@ -2036,7 +2023,6 @@
     "ponte": "Barba tem detalhe, e detalhe pede tempo na cadeira. No link do Fio, barba e corte com barba já ocupam o tempo certo na agenda.",
     "tela": "agendamento",
     "pecas": [
-      "objeto",
       "passos",
       "barbearia"
     ]
@@ -2307,8 +2293,7 @@
     "tela": "agenda",
     "pecas": [
       "passos",
-      "texto",
-      "objeto"
+      "texto"
     ]
   },
   {
@@ -2515,8 +2500,7 @@
     "ponte": "Corte que some rápido pede volta rápida. Pra isso, o horário tem que estar a um toque do cliente, no link.",
     "tela": "agendamento",
     "pecas": [
-      "corte",
-      "objeto"
+      "corte"
     ]
   },
   {
@@ -2541,8 +2525,7 @@
     "ponte": "Retoque é rápido, mas sem horário vira encaixe e atrasa todo mundo. Com o link, cada serviço tem o seu horário.",
     "tela": "agendamento",
     "pecas": [
-      "corte",
-      "objeto"
+      "corte"
     ]
   },
   {
@@ -2567,7 +2550,6 @@
     "ponte": "Saber o número ajuda a pedir o corte certo. E a marcar o serviço certo também, sem ficar trocando mensagem.",
     "tela": "agendamento",
     "pecas": [
-      "objeto",
       "passos",
       "corte"
     ]
@@ -2594,8 +2576,7 @@
     "ponte": "Acabamento pede calma, não cliente esperando de pé. Com horário marcado, o próximo chega na hora dele.",
     "tela": "agendamento",
     "pecas": [
-      "corte",
-      "objeto"
+      "corte"
     ]
   },
   {
@@ -2620,8 +2601,7 @@
     "ponte": "Tempo diferente, serviço diferente. Por isso cada serviço precisa ocupar o seu tempo certo na agenda.",
     "tela": "agenda",
     "pecas": [
-      "compara",
-      "objeto"
+      "compara"
     ]
   },
   {
@@ -2672,7 +2652,6 @@
     "ponte": "Na dúvida, pergunte ao seu barbeiro na próxima vez. E a próxima vez fica mais fácil quando dá pra marcar sem esperar resposta.",
     "tela": "agendamento",
     "pecas": [
-      "objeto",
       "compara"
     ]
   },
@@ -2698,7 +2677,6 @@
     "ponte": "Ritual sem pressa precisa de horário sem pressa: marcado, com o tempo certo, sem ninguém esperando.",
     "tela": "agenda",
     "pecas": [
-      "objeto",
       "passos"
     ]
   },
@@ -2972,7 +2950,6 @@
     "tela": "lembretes",
     "pecas": [
       "linhaDoTempo",
-      "objeto",
       "compara",
       "sala"
     ]
@@ -3003,7 +2980,6 @@
     "ponte": "Tesoura boa o barbeiro afia e usa de novo. Horário furado ninguém recupera: na agenda, ele vê o buraco do dia antes de virar prejuízo.",
     "tela": "agenda",
     "pecas": [
-      "objeto",
       "linhaDoTempo",
       "passos",
       "barbeariaAntiga"
@@ -3077,8 +3053,7 @@
     "pecas": [
       "linhaDoTempo",
       "compara",
-      "corte",
-      "objeto"
+      "corte"
     ]
   },
   {
@@ -3148,7 +3123,6 @@
     "tela": "agenda",
     "pecas": [
       "linhaDoTempo",
-      "objeto",
       "passos",
       "barbearia"
     ]
@@ -3179,7 +3153,6 @@
     "ponte": "Antes cabelo se secava preso a um fogão. Hoje o que prende o barbeiro é o celular apitando no meio do corte: 'tem horário?'. O link responde por ele.",
     "tela": "agendamento",
     "pecas": [
-      "objeto",
       "linhaDoTempo",
       "barbearia",
       "compara"
@@ -3215,7 +3188,6 @@
     "ponte": "Quando o cliente passou a poder se barbear em casa, ir ao barbeiro virou escolha. Então marcar horário tem que ser fácil: um link e um lembrete na véspera.",
     "tela": "bloqueio",
     "pecas": [
-      "objeto",
       "compara",
       "linhaDoTempo",
       "barbeariaAntiga"
@@ -3285,7 +3257,6 @@
     "pecas": [
       "barbearia",
       "passos",
-      "objeto",
       "final"
     ]
   },
@@ -3347,7 +3318,6 @@
     "ponte": "Muita gente chega correndo sem saber se o horário combina com o corte. Quando o cliente escolhe o serviço pelo link, o barbeiro já sabe quanto tempo reservar.",
     "tela": "agendamento",
     "pecas": [
-      "objeto",
       "compara",
       "sala",
       "passos"
@@ -3380,7 +3350,6 @@
     "tela": "agendamento",
     "pecas": [
       "passos",
-      "objeto",
       "corte",
       "sala"
     ]
@@ -3412,7 +3381,6 @@
     "tela": "agendamento",
     "pecas": [
       "quarto",
-      "objeto",
       "passos",
       "texto"
     ]
@@ -3476,7 +3444,6 @@
     "tela": "agendamento",
     "pecas": [
       "sala",
-      "objeto",
       "app",
       "final"
     ]
@@ -3541,8 +3508,7 @@
     "pecas": [
       "quarto",
       "corte",
-      "passos",
-      "objeto"
+      "passos"
     ]
   },
   {
@@ -3573,7 +3539,6 @@
     "pecas": [
       "corte",
       "compara",
-      "objeto",
       "final"
     ]
   },
@@ -3635,7 +3600,6 @@
     "ponte": "Serviço rápido assim cabe num buraco da agenda, mas só se o barbeiro souber que o buraco existe. Na agenda do dia, o horário livre aparece na hora, sem parar o corte para olhar o caderno.",
     "tela": "agenda",
     "pecas": [
-      "objeto",
       "passos",
       "corte",
       "final"
@@ -3668,7 +3632,6 @@
     "tela": "agendamento",
     "pecas": [
       "compara",
-      "objeto",
       "barbearia",
       "final"
     ]
@@ -3763,7 +3726,6 @@
     "ponte": "Quem anota no caderno perde a conta de quem sumiu. Na agenda, você vê quem veio e quando, e o cliente remarca pelo link sem te chamar no meio do corte.",
     "tela": "agenda",
     "pecas": [
-      "objeto",
       "linhaDoTempo",
       "passos",
       "final"
@@ -3832,7 +3794,6 @@
     "tela": "lembretes",
     "pecas": [
       "barbeariaAntiga",
-      "objeto",
       "linhaDoTempo",
       "final"
     ]
@@ -3992,7 +3953,6 @@
     "tela": "agendamento",
     "pecas": [
       "barbeariaAntiga",
-      "objeto",
       "compara",
       "apresentaFio"
     ]
@@ -4032,7 +3992,6 @@
     "tela": "lembretes",
     "pecas": [
       "sala",
-      "objeto",
       "texto",
       "final"
     ]
@@ -4412,7 +4371,6 @@
     "pecas": [
       "barbeariaAntiga",
       "linhaDoTempo",
-      "objeto",
       "apresentaFio",
       "final"
     ]
@@ -4451,7 +4409,6 @@
     "ponte": "Schick passou anos testando até a ideia ficar pronta. Muito barbeiro também testa, no caderno, até desistir da bagunça. O Fio guarda a agenda do dia e da semana num lugar só.",
     "tela": "agenda",
     "pecas": [
-      "objeto",
       "linhaDoTempo",
       "compara",
       "apresentaFio",
@@ -4492,7 +4449,6 @@
     "ponte": "A onda Marcel exigia mão firme e tempo, então cada cliente ocupava a cadeira por um bom pedaço da tarde. Para o horário não encavalar, o Fio bloqueia o que está fechado e o link só mostra o que está livre.",
     "tela": "bloqueio",
     "pecas": [
-      "objeto",
       "linhaDoTempo",
       "corte",
       "apresentaFio",
@@ -4570,7 +4526,6 @@
     "tela": "lembretes",
     "pecas": [
       "linhaDoTempo",
-      "objeto",
       "barbearia",
       "final"
     ]
@@ -4642,7 +4597,6 @@
     "tela": "bloqueio",
     "pecas": [
       "linhaDoTempo",
-      "objeto",
       "cidade",
       "final"
     ]
@@ -4677,7 +4631,6 @@
     "ponte": "Morgan viu um acidente e desenhou um sinal. O barbeiro vê o mesmo problema toda semana: cliente que esquece. Um lembrete na véspera, em um toque no WhatsApp, ajuda.",
     "tela": "lembretes",
     "pecas": [
-      "objeto",
       "linhaDoTempo",
       "compara",
       "final"
@@ -4756,7 +4709,6 @@
     "ponte": "Seis horas numa cadeira só dá certo com a tarde inteira reservada. Hoje o serviço longo pede o mesmo: horário bloqueado, e ninguém te chamando no meio.",
     "tela": "bloqueio",
     "pecas": [
-      "objeto",
       "passos",
       "linhaDoTempo"
     ]
@@ -4787,7 +4739,6 @@
     "ponte": "O fio cortado não sente nada. Já o barbeiro sente o celular apitando no meio do corte. O aviso chega na tela bloqueada, e você vê quando puder.",
     "tela": "bloqueio",
     "pecas": [
-      "objeto",
       "compara",
       "texto"
     ]
@@ -4920,7 +4871,6 @@
     "tela": "bloqueio",
     "pecas": [
       "linhaDoTempo",
-      "objeto",
       "passos"
     ]
   },
@@ -4950,7 +4900,6 @@
     "ponte": "Pequena invenção, grande diferença no dia a dia. Na agenda, o mesmo: ver o dia inteiro num lugar só evita bagunça de horário.",
     "tela": "agenda",
     "pecas": [
-      "objeto",
       "linhaDoTempo",
       "passos"
     ]
@@ -4982,7 +4931,6 @@
     "tela": "agenda",
     "pecas": [
       "linhaDoTempo",
-      "objeto",
       "compara"
     ]
   },
@@ -5045,7 +4993,6 @@
     "tela": "agenda",
     "pecas": [
       "barbearia",
-      "objeto",
       "passos",
       "final"
     ]
@@ -5110,8 +5057,7 @@
     "pecas": [
       "corte",
       "passos",
-      "apresentaFio",
-      "objeto"
+      "apresentaFio"
     ]
   },
   {
@@ -5174,7 +5120,6 @@
     "pecas": [
       "barbearia",
       "passos",
-      "objeto",
       "compara"
     ]
   },
@@ -5206,7 +5151,6 @@
     "pecas": [
       "quarto",
       "passos",
-      "objeto",
       "compara"
     ]
   },
@@ -5240,7 +5184,6 @@
     "tela": "agenda",
     "pecas": [
       "linhaDoTempo",
-      "objeto",
       "barbeariaAntiga"
     ],
     "tipo": "conceito"
@@ -5380,8 +5323,7 @@
     "tela": "lembretes",
     "pecas": [
       "passos",
-      "barbeariaAntiga",
-      "objeto"
+      "barbeariaAntiga"
     ],
     "tipo": "conceito"
   },
@@ -5419,8 +5361,7 @@
     "tela": "bloqueio",
     "pecas": [
       "compara",
-      "linhaDoTempo",
-      "objeto"
+      "linhaDoTempo"
     ],
     "tipo": "conceito"
   },
@@ -5453,7 +5394,6 @@
     "ponte": "Bigode de guidão pede visita regular para manter a forma. Quem anota no caderno esquece. O barbeiro recebe a lista de quem lembrar amanhã, às 18h.",
     "tela": "lembretes",
     "pecas": [
-      "objeto",
       "linhaDoTempo",
       "barbeariaAntiga"
     ],
@@ -5488,7 +5428,6 @@
     "ponte": "Quem tem flattop volta de duas em duas semanas, e cliente fixo assim não pode se perder. A agenda do dia e da semana mostra quem vem e quando.",
     "tela": "agenda",
     "pecas": [
-      "objeto",
       "passos",
       "barbearia"
     ],

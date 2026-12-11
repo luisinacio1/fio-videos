@@ -81,7 +81,7 @@ Acrescente no fim de `diario/banco/temas.json`, neste formato:
   ],
   "ponte": "…",
   "tela": "lembretes",
-  "pecas": ["objeto", "linhaDoTempo", "texto"]
+  "pecas": ["passos", "linhaDoTempo", "texto"]
 }
 ```
 
@@ -100,7 +100,7 @@ Acrescente no fim de `diario/banco/temas.json`, neste formato:
   (`lembretes`, `agenda`, `bloqueio`). `equipe` só quando o tema for sobre equipe ou comissão.
 - **`pecas`**: as peças que o vídeo vai usar.
   - 2D (`curiosidade`, `dica`, `conceito`, `atracao-2d`): `quarto`, `sala`, `barbearia`, `cidade`, `app`, `texto`,
-    `final`, `corte`, `objeto`, `linhaDoTempo`, `compara`, `passos`, `barbeariaAntiga`, `apresentaFio`.
+    `final`, `corte`, `linhaDoTempo`, `compara`, `passos`, `barbeariaAntiga`, `apresentaFio`.
   - 3D (`atracao-3d`): `vitrine`, `porDentro`, `viagemNoTempo`, `montar`.
   - Nunca misture 2D e 3D, e nunca deixe a lista vazia.
   - **Equilibre:** varie as peças (não ponha `texto` em tudo) e prefira as que aparecem menos na contagem do passo 2.

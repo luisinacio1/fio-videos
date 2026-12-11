@@ -7,7 +7,8 @@ legenda dinâmica e música. O passo a passo do dia está em `diario/ROTINA.md`.
 - **O padrão de qualidade são os 5 pilotos aprovados pelo dono**, em `diario/pilotos/`: `atracao-2d.json`,
   `curiosidade.json`, `dica.json` e `conceito.json`. **Não há mais vídeo 3D** (o dono pediu para parar: não estavam
   bons nem performando); ignore `atracao-3d.json` e a seção "Vídeo 3D". Antes de escrever, abra o piloto do mesmo tipo
-  e copie o jeito dele: o tamanho, o ritmo, a ponte, a parte do Fio e o fecho.
+  e copie o jeito dele: o tamanho, o ritmo, a ponte, a parte do Fio e o fecho. Só não copie a cena `objeto` que
+  aparece em alguns pilotos: ela foi tirada (troque por `passos`, `corte`, `compara` ou cena com personagem).
 - Os exemplos curtos de cada peça estão em `diario/teste/pecas/`.
 - O formato completo do 2D está em `src/motor/roteiro.ts`. O do 3D está em `src/custo3d/atracao.ts` (planos) e
   `src/custo3d/roteiro.ts` ("Quanto custa montar", com etapas).
@@ -265,16 +266,8 @@ pílula embaixo. Estilos: `degrade-baixo`, `degrade-medio`, `degrade-alto`, `soc
   prefira cabelo castanho (`davi`, `matheus`), que dá mais contraste que o branco do `ze`.
 - `social`, `baixo` e `topete` são parecidos de lado: diga na fala o que muda e use o rótulo.
 
-**`objeto`**: um objeto de barbearia grande e animado; cada etiqueta surge no seu momento, com uma linha até o objeto.
-Objetos: `poste`, `toalha`, `navalha`, `maquina`, `tesoura`, `pente`, `cadeiraAntiga`, `pincel`, `pomada`.
-
-```json
-{ "tipo": "objeto", "de": "9", "objeto": "poste", "fundo": "escuro", "variante": "vermelhoBranco",
-  "etiquetas": [{ "em": "9:ele", "texto": "O bastão da sangria" }] }
-```
-- `variante: "vermelhoBranco"` só vale para o `poste`: listras só vermelhas e brancas. Use sempre que a fala falar de
-  "vermelho e branco"; o poste padrão tem uma listra azul.
-- De 1 a 3 etiquetas curtas por cena.
+**Não existe mais a cena `objeto`** (o objeto grande com etiquetas). O dono pediu para tirar: os vídeos com ela
+floparam. O conferidor recusa. Os objetos continuam valendo só dentro da `linhaDoTempo` e do `compara`.
 
 **`linhaDoTempo`**: os anos numa linha; a câmera anda de um marco para o outro.
 
@@ -536,10 +529,10 @@ Sem hashtags (entram sozinhas). Sem palavras proibidas.
 
 Antes de escrever, pense como quem rola o feed: por que essa pessoa pararia aqui? E por que mandaria pro barbeiro?
 
-- **Gancho no 1º segundo**, com a primeira cena já em movimento (o objeto girando, o cabelo trocando, o barbeiro
-  falando).
-- **Uma cena nova a cada 3 a 6 s.** Nada de duas cenas `texto` paradas seguidas: troque uma por `passos`, `objeto`,
-  `corte` ou uma cena com personagem.
+- **Gancho no 1º segundo**, com a primeira cena já em movimento (o cabelo trocando, o barbeiro falando, o
+  cliente reagindo).
+- **Uma cena nova a cada 3 a 6 s.** Nada de duas cenas `texto` paradas seguidas: troque uma por `passos`, `corte`,
+  `compara` ou uma cena com personagem.
 - **Uma ideia só por vídeo**, contada em 3 a 5 partes, só com os fatos do tema.
 - **O app nunca abre o vídeo.** Ele entra pela ponte, com calma.
 - **A tela combina com a fala.** O que a narração diz é o que aparece (se a fala diz "vermelho e branco", o poste é

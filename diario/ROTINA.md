@@ -49,6 +49,9 @@ repita um tipo para cobrir outro horário.
 **Sem 3D.** O dono pediu para parar os vídeos 3D (não estavam bons nem performando). Não use `fazer-3d.mjs`, os temas
 `atracao-3d` nem a seção "Vídeo 3D" do GUIA.
 
+**Sem a cena `objeto`.** O dono pediu para tirar (os vídeos com ela floparam). O conferidor recusa; use `passos`,
+`corte`, `compara` ou uma cena com personagem no lugar.
+
 ## Passo a passo
 
 ### 1. Prepare e leia
