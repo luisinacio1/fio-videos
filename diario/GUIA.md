@@ -1,7 +1,7 @@
 # Guia dos vídeos diários do Fio
 
-Todo dia saem **7 vídeos**, todos em 2D: 2 de atração do banco, 2 de atração com roteiro da Muse (10h e 16h) e 3
-informativos (uma curiosidade, uma dica e um conceito). Cada roteiro é um JSON que o motor transforma em vídeo: voz grátis, cenários desenhados, telas reais do app,
+Todo dia saem **7 vídeos**, todos em 2D e **todos com roteiro da Muse** (desde 11/12/2026). O banco de temas só cobre
+os horários que ficarem sem roteiro dela: aí valem os tipos de cada horário da tabela abaixo. Cada roteiro é um JSON que o motor transforma em vídeo: voz grátis, cenários desenhados, telas reais do app,
 legenda dinâmica e música. O passo a passo do dia está em `diario/ROTINA.md`.
 
 - **O padrão de qualidade são os 5 pilotos aprovados pelo dono**, em `diario/pilotos/`: `atracao-2d.json`,
@@ -17,22 +17,23 @@ Todos os caminhos deste guia são a partir da pasta dos vídeos (a que tem `diar
 
 ## Os 7 horários
 
-| Hora | Vídeo | Tipo no roteiro | Formato | Como faz |
+| Hora | Vídeo sem roteiro da Muse (só no reserva) | Tipo no roteiro | Formato | Como faz |
 |---|---|---|---|---|
 | 8h | Informativo | `curiosidade`, `dica` ou `conceito` | 2D | `scripts/motor/fazer.mjs` |
-| 10h | Atração com roteiro da Muse | `atracao-2d` | 2D | `scripts/motor/fazer.mjs` |
+| 10h | Atração 2D | `atracao-2d` | 2D | `scripts/motor/fazer.mjs` |
 | 11h | Atração 2D | `atracao-2d` | 2D | `scripts/motor/fazer.mjs` |
 | 13h | Informativo | `curiosidade`, `dica` ou `conceito` | 2D | `scripts/motor/fazer.mjs` |
-| 16h | Atração com roteiro da Muse (o 2º do dia) | `atracao-2d` | 2D | `scripts/motor/fazer.mjs` |
+| 16h | Atração 2D | `atracao-2d` | 2D | `scripts/motor/fazer.mjs` |
 | 18h | Atração 2D (a segunda do dia, outro tema) | `atracao-2d` | 2D | `scripts/motor/fazer.mjs` |
 | 21h | Informativo | `curiosidade`, `dica` ou `conceito` | 2D | `scripts/motor/fazer.mjs` |
 
 - Os 3 informativos do dia são **um de cada tipo**: uma `curiosidade`, uma `dica` e um `conceito`. A ordem gira de um
   dia para o outro (a conta está na ROTINA).
 - Os stories são 1 bloco por dia, às 9h, com 4 quadros (veja "Stories do dia", no fim).
-- **Roteiros da Muse** (desde 11/12/2026): a Muse escreve o gancho, o conteúdo e uma sugestão de ponte, inspirada nos
-  reels que viralizaram no nicho na última semana. Os arquivos ficam em `diario/muse/` e chegam do Google Drive por uma
-  tarefa no PC do dono. Você mantém as falas dela, monta as cenas, a parte do Fio e o fecho (passo 2b da ROTINA).
+- **Roteiros da Muse** (desde 11/12/2026, nos 7 horários): a Muse escreve o gancho, o conteúdo, uma sugestão de ponte
+  e a pergunta, inspirada nos reels que viralizaram no nicho na última semana. Os arquivos ficam em `diario/muse/` e
+  chegam do Google Drive por uma tarefa no PC do dono. Você mantém as falas dela, monta as cenas, a parte do Fio e o
+  fecho (passo 2 da ROTINA). Todo roteiro da Muse vira `"tipo": "atracao-2d"`.
 
 O que é cada tipo:
 
@@ -51,7 +52,7 @@ O que é cada tipo:
 | Fio só depois da ponte | Antes da fala da `ponte`, nenhuma fala escreve `Fio` com F maiúsculo, nem no começo da frase ("Fio da navalha…" é recusado). "o fio da navalha", em minúscula, pode. |
 | Chamada dupla | Texto exato, numa fala só: "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro." |
 | Palavras proibidas | Nunca: sistema, gestão, plataforma, software, solução. "Ferramenta" também é proibida para falar do Fio. Vale para falas, legenda do post, título, gancho, ponte, frases e etiquetas. O validador (2D e 3D) recusa essas palavras nas falas, no título e na legenda, e "ferramenta" da ponte em diante. |
-| Fatos | Só os `fatos` do tema escolhido no banco. Nada de fato novo. Nos horários da Muse, só os fatos com fonte do roteiro dela. |
+| Fatos | Só os `fatos` do tema escolhido no banco. Nada de fato novo. Nos roteiros da Muse, só os fatos com fonte do roteiro dela. |
 | Preços no 3D | Só os de `diario/precos-3d.json`, com o rodapé "Valores médios · 2026". |
 | Reuso | Um tema só volta 60 dias depois do último uso. O mesmo objeto (o poste, por exemplo) não é assunto de dois vídeos perto um do outro (veja a ROTINA). |
 | Voz | A voz grátis, sem mudar `voz` nem `velocidade` e sem `pausa` acima de 0.3. |

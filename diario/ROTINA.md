@@ -19,35 +19,24 @@ enquanto você faz os stories e o carrossel. **Passadas 3 horas e 50 minutos do 
 
 ## O dia
 
-| Hora | Arquivo | Tipo | Formato | id do vídeo |
+**Desde 11/12/2026 os 7 vídeos do dia saem dos roteiros da Muse** (pedido do dono). A Muse escreve o gancho, o
+conteúdo, uma sugestão de ponte e a pergunta para comentar, a partir dos reels que viralizaram no nicho de barbearia na
+última semana. Você mantém as falas dela e faz o resto: as cenas, a parte do Fio, o fecho e o vídeo. O banco de temas
+só entra se faltar roteiro da Muse (passo 2b).
+
+| Hora | Arquivo | Roteiro | Se faltar roteiro da Muse (passo 2b) | id do vídeo |
 |---|---|---|---|---|
-| 8h | `diario/$DIA/08h.json` | informativo A | 2D | `$DIA-08h-<tema>` |
-| 10h | `diario/$DIA/10h.json` | `atracao-2d` com o **1º roteiro da Muse** | 2D | `$DIA-10h-<tema>` |
-| 11h | `diario/$DIA/11h.json` | `atracao-2d` | 2D | `$DIA-11h-<tema>` |
-| 13h | `diario/$DIA/13h.json` | informativo B | 2D | `$DIA-13h-<tema>` |
-| 16h | `diario/$DIA/16h.json` | `atracao-2d` com o **2º roteiro da Muse** | 2D | `$DIA-16h-<tema>` |
-| 18h | `diario/$DIA/18h.json` | `atracao-2d` (a segunda do dia) | 2D | `$DIA-18h-<tema>` |
-| 21h | `diario/$DIA/21h.json` | informativo C | 2D | `$DIA-21h-<tema>` |
+| 8h | `diario/$DIA/08h.json` | 1º da Muse | informativo A | `$DIA-08h-<tema>` |
+| 10h | `diario/$DIA/10h.json` | 2º da Muse | `atracao-2d` | `$DIA-10h-<tema>` |
+| 11h | `diario/$DIA/11h.json` | 3º da Muse | `atracao-2d` | `$DIA-11h-<tema>` |
+| 13h | `diario/$DIA/13h.json` | 4º da Muse | informativo B | `$DIA-13h-<tema>` |
+| 16h | `diario/$DIA/16h.json` | 5º da Muse | `atracao-2d` | `$DIA-16h-<tema>` |
+| 18h | `diario/$DIA/18h.json` | 6º da Muse | `atracao-2d` | `$DIA-18h-<tema>` |
+| 21h | `diario/$DIA/21h.json` | 7º da Muse | informativo C | `$DIA-21h-<tema>` |
 
-`<tema>` é o `id` do tema no banco, igualzinho. O roteiro também leva `"tema": "<id do tema>"`. Nos horários da Muse,
-`<tema>` é o id do roteiro dela (ex.: `muse-2026-12-11-3`), também em `"tema"` (veja o passo 2b).
-
-**Os informativos A, B e C** giram pelo dia do ano. Rode (com a data no lugar de `$DIA`):
-
-```sh
-node -e 'const [a,m,d]=process.argv[1].split("-").map(Number);const n=(Date.UTC(a,m-1,d)-Date.UTC(a,0,1))/864e5+1;console.log("dia do ano",n,"resto",n%3)' $DIA
-```
-
-| resto | 8h | 13h | 21h |
-|---|---|---|---|
-| 0 | `curiosidade` | `dica` | `conceito` |
-| 1 | `dica` | `conceito` | `curiosidade` |
-| 2 | `conceito` | `curiosidade` | `dica` |
-
-Exemplo: 2026-11-20 é o dia 324 do ano, resto 0: 8h curiosidade, 13h dica, 21h conceito.
-
-**Cada tipo sai uma vez só no dia**, menos a atração 2D, que sai duas vezes do banco (11h e 18h) com **temas
-diferentes**, além dos 2 roteiros da Muse (10h e 16h). Nunca repita um tipo para cobrir outro horário.
+Todos são 2D. Com roteiro da Muse, o JSON leva `"tipo": "atracao-2d"` e `"tema": "<id do roteiro>"` (ex.:
+`muse-2026-12-11-3`), e `<tema>` no id do vídeo é esse mesmo id. Com tema do banco, `"tema"` e `<tema>` são o `id` do
+tema no banco, igualzinho.
 
 **Sem 3D.** O dono pediu para parar os vídeos 3D (não estavam bons nem performando). Não use `fazer-3d.mjs`, os temas
 `atracao-3d` nem a seção "Vídeo 3D" do GUIA.
@@ -64,50 +53,24 @@ diferentes**, além dos 2 roteiros da Muse (10h e 16h). Nunca repita um tipo par
    (passo 6) e o carrossel (passo 7). No resumo, diga que os reels vieram prontos.
 1. Marque a hora do começo: `mkdir -p out && date +%s > out/inicio.txt`. Para ver quanto tempo passou:
    `echo $(( ($(date +%s) - $(cat out/inicio.txt)) / 60 )) min`.
-2. Se a pasta `diario/$DIA/` já tiver roteiros (a rotina rodou de novo no mesmo dia), não escolha outro tema para
-   esses horários: aproveite os roteiros que já existem e faça só o que falta.
+2. Se a pasta `diario/$DIA/` já tiver roteiros (a rotina rodou de novo no mesmo dia), não escolha outro roteiro para
+   esses horários: aproveite os que já existem e faça só o que falta.
 3. Leia **inteiro** o `diario/GUIA.md`: os horários, as restrições, os limites de tempo, a linha única, o que o Fio faz,
    as peças e o padrão de qualidade.
 4. Leia os 5 pilotos em `diario/pilotos/`. Eles são o padrão que o dono aprovou: copie o tamanho, o ritmo, a ponte, a
    parte do Fio e o fecho.
 5. Veja o que já saiu: `node scripts/motor/historico.mjs 40`.
 
-### 2. Escolha os 5 temas do banco (8h, 11h, 13h, 18h e 21h)
+### 2. Os 7 roteiros da Muse
 
-Para cada tipo do dia, liste os temas livres:
-
-```sh
-node scripts/motor/banco.mjs livres atracao-2d $DIA
-node scripts/motor/banco.mjs livres curiosidade $DIA
-node scripts/motor/banco.mjs livres dica $DIA
-node scripts/motor/banco.mjs livres conceito $DIA
-```
-
-Cada linha é `id — título`. A lista já tira os temas usados nos últimos 60 dias (pelos roteiros salvos em `diario/`,
-pela fila do Instagram e pelos temas dos pilotos, presos até 12/01/2027). Regras:
-
-- **Escolha só da lista.** Nunca invente tema.
-- **Lista vazia:** se a lista de um tipo vier vazia, **aquele horário fica sem vídeo**. Não troque por outro tipo, não
-  repita um tipo do dia e não use tema de outro tipo. Conte no resumo qual horário ficou vazio e por quê.
-- Leia o tema escolhido em `diario/banco/temas.json`: os `fatos`, a `ponte`, a `tela` e as `pecas`.
-- **Um objeto é assunto de um vídeo só, por vários dias.** Os 5 temas do dia têm assuntos diferentes, e o objeto
-  principal (poste, navalha, máquina, tesoura, pente, cadeira, toalha, espelho) não pode ter sido assunto nos últimos 7
-  dias. Confira os `tema` e `titulo` dos roteiros em `diario/<dia>/*.json` dos 7 dias anteriores. Exemplo: dois vídeos
-  do poste (a história do sangue e a ilusão das listras) são temas diferentes, mas não saem perto um do outro. Se a
-  regra do objeto deixar a lista de um tipo sem opção, ela cede: escolha o tema livre cujo objeto saiu há mais tempo.
-- Varie as telas do Fio entre os vídeos do dia (o campo `tela` dos temas).
-- As duas atrações (11h e 18h) saem da mesma lista `atracao-2d`, com temas e assuntos diferentes.
-
-### 2b. Os 2 roteiros da Muse (10h e 16h)
-
-A Muse escreve roteiros a partir dos reels que viralizaram no nicho de barbearia na última semana. Eles chegam em
-`diario/muse/*.md`. Pegue os próximos 2:
+Pegue os próximos 7 (troque o número pelos horários que ainda faltam, se a rotina rodou de novo no mesmo dia):
 
 ```sh
-node scripts/motor/muse.mjs proximos 2
+node scripts/motor/muse.mjs proximos 7
 ```
 
-Cada roteiro vem com a linha `=== <id> ===`. O 1º vai para as 10h e o 2º para as 16h. Para cada um:
+Cada roteiro vem com a linha `=== <id> ===`, na ordem em que devem ser usados: o 1º vai para as 8h, o 2º para as 10h, e
+assim por diante (veja a tabela). Para cada um:
 
 - `"tipo": "atracao-2d"` e `"tema": "<id>"` (é assim que a rotina sabe que ele já foi usado; não invente outro id).
 - **O gancho e o conteúdo são da Muse.** Use as falas dela, na ordem. Só mexa para cumprir as regras: palavra
@@ -116,18 +79,56 @@ Cada roteiro vem com a linha `=== <id> ===`. O 1º vai para as 10h e o 2º para 
   ideia **sem fato novo** (exemplo, cena do dia a dia, consequência).
 - **A ponte** parte da sugestão da Muse. **A parte do Fio e o fecho** são seus, como nos pilotos (molde do GUIA). A
   pergunta para comentar vem da Muse, se ela escreveu uma.
-- **As cenas são suas:** escolha as peças do GUIA que contam aquela história (o reel viral que inspirou só serve de
-  referência de assunto e tom; não copie o vídeo de ninguém).
+- **As cenas são suas:** escolha as peças do GUIA que contam aquela história. A "Ideia de cena" da Muse é só sugestão,
+  e o reel viral que inspirou serve só de referência de assunto e tom (não copie o vídeo de ninguém).
 - **Fatos:** valem os da própria Muse, só com fonte. Se um fato parecer errado ou não tiver fonte, tire-o; se o
-  roteiro depender dele, pule esse roteiro (pegue o próximo com `proximos 3`) e conte no resumo.
-- Faltou roteiro da Muse (a lista veio vazia ou com 1 só): complete o horário com outro tema da lista `atracao-2d`
-  do banco, diferente dos das 11h e 18h. Conte no resumo.
+  roteiro depender dele, pule esse roteiro (pegue mais um com `proximos 8`) e conte no resumo.
+- **Assuntos repetidos no mesmo dia:** se dois roteiros do dia falam da mesma coisa, troque o segundo pelo próximo da
+  lista e deixe o outro para amanhã (ele continua livre).
+- Varie, entre os 7, os personagens, os cenários, as telas do Fio e a frase "Fio. …".
+
+### 2b. Só se faltar roteiro da Muse: temas do banco
+
+Se `proximos` trouxe menos roteiros que os horários do dia (ou se nenhum chegou), **os horários que sobraram não ficam
+vazios**: use o banco, pelo tipo da coluna "Se faltar roteiro da Muse". Conte no resumo quantos horários usaram o banco.
+
+- **Os informativos A, B e C** giram pelo dia do ano. Rode (com a data no lugar de `$DIA`):
+
+  ```sh
+  node -e 'const [a,m,d]=process.argv[1].split("-").map(Number);const n=(Date.UTC(a,m-1,d)-Date.UTC(a,0,1))/864e5+1;console.log("dia do ano",n,"resto",n%3)' $DIA
+  ```
+
+  | resto | 8h | 13h | 21h |
+  |---|---|---|---|
+  | 0 | `curiosidade` | `dica` | `conceito` |
+  | 1 | `dica` | `conceito` | `curiosidade` |
+  | 2 | `conceito` | `curiosidade` | `dica` |
+
+- Liste os temas livres de cada tipo que você precisa:
+
+  ```sh
+  node scripts/motor/banco.mjs livres atracao-2d $DIA
+  node scripts/motor/banco.mjs livres curiosidade $DIA
+  node scripts/motor/banco.mjs livres dica $DIA
+  node scripts/motor/banco.mjs livres conceito $DIA
+  ```
+
+  Cada linha é `id — título`. A lista já tira os temas usados nos últimos 60 dias.
+- **Escolha só da lista.** Nunca invente tema. Lista vazia: aquele horário fica sem vídeo (conte no resumo).
+- Leia o tema escolhido em `diario/banco/temas.json`: os `fatos`, a `ponte`, a `tela` e as `pecas`. O JSON leva o
+  `tipo` do banco (`curiosidade`, `dica`, `conceito` ou `atracao-2d`) e só os fatos do tema.
+- O assunto não pode repetir o de outro vídeo do dia, e o objeto principal (poste, navalha, máquina, tesoura, pente,
+  cadeira, toalha, espelho) não pode ter sido assunto nos últimos 7 dias (confira os `tema` e `titulo` em
+  `diario/<dia>/*.json`). Se essa regra deixar a lista sem opção, ela cede: escolha o tema cujo objeto saiu há mais
+  tempo.
 
 ### 3. Os 7 vídeos 2D
 
 1. Leia `src/motor/roteiro.ts`.
-2. Escreva `diario/$DIA/08h.json`, `10h.json`, `11h.json`, `13h.json`, `16h.json`, `18h.json` e `21h.json`, cada um com o `tipo` do seu horário, seguindo
-   o piloto do mesmo tipo e o GUIA. Para cada um, escreva 3 ganchos e fique com o mais forte.
+2. Escreva `diario/$DIA/08h.json`, `10h.json`, `11h.json`, `13h.json`, `16h.json`, `18h.json` e `21h.json`, seguindo
+   o piloto `atracao-2d` (ou o do mesmo tipo, nos horários que usaram o banco) e o GUIA. O gancho é o da Muse; só
+   escreva outro se o dela passar de 9 palavras ou tiver palavra proibida. Nos do banco, escreva 3 ganchos e fique
+   com o mais forte.
 3. Confira a voz e os tempos dos 7 de uma vez:
 
    ```sh
@@ -256,8 +257,8 @@ Um carrossel por dia, às 15h, que **ensina o barbeiro** a cuidar do negócio (v
 ### 8. Resumo
 
 Termine com um resumo curto:
-- os 7 horários, com o tema, o gancho escolhido e os tempos (conteúdo, ponte, Fio e total) de cada um (nos da Muse,
-  o id do roteiro e o que você precisou mudar nele);
+- os 7 horários, com o id do roteiro da Muse (ou o tema do banco), o gancho e os tempos (conteúdo, ponte, Fio e
+  total) de cada um, e o que você precisou mudar no roteiro da Muse;
 - quantos roteiros da Muse ainda estão livres (`node scripts/motor/muse.mjs restantes`);
 - o tema do bloco de stories;
 - o tema do carrossel e a capa;
@@ -288,5 +289,5 @@ Termine com um resumo curto:
 - Nunca mostre nem escreva chaves ou senhas (nem em log, nem no resumo, nem nos arquivos).
 - Nenhuma fala ou legenda usa "sistema", "gestão", "plataforma", "software" ou "solução", nem chama o Fio de
   "ferramenta".
-- Fatos só do tema do banco (nos horários da Muse, só os fatos com fonte do roteiro dela). Se um fato parecer errado,
+- Fatos só os com fonte do roteiro da Muse (nos horários que usaram o banco, só os do tema). Se um fato parecer errado,
   troque de tema (do mesmo tipo) e conte no resumo.

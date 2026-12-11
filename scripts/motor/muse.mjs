@@ -1,5 +1,5 @@
 // Os roteiros da Muse (src/motor/muse.ts explica o formato e de onde vêm).
-//   node scripts/motor/muse.mjs proximos [quantos=2]  → o texto inteiro dos próximos roteiros ainda não usados, cada um
+//   node scripts/motor/muse.mjs proximos [quantos=7]  → o texto inteiro dos próximos roteiros ainda não usados, cada um
 //                                                       com a linha "=== <id> ===" (o id vai no campo "tema" do vídeo)
 //   node scripts/motor/muse.mjs restantes             → quantos roteiros ainda não foram usados
 // Um roteiro conta como usado quando algum diario/AAAA-MM-DD/*.json tem "tema" igual ao id dele.
@@ -39,10 +39,10 @@ function temasUsados() {
 
 const [comando, quantosTexto] = process.argv.slice(2);
 if (comando === "proximos") {
-  const quantos = Number(quantosTexto ?? 2);
+  const quantos = Number(quantosTexto ?? 7);
   const { proximos, restantes } = proximosDaMuse(arquivosDaMuse(), temasUsados(), quantos);
   if (!proximos.length) {
-    console.log("nenhum roteiro da Muse livre: use temas atracao-2d do banco nos horários da Muse (veja a ROTINA)");
+    console.log("nenhum roteiro da Muse livre: os horários usam o banco de temas (veja o passo 2b da ROTINA)");
   }
   for (const r of proximos) console.log(`=== ${r.id} === (arquivo ${r.arquivo})\n${r.texto}\n`);
   console.log(`roteiros da Muse ainda livres (contando estes): ${restantes}`);

@@ -1,12 +1,10 @@
 // Roteiros que a Muse escreve a partir dos reels virais do nicho (pedido do dono em 11/12/2026).
 // Ela grava no Google Drive (pasta "Fio - Vídeos da Muse/roteiros/novos"); uma tarefa no PC do dono copia cada
-// arquivo para diario/muse/ neste repositório. A rotina diária usa 2 por dia, nos horários da Muse (10h e 16h).
+// arquivo para diario/muse/ neste repositório. A rotina diária usa 7 por dia, um em cada horário (desde 11/12/2026).
 //
 // Formato de cada arquivo (.md): um bloco "## Roteiro N" por roteiro, com as falas numeradas ("1. …") na seção
 // "Falas". O id de cada roteiro é muse-<nome do arquivo sem .md>-<N>; ele vai no campo "tema" do JSON do vídeo,
 // e é por ele que a rotina sabe que aquele roteiro já foi usado.
-
-export const HORARIOS_DA_MUSE = ["10h", "16h"] as const;
 
 export type RoteiroMuse = { id: string; arquivo: string; numero: number; texto: string; falas: string[] };
 
@@ -15,7 +13,7 @@ export function idDoRoteiro(arquivo: string, numero: number) {
   const base = arquivo
     .replace(/\.md$/i, "")
     .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
+    .replace(/\p{M}/gu, "")
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
