@@ -1280,5 +1280,133 @@
     ],
     "tela": "equipe",
     "ponte": "No plano Equipe do Fio, cada atendimento realizado já entra com a comissão, e o dono vê a comissão do mês de cada barbeiro."
+  },
+  {
+    "id": "agenda-na-cabeca-vs-escrita",
+    "titulo": "Agenda na cabeça ou agenda escrita?",
+    "capa": "Agenda na cabeça falha. A escrita não.",
+    "formato": "compara",
+    "fatos": [
+      {
+        "texto": "Quem guarda a agenda de cabeça costuma esquecer um horário combinado por mensagem no meio do dia.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Com a agenda escrita, o barbeiro olha o dia antes de abrir e sabe quem vem e qual serviço faz.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Quando o horário está só na cabeça, dois clientes podem ser marcados no mesmo horário sem ninguém perceber.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Agenda escrita e em um lugar só deixa outro barbeiro da casa enxergar o mesmo dia.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Na cabeça: horário esquecido no meio do dia",
+      "Escrita: você sabe o dia antes de abrir",
+      "Na cabeça: dois clientes na mesma hora",
+      "Escrita: todo mundo vê o mesmo dia"
+    ],
+    "tela": "agenda",
+    "ponte": "Na agenda do Fio, o dia e a semana ficam num lugar só, e o horário que o cliente marca pelo link já entra nela."
+  },
+  {
+    "id": "atraso-pequeno-vira-atraso-o-dia-todo",
+    "titulo": "Um atraso pequeno vira atraso o dia todo",
+    "capa": "Um atraso pequeno vira atraso o dia todo",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "Quando um corte passa do tempo, o cliente seguinte começa atrasado, e o atraso passa para o próximo.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Entre um cliente e outro, o barbeiro varre, troca a toalha e limpa a máquina, e esse tempo conta no dia.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Avisar o próximo cliente que vai atrasar custa menos do que deixá-lo esperando sem saber.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Marcar serviços longos, como corte e barba juntos, com tempo certo evita corrida no fim do dia.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Reserve tempo de limpeza entre clientes",
+      "Marque corte e barba com o tempo certo",
+      "Avise o próximo cliente se for atrasar",
+      "Salve pra lembrar."
+    ],
+    "tela": "agenda",
+    "ponte": "Na agenda do Fio você vê o dia inteiro, quem é o próximo e qual serviço, e o link só mostra os horários que estão livres."
+  },
+  {
+    "id": "avise-as-folgas-com-antecedencia",
+    "titulo": "Vai fechar? O cliente precisa saber antes",
+    "capa": "Vai fechar? O cliente precisa saber antes",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "Cliente que chega e acha a barbearia fechada dificilmente esquece, e pode procurar outro barbeiro.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Quem já marcou para um dia em que você vai fechar precisa ser avisado e ganhar outro horário.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Dizer quando você volta ajuda o cliente a guardar a ida seguinte.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Folga e feriado bloqueados na agenda evitam marcação em dia que você não atende.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Avise a folga com antecedência",
+      "Remarque quem já tinha horário",
+      "Diga a data da volta",
+      "Salve pra lembrar."
+    ],
+    "tela": "aviso",
+    "ponte": "No Fio, folgas e bloqueios somem do link: ninguém marca num dia fechado. E, se alguém cancelar ou remarcar pelo link, você recebe o aviso."
+  },
+  {
+    "id": "servico-claro-no-link-evita-conversa",
+    "titulo": "Serviço e tempo claros evitam conversa no meio do corte",
+    "capa": "Serviço claro evita conversa no meio do corte",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "Quando o cliente não sabe o que o serviço inclui, ele pergunta por mensagem, e o barbeiro responde com a máquina na mão.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Cada serviço tem um tempo próprio, e o horário marcado precisa respeitar isso.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Escrever o nome do serviço do mesmo jeito sempre ajuda o cliente a pedir sem dúvida.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Quem vê o serviço antes de marcar chega sabendo o que vai pedir.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Dê um nome simples a cada serviço",
+      "Mostre o que cada serviço inclui",
+      "Respeite o tempo de cada serviço",
+      "Salve pra lembrar."
+    ],
+    "tela": "link",
+    "ponte": "No link do Fio, o cliente escolhe o serviço, o dia e o horário livre, e confirma. Manda a lista pra gente no direct e a gente monta pra você."
   }
 ]
