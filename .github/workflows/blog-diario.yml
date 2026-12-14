@@ -26,7 +26,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  FIO_SUPABASE_URL: https://jtcymmkstzmjednnrvxb.supabase.co
+  FIO_SUPABASE_URL: https://ohvlpgesrlknqgiylpbr.supabase.co
 
 jobs:
   contexto:
