@@ -56,7 +56,7 @@ function usadosDasPastas(carrossel = false) {
 async function usadosDoSupabase() {
   const chave = process.env.FIO_SUPABASE_SERVICE_KEY;
   if (!chave) return [];
-  const url = process.env.FIO_SUPABASE_URL ?? "https://jtcymmkstzmjednnrvxb.supabase.co";
+  const url = process.env.FIO_SUPABASE_URL ?? "https://ohvlpgesrlknqgiylpbr.supabase.co";
   const r = await fetch(`${url}/rest/v1/instagram_post?select=video,publicar_em&tipo=eq.reels&order=publicar_em.desc&limit=1000`, {
     headers: { apikey: chave, Authorization: `Bearer ${chave}` },
   });

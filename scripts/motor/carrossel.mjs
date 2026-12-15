@@ -1,8 +1,8 @@
 // Carrossel do dia: educação para o barbeiro (src/motor/carrossel.ts explica o roteiro, CarrosselSlide.tsx o desenho).
 //   node scripts/motor/carrossel.mjs AAAA-MM-DD [--so-conferir] [--publicar] [--trocar]
 // Lê diario/<dia>/carrossel.json, confere contra o banco do barbeiro (diario/banco/barbeiro.json) e faz as imagens em
-// out/motor/carrossel/<dia>/<n>.jpg. Com --so-conferir, só confere. Com --publicar, sobe as imagens para o bucket
-// instagram (diario/<dia>/carrossel/<n>.jpg) e põe o carrossel na fila às 15h (precisa de FIO_SUPABASE_SERVICE_KEY).
+// out/motor/carrossel/<dia>/<n>.jpg. Com --so-conferir, só confere. Com --publicar, sobe as imagens para a release de
+// mídia do dia no GitHub (scripts/motor/midia.mjs) e põe o carrossel na fila às 15h (precisa de FIO_SUPABASE_SERVICE_KEY).
 // Com --trocar, um carrossel já na fila e ainda "agendado" recebe as imagens novas.
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
@@ -57,7 +57,7 @@ try {
 
 // ---------- fila ----------
 if (publicar) {
-  const URL_ = process.env.FIO_SUPABASE_URL ?? "https://jtcymmkstzmjednnrvxb.supabase.co";
+  const { SUPABASE_URL: URL_, subirMidia, urlDaMidia } = await import("./midia.mjs");
   const CHAVE = process.env.FIO_SUPABASE_SERVICE_KEY;
   if (!CHAVE) sair("falta FIO_SUPABASE_SERVICE_KEY");
   const cabecalho = { apikey: CHAVE, Authorization: `Bearer ${CHAVE}` };
@@ -67,9 +67,9 @@ if (publicar) {
     if (!r.ok) throw new Error(`${r.status} ${caminho}: ${texto}`);
     return texto ? JSON.parse(texto) : null;
   };
-  const destinos = feitos.map((_, i) => `diario/${dia}/carrossel/${i + 1}.jpg`);
-  const subir = () =>
-    Promise.all(feitos.map((f, i) => api(`/storage/v1/object/instagram/${destinos[i]}`, { method: "POST", headers: { "Content-Type": "image/jpeg", "x-upsert": "true" }, body: readFileSync(f) })));
+  const nomes = feitos.map((_, i) => `carrossel-${i + 1}.jpg`);
+  const destinos = nomes.map((n) => urlDaMidia(dia, n));
+  const subir = async () => feitos.forEach((f, i) => subirMidia(dia, f, nomes[i]));
   const quando = new Date(`${dia}T${HORA}:00-03:00`);
   const ja = await api(`/rest/v1/instagram_post?select=id,estado&tipo=eq.carrossel&video=eq.${encodeURIComponent(destinos[0])}`);
   if (ja.length) {

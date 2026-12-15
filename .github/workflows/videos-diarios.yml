@@ -57,6 +57,10 @@ jobs:
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           FIO_SUPABASE_SERVICE_KEY: ${{ secrets.FIO_SUPABASE_SERVICE_KEY }}
+          # Supabase novo do Fio (desde 14/12/2026). Nele fica só a fila; vídeos e imagens vão para as releases deste
+          # repositório (scripts/motor/midia.mjs), que o gh sobe com o token do próprio workflow.
+          FIO_SUPABASE_URL: https://ohvlpgesrlknqgiylpbr.supabase.co
+          GH_TOKEN: ${{ github.token }}
           PYTHON: python
         run: |
           # a chave às vezes vem com quebra de linha ou espaço da cópia do terminal: limpa antes de usar
@@ -96,6 +100,12 @@ jobs:
             diario/
             out/motor/**/*.jpg
           if-no-files-found: ignore
+
+      - name: Apaga a mídia de posts antigos (releases midia-* com mais de 10 dias)
+        if: always() && inputs.teste_3d != true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/motor/midia.mjs limpar 10 || echo "não consegui limpar as releases antigas (fica para a próxima)"
 
       - name: Salva o dia no repositório
         if: always() && inputs.teste_3d != true

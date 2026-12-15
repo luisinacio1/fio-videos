@@ -1,7 +1,7 @@
 // Mostra os últimos posts do Instagram (o que já saiu e o que está na fila), para os roteiros novos não repetirem tema.
 //   node scripts/motor/historico.mjs [quantos]
 // Precisa de FIO_SUPABASE_SERVICE_KEY (chave service_role da produção); FIO_SUPABASE_URL é opcional.
-const URL_ = process.env.FIO_SUPABASE_URL ?? "https://jtcymmkstzmjednnrvxb.supabase.co";
+const URL_ = process.env.FIO_SUPABASE_URL ?? "https://ohvlpgesrlknqgiylpbr.supabase.co";
 const CHAVE = process.env.FIO_SUPABASE_SERVICE_KEY;
 if (!CHAVE) throw new Error("falta FIO_SUPABASE_SERVICE_KEY");
 const quantos = Number(process.argv[2] ?? 30);

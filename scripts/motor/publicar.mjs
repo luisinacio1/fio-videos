@@ -1,12 +1,14 @@
 // Põe os vídeos do motor na fila do Instagram (tabela instagram_post da produção), pela API do Supabase.
 //   node scripts/motor/publicar.mjs 2026-11-05 8h:diario/2026-11-05/a.json 12h:diario/2026-11-05/b.json 18h:...
-// Sobe out/motor/<id>.mp4 para o bucket "instagram" (diario/<dia>/...) e agenda no dia e hora, com a legenda do roteiro
-// e as hashtags. Precisa de FIO_SUPABASE_SERVICE_KEY (chave service_role da produção); FIO_SUPABASE_URL é opcional.
+// Sobe out/motor/<id>.mp4 para a release de mídia do dia no GitHub (scripts/motor/midia.mjs; NADA de vídeo no Supabase)
+// e agenda no dia e hora, com a legenda do roteiro e as hashtags. Precisa de FIO_SUPABASE_SERVICE_KEY (chave
+// service_role da produção) e do gh logado; FIO_SUPABASE_URL é opcional.
 // Quem posta é a função instagram-postar (a cada 5 min). Vídeo já na fila fica de fora; com --trocar, o arquivo dele é
 // substituído pelo render novo (só se ainda não foi postado).
 import { readFileSync } from "node:fs";
+import { SUPABASE_URL, subirMidia, urlDaMidia } from "./midia.mjs";
 
-const URL_ = process.env.FIO_SUPABASE_URL ?? "https://jtcymmkstzmjednnrvxb.supabase.co";
+const URL_ = SUPABASE_URL;
 const CHAVE = process.env.FIO_SUPABASE_SERVICE_KEY;
 const HASHTAGS = "#barbearia #barbeiro #barbershop #barbeirosbrasil #agendaonline";
 if (!CHAVE) throw new Error("falta FIO_SUPABASE_SERVICE_KEY");
@@ -25,11 +27,12 @@ async function api(caminho, opcoes = {}) {
 for (const item of itens) {
   const [hora, arquivo] = item.split(/:(.+)/);
   const r = JSON.parse(readFileSync(arquivo, "utf8"));
-  const destino = `diario/${dia}/${hora}-${r.id}.mp4`;
+  const nome = `${hora}-${r.id}.mp4`;
+  const destino = urlDaMidia(dia, nome);
   const quando = new Date(`${dia}T${hora.replace("h", "").padStart(2, "0")}:00:00-03:00`);
   const ja = await api(`/rest/v1/instagram_post?select=id,estado&video=eq.${encodeURIComponent(destino)}`);
   if (ja.length && trocar && ja[0].estado === "agendado") {
-    await api(`/storage/v1/object/instagram/${destino}`, { method: "POST", headers: { "Content-Type": "video/mp4", "x-upsert": "true" }, body: readFileSync(`out/motor/${r.id}.mp4`) });
+    subirMidia(dia, `out/motor/${r.id}.mp4`, nome);
     console.log(`trocado: ${destino}`);
     continue;
   }
@@ -41,9 +44,7 @@ for (const item of itens) {
     console.log(`horário já passou, fica de fora: ${destino}`);
     continue;
   }
-  const mp4 = readFileSync(`out/motor/${r.id}.mp4`);
-  await api(`/storage/v1/object/instagram/${destino}`, { method: "POST", headers: { "Content-Type": "video/mp4", "x-upsert": "true" }, body: mp4 });
-  await api(`/storage/v1/object/instagram/diario/${dia}/${hora}-${r.id}.json`, { method: "POST", headers: { "Content-Type": "application/json", "x-upsert": "true" }, body: JSON.stringify(r) });
+  subirMidia(dia, `out/motor/${r.id}.mp4`, nome);
   const linha = await api("/rest/v1/instagram_post", {
     method: "POST",
     headers: { "Content-Type": "application/json", Prefer: "return=representation" },

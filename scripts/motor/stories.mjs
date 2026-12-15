@@ -79,7 +79,7 @@ try {
 
 // ---------- fila ----------
 if (publicar) {
-  const URL_ = process.env.FIO_SUPABASE_URL ?? "https://jtcymmkstzmjednnrvxb.supabase.co";
+  const { SUPABASE_URL: URL_, subirMidia, urlDaMidia } = await import("./midia.mjs");
   const CHAVE = process.env.FIO_SUPABASE_SERVICE_KEY;
   if (!CHAVE) throw new Error("falta FIO_SUPABASE_SERVICE_KEY");
   const cabecalho = { apikey: CHAVE, Authorization: `Bearer ${CHAVE}` };
@@ -90,11 +90,12 @@ if (publicar) {
     return texto ? JSON.parse(texto) : null;
   };
   for (const { hora, n, arquivo } of feitos) {
-    const destino = `diario/${dia}/stories/${hora}-${n}.jpg`;
+    const nome = `story-${hora}-${n}.jpg`;
+    const destino = urlDaMidia(dia, nome);
     // um quadro por minuto: o carteiro posta na ordem do horário
     const quando = new Date(`${dia}T${hora.replace("h", "").padStart(2, "0")}:${String(n - 1).padStart(2, "0")}:00-03:00`);
     const ja = await api(`/rest/v1/instagram_post?select=id,estado&video=eq.${encodeURIComponent(destino)}`);
-    const subir = () => api(`/storage/v1/object/instagram/${destino}`, { method: "POST", headers: { "Content-Type": "image/jpeg", "x-upsert": "true" }, body: readFileSync(arquivo) });
+    const subir = async () => subirMidia(dia, arquivo, nome);
     if (ja.length) {
       if (trocar && ja[0].estado === "agendado") {
         await subir();
