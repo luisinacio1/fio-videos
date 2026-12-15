@@ -18,7 +18,7 @@ concurrency:
 jobs:
   banco:
     runs-on: ubuntu-24.04
-    timeout-minutes: 150
+    timeout-minutes: 210
     steps:
       - uses: actions/checkout@v4
 
@@ -41,7 +41,7 @@ jobs:
           export FIO_SUPABASE_SERVICE_KEY=$(printf %s "$FIO_SUPABASE_SERVICE_KEY" | tr -d '[:space:]')
           claude -p "Siga a rotina em diario/BANCO.md" \
             --dangerously-skip-permissions \
-            --max-turns 300 \
+            --max-turns 400 \
             --output-format text
 
       - name: Confere o banco

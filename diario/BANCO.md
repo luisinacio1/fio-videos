@@ -10,7 +10,7 @@ nela (`cd videos`) antes de cada comando.
 
 **Quando parar.** Marque a hora do começo (`mkdir -p out && date +%s > out/inicio-banco.txt`; para ver quanto passou:
 `echo $(( ($(date +%s) - $(cat out/inicio-banco.txt)) / 60 )) min`). Pare de pesquisar quando **todos os tipos tiverem
-25 temas livres** ou quando **passarem 2 horas** do começo, o que vier primeiro. Ao parar, termine o tema que está
+25 temas livres** ou quando **passarem 3 horas** do começo, o que vier primeiro. Ao parar, termine o tema que está
 escrevendo só se ele já tiver todos os fatos lidos; senão, deixe-o de fora. Depois vá direto para "Confira".
 
 ## 1. Leia
@@ -31,8 +31,9 @@ node scripts/motor/banco.mjs livres conceito | grep -c " — "
 node scripts/motor/banco.mjs livres atracao-2d | grep -c " — "
 ```
 
-Faltam `25 − N` temas daquele tipo. Se já tiver 25 ou mais, não acrescente nenhum. Faça no máximo 10 temas novos de
-cada tipo por domingo (14 de `atracao-2d`, que sai duas vezes por dia). Não faça mais temas `atracao-3d`: o 3D parou; comece pelo tipo com menos temas livres e vá alternando entre os tipos, para o limite de 2 horas
+Faltam `25 − N` temas daquele tipo. Se já tiver 25 ou mais, não acrescente nenhum. Faça no máximo 12 temas novos de
+cada tipo informativo por domingo (os informativos saem 5 vezes por dia, somados) e 14 de `atracao-2d` (que sai duas
+vezes por dia). Não faça mais temas `atracao-3d`: o 3D parou; comece pelo tipo com menos temas livres e vá alternando entre os tipos, para o limite de 3 horas
 não deixar um tipo inteiro sem tema novo.
 
 Veja também como as telas e as peças estão distribuídas no banco inteiro:
@@ -138,7 +139,7 @@ encaixe, horário, comissão, fidelização, atendimento).
 3. A `ponte` liga a lição a algo que o Fio faz de verdade; sem ponte honesta, o tema fica de fora.
 4. Confira com `node scripts/motor/banco.mjs conferir` (precisa dizer `barbeiro ok: N temas`).
 
-O limite de 2 horas vale para os dois bancos juntos: comece pelo banco dos vídeos e use o tempo que sobrar aqui.
+O limite de 3 horas vale para os dois bancos juntos: comece pelo banco dos vídeos e use o tempo que sobrar aqui.
 
 ## 6. Resumo
 
