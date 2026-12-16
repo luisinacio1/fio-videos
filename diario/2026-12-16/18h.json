@@ -1,0 +1,419 @@
+{
+  "id": "2026-12-16-18h-barbershop-o-filme",
+  "tipo": "atracao-2d",
+  "tema": "barbershop-o-filme",
+  "titulo": "Barbershop: o filme que pôs a barbearia de Chicago no cinema",
+  "legenda": "Um filme inteiro passa dentro de uma barbearia. 💈\n\nBarbershop foi lançado em 13 de setembro de 2002, com direção de Tim Story. A história gira em torno da vida social de uma barbearia no South Side de Chicago, com Ice Cube, Anthony Anderson, Cedric the Entertainer, Keith David, Eve e Sean Patrick Thomas. Custou 12 milhões de dólares e arrecadou 77 milhões no mundo. Vieram Barbershop 2, o derivado Beauty Shop, uma série no Showtime e Barbershop: The Next Cut.\n\nFonte: verbete \"Barbershop (film)\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual filme ou série de barbearia você já viu?",
+  "falas": [
+    {
+      "texto": "Um filme inteiro passa dentro de uma barbearia."
+    },
+    {
+      "texto": "E ele pôs a barbearia de Chicago no cinema."
+    },
+    {
+      "texto": "Bora ver como foi."
+    },
+    {
+      "texto": "O filme se chama Barbershop."
+    },
+    {
+      "texto": "Foi lançado em 13 de setembro de 2002, nos Estados Unidos e no Canadá."
+    },
+    {
+      "texto": "A direção é de Tim Story."
+    },
+    {
+      "texto": "A história gira em torno da vida social de uma barbearia."
+    },
+    {
+      "texto": "Ela fica no South Side de Chicago."
+    },
+    {
+      "texto": "Ou seja: o filme todo é a vida de quem passa por ali."
+    },
+    {
+      "texto": "E o elenco é grande: Ice Cube, Anthony Anderson e Cedric the Entertainer."
+    },
+    {
+      "texto": "Também tem Keith David, Eve e Sean Patrick Thomas."
+    },
+    {
+      "texto": "Agora o dinheiro. O orçamento foi de doze milhões de dólares."
+    },
+    {
+      "texto": "E o filme arrecadou setenta e sete milhões no mundo."
+    },
+    {
+      "texto": "Bem mais do que custou."
+    },
+    {
+      "texto": "Aí vieram as continuações."
+    },
+    {
+      "texto": "Barbershop 2, em 2004. Depois, Beauty Shop, em 2005."
+    },
+    {
+      "texto": "Também uma série no Showtime, em 2005."
+    },
+    {
+      "texto": "E em 2016, Barbershop: The Next Cut."
+    },
+    {
+      "texto": "Uma barbearia no cinema rendeu filme, série e continuação."
+    },
+    {
+      "texto": "E tudo começou numa barbearia de Chicago."
+    },
+    {
+      "texto": "No filme, a barbearia é onde todo mundo aparece."
+    },
+    {
+      "texto": "Na vida real, o dono precisa saber quem aparece, e a que horas."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "A agenda mostra o dia e a semana numa tela só."
+    },
+    {
+      "texto": "Cada cliente com a hora e o serviço, na ordem."
+    },
+    {
+      "texto": "Cliente novo marcou pelo link? Já aparece na agenda."
+    },
+    {
+      "texto": "Atendeu? Você marca como realizado, e a receita entra no financeiro."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O dia da barbearia numa tela só."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual filme ou série de barbearia você já viu? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Chicago",
+    "elenco",
+    "orçamento",
+    "série",
+    "continuações",
+    "agenda"
+  ],
+  "ponte": "21",
+  "fio": "23",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "1:inteiro",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Barbershop:",
+        "Chicago no cinema."
+      ],
+      "destaque": [
+        "Chicago"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "4",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "4:Barbershop",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "5",
+      "marcos": [
+        {
+          "em": "5",
+          "ano": "Set. 2002",
+          "texto": "Barbershop é lançado",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "6:direção",
+          "ano": "Direção",
+          "texto": "Tim Story",
+          "objeto": "pente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "7",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "7:vida",
+          "boca": "sorriso",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "8",
+      "linhas": [
+        "South Side,",
+        "Chicago."
+      ],
+      "destaque": [
+        "Chicago."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "10",
+      "titulo": "No elenco",
+      "passos": [
+        {
+          "em": "10:Ice",
+          "texto": "Ice Cube"
+        },
+        {
+          "em": "10:Anthony",
+          "texto": "Anthony Anderson"
+        },
+        {
+          "em": "10:Cedric",
+          "texto": "Cedric the Entertainer"
+        },
+        {
+          "em": "11:Keith",
+          "texto": "Keith David e Eve"
+        },
+        {
+          "em": "11:Sean",
+          "texto": "Sean Patrick Thomas"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "12",
+      "esquerda": {
+        "titulo": "Custou",
+        "itens": [
+          "US$ 12 milhões"
+        ]
+      },
+      "direita": {
+        "titulo": "Arrecadou",
+        "itens": [
+          "US$ 77 milhões"
+        ]
+      },
+      "vencedor": "direita",
+      "revela": [
+        "12:orçamento",
+        "13:arrecadou"
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "15",
+      "marcos": [
+        {
+          "em": "15:continuações",
+          "ano": "Depois",
+          "texto": "Vieram as continuações",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "16:Barbershop",
+          "ano": "2004",
+          "texto": "Barbershop 2",
+          "objeto": "pente"
+        },
+        {
+          "em": "16:Depois",
+          "ano": "2005",
+          "texto": "Beauty Shop",
+          "objeto": "navalha"
+        },
+        {
+          "em": "17:série",
+          "ano": "2005",
+          "texto": "Série no Showtime",
+          "objeto": "pente"
+        },
+        {
+          "em": "18:Next",
+          "ano": "2016",
+          "texto": "The Next Cut",
+          "objeto": "tesoura"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "20:Chicago",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "21",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "mensagens": [
+        {
+          "em": "22:aparece",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        }
+      ],
+      "olhaCelular": "22:aparece",
+      "reacoes": [
+        {
+          "em": "21:todo",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "23",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Matheus Lima",
+          "em": "26:novo"
+        }
+      },
+      "frases": [
+        {
+          "em": "24:semana",
+          "texto": "O dia e a semana numa tela só"
+        },
+        {
+          "em": "25:hora",
+          "texto": "Cada cliente, com hora e serviço"
+        },
+        {
+          "em": "26:link",
+          "texto": "Marcou pelo link? Já aparece"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "27",
+      "entrada": "subir",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "realizar": {
+          "nome": "Davi Rocha",
+          "em": "27:marca"
+        }
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "28",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "29:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "30"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "28:manda",
+      "ate": "29:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "29:monta",
+      "ate": "29:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

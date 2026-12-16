@@ -1,0 +1,406 @@
+{
+  "id": "2026-12-16-11h-ambroise-pare-barbeiro-cirurgiao",
+  "tipo": "atracao-2d",
+  "tema": "ambroise-pare-barbeiro-cirurgiao",
+  "titulo": "Ambroise Paré: do barbeiro-cirurgião ao cirurgião de quatro reis",
+  "legenda": "O aprendiz de barbeiro que virou cirurgião de reis. 💈\n\nAmbroise Paré nasceu por volta de 1510 e começou como aprendiz do irmão mais velho, barbeiro-cirurgião em Paris. Foi aluno do Hôtel-Dieu de Paris, descrito como o hospital mais antigo da França, e pioneiro da medicina de campo de batalha. Defendeu a ligadura das artérias no lugar da cauterização nas amputações, técnica já descrita por Celso e Al-Zahrawi. Foi cirurgião de quatro reis: Henrique II, Francisco II, Carlos IX e Henrique III.\n\nFonte: verbete \"Ambroise Paré\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê sabia que barbeiro já foi cirurgião?",
+  "falas": [
+    {
+      "texto": "O aprendiz de barbeiro que virou cirurgião de reis."
+    },
+    {
+      "texto": "Ele começou ajudando o irmão. E acabou na corte."
+    },
+    {
+      "texto": "Esse é Ambroise Paré. Bora ver a história dele."
+    },
+    {
+      "texto": "Ele nasceu por volta de 1510."
+    },
+    {
+      "texto": "Começou como aprendiz do irmão mais velho."
+    },
+    {
+      "texto": "O irmão era barbeiro-cirurgião, em Paris."
+    },
+    {
+      "texto": "Naquele tempo, o barbeiro não só cortava cabelo."
+    },
+    {
+      "texto": "Depois, Paré também foi aluno do Hôtel-Dieu de Paris."
+    },
+    {
+      "texto": "Descrito como o hospital mais antigo da França."
+    },
+    {
+      "texto": "Aí ele foi para a guerra."
+    },
+    {
+      "texto": "Paré foi pioneiro da medicina de campo de batalha."
+    },
+    {
+      "texto": "O verbete o coloca com o exército francês no cerco de Perpignan, em 1542."
+    },
+    {
+      "texto": "Nas amputações, usava-se a cauterização: queimar o ferimento."
+    },
+    {
+      "texto": "Paré defendeu outra coisa: amarrar as artérias. Isso é a ligadura."
+    },
+    {
+      "texto": "A ideia não era nova. Celso e Al-Zahrawi já tinham descrito a técnica."
+    },
+    {
+      "texto": "Mas foi ele quem defendeu essa técnica no lugar do fogo."
+    },
+    {
+      "texto": "No fim, foi cirurgião de quatro reis."
+    },
+    {
+      "texto": "Henrique segundo, Francisco segundo, Carlos nono e Henrique terceiro."
+    },
+    {
+      "texto": "Ele morreu em 20 de dezembro de 1590."
+    },
+    {
+      "texto": "Do irmão barbeiro até quatro reis: uma carreira e tanto."
+    },
+    {
+      "texto": "Naquele tempo, o barbeiro atendia na pressa, sem hora marcada."
+    },
+    {
+      "texto": "Hoje o cliente quer saber se tem horário antes de sair de casa."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente abre o seu link e vê só os horários livres."
+    },
+    {
+      "texto": "Escolhe o serviço, confirma, e pronto."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "No seu celular chega o aviso: novo agendamento. Você nem parou o corte."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O link que mostra os horários livres."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você sabia que barbeiro já foi cirurgião? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "aprendiz",
+    "Hôtel-Dieu",
+    "Perpignan",
+    "ligadura",
+    "reis",
+    "link"
+  ],
+  "ponte": "21",
+  "fio": "23",
+  "cenas": [
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "2:irmão",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Ambroise",
+        "Paré."
+      ],
+      "destaque": [
+        "Paré."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "4",
+      "marcos": [
+        {
+          "em": "4",
+          "ano": "1510",
+          "texto": "Nasce Ambroise Paré",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "5:aprendiz",
+          "ano": "Aprendiz",
+          "texto": "Do irmão mais velho",
+          "objeto": "navalha"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "6",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "7:cortava",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "8",
+      "titulo": "Hôtel-Dieu de Paris",
+      "passos": [
+        {
+          "em": "8:aluno",
+          "texto": "Paré foi aluno"
+        },
+        {
+          "em": "9:hospital",
+          "texto": "O hospital mais antigo da França"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "10",
+      "linhas": [
+        "Aí, a guerra."
+      ],
+      "destaque": [
+        "guerra."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "11",
+      "marcos": [
+        {
+          "em": "11:pioneiro",
+          "ano": "Guerra",
+          "texto": "Medicina de campo de batalha",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "12:Perpignan",
+          "ano": "1542",
+          "texto": "O cerco de Perpignan",
+          "objeto": "navalha"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "13",
+      "esquerda": {
+        "titulo": "Cauterização",
+        "itens": [
+          "Queimar o ferimento"
+        ]
+      },
+      "direita": {
+        "titulo": "Ligadura",
+        "itens": [
+          "Amarrar as artérias"
+        ]
+      },
+      "vencedor": "direita",
+      "revela": [
+        "13:cauterização",
+        "14:artérias"
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "15:nova",
+          "boca": "torta"
+        },
+        {
+          "em": "16:fogo",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "Cirurgião de",
+        "quatro reis."
+      ],
+      "destaque": [
+        "reis."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "18",
+      "titulo": "Os quatro reis",
+      "passos": [
+        {
+          "em": "18:Henrique",
+          "texto": "Henrique II"
+        },
+        {
+          "em": "18:Francisco",
+          "texto": "Francisco II"
+        },
+        {
+          "em": "18:Carlos",
+          "texto": "Carlos IX"
+        },
+        {
+          "em": "18:terceiro",
+          "texto": "Henrique III"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "19",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "20:carreira",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "21",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "mensagens": [
+        {
+          "em": "22:cliente",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        }
+      ],
+      "olhaCelular": "22:cliente",
+      "reacoes": [
+        {
+          "em": "21:pressa",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "23",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "10:15",
+        "toques": {
+          "servico": "24:abre",
+          "dia": "24:vê",
+          "horario": "24:livres",
+          "nome": "25:Escolhe",
+          "confirmar": "25:pronto"
+        }
+      },
+      "frases": [
+        {
+          "em": "24:abre",
+          "texto": "O cliente abre o seu link"
+        },
+        {
+          "em": "24:livres",
+          "texto": "Só os horários livres"
+        },
+        {
+          "em": "26:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "27",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:16",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "27:aviso",
+            "tipo": "novo",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino",
+            "quando": "ter 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "28",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "29:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "30"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "28:manda",
+      "ate": "29:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "29:monta",
+      "ate": "29:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "id": "2026-12-16-16h-comissao",
+  "tipo": "conceito",
+  "tema": "comissao",
+  "titulo": "O que é comissão na barbearia",
+  "legenda": "Comissão: de quem é cada pedaço do corte? 💈\n\nComissão é a parte do valor de cada atendimento que fica com o barbeiro. O dono da barbearia e o barbeiro combinam antes qual parte fica com cada um. E anotar atendimento por atendimento evita discussão no fim do mês.\n\nSalva pra combinar direito antes de começar.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nNa sua barbearia, como vocês combinam a comissão?",
+  "falas": [
+    {
+      "texto": "Comissão: de quem é cada pedaço do corte?"
+    },
+    {
+      "texto": "Parece briga de família. Mas é só uma combinação."
+    },
+    {
+      "texto": "Quem trabalha numa barbearia precisa entender isso."
+    },
+    {
+      "texto": "Primeiro: o que é comissão?"
+    },
+    {
+      "texto": "É a parte do valor de cada atendimento que fica com o barbeiro."
+    },
+    {
+      "texto": "Ou seja: o cliente paga o corte."
+    },
+    {
+      "texto": "E uma parte desse valor é do barbeiro. A outra parte fica com o dono."
+    },
+    {
+      "texto": "E quem decide quanto é cada parte?"
+    },
+    {
+      "texto": "O dono e o barbeiro combinam qual parte fica com cada um."
+    },
+    {
+      "texto": "Antes de começar, não depois."
+    },
+    {
+      "texto": "Exemplo só pra entender: um corte de cem reais."
+    },
+    {
+      "texto": "Se quarenta ficam com o barbeiro, o resto fica com a barbearia."
+    },
+    {
+      "texto": "Agora a parte chata: o fim do mês."
+    },
+    {
+      "texto": "Sem registro, cada um lembra de um jeito."
+    },
+    {
+      "texto": "E aí começa a discussão."
+    },
+    {
+      "texto": "O caminho é simples: anotar atendimento por atendimento."
+    },
+    {
+      "texto": "Cada corte entra com o valor e com a comissão."
+    },
+    {
+      "texto": "Resumindo: comissão é a parte do barbeiro, combinada antes e anotada sempre."
+    },
+    {
+      "texto": "Só que anotar em caderno dá erro, e erro vira discussão."
+    },
+    {
+      "texto": "Quem tem equipe precisa de um jeito de ver a comissão de cada um."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "No plano Equipe, cada atendimento realizado já entra com a comissão."
+    },
+    {
+      "texto": "O dono vê a comissão do mês de cada barbeiro."
+    },
+    {
+      "texto": "Cada barbeiro marca na agenda os atendimentos que fez."
+    },
+    {
+      "texto": "E o total do mês fica somado, sem conta de cabeça."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A comissão de cada barbeiro, sem conta de cabeça."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Na sua barbearia, como vocês combinam a comissão? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "comissão",
+    "atendimento",
+    "dono",
+    "combinam",
+    "discussão",
+    "equipe"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "2:briga",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "O que é",
+        "comissão?"
+      ],
+      "destaque": [
+        "comissão?"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "compara",
+      "de": "5",
+      "esquerda": {
+        "titulo": "Barbeiro",
+        "itens": [
+          "A comissão"
+        ]
+      },
+      "direita": {
+        "titulo": "Dono",
+        "itens": [
+          "O restante"
+        ]
+      },
+      "revela": [
+        "5:barbeiro",
+        "7:dono"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "8",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "8:decide",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "9",
+      "titulo": "Antes de começar",
+      "passos": [
+        {
+          "em": "9:dono",
+          "texto": "Dono e barbeiro combinam"
+        },
+        {
+          "em": "9:parte",
+          "texto": "A parte de cada um"
+        },
+        {
+          "em": "10:Antes",
+          "texto": "Antes, não depois"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11:corte",
+      "linhas": [
+        "Corte de",
+        "cem reais."
+      ],
+      "destaque": [
+        "cem"
+      ],
+      "fundo": "claro",
+      "numero": {
+        "de": 0,
+        "ate": 100,
+        "prefixo": "R$ ",
+        "em": "11:cem"
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "13",
+      "barbeiro": "rafa",
+      "cliente": "juninho",
+      "reacoes": [
+        {
+          "em": "14:lembra",
+          "boca": "torta"
+        },
+        {
+          "em": "15:discussão",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "16",
+      "titulo": "Anotar sempre",
+      "passos": [
+        {
+          "em": "16:atendimento",
+          "texto": "Atendimento por atendimento"
+        },
+        {
+          "em": "17:valor",
+          "texto": "O valor"
+        },
+        {
+          "em": "17:comissão",
+          "texto": "A comissão"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "18:Combinada",
+      "linhas": [
+        "Combinada antes.",
+        "Anotada sempre."
+      ],
+      "destaque": [
+        "antes.",
+        "sempre."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "19",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "19:caderno",
+        "rotulo": "Caderno",
+        "titulo": "Quem anotou?",
+        "texto": "cada um lembra diferente"
+      },
+      "reacoes": [
+        {
+          "em": "19:erro",
+          "boca": "torta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "realizar": {
+          "nome": "Davi Rocha",
+          "em": "22:atendimento"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:atendimento",
+          "texto": "Cada atendimento entra com comissão"
+        },
+        {
+          "em": "23:dono",
+          "texto": "O dono vê a comissão do mês"
+        },
+        {
+          "em": "24:barbeiro",
+          "texto": "Cada barbeiro marca os seus"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "equipe",
+        "contar": "25:total"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

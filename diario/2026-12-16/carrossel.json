@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-16-carrossel-atraso-pequeno-vira-atraso-o-dia-todo",
+  "tema": "atraso-pequeno-vira-atraso-o-dia-todo",
+  "rotulo": "Tempo",
+  "legenda": "Um atraso pequeno vira atraso o dia todo.\n\nQuando um corte passa do tempo, o cliente seguinte começa atrasado, e o atraso passa para o próximo. Entre um cliente e outro você varre, troca a toalha e limpa a máquina, e esse tempo conta no dia. Avisar o próximo cliente que vai atrasar custa menos do que deixá-lo esperando sem saber.\n\nSalve pra lembrar e mande pra outro barbeiro.\n\nLink na bio pra testar 7 dias grátis.\n\nQual horário do seu dia sempre atrasa?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Um atraso pequeno vira atraso o dia todo", "curiosidade": "O último cliente paga a conta.", "ilustracao": { "personagem": "rafa" } },
+    { "tipo": "texto", "titulo": "O atraso passa de cliente em cliente", "paragrafos": ["Quando um corte passa do tempo, o cliente seguinte começa atrasado.", "E o atraso passa para o próximo."], "puxada": "E tem um tempo que quase ninguém conta." },
+    { "tipo": "texto", "titulo": "Na sua barbearia, a limpeza também é tempo", "paragrafos": ["Entre um cliente e outro você varre, troca a toalha e limpa a máquina.", "Esse tempo conta no dia, mesmo sem aparecer na agenda."], "puxada": "O que fazer, então?" },
+    { "tipo": "lista", "titulo": "3 jeitos de segurar o relógio", "itens": [
+      { "termo": "Limpeza", "texto": "reserve tempo entre clientes." },
+      { "termo": "Corte e barba", "texto": "marque com o tempo certo." },
+      { "termo": "Aviso", "texto": "diga ao próximo se for atrasar." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "compara", "titulo": "O próximo cliente vai atrasar?", "a": { "rotulo": "Sem aviso", "linhas": ["Ele espera sem saber", "Fica irritado", "Você corre"] }, "b": { "rotulo": "Com aviso", "linhas": ["Ele sabe do atraso", "Chega na hora certa", "Você corta com calma"] } },
+    { "tipo": "tela", "tela": { "nome": "agenda" }, "frase": "No Fio você vê o dia inteiro: quem é o próximo e qual serviço." },
+    { "tipo": "fecho", "frase": "Dia no tempo certo. O Fio cuida da sua agenda." }
+  ]
+}

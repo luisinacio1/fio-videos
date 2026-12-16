@@ -1,0 +1,395 @@
+{
+  "id": "2026-12-16-13h-diga-o-tipo-do-seu-cabelo",
+  "tipo": "dica",
+  "tema": "diga-o-tipo-do-seu-cabelo",
+  "titulo": "Diga o seu tipo de cabelo antes de o corte começar",
+  "legenda": "Seu cabelo é liso, ondulado, cacheado ou crespo? O barbeiro precisa saber antes de cortar. ✂️\n\n1. Diga o seu tipo de cabelo: liso, ondulado, cacheado ou crespo. Cada um se comporta de um jeito depois do corte.\n2. Conte como o seu cabelo costuma ficar em casa. Isso ajuda o barbeiro a escolher o comprimento.\n3. Avise do redemoinho e das falhas que o cabelo já tem. Isso evita surpresa.\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual é o seu tipo de cabelo?",
+  "falas": [
+    {
+      "texto": "Seu cabelo é liso, ondulado, cacheado ou crespo?"
+    },
+    {
+      "texto": "O barbeiro precisa saber disso antes de cortar."
+    },
+    {
+      "texto": "Contar isso muda o resultado. E leva poucos segundos."
+    },
+    {
+      "texto": "Salva esse vídeo pra usar no próximo corte."
+    },
+    {
+      "texto": "Primeiro: fala o seu tipo de cabelo."
+    },
+    {
+      "texto": "Liso, ondulado, cacheado ou crespo."
+    },
+    {
+      "texto": "Cada um se comporta de um jeito depois do corte."
+    },
+    {
+      "texto": "Um mesmo corte pode ficar diferente em cada tipo."
+    },
+    {
+      "texto": "Segundo: conta como o seu cabelo costuma ficar em casa."
+    },
+    {
+      "texto": "Se ele estufa, se cai pro lado, se não para no lugar."
+    },
+    {
+      "texto": "Isso ajuda o barbeiro a escolher o comprimento."
+    },
+    {
+      "texto": "Terceiro: avisa do redemoinho."
+    },
+    {
+      "texto": "Redemoinho é aquele ponto onde o cabelo nasce girando."
+    },
+    {
+      "texto": "E fala das falhas que o seu cabelo já tem."
+    },
+    {
+      "texto": "Isso evita surpresa quando o corte termina."
+    },
+    {
+      "texto": "Recapitulando: o seu tipo de cabelo."
+    },
+    {
+      "texto": "Como ele fica em casa."
+    },
+    {
+      "texto": "O redemoinho e as falhas."
+    },
+    {
+      "texto": "Três avisos, e o barbeiro corta com muito mais segurança."
+    },
+    {
+      "texto": "Cada cabelo pede um serviço, e o serviço certo começa no agendamento."
+    },
+    {
+      "texto": "Marcar sem mandar mensagem e sem esperar resposta."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "No link, o cliente escolhe o serviço e só vê os horários livres."
+    },
+    {
+      "texto": "Coloca o nome, confirma, e o horário cai na agenda."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "E o barbeiro já vê o dia inteiro, com o serviço de cada cliente."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O corte certo começa no serviço certo."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual é o seu tipo de cabelo? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "liso",
+    "cacheado",
+    "crespo",
+    "redemoinho",
+    "comprimento",
+    "serviço"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "2:precisa",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Contar muda",
+        "o resultado."
+      ],
+      "destaque": [
+        "muda"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "5",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "5:tipo",
+        "rotulo": "Primeiro",
+        "titulo": "Seu tipo",
+        "texto": "de cabelo"
+      },
+      "reacoes": [
+        {
+          "em": "5:fala",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "6",
+      "titulo": "Tipo de cabelo",
+      "passos": [
+        {
+          "em": "6:liso",
+          "texto": "Liso"
+        },
+        {
+          "em": "6:ondulado",
+          "texto": "Ondulado"
+        },
+        {
+          "em": "6:cacheado",
+          "texto": "Cacheado"
+        },
+        {
+          "em": "6:crespo",
+          "texto": "Crespo"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "7",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "7:corte",
+          "estilo": "social",
+          "rotulo": "O mesmo corte"
+        },
+        {
+          "em": "8:diferente",
+          "estilo": "topete",
+          "rotulo": "Muda em cada tipo"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "9",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "9:casa",
+        "rotulo": "Segundo",
+        "titulo": "Em casa",
+        "texto": "como ele fica"
+      },
+      "cabeloBagunca": "10:estufa",
+      "reacoes": [
+        {
+          "em": "10:estufa",
+          "boca": "torta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "11",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "11:comprimento",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "Terceiro:",
+        "o redemoinho."
+      ],
+      "destaque": [
+        "redemoinho."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "14",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "15:surpresa",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "16",
+      "titulo": "Antes de cortar",
+      "passos": [
+        {
+          "em": "16:tipo",
+          "texto": "Seu tipo de cabelo"
+        },
+        {
+          "em": "17:casa",
+          "texto": "Como ele fica em casa"
+        },
+        {
+          "em": "18:redemoinho",
+          "texto": "Redemoinho e falhas"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "19:segurança",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "20",
+      "personagem": "matheus",
+      "mensagem": {
+        "em": "21:mensagem",
+        "para": "Barbeiro",
+        "texto": "Tem horário amanhã?"
+      },
+      "reacoes": [
+        {
+          "em": "21:esperar",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Matheus Lima",
+        "hora": "19:40",
+        "toques": {
+          "servico": "23:serviço",
+          "dia": "23:vê",
+          "horario": "23:livres",
+          "nome": "24:nome",
+          "confirmar": "24:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "23:serviço",
+          "texto": "Escolhe o serviço certo"
+        },
+        {
+          "em": "23:livres",
+          "texto": "Só aparece horário livre"
+        },
+        {
+          "em": "25:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "entrada": "subir",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Matheus Lima",
+          "em": "26:serviço"
+        }
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "27",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "28:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "29"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "27:manda",
+      "ate": "28:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "28:monta",
+      "ate": "28:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

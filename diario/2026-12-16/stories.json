@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Aplicativo",
+      "quadros": [
+        { "tipo": "dor", "titulo": "\"Meu cliente não vai baixar aplicativo.\" E nem precisa.", "destaque": "nem precisa", "personagem": "juninho", "boca": "torta" },
+        { "tipo": "prova", "titulo": "No Fio é um link: o cliente escolhe o horário livre e confirma.", "destaque": "é um link", "tela": { "nome": "horarios" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Amanhã seu cliente já pode marcar pelo link.", "destaque": "pelo link" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "id": "2026-12-16-10h-pente-de-milhares-de-anos",
+  "tipo": "curiosidade",
+  "tema": "pente-de-milhares-de-anos",
+  "titulo": "O pente tem milhares de anos de história",
+  "legenda": "O pente que você usa tem milhares de anos. 💈\n\nSegundo o verbete, foram achados pentes bem refinados em assentamentos de cerca de 5 mil anos atrás, na Pérsia. Os pentes chineses surgiram há cerca de 6 mil anos, e os kushi japoneses, da era Jōmon, também. Tem pente do Egito antigo, de cerca do século 15 a.C. O pente de Vimose, na Dinamarca, tem a inscrição rúnica mais antiga do mundo, de 160 d.C. E o de plástico inquebrável só chegou em meados do século 20.\n\nFonte: verbete \"Comb\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê sabia que o pente era tão antigo?",
+  "falas": [
+    {
+      "texto": "O pente que você usa tem milhares de anos."
+    },
+    {
+      "texto": "Parece um objeto simples. Mas olha a idade dele."
+    },
+    {
+      "texto": "Bora ver desde quando a gente se penteia."
+    },
+    {
+      "texto": "Na Pérsia, acharam pentes bem refinados."
+    },
+    {
+      "texto": "Eram de assentamentos de cerca de cinco mil anos atrás."
+    },
+    {
+      "texto": "Na China, os pentes surgiram há cerca de seis mil anos."
+    },
+    {
+      "texto": "Isso foi no fim do Neolítico."
+    },
+    {
+      "texto": "No Japão, o pente se chama kushi."
+    },
+    {
+      "texto": "E os kushi também têm cerca de seis mil anos, da era Jōmon."
+    },
+    {
+      "texto": "No Egito antigo, tem um pente de cerca do século quinze antes de Cristo."
+    },
+    {
+      "texto": "Ele aparece numa imagem do verbete. Pente já era coisa séria."
+    },
+    {
+      "texto": "Agora a Dinamarca. Lá está o pente de Vimose."
+    },
+    {
+      "texto": "Ele tem uma inscrição em runas."
+    },
+    {
+      "texto": "É a inscrição rúnica mais antiga do mundo, de cento e sessenta depois de Cristo."
+    },
+    {
+      "texto": "E o pente de plástico, que não quebra?"
+    },
+    {
+      "texto": "Esse é novinho: só chegou em meados do século vinte."
+    },
+    {
+      "texto": "Ou seja: milhares de anos depois, todo mundo ainda usa pente."
+    },
+    {
+      "texto": "O pente organiza o cabelo. Agenda de caderno não organiza nada."
+    },
+    {
+      "texto": "O dia do barbeiro também precisa de ordem, e dá pra ver num lugar só."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Ele mostra o dia e a semana num lugar só."
+    },
+    {
+      "texto": "Cada cliente, com a hora e o serviço, na ordem do dia."
+    },
+    {
+      "texto": "Cliente novo marcou pelo link? Já aparece na agenda."
+    },
+    {
+      "texto": "Atendeu? Você marca como realizado, e a receita entra no financeiro."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O dia inteiro num lugar só."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual pente você usa hoje? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Pérsia",
+    "kushi",
+    "Egito",
+    "runas",
+    "plástico",
+    "agenda"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "1:milhares",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Parece simples.",
+        "Olha a idade."
+      ],
+      "destaque": [
+        "idade."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "4",
+      "marcos": [
+        {
+          "em": "4",
+          "ano": "5 mil anos",
+          "texto": "Pérsia: pentes refinados",
+          "objeto": "pente"
+        },
+        {
+          "em": "6",
+          "ano": "6 mil anos",
+          "texto": "China: fim do Neolítico",
+          "objeto": "pente"
+        },
+        {
+          "em": "8:Japão",
+          "ano": "6 mil anos",
+          "texto": "Japão: kushi, era Jōmon",
+          "objeto": "pente"
+        },
+        {
+          "em": "10:Egito",
+          "ano": "Séc. 15 a.C.",
+          "texto": "Egito: pente antigo",
+          "objeto": "pente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "12",
+      "marcos": [
+        {
+          "em": "12:Dinamarca",
+          "ano": "160 d.C.",
+          "texto": "Vimose: pente com runas",
+          "objeto": "pente"
+        },
+        {
+          "em": "14:rúnica",
+          "ano": "Mais antiga",
+          "texto": "A inscrição rúnica do mundo",
+          "objeto": "pente"
+        },
+        {
+          "em": "16:novinho",
+          "ano": "Séc. 20",
+          "texto": "Plástico que não quebra",
+          "objeto": "pente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "17:todo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "mensagens": [
+        {
+          "em": "19:dia",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        },
+        {
+          "em": "19:lugar",
+          "de": "Lucas",
+          "texto": "E amanhã?"
+        }
+      ],
+      "olhaCelular": "19:dia",
+      "reacoes": [
+        {
+          "em": "18:caderno",
+          "boca": "torta"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Matheus Lima",
+          "em": "23:novo"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:dia",
+          "texto": "O dia e a semana num lugar só"
+        },
+        {
+          "em": "22:hora",
+          "texto": "Cada cliente, com hora e serviço"
+        },
+        {
+          "em": "23:link",
+          "texto": "Marcou pelo link? Já aparece"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "realizar": {
+          "nome": "Davi Rocha",
+          "em": "24:marca"
+        }
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

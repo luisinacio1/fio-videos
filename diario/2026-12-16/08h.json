@@ -1,0 +1,368 @@
+{
+  "id": "2026-12-16-08h-no-show",
+  "tipo": "conceito",
+  "tema": "no-show",
+  "titulo": "O que é no-show, e por que dói na barbearia",
+  "legenda": "No-show: o nome chique para quem some. 💈\n\nNo-show é o cliente que marcou o horário e não apareceu, sem avisar. O horário fica vazio: a cadeira para e aquele tempo não volta. Se o cliente avisa com antecedência, o barbeiro pode oferecer o horário a outra pessoa. Avisar muda tudo.\n\nSalva pra lembrar de avisar quando não puder ir.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual a desculpa mais criativa de no-show que você já ouviu?",
+  "falas": [
+    {
+      "texto": "No-show: o nome chique para quem some."
+    },
+    {
+      "texto": "Parece termo de gringo. Mas todo barbeiro já viveu isso."
+    },
+    {
+      "texto": "Primeiro: o que é no-show?"
+    },
+    {
+      "texto": "É o cliente que marcou o horário e não apareceu. Sem avisar."
+    },
+    {
+      "texto": "Ou seja: marcou, combinou e simplesmente sumiu."
+    },
+    {
+      "texto": "O barbeiro arruma a cadeira, separa o material e espera."
+    },
+    {
+      "texto": "Passam dez minutos. Vinte. E nada do cliente chegar."
+    },
+    {
+      "texto": "Aí está o motivo de doer tanto."
+    },
+    {
+      "texto": "O horário fica vazio. A cadeira para."
+    },
+    {
+      "texto": "E aquele tempo não volta. Cortar mais tarde não devolve o horário perdido."
+    },
+    {
+      "texto": "Só de exemplo: três faltas de quarenta reais são cento e vinte reais."
+    },
+    {
+      "texto": "Parece pouco, mas uma falta aqui, outra ali, e o mês sente."
+    },
+    {
+      "texto": "Agora compara com o cliente que avisa."
+    },
+    {
+      "texto": "Se ele avisa com antecedência, o barbeiro oferece o horário a outra pessoa."
+    },
+    {
+      "texto": "A cadeira não fica parada. Ninguém sai perdendo."
+    },
+    {
+      "texto": "A diferença entre os dois é só um aviso."
+    },
+    {
+      "texto": "Resumindo: no-show é sumir sem avisar."
+    },
+    {
+      "texto": "E avisar com antecedência muda tudo."
+    },
+    {
+      "texto": "Só que muito cliente não some por mal. Ele esquece."
+    },
+    {
+      "texto": "O jeito de diminuir isso é lembrar na véspera."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Às seis da tarde, ele mostra quantos clientes lembrar amanhã."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Não vai dar pra ir? O cliente remarca pelo link, e você recebe o aviso."
+    },
+    {
+      "texto": "Um toque por cliente, e quem já foi avisado fica marcado na lista."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A agenda que diminui as faltas."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual a desculpa mais criativa de no-show que você já ouviu? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "no-show",
+    "cadeira",
+    "horário",
+    "avisa",
+    "véspera",
+    "monta"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "2:gringo",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "O que é",
+        "no-show?"
+      ],
+      "destaque": [
+        "no-show?"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "matheus",
+      "mensagem": {
+        "em": "4:marcou",
+        "para": "Barbeiro",
+        "texto": "Marcado: amanhã, 15h"
+      },
+      "reacoes": [
+        {
+          "em": "5:sumiu",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "6",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "7:vinte",
+          "boca": "torta",
+          "olhar": "lado"
+        },
+        {
+          "em": "8:doer",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "9",
+      "linhas": [
+        "Horário vazio.",
+        "Cadeira parada."
+      ],
+      "destaque": [
+        "vazio."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10",
+      "barbeiro": "juninho",
+      "reacoes": [
+        {
+          "em": "10:tempo",
+          "boca": "neutra",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "3 faltas de R$ 40",
+        "somam"
+      ],
+      "destaque": [
+        "somam"
+      ],
+      "fundo": "claro",
+      "numero": {
+        "de": 0,
+        "ate": 120,
+        "prefixo": "R$ ",
+        "em": "11:cento"
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "12:mês",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "13",
+      "esquerda": {
+        "titulo": "Sumiu",
+        "itens": [
+          "Cadeira parada",
+          "Horário perdido"
+        ]
+      },
+      "direita": {
+        "titulo": "Avisou",
+        "itens": [
+          "Horário vai a outro",
+          "Cadeira ocupada"
+        ]
+      },
+      "vencedor": "direita",
+      "revela": [
+        "13:compara",
+        "13:cliente",
+        "14:avisa",
+        "14:outra"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "16",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "16:aviso",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "No-show =",
+        "sumir sem avisar."
+      ],
+      "destaque": [
+        "avisar."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "19",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "19:esquece",
+        "rotulo": "Esqueceu",
+        "titulo": "O horário",
+        "texto": "de amanhã"
+      },
+      "reacoes": [
+        {
+          "em": "19:esquece",
+          "boca": "aberta",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "22:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      },
+      "frases": [
+        {
+          "em": "22:seis",
+          "texto": "Às 18h: quantos lembrar amanhã"
+        },
+        {
+          "em": "23:pronta",
+          "texto": "Mensagem pronta, você só envia"
+        },
+        {
+          "em": "24:remarca",
+          "texto": "Não vai? Cliente remarca pelo link"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:toque",
+            "enviar": "25:avisado"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}
