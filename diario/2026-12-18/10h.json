@@ -1,0 +1,449 @@
+{
+  "id": "2026-12-18-10h-lista-de-espera",
+  "tipo": "conceito",
+  "tema": "lista-de-espera",
+  "titulo": "O que é lista de espera na barbearia",
+  "legenda": "Lista de espera: o horário vago não fica vazio. ✂️\n\nO que é: a fila de quem quer um horário que já está ocupado.\n\nComo funciona: quando alguém desmarca, o barbeiro chama o primeiro da lista, e o horário não fica vazio.\n\nPra funcionar, o barbeiro precisa saber logo quando o cliente cancela. Quanto mais cedo, mais fácil chamar quem estava esperando.\n\nSalva pra lembrar quando alguém desmarcar.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já perdeu um horário por cancelamento tarde? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Lista de espera: o horário vago não fica vazio."
+    },
+    {
+      "texto": "Parece coisa de restaurante. Mas barbearia também usa."
+    },
+    {
+      "texto": "Salva esse vídeo, que o conceito é simples."
+    },
+    {
+      "texto": "Primeiro: o que é lista de espera?"
+    },
+    {
+      "texto": "É a fila de quem quer um horário que já está ocupado."
+    },
+    {
+      "texto": "Tipo aquele horário que todo mundo quer, e que já foi pra outra pessoa."
+    },
+    {
+      "texto": "Você não fica sem nada. Entra na fila."
+    },
+    {
+      "texto": "Agora vem a parte boa: o que acontece quando alguém desmarca."
+    },
+    {
+      "texto": "O barbeiro chama o primeiro da lista."
+    },
+    {
+      "texto": "E o horário que ia ficar vazio ganha cliente."
+    },
+    {
+      "texto": "Ou seja: o cancelamento deixa de ser horário furado."
+    },
+    {
+      "texto": "Pra isso funcionar, tem uma condição."
+    },
+    {
+      "texto": "O barbeiro precisa saber logo quando o cliente cancela."
+    },
+    {
+      "texto": "Cancelou de manhã e o barbeiro só soube de noite? Já é tarde pra chamar alguém."
+    },
+    {
+      "texto": "Quanto mais cedo ele sabe, mais fácil é chamar quem estava esperando."
+    },
+    {
+      "texto": "Recapitulando: lista de espera é a fila de quem quer um horário ocupado."
+    },
+    {
+      "texto": "Alguém desmarca, o primeiro da lista é chamado, e o horário não fica vazio."
+    },
+    {
+      "texto": "Mas pra chamar alguém, você precisa saber que o cliente desmarcou."
+    },
+    {
+      "texto": "E quem anota no caderno só descobre quando a cadeira já está vazia."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente cancela ou remarca sozinho pelo link, e você recebe o aviso na hora."
+    },
+    {
+      "texto": "Aí é só chamar quem estava esperando, antes de a cadeira ficar vazia."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O aviso de cancelamento na hora."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você já perdeu um horário por cancelamento tarde? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "fila",
+    "desmarca",
+    "primeiro",
+    "cancela",
+    "caderno",
+    "vazio"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "1:vago",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "bia",
+      "pensamento": {
+        "em": "2:restaurante",
+        "rotulo": "Restaurante",
+        "titulo": "Lista de espera",
+        "texto": "também na barbearia"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Salva esse vídeo."
+      ],
+      "destaque": [
+        "Salva"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "4:lista",
+        "rotulo": "Lista de espera",
+        "titulo": "A fila",
+        "texto": "de quem quer o horário"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "barbearia",
+      "de": "5",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "5:ocupado",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "6",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "6:todo",
+        "rotulo": "Horário disputado",
+        "titulo": "Já foi",
+        "texto": "pra outra pessoa"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "texto",
+      "de": "7",
+      "linhas": [
+        "Sem ficar sem nada:",
+        "entra na fila."
+      ],
+      "destaque": [
+        "fila."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "8",
+      "barbeiro": "rafa",
+      "mensagens": [
+        {
+          "em": "8:desmarca",
+          "de": "Cliente",
+          "texto": "Não consigo ir, desculpa"
+        }
+      ],
+      "reacoes": [
+        {
+          "em": "8:desmarca",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "9",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "9:primeiro",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ],
+      "mensagem": {
+        "em": "9:chama",
+        "para": "Lista de espera",
+        "texto": "Abriu um horário, quer?"
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "10:ganha",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "Cancelou?",
+        "Horário não fica vazio."
+      ],
+      "destaque": [
+        "vazio."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "sala",
+      "de": "12",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "12:condição",
+        "rotulo": "Uma condição",
+        "titulo": "Pra funcionar",
+        "texto": "a lista funciona"
+      },
+      "reacoes": [
+        {
+          "em": "12:condição",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "Saber logo",
+        "quando cancela."
+      ],
+      "destaque": [
+        "logo"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "14",
+      "barbeiro": "juninho",
+      "reacoes": [
+        {
+          "em": "14:tarde",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "15:cedo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "16",
+      "titulo": "Lista de espera",
+      "passos": [
+        {
+          "em": "16:fila",
+          "texto": "A fila de quem quer"
+        },
+        {
+          "em": "17:desmarca",
+          "texto": "Alguém desmarca"
+        },
+        {
+          "em": "17:primeiro",
+          "texto": "Chama o primeiro"
+        },
+        {
+          "em": "17:vazio",
+          "texto": "Horário não fica vazio"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "18",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "18:saber",
+        "rotulo": "Cancelou?",
+        "titulo": "Você sabe",
+        "texto": "na hora?"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "19:caderno",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "09:12",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "21:aviso",
+            "tipo": "cancelado",
+            "nome": "Matheus Lima",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      },
+      "frases": [
+        {
+          "em": "21:cancela",
+          "texto": "Cliente cancela pelo link"
+        },
+        {
+          "em": "21:aviso",
+          "texto": "Você recebe o aviso na hora"
+        },
+        {
+          "em": "22:chamar",
+          "texto": "Chama quem estava esperando"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "23:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "24:mensagem",
+            "enviar": "24:toque"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

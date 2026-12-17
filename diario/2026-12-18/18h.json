@@ -1,0 +1,451 @@
+{
+  "id": "2026-12-18-18h-antoine-de-paris-primeiro-cabeleireiro-famoso",
+  "tipo": "atracao-2d",
+  "tema": "antoine-de-paris-primeiro-cabeleireiro-famoso",
+  "titulo": "Antoine de Paris: o primeiro cabeleireiro celebridade",
+  "legenda": "O primeiro cabeleireiro famoso do mundo era polonês. 💈\n\nAntoni Cierplikowski nasceu em Sieradz, na Polônia, e ficou conhecido como Antoine de Paris. O verbete o chama de o primeiro cabeleireiro celebridade do mundo.\n\nEntre as clientes estavam Coco Chanel, a rainha Maria da Romênia e Sarah Bernhardt. Em 1909, ele lançou a moda do corte curto bob. Nos anos 1920, apresentou o corte shingle. Em 1924, abriu um salão na Saks Fifth Avenue, em Nova York.\n\nFontes: verbete \"Antoine de Paris\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual cabeleireiro famoso você conhece? Conta aqui.",
+  "falas": [
+    {
+      "texto": "O primeiro cabeleireiro famoso do mundo era polonês."
+    },
+    {
+      "texto": "Ele cortou o cabelo de rainha e de gente famosa."
+    },
+    {
+      "texto": "E pôs o corte curto na moda."
+    },
+    {
+      "texto": "Bora ver como isso começou."
+    },
+    {
+      "texto": "Ele se chamava Antoni Cierplikowski."
+    },
+    {
+      "texto": "Nasceu em Sieradz, na Polônia."
+    },
+    {
+      "texto": "Mas o mundo o conheceu como Antoine de Paris."
+    },
+    {
+      "texto": "O verbete o chama de o primeiro cabeleireiro celebridade do mundo."
+    },
+    {
+      "texto": "Entre as clientes dele estava Coco Chanel."
+    },
+    {
+      "texto": "Também a rainha Maria da Romênia."
+    },
+    {
+      "texto": "E também Sarah Bernhardt."
+    },
+    {
+      "texto": "Em 1909, ele lançou a moda do corte curto bob."
+    },
+    {
+      "texto": "O bob: um corte curto, que ele colocou na moda."
+    },
+    {
+      "texto": "Nos anos 1920, ele apresentou o corte shingle."
+    },
+    {
+      "texto": "Em 1924, abriu um salão na Saks Fifth Avenue, em Nova York."
+    },
+    {
+      "texto": "Da Polônia a Paris, e de Paris a Nova York."
+    },
+    {
+      "texto": "Foi assim que um cabeleireiro virou celebridade."
+    },
+    {
+      "texto": "Um polonês que ficou conhecido em Paris e em Nova York."
+    },
+    {
+      "texto": "Cabelo também faz fama, e quem corta bem vira nome."
+    },
+    {
+      "texto": "Quem é famoso na cadeira vive com muita gente querendo horário."
+    },
+    {
+      "texto": "E o barbeiro precisa ver o dia e a semana num lugar só."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Ela mostra o seu dia, cada horário do começo ao fim."
+    },
+    {
+      "texto": "Folga ou horário fechado? Você bloqueia, e some do link."
+    },
+    {
+      "texto": "Quando alguém marca, chega o aviso no seu celular."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O dia e a semana num lugar só."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual cabeleireiro famoso você conhece? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "polonês",
+    "Chanel",
+    "bob",
+    "shingle",
+    "Nova York",
+    "horário"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "1:polonês",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "bia",
+      "pensamento": {
+        "em": "2:rainha",
+        "rotulo": "Clientes",
+        "titulo": "Rainha e fama",
+        "texto": "na cadeira"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "texto",
+      "de": "3:pôs",
+      "linhas": [
+        "Pôs o corte curto",
+        "na moda."
+      ],
+      "destaque": [
+        "curto"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "4",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "4:começou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "5",
+      "linhas": [
+        "Ele se chamava",
+        "Antoni",
+        "Cierplikowski."
+      ],
+      "destaque": [
+        "Antoni"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "6",
+      "marcos": [
+        {
+          "em": "6:Nasceu",
+          "ano": "Polônia",
+          "texto": "Nasceu em Sieradz"
+        },
+        {
+          "em": "7:Paris",
+          "ano": "Paris",
+          "texto": "Antoine de Paris"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "8:primeiro",
+      "linhas": [
+        "O primeiro",
+        "cabeleireiro",
+        "celebridade."
+      ],
+      "destaque": [
+        "primeiro"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "9",
+      "titulo": "Entre as clientes",
+      "passos": [
+        {
+          "em": "9:Coco",
+          "texto": "Coco Chanel"
+        },
+        {
+          "em": "10:rainha",
+          "texto": "Rainha Maria da Romênia"
+        },
+        {
+          "em": "11:Sarah",
+          "texto": "Sarah Bernhardt"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "12",
+      "personagem": "bia",
+      "pensamento": {
+        "em": "12:lançou",
+        "rotulo": "Corte bob",
+        "titulo": "Curto",
+        "texto": "moda de 1909"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "O bob:",
+        "um corte curto."
+      ],
+      "destaque": [
+        "curto."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "14",
+      "marcos": [
+        {
+          "em": "14:Nos",
+          "ano": "Anos 1920",
+          "texto": "O corte shingle"
+        },
+        {
+          "em": "15:abriu",
+          "ano": "1924",
+          "texto": "Salão na Saks, em Nova York"
+        }
+      ]
+    },
+    {
+      "tipo": "cidade",
+      "de": "16",
+      "sentido": "ida"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "17",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "17:cabeleireiro",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "18:conhecido",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "19",
+      "personagem": "bia",
+      "reacoes": [
+        {
+          "em": "19:fama",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "juninho",
+      "mensagens": [
+        {
+          "em": "20:querendo",
+          "de": "Cliente",
+          "texto": "Tem horário amanhã?"
+        }
+      ],
+      "reacoes": [
+        {
+          "em": "20:famoso",
+          "boca": "aberta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "21",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "21:dia",
+        "rotulo": "Agenda",
+        "titulo": "Dia e semana",
+        "texto": "num lugar só"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Matheus Lima",
+          "em": "23:dia"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "23:começo",
+          "texto": "Cada horário, do começo ao fim"
+        },
+        {
+          "em": "24:bloqueia",
+          "texto": "Horário fechado some do link"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:06",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:aviso",
+            "tipo": "novo",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino",
+            "quando": "seg 02/11 às 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "26:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "27",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "28:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "29"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "27:manda",
+      "ate": "28:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "28:monta",
+      "ate": "28:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "id": "2026-12-18-16h-pergunte-o-valor-antes-de-sentar",
+  "tipo": "dica",
+  "tema": "pergunte-o-valor-antes-de-sentar",
+  "titulo": "Pergunte o valor antes de sentar na cadeira",
+  "legenda": "Sentou sem saber o preço? Pergunte antes. ✂️\n\n3 perguntas pra fazer antes da máquina ligar:\n\n1. Quanto custa o corte e a barba, juntos e separados?\n2. Se quiser algo a mais, como sobrancelha ou hidratação, qual é o valor? Pergunte na hora.\n3. A barbearia mostra a tabela de preços? Quem mostra evita surpresa no caixa.\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê pergunta o preço antes de sentar? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Sentou sem saber o preço? Pergunte antes."
+    },
+    {
+      "texto": "Quem não pergunta pode levar susto no caixa."
+    },
+    {
+      "texto": "Salva esse vídeo, que são só três perguntas."
+    },
+    {
+      "texto": "Todas antes de a máquina ligar."
+    },
+    {
+      "texto": "Parece óbvio, mas tem gente que só pergunta na hora de pagar."
+    },
+    {
+      "texto": "Primeira: quanto custa o corte?"
+    },
+    {
+      "texto": "E quanto custa a barba?"
+    },
+    {
+      "texto": "Pergunte juntos e separados."
+    },
+    {
+      "texto": "Corte sozinho, barba sozinha ou os dois juntos: pergunte os três."
+    },
+    {
+      "texto": "Assim você sabe quanto paga em cada caso."
+    },
+    {
+      "texto": "Segunda: quer algo a mais?"
+    },
+    {
+      "texto": "Sobrancelha, hidratação, qualquer extra."
+    },
+    {
+      "texto": "Pergunte o valor na hora, antes de aceitar."
+    },
+    {
+      "texto": "Aceitou sem saber, o susto vem depois, no caixa."
+    },
+    {
+      "texto": "Terceira: olhe se a barbearia mostra a tabela de preços."
+    },
+    {
+      "texto": "Barbearia que mostra a tabela evita surpresa no caixa."
+    },
+    {
+      "texto": "E o cliente sabe o que vai pagar antes de sentar."
+    },
+    {
+      "texto": "Perguntar preço não é feio. É combinado."
+    },
+    {
+      "texto": "Recapitulando: corte e barba, extras na hora e a tabela à vista."
+    },
+    {
+      "texto": "Com o preço claro, ninguém se assusta no caixa."
+    },
+    {
+      "texto": "Serviço e preço claros ajudam o cliente a decidir."
+    },
+    {
+      "texto": "E melhor ainda é ver tudo isso antes de chegar, na hora de marcar."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço e o dia, vê só os horários livres, coloca o nome e confirma."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O serviço escolhido antes da cadeira."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você pergunta o preço antes de sentar? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "preço",
+    "caixa",
+    "barba",
+    "extra",
+    "tabela",
+    "serviço"
+  ],
+  "ponte": "21",
+  "fio": "23",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:preço",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "2:susto",
+        "rotulo": "No caixa",
+        "titulo": "Susto",
+        "texto": "com o valor"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Salva esse vídeo."
+      ],
+      "destaque": [
+        "Salva"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "4",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "4:máquina",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "5",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "5:pagar",
+        "rotulo": "Na hora de pagar",
+        "titulo": "Só aí",
+        "texto": "pergunta"
+      },
+      "reacoes": [
+        {
+          "em": "5:pagar",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "6",
+      "titulo": "Pergunte antes",
+      "passos": [
+        {
+          "em": "6:corte",
+          "texto": "Quanto custa o corte?"
+        },
+        {
+          "em": "7:barba",
+          "texto": "E a barba?"
+        },
+        {
+          "em": "8:juntos",
+          "texto": "Juntos e separados"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "9",
+      "linhas": [
+        "Corte. Barba.",
+        "Os dois juntos."
+      ],
+      "destaque": [
+        "juntos."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "10:paga",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "11",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "11:algo",
+        "rotulo": "Algo a mais?",
+        "titulo": "Extras",
+        "texto": "sobrancelha, hidratação"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "Sobrancelha.",
+        "Hidratação.",
+        "Qualquer extra."
+      ],
+      "destaque": [
+        "extra."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "13",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "13:valor",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "14",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "14:susto",
+        "rotulo": "Aceitou sem saber",
+        "titulo": "O susto vem",
+        "texto": "no caixa"
+      },
+      "reacoes": [
+        {
+          "em": "14:susto",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "15",
+      "linhas": [
+        "Terceira:",
+        "a tabela de preços."
+      ],
+      "destaque": [
+        "tabela"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "compara",
+      "de": "16",
+      "esquerda": {
+        "titulo": "Sem tabela",
+        "itens": [
+          "Preço só na conversa",
+          "Surpresa no caixa"
+        ]
+      },
+      "direita": {
+        "titulo": "Com tabela",
+        "itens": [
+          "Preço à vista",
+          "Sem surpresa"
+        ]
+      },
+      "vencedor": "direita",
+      "revela": [
+        "16:Barbearia",
+        "16:surpresa",
+        "17:cliente",
+        "17:pagar"
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "18",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "18:feio",
+          "boca": "torta",
+          "olhar": "frente"
+        },
+        {
+          "em": "18:combinado",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "19",
+      "titulo": "Antes de sentar",
+      "passos": [
+        {
+          "em": "19:corte",
+          "texto": "Corte e barba"
+        },
+        {
+          "em": "19:extras",
+          "texto": "Extras na hora"
+        },
+        {
+          "em": "19:tabela",
+          "texto": "Tabela à vista"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "20:ninguém",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "21",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "21:claros",
+        "rotulo": "Preço claro",
+        "titulo": "Cliente decide",
+        "texto": "sem susto"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "texto",
+      "de": "22:ver",
+      "linhas": [
+        "Ver antes de chegar,",
+        "na hora de marcar."
+      ],
+      "destaque": [
+        "marcar."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "23",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Matheus Lima",
+        "hora": "14:20",
+        "toques": {
+          "servico": "24:serviço",
+          "dia": "24:dia",
+          "horario": "24:livres",
+          "nome": "24:nome",
+          "confirmar": "24:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "24:serviço",
+          "texto": "Cliente marca sozinho pelo link"
+        },
+        {
+          "em": "24:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "25:aplicativo",
+          "texto": "Sem baixar aplicativo"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "26:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "27",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "27:mensagem",
+            "enviar": "27:toque"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "28",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "29:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "30"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "28:manda",
+      "ate": "29:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "29:monta",
+      "ate": "29:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

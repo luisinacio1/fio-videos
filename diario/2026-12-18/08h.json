@@ -1,0 +1,471 @@
+{
+  "id": "2026-12-18-08h-mostre-o-corte-por-todos-os-lados",
+  "tipo": "dica",
+  "tema": "mostre-o-corte-por-todos-os-lados",
+  "titulo": "Mostre o corte por todos os lados antes de terminar",
+  "legenda": "O corte não acaba quando a máquina para. ✂️\n\n3 coisas pra fazer ainda na cadeira:\n\n1. Mostre a nuca e as laterais com um segundo espelho.\n2. Pergunte se o cliente quer ajustar algo enquanto ele ainda está sentado.\n3. Ajuste na hora: é mais rápido do que o cliente voltar reclamando.\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já pediu pra ver a nuca antes de levantar? Conta aqui.",
+  "falas": [
+    {
+      "texto": "O corte não acaba quando a máquina para."
+    },
+    {
+      "texto": "Ainda falta uma coisa, e ela evita muita reclamação."
+    },
+    {
+      "texto": "Salva esse vídeo, porque serve pro cliente e pro barbeiro."
+    },
+    {
+      "texto": "São três coisas, e todas acontecem ainda na cadeira."
+    },
+    {
+      "texto": "Primeira: mostre a nuca e as laterais."
+    },
+    {
+      "texto": "O cliente só se vê de frente, no espelho."
+    },
+    {
+      "texto": "A nuca e a lateral ele não enxerga sozinho."
+    },
+    {
+      "texto": "Por isso, o barbeiro usa um segundo espelho."
+    },
+    {
+      "texto": "Assim o cliente vê o corte por todos os lados."
+    },
+    {
+      "texto": "Segunda: pergunte se o cliente quer ajustar algo."
+    },
+    {
+      "texto": "Pergunte enquanto ele ainda está sentado na cadeira."
+    },
+    {
+      "texto": "Um pouco mais curto aqui, um pouco menos ali. Essa é a hora."
+    },
+    {
+      "texto": "Terceira: ajustar na hora é mais rápido."
+    },
+    {
+      "texto": "Muito mais rápido do que o cliente voltar reclamando."
+    },
+    {
+      "texto": "Ajustou na hora, ele sai de lá tranquilo."
+    },
+    {
+      "texto": "Cliente, você pode pedir: me deixa ver a nuca?"
+    },
+    {
+      "texto": "Barbeiro, mostra antes de terminar. Evita a volta chateada."
+    },
+    {
+      "texto": "Recapitulando: segundo espelho, pergunta, e ajuste ainda na cadeira."
+    },
+    {
+      "texto": "Quem sai satisfeito volta. E volta mais fácil quando a próxima ida já está marcada."
+    },
+    {
+      "texto": "Só que o barbeiro, no meio do corte, não pode parar pra marcar nada."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Quem já foi avisado fica marcado."
+    },
+    {
+      "texto": "E o cliente ainda cancela ou remarca pelo link, e você recebe o aviso."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A volta que já sai marcada."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você já pediu pra ver a nuca antes de levantar? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "nuca",
+    "espelho",
+    "laterais",
+    "ajustar",
+    "reclamando",
+    "marcada"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:máquina",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "2:falta",
+        "rotulo": "Ainda falta",
+        "titulo": "Uma coisa",
+        "texto": "antes de levantar"
+      },
+      "reacoes": [
+        {
+          "em": "2:reclamação",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Salva esse vídeo."
+      ],
+      "destaque": [
+        "Salva"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "4",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "4:cadeira",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "5",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "5:nuca",
+          "estilo": "pezinho",
+          "rotulo": "A nuca"
+        },
+        {
+          "em": "5:laterais",
+          "estilo": "degrade-medio",
+          "rotulo": "As laterais"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "6",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "6:espelho",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "7",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "7:enxerga",
+        "rotulo": "Nuca e lateral",
+        "titulo": "Ele não vê",
+        "texto": "sozinho"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "texto",
+      "de": "8",
+      "linhas": [
+        "Um segundo",
+        "espelho."
+      ],
+      "destaque": [
+        "segundo"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "9:lados",
+          "boca": "sorriso",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "10",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "10:ajustar",
+        "rotulo": "Ajustar?",
+        "titulo": "Quer mexer",
+        "texto": "em algo?"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "barbearia",
+      "de": "11",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "11:sentado",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "12",
+      "personagem": "ze",
+      "estilos": [
+        {
+          "em": "12:curto",
+          "estilo": "degrade-baixo",
+          "rotulo": "Mais curto aqui"
+        },
+        {
+          "em": "12:menos",
+          "estilo": "social",
+          "rotulo": "Menos ali"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "Ajustar na hora",
+        "é mais rápido."
+      ],
+      "destaque": [
+        "rápido."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "sala",
+      "de": "14",
+      "personagem": "davi",
+      "pensamento": {
+        "em": "14:voltar",
+        "rotulo": "Voltou?",
+        "titulo": "Cliente",
+        "texto": "reclamando"
+      },
+      "reacoes": [
+        {
+          "em": "14:reclamando",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "15:tranquilo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "16",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "16:nuca",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "Mostra antes",
+        "de terminar."
+      ],
+      "destaque": [
+        "Mostra"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "18",
+      "titulo": "Antes de terminar",
+      "passos": [
+        {
+          "em": "18:espelho",
+          "texto": "Segundo espelho"
+        },
+        {
+          "em": "18:pergunta",
+          "texto": "Pergunte se quer ajustar"
+        },
+        {
+          "em": "18:ajuste",
+          "texto": "Ajuste na cadeira"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "19:volta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "20",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "20:pode",
+        "rotulo": "Meio do corte",
+        "titulo": "Sem parar",
+        "texto": "pra marcar"
+      },
+      "reacoes": [
+        {
+          "em": "20:nada",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "23:mensagem",
+            "enviar": "23:toque"
+          }
+        ]
+      },
+      "frases": [
+        {
+          "em": "22:lista",
+          "texto": "A lista de quem lembrar, às 18h"
+        },
+        {
+          "em": "23:vem",
+          "texto": "Mensagem pronta, você só envia"
+        },
+        {
+          "em": "24:avisado",
+          "texto": "Quem foi avisado fica marcado"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "09:12",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:cancela",
+            "tipo": "cancelado",
+            "nome": "Matheus Lima",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

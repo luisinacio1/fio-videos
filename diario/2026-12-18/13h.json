@@ -1,0 +1,450 @@
+{
+  "id": "2026-12-18-13h-caneca-de-bigode",
+  "tipo": "curiosidade",
+  "tema": "caneca-de-bigode",
+  "titulo": "A caneca feita para proteger o bigode",
+  "legenda": "Existiu uma caneca só para proteger o bigode. 💈\n\nSegundo o verbete, ela é considerada invenção dos anos 1870, do oleiro britânico Harvey Adams. A borda em meia-lua mantinha o bigode seco com bebida quente, e a cera podia derreter e pingar na bebida.\n\nFabricantes por toda a Europa fizeram a caneca, entre eles Meissen e Royal Crown Derby, e depois o interesse chegou à América. Entre 1920 e 1930, o bigode foi saindo de moda e a produção caiu.\n\nFontes: verbete \"Mustache cup\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê usaria uma caneca dessas? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Existiu uma caneca só para proteger o bigode."
+    },
+    {
+      "texto": "Parece piada, mas ela existiu de verdade."
+    },
+    {
+      "texto": "E a história dela tem oleiro, cera e fabricante europeu."
+    },
+    {
+      "texto": "Bora ver como isso começou."
+    },
+    {
+      "texto": "Nos anos 1870, um oleiro britânico teve uma ideia."
+    },
+    {
+      "texto": "O nome dele era Harvey Adams."
+    },
+    {
+      "texto": "O verbete diz que a caneca é considerada invenção dele."
+    },
+    {
+      "texto": "Olha o desenho: ela tem uma borda em meia-lua."
+    },
+    {
+      "texto": "Essa borda é a proteção do bigode."
+    },
+    {
+      "texto": "Bebida quente? O bigode fica seco."
+    },
+    {
+      "texto": "E tinha mais um motivo: a cera do bigode."
+    },
+    {
+      "texto": "Com o calor, a cera poderia derreter e pingar na bebida."
+    },
+    {
+      "texto": "Fabricantes de toda a Europa passaram a fazer a caneca."
+    },
+    {
+      "texto": "Entre eles, Meissen e Royal Crown Derby."
+    },
+    {
+      "texto": "Depois, o interesse chegou à América."
+    },
+    {
+      "texto": "Entre 1920 e 1930, o bigode foi saindo de moda."
+    },
+    {
+      "texto": "E a produção da caneca caiu, segundo o verbete."
+    },
+    {
+      "texto": "Uma caneca inteira, criada só pra proteger um bigode."
+    },
+    {
+      "texto": "Quem cuida do bigode com tanto capricho volta sempre ao barbeiro."
+    },
+    {
+      "texto": "E o barbeiro precisa saber quem é o próximo da cadeira."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Ela mostra o seu dia, cada horário do começo ao fim."
+    },
+    {
+      "texto": "Folga ou horário fechado? Você bloqueia, e some do link."
+    },
+    {
+      "texto": "Quando alguém marca, chega o aviso no seu celular."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O dia e a semana num lugar só."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você usaria uma caneca dessas? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "caneca",
+    "bigode",
+    "oleiro",
+    "meia-lua",
+    "cera",
+    "Europa"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "1:bigode",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "2:piada",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3:oleiro",
+      "linhas": [
+        "Oleiro, cera",
+        "e fabricante."
+      ],
+      "destaque": [
+        "cera"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "4:começou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "5",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "5:ideia",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "6",
+      "linhas": [
+        "O nome dele:",
+        "Harvey Adams."
+      ],
+      "destaque": [
+        "Adams."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "7",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "7:verbete",
+        "rotulo": "O verbete diz",
+        "titulo": "Invenção dele",
+        "texto": "anos 1870"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "compara",
+      "de": "8",
+      "esquerda": {
+        "titulo": "Xícara comum",
+        "itens": [
+          "Borda inteira",
+          "Bigode no caminho"
+        ]
+      },
+      "direita": {
+        "titulo": "Caneca de bigode",
+        "itens": [
+          "Borda em meia-lua",
+          "Bigode fica seco"
+        ]
+      },
+      "vencedor": "direita",
+      "revela": [
+        "8:desenho",
+        "8:borda",
+        "9:proteção",
+        "10:quente"
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "11",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "11:cera",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12:cera",
+      "linhas": [
+        "A cera derrete",
+        "e pinga na bebida."
+      ],
+      "destaque": [
+        "cera"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "13",
+      "marcos": [
+        {
+          "em": "13:Fabricantes",
+          "ano": "Europa",
+          "texto": "Fábricas fazem a caneca"
+        },
+        {
+          "em": "14:Meissen",
+          "ano": "Meissen",
+          "texto": "Royal Crown Derby"
+        },
+        {
+          "em": "15:América",
+          "ano": "América",
+          "texto": "O interesse chega lá"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16",
+      "linhas": [
+        "Entre 1920 e 1930,",
+        "o bigode sai de moda."
+      ],
+      "destaque": [
+        "bigode"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "17",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "17:caiu",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "18",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "18:caneca",
+        "rotulo": "Uma caneca inteira",
+        "titulo": "Pra proteger",
+        "texto": "um bigode"
+      },
+      "reacoes": [
+        {
+          "em": "18:inteira",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "19:volta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "20",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "20:próximo",
+        "rotulo": "Quem é",
+        "titulo": "O próximo",
+        "texto": "da cadeira?"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Matheus Lima",
+          "em": "22:dia"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "22:começo",
+          "texto": "Cada horário, do começo ao fim"
+        },
+        {
+          "em": "23:bloqueia",
+          "texto": "Horário fechado some do link"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:06",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:aviso",
+            "tipo": "novo",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino",
+            "quando": "seg 02/11 às 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

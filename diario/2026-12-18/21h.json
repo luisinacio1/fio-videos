@@ -1,0 +1,446 @@
+{
+  "id": "2026-12-18-21h-navalhado",
+  "tipo": "conceito",
+  "tema": "navalhado",
+  "titulo": "O que é corte navalhado",
+  "legenda": "Navalhado: quando o degradê chega na pele. ✂️\n\nNo navalhado, o degradê vai até zerar, e o barbeiro termina na navalha, deixando a pele aparente.\n\nÉ o corte que perde o efeito mais rápido, porque qualquer fio que cresce já aparece.\n\nSalva pra mostrar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nSeu corte é navalhado ou degradê normal? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Navalhado: quando o degradê chega na pele."
+    },
+    {
+      "texto": "É o corte que todo mundo vê na rua. Mas qual é o segredo dele?"
+    },
+    {
+      "texto": "Salva esse vídeo, que o nome confunde muita gente."
+    },
+    {
+      "texto": "Primeiro: lembra o que é degradê?"
+    },
+    {
+      "texto": "É o cabelo mais curto nas laterais e na nuca."
+    },
+    {
+      "texto": "E mais comprido em cima, diminuindo aos poucos."
+    },
+    {
+      "texto": "No navalhado, esse diminuir vai até zerar."
+    },
+    {
+      "texto": "Zerar quer dizer: nenhum cabelo, só a pele."
+    },
+    {
+      "texto": "E quem termina o serviço é a navalha."
+    },
+    {
+      "texto": "O barbeiro passa a navalha no fim, e a pele fica aparente."
+    },
+    {
+      "texto": "Por isso o nome: navalhado."
+    },
+    {
+      "texto": "Agora a parte que quase ninguém conta."
+    },
+    {
+      "texto": "É o corte que perde o efeito mais rápido."
+    },
+    {
+      "texto": "Qualquer fio que cresce já aparece, e aparece rápido."
+    },
+    {
+      "texto": "Na pele limpa, até um fiozinho de cabelo chama atenção. Não tem onde esconder."
+    },
+    {
+      "texto": "Recapitulando: o degradê vai até zerar, e a navalha termina."
+    },
+    {
+      "texto": "A pele fica aparente, e por isso o corte perde o efeito mais rápido."
+    },
+    {
+      "texto": "Corte que some rápido pede volta rápida."
+    },
+    {
+      "texto": "E pra voltar rápido, o horário tem que estar a um toque do cliente, no link."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço e o dia, vê só os horários livres, coloca o nome e confirma."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O horário a um toque do cliente."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Seu corte é navalhado ou degradê normal? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "navalhado",
+    "degradê",
+    "zerar",
+    "navalha",
+    "pele",
+    "link"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "corte",
+      "de": "1",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "1:degradê",
+          "estilo": "degrade-medio",
+          "rotulo": "Degradê"
+        },
+        {
+          "em": "1:pele",
+          "estilo": "navalhado",
+          "rotulo": "Chegou na pele"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "2:segredo",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Salva esse vídeo."
+      ],
+      "destaque": [
+        "Salva"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "4:lembra",
+        "rotulo": "Degradê",
+        "titulo": "Você lembra",
+        "texto": "o que é?"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "corte",
+      "de": "5",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "5:curto",
+          "estilo": "degrade-medio",
+          "rotulo": "Curto nas laterais"
+        },
+        {
+          "em": "6:comprido",
+          "estilo": "topete",
+          "rotulo": "Comprido em cima"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "7",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "7:diminuir",
+          "estilo": "degrade-medio",
+          "rotulo": "Diminuindo aos poucos"
+        },
+        {
+          "em": "7:zerar",
+          "estilo": "navalhado",
+          "rotulo": "Até zerar"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "8",
+      "linhas": [
+        "Zerar =",
+        "só a pele."
+      ],
+      "destaque": [
+        "pele."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "9:navalha",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "10",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "10:pele",
+          "estilo": "navalhado",
+          "rotulo": "Pele aparente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "Por isso o nome:",
+        "Navalhado."
+      ],
+      "destaque": [
+        "Navalhado."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "12",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "12:ninguém",
+        "rotulo": "A parte",
+        "titulo": "que ninguém conta",
+        "texto": "sobre o corte"
+      },
+      "reacoes": [
+        {
+          "em": "12:parte",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "13",
+      "esquerda": {
+        "titulo": "Dia do corte",
+        "itens": [
+          "Pele limpa",
+          "Degradê no ponto"
+        ]
+      },
+      "direita": {
+        "titulo": "Fios crescendo",
+        "itens": [
+          "Já aparecem",
+          "Perde o efeito"
+        ]
+      },
+      "revela": [
+        "13:perde",
+        "13:efeito",
+        "14:fio",
+        "14:aparece"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "15:fiozinho",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "16",
+      "titulo": "Navalhado",
+      "passos": [
+        {
+          "em": "16:degradê",
+          "texto": "Degradê até zerar"
+        },
+        {
+          "em": "16:navalha",
+          "texto": "A navalha termina",
+          "objeto": "navalha"
+        },
+        {
+          "em": "17:pele",
+          "texto": "Pele aparente"
+        },
+        {
+          "em": "17:rápido",
+          "texto": "Perde o efeito rápido"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "18",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "18:volta",
+        "rotulo": "Volta rápida",
+        "titulo": "Corte que some",
+        "texto": "pede"
+      },
+      "reacoes": [
+        {
+          "em": "18:rápida",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19:horário",
+      "linhas": [
+        "Horário a um toque",
+        "do cliente."
+      ],
+      "destaque": [
+        "toque"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Matheus Lima",
+        "hora": "14:20",
+        "toques": {
+          "servico": "21:serviço",
+          "dia": "21:dia",
+          "horario": "21:livres",
+          "nome": "21:nome",
+          "confirmar": "21:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:serviço",
+          "texto": "Cliente marca sozinho pelo link"
+        },
+        {
+          "em": "21:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "22:aplicativo",
+          "texto": "Sem baixar aplicativo"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "23:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "24:mensagem",
+            "enviar": "24:toque"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

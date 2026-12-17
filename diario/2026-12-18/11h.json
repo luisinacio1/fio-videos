@@ -1,0 +1,483 @@
+{
+  "id": "2026-12-18-11h-ducktail-o-corte-do-rabo-de-pato",
+  "tipo": "atracao-2d",
+  "tema": "ducktail-o-corte-do-rabo-de-pato",
+  "titulo": "Ducktail: o corte que virou símbolo de rebeldia nos anos 1950",
+  "legenda": "Esse corte tem nome de pato. E virou rebelde. 💈\n\nO ducktail é o cabelo com pomada, penteado pra trás nas laterais e repartido no meio da nuca. A risca vai da coroa até a nuca e lembra a traseira de um pato.\n\nO barbeiro Joe Cirello, da Filadélfia, teria dito que inventou o corte em 1940, mas o verbete avisa que isso se apoia numa única fonte. Nos anos 1950, virou o penteado de jovens rebeldes, e Elvis Presley ajudou a espalhar. Só uma minoria dos rapazes usava mesmo.\n\nFontes: verbete \"Duck's ass\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual penteado seu pai ou seu avô usava? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Esse corte tem nome de pato. E virou rebelde."
+    },
+    {
+      "texto": "Pomada, cabelo pra trás e uma risca na nuca."
+    },
+    {
+      "texto": "Parece detalhe, mas esse penteado marcou uma geração."
+    },
+    {
+      "texto": "Bora ver como isso começou."
+    },
+    {
+      "texto": "O corte se chama ducktail, que quer dizer rabo de pato."
+    },
+    {
+      "texto": "O verbete descreve assim: cabelo com pomada, penteado pra trás nas laterais."
+    },
+    {
+      "texto": "E repartido no meio da nuca."
+    },
+    {
+      "texto": "Essa risca vai da coroa até a nuca."
+    },
+    {
+      "texto": "E lembra a traseira de um pato."
+    },
+    {
+      "texto": "As laterais, penteadas pra trás, lembram as asas dobradas."
+    },
+    {
+      "texto": "Quem inventou? Joe Cirello, um barbeiro da Filadélfia."
+    },
+    {
+      "texto": "Ele teria dito que criou o corte em 1940."
+    },
+    {
+      "texto": "Mas o verbete avisa: isso se apoia numa única fonte."
+    },
+    {
+      "texto": "Cirello chamava as laterais de The Swing, por causa do estilo musical da época."
+    },
+    {
+      "texto": "Nos anos 1950, o corte virou penteado de jovem rebelde."
+    },
+    {
+      "texto": "No mundo de língua inglesa, e o Elvis Presley ajudou a espalhar."
+    },
+    {
+      "texto": "Mas atenção: o verbete diz que só uma minoria dos rapazes usava mesmo."
+    },
+    {
+      "texto": "Até entre os rockers e os Teddy Boys britânicos."
+    },
+    {
+      "texto": "Na Índia, o corte ficou popular depois que o ator Shammi Kapoor usou."
+    },
+    {
+      "texto": "Um corte de pomada e de capricho que atravessou o mundo."
+    },
+    {
+      "texto": "Corte assim dá capricho, e o barbeiro não pode parar no meio."
+    },
+    {
+      "texto": "E cada mensagem no celular apita, e o corte fica esperando."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca sozinho pelo link, escolhendo só entre os horários livres."
+    },
+    {
+      "texto": "Quando ele confirma, chega o aviso no seu celular: novo agendamento."
+    },
+    {
+      "texto": "Você nem precisa parar o corte."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O aviso chega, o corte continua."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual penteado seu pai ou seu avô usava? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "pato",
+    "pomada",
+    "nuca",
+    "Cirello",
+    "Elvis",
+    "celular"
+  ],
+  "ponte": "21",
+  "fio": "23",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:pato",
+          "boca": "aberta",
+          "olhar": "frente"
+        },
+        {
+          "em": "1:rebelde",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Pomada.",
+        "Pra trás.",
+        "Risca na nuca."
+      ],
+      "destaque": [
+        "Pomada.",
+        "nuca."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "3",
+      "personagem": "davi",
+      "pensamento": {
+        "em": "3:geração",
+        "rotulo": "Uma geração",
+        "titulo": "Marcou",
+        "texto": "o penteado"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "4",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "4:começou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "5:ducktail",
+      "linhas": [
+        "Ducktail =",
+        "rabo de pato."
+      ],
+      "destaque": [
+        "pato."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "corte",
+      "de": "6",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "6:pomada",
+          "estilo": "topete",
+          "rotulo": "Pomada"
+        },
+        {
+          "em": "6:pra",
+          "estilo": "social",
+          "rotulo": "Pra trás nas laterais"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "7",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "7:repartido",
+          "estilo": "pezinho",
+          "rotulo": "Repartido na nuca"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "8",
+      "titulo": "O desenho",
+      "passos": [
+        {
+          "em": "8:risca",
+          "texto": "Risca da coroa à nuca"
+        },
+        {
+          "em": "9:pato",
+          "texto": "Lembra a traseira de um pato"
+        },
+        {
+          "em": "10:asas",
+          "texto": "Laterais: asas dobradas"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "11",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "11:Cirello",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "Joe Cirello teria",
+        "criado em 1940."
+      ],
+      "destaque": [
+        "1940."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "13",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "13:única",
+        "rotulo": "O verbete avisa",
+        "titulo": "Uma única fonte",
+        "texto": "apoia essa história"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "corte",
+      "de": "14",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "14:Swing",
+          "estilo": "social",
+          "rotulo": "The Swing: as laterais"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "15",
+      "marcos": [
+        {
+          "em": "15:Nos",
+          "ano": "Anos 1950",
+          "texto": "Penteado de jovem rebelde",
+          "objeto": "pente"
+        },
+        {
+          "em": "16:Elvis",
+          "ano": "Elvis",
+          "texto": "Ajudou a espalhar",
+          "objeto": "pomada"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "17",
+      "esquerda": {
+        "titulo": "Parecia",
+        "itens": [
+          "Moda de todos",
+          "Todo rebelde usava"
+        ]
+      },
+      "direita": {
+        "titulo": "Na verdade",
+        "itens": [
+          "Só uma minoria",
+          "Até entre os rockers"
+        ]
+      },
+      "vencedor": "direita",
+      "revela": [
+        "17:Mas",
+        "17:atenção",
+        "17:minoria",
+        "18:rockers"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Índia:",
+        "Shammi Kapoor."
+      ],
+      "destaque": [
+        "Kapoor."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "20:atravessou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "21",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "21:capricho",
+        "rotulo": "Corte de capricho",
+        "titulo": "Sem parar",
+        "texto": "no meio"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "barbearia",
+      "de": "22",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "mensagens": [
+        {
+          "em": "22:mensagem",
+          "de": "Cliente",
+          "texto": "Tem horário hoje?"
+        }
+      ],
+      "reacoes": [
+        {
+          "em": "22:celular",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "23",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:06",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:aviso",
+            "tipo": "novo",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino",
+            "quando": "seg 02/11 às 15:00"
+          }
+        ]
+      },
+      "frases": [
+        {
+          "em": "24:marca",
+          "texto": "Cliente marca pelo link"
+        },
+        {
+          "em": "25:aviso",
+          "texto": "Aviso de novo agendamento"
+        },
+        {
+          "em": "26:parar",
+          "texto": "Você não para o corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "27",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "27:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "28",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "28:mensagem",
+            "enviar": "28:toque"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "29",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "30:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "31"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "29:manda",
+      "ate": "30:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "30:monta",
+      "ate": "30:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

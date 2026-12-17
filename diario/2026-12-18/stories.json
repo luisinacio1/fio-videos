@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Cancelamento",
+      "quadros": [
+        { "tipo": "dor", "titulo": "Cliente desmarcou e você só viu à noite. Horário perdido.", "destaque": "Horário perdido", "personagem": "juninho", "boca": "torta" },
+        { "tipo": "prova", "titulo": "No Fio, o cliente cancela pelo link e você recebe o aviso na hora.", "destaque": "recebe o aviso na hora", "tela": { "nome": "aviso", "aviso": { "tipo": "cancelado", "nome": "Matheus Lima", "quando": "ter 03/11 às 11:00" }, "hora": "09:12", "data": "segunda-feira, 2 de novembro" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Saiba do cancelamento a tempo de chamar outro.", "destaque": "a tempo de chamar outro" }
+      ]
+    }
+  ]
+}

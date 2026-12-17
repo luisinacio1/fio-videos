@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-18-carrossel-preco-no-chute-vs-na-conta",
+  "tema": "preco-no-chute-vs-na-conta",
+  "rotulo": "Preço",
+  "legenda": "Seu preço cobre a sua hora? 💈\n\nUm texto da Cielo sobre preço de serviços de beleza manda calcular o custo por hora: some as despesas fixas do mês, incluindo o seu pró-labore, e divida pelas horas que você pretende trabalhar. O custo direto de um serviço é o custo por hora vezes o tempo de atendimento, mais o material.\n\nNo exemplo do próprio texto (valores ilustrativos de um salão), com R$ 30,00 de custo por hora, R$ 10,00 de material, 10% de impostos e taxas de cartão e 20% de lucro, o preço mínimo do corte dá R$ 57,14. O texto também recomenda rever os preços a cada seis meses.\n\nFonte: blog da Cielo, \"Como precificar serviços de beleza\".\n\nLink na bio pra testar 7 dias grátis.\n\nQuando foi a última vez que você fez a conta do seu preço?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Seu preço cobre a sua hora?", "curiosidade": "Preço no chute sai caro.", "ilustracao": { "personagem": "rafa" } },
+    { "tipo": "compara", "titulo": "Como achar o custo da sua hora?", "a": { "rotulo": "No chute", "linhas": ["Copia o preço do vizinho", "Chuta um valor redondo", "Não sabe se cobre a hora"] }, "b": { "rotulo": "Na conta", "linhas": ["Soma as despesas do mês", "Inclui o seu pró-labore", "Divide pelas horas que atende"] }, "puxada": "E o custo de cada serviço?" },
+    { "tipo": "compara", "titulo": "Quanto custa cada serviço?", "a": { "rotulo": "No chute", "linhas": ["Ignora o tempo do corte", "Esquece o material", "Mesmo preço pra tudo"] }, "b": { "rotulo": "Na conta", "linhas": ["Custo da hora × o tempo", "Mais o custo do material", "Cada serviço com o seu preço"] }, "puxada": "Quer ver com números?" },
+    { "tipo": "compara", "titulo": "Exemplo do texto: preço mínimo do corte", "a": { "rotulo": "Sem a conta", "linhas": ["Imposto e taxa saem do bolso", "Lucro vira o que sobrar", "Você não sabe o mínimo"] }, "b": { "rotulo": "Com a conta", "linhas": ["Custo por hora: R$ 30,00", "Material: R$ 10,00", "Mínimo do corte: R$ 57,14"] }, "puxada": "Valores ilustrativos de um salão." },
+    { "tipo": "compara", "titulo": "Quando mexer no preço?", "a": { "rotulo": "Nunca revisa", "linhas": ["O custo sobe e o preço fica", "A conta fica velha", "Você ganha menos sem notar"] }, "b": { "rotulo": "Semestral", "linhas": ["Refaz a conta", "Ajusta se precisar", "Preço acompanha o custo"] }, "puxada": "Qual é o passo a passo?" },
+    { "tipo": "lista", "titulo": "5 passos pra achar o seu preço", "itens": [
+      { "termo": "Gastos", "texto": "some o que gasta no mês, com o seu pró-labore." },
+      { "termo": "Horas", "texto": "divida pelas horas que você realmente atende." },
+      { "termo": "Material", "texto": "some o material de cada serviço." },
+      { "termo": "Taxas", "texto": "separe a taxa de cartão e o imposto." },
+      { "termo": "Revisão", "texto": "revise o preço de seis em seis meses." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "tela", "tela": { "nome": "agenda" }, "frase": "No Fio, a gente monta seus serviços e preços, e a agenda mostra o dia inteiro." },
+    { "tipo": "fecho", "frase": "Preço na conta e agenda em dia. O Fio cuida da parte da agenda." }
+  ]
+}
