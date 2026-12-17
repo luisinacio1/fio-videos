@@ -1,0 +1,407 @@
+{
+  "id": "2026-12-17-16h-movember-nasceu-de-um-bigode",
+  "tipo": "curiosidade",
+  "tema": "movember-nasceu-de-um-bigode",
+  "titulo": "Movember: de onde vem esse nome",
+  "legenda": "Movember é uma palavra inventada. Por quem? 💈\n\nO nome junta \"mo\", jeito australiano de dizer bigode, com November, novembro. Em 1999, um grupo de rapazes de Adelaide, na Austrália, criou o termo, e o grupo começou com 80 homens. Um grupo de Melbourne organizou um evento em que 30 homens deixavam o bigode crescer por 30 dias, pra chamar atenção para a saúde dos homens, como o câncer de próstata. Em 2007, o evento chegou a 11 países, entre eles Irlanda, Canadá, Espanha, Reino Unido e Estados Unidos.\n\nFonte: verbete \"Movember\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já deixou o bigode crescer por uma causa? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Movember é uma palavra inventada. Por quem?"
+    },
+    {
+      "texto": "Aquele mês de bigode que aparece todo ano, nas redes e na rua."
+    },
+    {
+      "texto": "Mas o nome tem uma conta bem simples, e dá pra fazer de cabeça."
+    },
+    {
+      "texto": "Mo é o jeito australiano de dizer bigode."
+    },
+    {
+      "texto": "E November é novembro, em inglês."
+    },
+    {
+      "texto": "Junta os dois e sai Movember."
+    },
+    {
+      "texto": "Em 1999, um grupo de rapazes de Adelaide, na Austrália, criou o termo."
+    },
+    {
+      "texto": "O grupo começou com 80 homens."
+    },
+    {
+      "texto": "Em Melbourne, outro grupo organizou um evento."
+    },
+    {
+      "texto": "Trinta homens deixavam o bigode crescer por 30 dias."
+    },
+    {
+      "texto": "O objetivo era chamar atenção para a saúde dos homens, um assunto que muita gente evita."
+    },
+    {
+      "texto": "Como o câncer de próstata, por exemplo."
+    },
+    {
+      "texto": "Em 2007, o evento já tinha chegado a 11 países."
+    },
+    {
+      "texto": "Entre eles, Irlanda, Canadá, Espanha, Reino Unido e Estados Unidos."
+    },
+    {
+      "texto": "Começou com 80 rapazes e, poucos anos depois, já estava em vários países."
+    },
+    {
+      "texto": "Tudo isso a partir de uma palavra inventada com bigode."
+    },
+    {
+      "texto": "Em novembro aparece cliente querendo acertar o bigode."
+    },
+    {
+      "texto": "Com a agenda do dia na mão, você vê o que cabe antes de responder."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro que trabalha sozinho ou em barbearia pequena."
+    },
+    {
+      "texto": "O cliente abre o seu link e escolhe o serviço."
+    },
+    {
+      "texto": "Só aparecem os horários livres, e ele confirma."
+    },
+    {
+      "texto": "Na sua agenda, o dia e a semana aparecem juntos, hora por hora."
+    },
+    {
+      "texto": "Dá pra ver o que cabe antes de responder qualquer mensagem."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O dia inteiro na sua mão."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você já deixou o bigode crescer por uma causa? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Movember",
+    "bigode",
+    "Adelaide",
+    "Melbourne",
+    "próstata",
+    "países"
+  ],
+  "ponte": "17",
+  "fio": "19",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "1:Movember",
+          "boca": "aberta",
+          "olhar": "frente"
+        },
+        {
+          "em": "1:inventada",
+          "boca": "sorriso",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Mo + November"
+      ],
+      "destaque": [
+        "Mo"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "4",
+      "titulo": "O nome",
+      "passos": [
+        {
+          "em": "4:Mo",
+          "texto": "Mo: bigode, na Austrália"
+        },
+        {
+          "em": "5:November",
+          "texto": "November: novembro"
+        },
+        {
+          "em": "6:Movember",
+          "texto": "Movember"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "7",
+      "marcos": [
+        {
+          "em": "7:Adelaide",
+          "ano": "1999",
+          "texto": "Rapazes de Adelaide criam o termo",
+          "objeto": "navalha"
+        },
+        {
+          "em": "9:Melbourne",
+          "ano": "Melbourne",
+          "texto": "Evento de 30 dias de bigode",
+          "objeto": "tesoura"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "8",
+      "linhas": [
+        "homens no",
+        "começo."
+      ],
+      "destaque": [
+        "começo."
+      ],
+      "fundo": "escuro",
+      "numero": {
+        "de": 0,
+        "ate": 80,
+        "em": "8:começou"
+      }
+    },
+    {
+      "tipo": "texto",
+      "de": "10",
+      "linhas": [
+        "dias de bigode",
+        "crescendo."
+      ],
+      "destaque": [
+        "bigode"
+      ],
+      "fundo": "claro",
+      "numero": {
+        "de": 0,
+        "ate": 30,
+        "em": "10:Trinta"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "11",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "11:saúde",
+        "rotulo": "Saúde",
+        "titulo": "Dos homens",
+        "texto": "chamar atenção"
+      },
+      "reacoes": [
+        {
+          "em": "12:próstata",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "países em 2007."
+      ],
+      "destaque": [
+        "países"
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 11,
+        "em": "13:evento"
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "14",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "14:Irlanda",
+          "boca": "sorriso",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "15",
+      "linhas": [
+        "Um bigode.",
+        "Vários países."
+      ],
+      "destaque": [
+        "bigode."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "16",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "16:bigode",
+          "boca": "sorriso",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "mensagens": [
+        {
+          "em": "17:cliente",
+          "de": "Seu Carlos",
+          "texto": "Dá pra acertar o bigode hoje?"
+        }
+      ],
+      "reacoes": [
+        {
+          "em": "17:acertar",
+          "boca": "aberta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "18",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "18:agenda",
+        "rotulo": "Agenda",
+        "titulo": "Vê o dia",
+        "texto": "o que cabe"
+      },
+      "reacoes": [
+        {
+          "em": "18:cabe",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "19",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Matheus Lima",
+        "hora": "14:20",
+        "toques": {
+          "servico": "20:escolhe",
+          "dia": "21:horários",
+          "horario": "21:livres",
+          "confirmar": "21:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:link",
+          "texto": "Cliente abre o seu link"
+        },
+        {
+          "em": "21:livres",
+          "texto": "Só os horários livres"
+        },
+        {
+          "em": "21:confirma",
+          "texto": "Confirma sem te chamar"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "22",
+      "entrada": "subir",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Davi Souza",
+            "servico": "Barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "Seu Carlos",
+            "servico": "Corte + barba"
+          }
+        ],
+        "destaque": {
+          "nome": "Davi Souza",
+          "em": "22:semana"
+        }
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "24",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "25:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "26"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "24:manda",
+      "ate": "25:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "25:monta",
+      "ate": "25:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "id": "2026-12-17-18h-o-edito-que-acabou-com-o-coque-japones",
+  "tipo": "atracao-2d",
+  "tema": "o-edito-que-acabou-com-o-coque-japones",
+  "titulo": "O decreto de 1871 que mandou os samurais cortarem o coque",
+  "legenda": "Em 1871, o Japão mandou cortar o coque. 💈\n\nO chonmage é um corte tradicional japonês masculino, com um coque no alto da cabeça. Ele surgiu como forma de usar o cabelo para firmar o capacete kabuto do samurai na batalha e depois virou símbolo de status. O Edito Danpatsurei de 1871, emitido em nome do imperador Meiji, obrigou os homens das classes samurais a cortar o cabelo curto, e na prática acabou com o chonmage. Hoje só lutadores de sumô e atores de kabuki ainda usam. A Associação Japonesa de Sumô emprega cabeleireiros especializados, os tokoyama, e cortar o coque é o centro da cerimônia de aposentadoria do lutador.\n\nFonte: verbete \"Chonmage\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nSe um decreto mandasse mudar o seu corte, qual você escolheria? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Em 1871, o Japão mandou cortar o coque."
+    },
+    {
+      "texto": "Um decreto acabou com o penteado dos samurais."
+    },
+    {
+      "texto": "De uma canetada, um símbolo sumiu."
+    },
+    {
+      "texto": "Bora ver essa história."
+    },
+    {
+      "texto": "O penteado se chama chonmage."
+    },
+    {
+      "texto": "É um corte japonês masculino, com um coque no alto da cabeça."
+    },
+    {
+      "texto": "Ele nasceu por causa da guerra."
+    },
+    {
+      "texto": "O cabelo ajudava a firmar o capacete do samurai, o kabuto, na batalha."
+    },
+    {
+      "texto": "Depois virou símbolo de status."
+    },
+    {
+      "texto": "Quem usava o coque mostrava quem era."
+    },
+    {
+      "texto": "Aí veio o Edito Danpatsurei, de 1871."
+    },
+    {
+      "texto": "Ele foi emitido em nome do imperador Meiji."
+    },
+    {
+      "texto": "Obrigou os homens das classes samurais a cortar o cabelo curto."
+    },
+    {
+      "texto": "Na prática, isso acabou com o chonmage."
+    },
+    {
+      "texto": "Hoje, só dois grupos ainda usam: lutadores de sumô e atores de kabuki."
+    },
+    {
+      "texto": "No sumô, tem até cabeleireiro especializado, chamado tokoyama."
+    },
+    {
+      "texto": "A Associação Japonesa de Sumô emprega esses profissionais."
+    },
+    {
+      "texto": "Eles cortam e preparam o cabelo dos lutadores."
+    },
+    {
+      "texto": "E cortar o coque é o centro da cerimônia de aposentadoria do lutador."
+    },
+    {
+      "texto": "O penteado que nasceu na guerra se despede junto com a carreira."
+    },
+    {
+      "texto": "No sumô, quem cuida do cabelo tem função e hora marcada."
+    },
+    {
+      "texto": "Na barbearia é igual, mas o cliente esquece e o horário fica vazio."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro que trabalha sozinho ou em barbearia pequena."
+    },
+    {
+      "texto": "Às seis da tarde, ele avisa quantos clientes lembrar amanhã."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp."
+    },
+    {
+      "texto": "Um toque por cliente, e quem já foi avisado fica marcado."
+    },
+    {
+      "texto": "O cliente que não puder vir remarca pelo link, e você recebe o aviso."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Cada cliente no seu horário."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Se um decreto mandasse mudar o seu corte, qual você escolheria? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "coque",
+    "samurai",
+    "kabuto",
+    "Meiji",
+    "sumô",
+    "tokoyama"
+  ],
+  "ponte": "21",
+  "fio": "23",
+  "cenas": [
+    {
+      "tipo": "texto",
+      "de": "1",
+      "linhas": [
+        "Em 1871, o Japão",
+        "mandou cortar",
+        "o coque."
+      ],
+      "destaque": [
+        "1871,"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "2:acabou",
+          "boca": "aberta",
+          "olhar": "frente"
+        },
+        {
+          "em": "3:sumiu",
+          "boca": "torta",
+          "olhar": "lado",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "5",
+      "linhas": [
+        "Chonmage:",
+        "o coque samurai."
+      ],
+      "destaque": [
+        "Chonmage:"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "6",
+      "titulo": "O chonmage",
+      "passos": [
+        {
+          "em": "6",
+          "texto": "Corte japonês masculino"
+        },
+        {
+          "em": "6:coque",
+          "texto": "Coque no alto da cabeça"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "7",
+      "marcos": [
+        {
+          "em": "7:guerra",
+          "ano": "Guerra",
+          "texto": "Firma o capacete kabuto",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "9:status",
+          "ano": "Status",
+          "texto": "O coque mostra quem é quem",
+          "objeto": "pente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "10:mostrava",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "11",
+      "marcos": [
+        {
+          "em": "11:Edito",
+          "ano": "1871",
+          "texto": "Edito Danpatsurei",
+          "objeto": "navalha"
+        },
+        {
+          "em": "12:Meiji",
+          "ano": "Meiji",
+          "texto": "Em nome do imperador",
+          "objeto": "maquina"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "Samurais:",
+        "cabelo curto."
+      ],
+      "destaque": [
+        "curto."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "14",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "14:acabou",
+          "boca": "torta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "15",
+      "esquerda": {
+        "titulo": "Sumô",
+        "itens": [
+          "Os lutadores"
+        ]
+      },
+      "direita": {
+        "titulo": "Kabuki",
+        "itens": [
+          "Os atores"
+        ]
+      },
+      "revela": [
+        "15:sumô",
+        "15:kabuki"
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "16",
+      "titulo": "No sumô",
+      "passos": [
+        {
+          "em": "16:cabeleireiro",
+          "texto": "Cabeleireiro especializado"
+        },
+        {
+          "em": "17:Associação",
+          "texto": "A Associação os emprega"
+        },
+        {
+          "em": "18:preparam",
+          "texto": "Corta e prepara o cabelo"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Cortar o coque:",
+        "a despedida."
+      ],
+      "destaque": [
+        "despedida."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "20:carreira",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "21",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "21:função",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "22",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "22:vazio",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "23",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      },
+      "frases": [
+        {
+          "em": "24:quantos",
+          "texto": "Às 18h, quem lembrar amanhã"
+        },
+        {
+          "em": "25:pronta",
+          "texto": "A mensagem vem pronta"
+        },
+        {
+          "em": "25:aperta",
+          "texto": "Você só aperta enviar"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "26:toque",
+            "enviar": "26:avisado"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "28",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "29:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "30"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "28:manda",
+      "ate": "29:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "29:monta",
+      "ate": "29:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "id": "2026-12-17-21h-prepare-amanha-hoje",
+  "tipo": "dica",
+  "tema": "prepare-amanha-hoje",
+  "titulo": "Olhe a lista de amanhã ainda hoje",
+  "legenda": "O dia de amanhã começa hoje à tarde. ✂️\n\n3 passos pra abrir amanhã sem correria:\n\n1. No fim do dia, olhe quem vem amanhã e qual serviço cada um vai fazer.\n2. Lembre os clientes na véspera: assim quem não pode vir tem tempo de avisar.\n3. Separe o material de cada serviço. Saber o dia antes de abrir ajuda nisso.\n\nSalva pra fazer hoje ainda.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nO que você deixa pronto na véspera? Conta aqui.",
+  "falas": [
+    {
+      "texto": "O dia de amanhã começa hoje à tarde."
+    },
+    {
+      "texto": "Quer abrir amanhã sem correria? Então faz isso ainda hoje, no fim da tarde."
+    },
+    {
+      "texto": "Salva esse vídeo, porque é rápido e você vai usar todo dia."
+    },
+    {
+      "texto": "São três passos, ainda hoje."
+    },
+    {
+      "texto": "Primeiro: no fim do dia, olhe quem vem amanhã."
+    },
+    {
+      "texto": "E qual serviço cada um vai fazer."
+    },
+    {
+      "texto": "Corte, barba, os dois: cada um pede um preparo diferente."
+    },
+    {
+      "texto": "Segundo: lembre os clientes na véspera."
+    },
+    {
+      "texto": "Assim, quem não pode vir tem tempo de avisar você com calma."
+    },
+    {
+      "texto": "E o horário vago ainda pode ser de outra pessoa."
+    },
+    {
+      "texto": "Terceiro: separe o material de cada serviço."
+    },
+    {
+      "texto": "Saber o dia inteiro antes de abrir a porta ajuda muito nisso."
+    },
+    {
+      "texto": "Máquina, navalha, toalha: tudo no lugar antes do primeiro cliente."
+    },
+    {
+      "texto": "Recapitulando: olhe a lista, lembre os clientes e separe o material."
+    },
+    {
+      "texto": "Um tempinho hoje poupa a manhã de amanhã, e a correria também."
+    },
+    {
+      "texto": "Quem faz isso abre a barbearia com a cabeça tranquila."
+    },
+    {
+      "texto": "Só que lembrar cada cliente, um por um, toma tempo."
+    },
+    {
+      "texto": "E é nessa hora que o caderno não ajuda."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro que trabalha sozinho ou em barbearia pequena."
+    },
+    {
+      "texto": "Às seis da tarde, ele avisa quantos clientes lembrar amanhã."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp."
+    },
+    {
+      "texto": "Um toque por cliente, e quem já foi avisado fica marcado."
+    },
+    {
+      "texto": "O cliente que não puder vir remarca pelo link, e você recebe o aviso."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A lista de amanhã, hoje."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "O que você deixa pronto na véspera? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "amanhã",
+    "lista",
+    "serviço",
+    "véspera",
+    "material",
+    "caderno"
+  ],
+  "ponte": "17",
+  "fio": "19",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:amanhã",
+          "boca": "aberta",
+          "olhar": "frente"
+        },
+        {
+          "em": "1:tarde",
+          "boca": "sorriso",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Salva esse vídeo."
+      ],
+      "destaque": [
+        "Salva"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "passos, ainda hoje."
+      ],
+      "destaque": [
+        "hoje."
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 3,
+        "em": "4:três"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "5",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "5:olhe",
+        "rotulo": "Amanhã",
+        "titulo": "Quem vem",
+        "texto": "e qual serviço"
+      },
+      "reacoes": [
+        {
+          "em": "6:serviço",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "7",
+      "titulo": "Cada serviço",
+      "passos": [
+        {
+          "em": "7:Corte",
+          "texto": "Corte"
+        },
+        {
+          "em": "7:barba",
+          "texto": "Barba"
+        },
+        {
+          "em": "7:dois",
+          "texto": "Os dois, outro preparo"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "8",
+      "linhas": [
+        "Lembre na véspera."
+      ],
+      "destaque": [
+        "véspera."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "juninho",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "9:avisar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "10",
+      "personagem": "davi",
+      "pensamento": {
+        "em": "10:vago",
+        "rotulo": "Horário vago",
+        "titulo": "Outra pessoa",
+        "texto": "pode ocupar"
+      },
+      "reacoes": [
+        {
+          "em": "10:pessoa",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "Separe o material",
+        "de cada serviço."
+      ],
+      "destaque": [
+        "material"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "13:cliente",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "14",
+      "titulo": "Hoje à tarde",
+      "passos": [
+        {
+          "em": "14:lista",
+          "texto": "Olhe a lista"
+        },
+        {
+          "em": "14:lembre",
+          "texto": "Lembre os clientes"
+        },
+        {
+          "em": "14:separe",
+          "texto": "Separe o material"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "16:tranquila",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "mensagens": [
+        {
+          "em": "17:lembrar",
+          "de": "Diego",
+          "texto": "Amanhã é que horas?"
+        }
+      ],
+      "reacoes": [
+        {
+          "em": "17:toma",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "18",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "18:caderno",
+        "rotulo": "Caderno",
+        "titulo": "Não avisa",
+        "texto": "ninguém"
+      },
+      "reacoes": [
+        {
+          "em": "18:ajuda",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "19",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "20:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      },
+      "frases": [
+        {
+          "em": "20:quantos",
+          "texto": "Às 18h, quem lembrar amanhã"
+        },
+        {
+          "em": "21:pronta",
+          "texto": "A mensagem vem pronta"
+        },
+        {
+          "em": "21:aperta",
+          "texto": "Você só aperta enviar"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "22",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "22:toque",
+            "enviar": "22:avisado"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "24",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "25:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "26"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "24:manda",
+      "ate": "25:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "25:monta",
+      "ate": "25:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

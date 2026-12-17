@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Faltas",
+      "quadros": [
+        { "tipo": "dor", "titulo": "Cliente marcou pro fim da tarde e não apareceu. Cadeira vazia.", "destaque": "Cadeira vazia", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "No Fio, a lista de amanhã chega às 18h e a mensagem já vem pronta.", "destaque": "mensagem já vem pronta", "tela": { "nome": "lembretes" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Hoje à noite você já lembra os de amanhã.", "destaque": "lembra os de amanhã" }
+      ]
+    }
+  ]
+}

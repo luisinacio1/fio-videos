@@ -1,0 +1,414 @@
+{
+  "id": "2026-12-17-13h-taxa-de-ocupacao",
+  "tipo": "conceito",
+  "tema": "taxa-de-ocupacao",
+  "titulo": "O que é taxa de ocupação da agenda",
+  "legenda": "Sua agenda está cheia ou só parece? 💈\n\nTaxa de ocupação é quanto da agenda está preenchido com clientes, comparado com todos os horários disponíveis. Exemplo: são dez horários no dia e seis têm cliente. Se a agenda vive meio vazia, sobram horários; se vive lotada, o cliente não encontra vaga. O truque é olhar isso por dia da semana: assim você vê onde sobra e onde falta horário.\n\nSalva pra olhar a sua agenda com outros olhos.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual dia da semana da sua agenda é o mais vazio? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Sua agenda está cheia ou só parece?"
+    },
+    {
+      "texto": "Tem um número que responde isso."
+    },
+    {
+      "texto": "Esse número se chama taxa de ocupação."
+    },
+    {
+      "texto": "Vou explicar rapidinho, em português de barbeiro."
+    },
+    {
+      "texto": "Taxa de ocupação é quanto da agenda está preenchido com clientes."
+    },
+    {
+      "texto": "Comparado com todos os horários que você tem disponíveis."
+    },
+    {
+      "texto": "Exemplo: são dez horários no dia, e seis têm cliente."
+    },
+    {
+      "texto": "Então seis em cada dez horários estão ocupados."
+    },
+    {
+      "texto": "Com essa conta você vê se a agenda está cheia, ou só parece."
+    },
+    {
+      "texto": "Se a agenda vive meio vazia, sobram horários."
+    },
+    {
+      "texto": "Se vive lotada, o cliente não encontra vaga."
+    },
+    {
+      "texto": "Os dois lados são um problema."
+    },
+    {
+      "texto": "E tem um truque: olhe isso por dia da semana."
+    },
+    {
+      "texto": "Assim você descobre onde sobra e onde falta horário."
+    },
+    {
+      "texto": "Talvez a terça esteja meio vazia e a sexta, lotada."
+    },
+    {
+      "texto": "Aí você sabe onde precisa de mais cliente e onde precisa de mais cuidado."
+    },
+    {
+      "texto": "Resumindo: ocupação é o quanto do seu dia está preenchido."
+    },
+    {
+      "texto": "Pra ver onde sobra horário, você precisa enxergar o dia inteiro."
+    },
+    {
+      "texto": "E no caderno, essa conta fica difícil de fazer."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro que trabalha sozinho ou em barbearia pequena."
+    },
+    {
+      "texto": "O cliente abre o seu link e escolhe o serviço."
+    },
+    {
+      "texto": "Só aparecem os horários livres, e ele confirma."
+    },
+    {
+      "texto": "Na sua agenda, o dia e a semana aparecem juntos, hora por hora."
+    },
+    {
+      "texto": "Dá pra ver o que cabe antes de responder qualquer mensagem."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O seu dia inteiro à vista."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual dia da semana da sua agenda é o mais vazio? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "ocupação",
+    "agenda",
+    "horários",
+    "lotada",
+    "terça",
+    "caderno"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "1:cheia",
+          "boca": "aberta",
+          "olhar": "frente"
+        },
+        {
+          "em": "1:parece",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Taxa de",
+        "ocupação."
+      ],
+      "destaque": [
+        "ocupação."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "compara",
+      "de": "5",
+      "esquerda": {
+        "titulo": "Horários",
+        "itens": [
+          "Todos os do dia"
+        ]
+      },
+      "direita": {
+        "titulo": "Com cliente",
+        "itens": [
+          "Os preenchidos"
+        ]
+      },
+      "revela": [
+        "5:agenda",
+        "6:todos"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "7",
+      "linhas": [
+        "horários ocupados",
+        "no dia."
+      ],
+      "destaque": [
+        "ocupados"
+      ],
+      "fundo": "escuro",
+      "numero": {
+        "de": 0,
+        "ate": 6,
+        "sufixo": " de 10",
+        "em": "7:seis"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "9",
+      "personagem": "juninho",
+      "pensamento": {
+        "em": "9:cheia",
+        "rotulo": "Agenda",
+        "titulo": "Cheia",
+        "texto": "ou só parece?"
+      },
+      "reacoes": [
+        {
+          "em": "9:parece",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "10",
+      "esquerda": {
+        "titulo": "Meio vazia",
+        "itens": [
+          "Sobram horários"
+        ]
+      },
+      "direita": {
+        "titulo": "Lotada",
+        "itens": [
+          "Cliente sem vaga"
+        ]
+      },
+      "revela": [
+        "10:sobram",
+        "11:vaga"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "12:problema",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "13",
+      "titulo": "Olhe por dia",
+      "passos": [
+        {
+          "em": "13:dia",
+          "texto": "Cada dia da semana"
+        },
+        {
+          "em": "14:sobra",
+          "texto": "Onde sobra horário"
+        },
+        {
+          "em": "14:falta",
+          "texto": "Onde falta horário"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "15",
+      "esquerda": {
+        "titulo": "Terça",
+        "itens": [
+          "Meio vazia"
+        ]
+      },
+      "direita": {
+        "titulo": "Sexta",
+        "itens": [
+          "Lotada"
+        ]
+      },
+      "revela": [
+        "15:terça",
+        "15:sexta"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "16",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "16:precisa",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "Ocupação:",
+        "o quanto do dia",
+        "está preenchido."
+      ],
+      "destaque": [
+        "preenchido."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "18:enxergar",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "19",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "19:caderno",
+        "rotulo": "Caderno",
+        "titulo": "Conta difícil",
+        "texto": "de fazer"
+      },
+      "reacoes": [
+        {
+          "em": "19:difícil",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Matheus Lima",
+        "hora": "14:20",
+        "toques": {
+          "servico": "21:escolhe",
+          "dia": "22:horários",
+          "horario": "22:livres",
+          "confirmar": "22:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:link",
+          "texto": "Cliente abre o seu link"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres"
+        },
+        {
+          "em": "22:confirma",
+          "texto": "Confirma sem te chamar"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "entrada": "subir",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Davi Souza",
+            "servico": "Barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "Seu Carlos",
+            "servico": "Corte + barba"
+          }
+        ],
+        "destaque": {
+          "nome": "Davi Souza",
+          "em": "23:semana"
+        }
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

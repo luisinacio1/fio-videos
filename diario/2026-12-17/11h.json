@@ -1,0 +1,383 @@
+{
+  "id": "2026-12-17-11h-the-rachel-o-corte-de-friends",
+  "tipo": "atracao-2d",
+  "tema": "the-rachel-o-corte-de-friends",
+  "titulo": "The Rachel: o corte de Friends que milhões de mulheres pediram",
+  "legenda": "Milhões pediram esse corte. A atriz odiava. 💈\n\nO \"The Rachel\" foi criado pelo cabeleireiro Chris McMillan. Jennifer Aniston usou o corte pela primeira vez num episódio da primeira temporada de Friends, exibido em abril de 1995. O visual tinha camadas picotadas, mechas loiras e cabelo escovado, com as pontas logo acima da clavícula, e pedia secador e escova redonda. Segundo o verbete, a Hairdressers Journal International estimou que pelo menos 11 milhões de mulheres copiaram o corte. Só que a Aniston já disse várias vezes que não gosta dele, e chegou a falar que preferia raspar a cabeça a usá-lo de novo.\n\nFonte: verbete \"The Rachel\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual corte você já pediu por causa de um famoso? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Milhões pediram esse corte. A atriz odiava."
+    },
+    {
+      "texto": "Sabe o cabelo da Rachel, da série Friends?"
+    },
+    {
+      "texto": "Ele virou pedido de salão no mundo todo."
+    },
+    {
+      "texto": "Bora ver como isso começou."
+    },
+    {
+      "texto": "O corte se chama The Rachel."
+    },
+    {
+      "texto": "Quem criou foi o cabeleireiro Chris McMillan."
+    },
+    {
+      "texto": "Jennifer Aniston usou pela primeira vez em abril de 1995."
+    },
+    {
+      "texto": "Foi num episódio da primeira temporada de Friends."
+    },
+    {
+      "texto": "O visual tinha camadas picotadas e mechas loiras."
+    },
+    {
+      "texto": "O cabelo era escovado, com as pontas logo acima da clavícula."
+    },
+    {
+      "texto": "E dava trabalho: pra marcar as camadas, só com secador e escova redonda."
+    },
+    {
+      "texto": "Só que o corte virou febre."
+    },
+    {
+      "texto": "A revista Hairdressers Journal International fez uma estimativa."
+    },
+    {
+      "texto": "Pelo menos onze milhões de mulheres copiaram o corte."
+    },
+    {
+      "texto": "Onze milhões de mulheres pedindo a mesma coisa no salão."
+    },
+    {
+      "texto": "E a dona do cabelo? Não gostava nada."
+    },
+    {
+      "texto": "Jennifer Aniston já disse várias vezes que não gosta do corte."
+    },
+    {
+      "texto": "Chegou a falar que preferia raspar a cabeça a usá-lo de novo."
+    },
+    {
+      "texto": "O corte mais pedido do mundo, e a própria atriz torcendo o nariz."
+    },
+    {
+      "texto": "Quando um corte vira moda, todo mundo pede o mesmo, e a agenda aperta."
+    },
+    {
+      "texto": "Cliente que marcou e esqueceu deixa a cadeira vazia."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro que trabalha sozinho ou em barbearia pequena."
+    },
+    {
+      "texto": "Às seis da tarde, ele avisa quantos clientes lembrar amanhã."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp."
+    },
+    {
+      "texto": "Um toque por cliente, e quem já foi avisado fica marcado."
+    },
+    {
+      "texto": "O cliente que não puder vir remarca pelo link, e você recebe o aviso."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A mensagem pronta, na véspera."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual corte você já pediu por causa de um famoso? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Rachel",
+    "Friends",
+    "camadas",
+    "clavícula",
+    "milhões",
+    "raspar"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "sala",
+      "de": "1",
+      "personagem": "bia",
+      "reacoes": [
+        {
+          "em": "1:Milhões",
+          "boca": "aberta",
+          "olhar": "frente"
+        },
+        {
+          "em": "1:odiava",
+          "boca": "torta",
+          "olhar": "lado",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "O corte que",
+        "todo mundo pediu."
+      ],
+      "destaque": [
+        "todo"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "5",
+      "marcos": [
+        {
+          "em": "5:Rachel",
+          "ano": "The Rachel",
+          "texto": "Criado por Chris McMillan",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "7:abril",
+          "ano": "Abr 1995",
+          "texto": "Aniston usa o corte em Friends",
+          "objeto": "pente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "9",
+      "titulo": "O visual",
+      "passos": [
+        {
+          "em": "9",
+          "texto": "Camadas picotadas"
+        },
+        {
+          "em": "9:mechas",
+          "texto": "Mechas loiras"
+        },
+        {
+          "em": "10:escovado",
+          "texto": "Pontas acima da clavícula"
+        },
+        {
+          "em": "11:secador",
+          "texto": "Secador e escova redonda"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "O corte virou",
+        "febre."
+      ],
+      "destaque": [
+        "febre."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "13",
+      "barbeiro": "juninho",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "13:estimativa",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "mulheres copiaram",
+        "o corte."
+      ],
+      "destaque": [
+        "copiaram"
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 11,
+        "prefixo": "+",
+        "sufixo": " milhões",
+        "em": "14:onze"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "16",
+      "personagem": "bia",
+      "reacoes": [
+        {
+          "em": "16:Não",
+          "boca": "torta",
+          "olhar": "lado",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "17",
+      "esquerda": {
+        "titulo": "Milhões",
+        "itens": [
+          "Pediram o corte"
+        ]
+      },
+      "direita": {
+        "titulo": "Aniston",
+        "itens": [
+          "Não gosta dele"
+        ]
+      },
+      "revela": [
+        "17:Aniston",
+        "18:raspar"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Mais pedido.",
+        "Menos amado."
+      ],
+      "destaque": [
+        "amado."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "mensagens": [
+        {
+          "em": "20:agenda",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        }
+      ],
+      "reacoes": [
+        {
+          "em": "20:aperta",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "21",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "21:vazia",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "23:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      },
+      "frases": [
+        {
+          "em": "23:quantos",
+          "texto": "Às 18h, quem lembrar amanhã"
+        },
+        {
+          "em": "24:pronta",
+          "texto": "A mensagem vem pronta"
+        },
+        {
+          "em": "24:aperta",
+          "texto": "Você só aperta enviar"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:toque",
+            "enviar": "25:avisado"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "27",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "28:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "29"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "27:manda",
+      "ate": "28:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "28:monta",
+      "ate": "28:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

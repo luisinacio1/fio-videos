@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-17-carrossel-cadastro-cliente-gosto-de-cada-um",
+  "tema": "cadastro-cliente-gosto-de-cada-um",
+  "rotulo": "Clientes",
+  "legenda": "Você sabe o que cada cliente pede?\n\nO Sebrae Paraná recomenda manter o cadastro dos clientes atualizado para identificar serviços, produtos e preferências de cada um, e manter os clientes aquecidos, falando com eles por WhatsApp e Instagram. Quem anota o corte de cada cliente não pergunta toda vez, e o cliente sente que é conhecido.\n\nFontes: artigos do Sebrae Paraná sobre negócio na beleza e administração de salão.\n\nSalve pra lembrar e mande pra outro barbeiro.\n\nLink na bio pra testar 7 dias grátis.\n\nVocê lembra o corte dos últimos clientes que atendeu?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Você sabe o que cada cliente pede?", "curiosidade": "Quem anota não pergunta toda vez.", "ilustracao": { "personagem": "juninho" } },
+    { "tipo": "texto", "titulo": "O que o Sebrae recomenda", "paragrafos": ["Manter o cadastro dos clientes atualizado, para identificar serviços, produtos e preferências de cada um.", "E manter os clientes aquecidos, falando com eles por WhatsApp e Instagram."], "puxada": "Mas como isso vira rotina?", "fonte": "Sebrae Paraná" },
+    { "tipo": "texto", "titulo": "Na sua barbearia, anotar é carinho", "paragrafos": ["Quem anota o corte de cada cliente não pergunta toda vez.", "E o cliente sente que é conhecido."], "puxada": "O que anotar, então?" },
+    { "tipo": "lista", "titulo": "4 coisas pra anotar de cada cliente", "itens": [
+      { "termo": "Corte", "texto": "anote o corte e o serviço de cada um." },
+      { "termo": "Contato", "texto": "guarde nome e telefone num lugar só." },
+      { "termo": "Sumiu", "texto": "chame quem sumiu." },
+      { "termo": "Opinião", "texto": "pergunte o que ele achou." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "texto", "titulo": "Não espere o cliente vir até você", "paragrafos": ["Outro texto do Sebrae Paraná diz: não espere que o cliente venha até você.", "Um recado no WhatsApp pode trazer de volta quem só esqueceu de marcar."], "puxada": "E onde guardar tudo isso?", "fonte": "Sebrae Paraná" },
+    { "tipo": "tela", "tela": { "nome": "lembretes" }, "frase": "No Fio, a lista de amanhã chega com o aviso, e a mensagem vai pronta no WhatsApp." },
+    { "tipo": "fecho", "frase": "Cliente conhecido volta. O Fio ajuda a lembrar de cada um." }
+  ]
+}

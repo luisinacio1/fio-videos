@@ -1,0 +1,340 @@
+{
+  "id": "2026-12-17-08h-nome-mullet",
+  "tipo": "curiosidade",
+  "tema": "nome-mullet",
+  "titulo": "Quem popularizou o nome mullet",
+  "legenda": "Uma música popularizou o nome mullet. 💈\n\nO corte curto na frente e comprido atrás é antigo: segundo Suetônio, o imperador romano Tibério usava o cabelo mais comprido atrás. Já o nome é bem mais novo. Em 1994, os Beastie Boys usaram \"mullet\" como xingamento na música \"Mullet Head\". Segundo o dicionário Oxford, eles com certeza popularizaram o nome, e parece que foram eles que o criaram. Nos anos 1980, o corte já estava por toda parte nos Estados Unidos, no Reino Unido e na Austrália.\n\nFonte: verbete \"Mullet (haircut)\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já usou mullet, ou teria coragem? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Uma música popularizou o nome mullet."
+    },
+    {
+      "texto": "Aquele corte curto na frente e comprido atrás."
+    },
+    {
+      "texto": "Todo mundo conhece, mas o nome é mais novo do que parece."
+    },
+    {
+      "texto": "Porque o corte, em si, é bem antigo."
+    },
+    {
+      "texto": "Segundo Suetônio, o imperador romano Tibério usava o cabelo mais comprido atrás."
+    },
+    {
+      "texto": "Isso lá na Roma antiga. O corte existe há muito tempo, mas o nome não."
+    },
+    {
+      "texto": "O nome apareceu em 1994, numa música dos Beastie Boys."
+    },
+    {
+      "texto": "A música se chama Mullet Head."
+    },
+    {
+      "texto": "E eles usaram a palavra como xingamento."
+    },
+    {
+      "texto": "Segundo o dicionário Oxford, eles com certeza popularizaram o nome."
+    },
+    {
+      "texto": "E parece que foram eles mesmos que criaram a palavra."
+    },
+    {
+      "texto": "Ou seja: um xingamento de música virou o nome oficial do corte."
+    },
+    {
+      "texto": "Enquanto isso, nos anos 1980, o corte estava por toda parte."
+    },
+    {
+      "texto": "Nos Estados Unidos, no Reino Unido e na Austrália."
+    },
+    {
+      "texto": "Primeiro veio a moda, e só depois veio o nome."
+    },
+    {
+      "texto": "Uma música deu nome a um corte que já era antigo."
+    },
+    {
+      "texto": "A moda vai e volta, e o cliente também."
+    },
+    {
+      "texto": "Quando ele lembra de voltar, precisa de um jeito fácil de marcar."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro que trabalha sozinho ou em barbearia pequena."
+    },
+    {
+      "texto": "O cliente abre o seu link e escolhe o serviço."
+    },
+    {
+      "texto": "Só aparecem os horários livres, e ele confirma."
+    },
+    {
+      "texto": "Não vai poder ir? Ele cancela ou remarca pelo mesmo link."
+    },
+    {
+      "texto": "Você recebe o aviso na hora, e o horário volta a ficar livre."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O horário fácil de marcar."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você já usou mullet, ou teria coragem? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "mullet",
+    "Tibério",
+    "Beastie",
+    "xingamento",
+    "Oxford",
+    "link"
+  ],
+  "ponte": "17",
+  "fio": "19",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:música",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "2:comprido",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "O nome é mais novo",
+        "que o corte."
+      ],
+      "destaque": [
+        "nome"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "5",
+      "marcos": [
+        {
+          "em": "5:Suetônio",
+          "ano": "Roma antiga",
+          "texto": "Tibério: cabelo mais comprido atrás",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "7:nome",
+          "ano": "1994",
+          "texto": "Beastie Boys: Mullet Head",
+          "objeto": "pente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "9:xingamento",
+          "boca": "torta",
+          "olhar": "lado",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "10",
+      "esquerda": {
+        "titulo": "O corte",
+        "itens": [
+          "Já existia em Roma"
+        ]
+      },
+      "direita": {
+        "titulo": "O nome",
+        "itens": [
+          "Veio na música"
+        ]
+      },
+      "revela": [
+        "10:Oxford",
+        "11:criaram"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "Xingamento",
+        "virou nome."
+      ],
+      "destaque": [
+        "nome."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "13",
+      "marcos": [
+        {
+          "em": "13:anos",
+          "ano": "Anos 1980",
+          "texto": "O corte está por toda parte",
+          "objeto": "maquina"
+        },
+        {
+          "em": "14:Austrália",
+          "ano": "Países",
+          "texto": "EUA, Reino Unido e Austrália",
+          "objeto": "navalha"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "15",
+      "linhas": [
+        "Primeiro a moda.",
+        "Depois o nome."
+      ],
+      "destaque": [
+        "moda."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "16",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "16:antigo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "17",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "18:lembra",
+        "rotulo": "Moda",
+        "titulo": "Vai e volta",
+        "texto": "e o cliente também"
+      },
+      "reacoes": [
+        {
+          "em": "18:marcar",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "19",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Matheus Lima",
+        "hora": "14:20",
+        "toques": {
+          "servico": "20:escolhe",
+          "dia": "21:horários",
+          "horario": "21:livres",
+          "confirmar": "21:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:link",
+          "texto": "Cliente abre o seu link"
+        },
+        {
+          "em": "21:livres",
+          "texto": "Só os horários livres"
+        },
+        {
+          "em": "21:confirma",
+          "texto": "Confirma sem te chamar"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "22",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "09:12",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "22:remarca",
+            "tipo": "cancelado",
+            "nome": "Matheus Lima",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "24",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "25:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "26"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "24:manda",
+      "ate": "25:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "25:monta",
+      "ate": "25:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

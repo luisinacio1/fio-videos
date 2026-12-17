@@ -1,0 +1,397 @@
+{
+  "id": "2026-12-17-10h-marque-a-volta-antes-de-sair",
+  "tipo": "dica",
+  "tema": "marque-a-volta-antes-de-sair",
+  "titulo": "Marque a próxima ida antes de levantar da cadeira",
+  "legenda": "Levantou da cadeira? Marque a volta agora. ✂️\n\nSão 3 motivos pra marcar a próxima ida antes de sair:\n\n1. O corte ainda está novo, e você já sabe de quanto em quanto tempo gosta de cortar.\n2. Quem deixa pra depois costuma descobrir que os horários bons da semana já foram.\n3. Marcar na hora tira da cabeça uma tarefa que sempre fica pra amanhã.\n\nA data ainda não está certa? Marque assim mesmo: dá pra remarcar depois.\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê marca a volta antes de sair, ou deixa pra depois? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Levantou da cadeira? Marque a volta agora."
+    },
+    {
+      "texto": "Parece detalhe, mas ajuda muito o seu próximo corte."
+    },
+    {
+      "texto": "Salva esse vídeo e usa na próxima vez."
+    },
+    {
+      "texto": "São três motivos pra marcar antes de sair."
+    },
+    {
+      "texto": "Primeiro: o corte ainda está novo."
+    },
+    {
+      "texto": "Na hora de pagar, você já sabe de quanto em quanto tempo gosta de cortar."
+    },
+    {
+      "texto": "Então a data é fácil de escolher."
+    },
+    {
+      "texto": "Segundo: os horários bons somem."
+    },
+    {
+      "texto": "Quem deixa pra depois costuma descobrir que os melhores da semana já foram."
+    },
+    {
+      "texto": "Aí sobra só o horário que ninguém queria."
+    },
+    {
+      "texto": "Terceiro: sai uma tarefa da sua cabeça."
+    },
+    {
+      "texto": "Marcar a volta na hora tira aquela tarefa que sempre fica pra amanhã."
+    },
+    {
+      "texto": "E se a data ainda não estiver certa?"
+    },
+    {
+      "texto": "Marque assim mesmo. Dá pra remarcar depois."
+    },
+    {
+      "texto": "Uma data aproximada vale mais do que nenhuma."
+    },
+    {
+      "texto": "É melhor remarcar uma data do que esquecer de marcar."
+    },
+    {
+      "texto": "Recapitulando: o corte novo, os horários bons e a tarefa a menos."
+    },
+    {
+      "texto": "Marcou antes de sair, o próximo corte já está garantido."
+    },
+    {
+      "texto": "Só que o cliente sai da cadeira e esquece de voltar."
+    },
+    {
+      "texto": "E a cadeira fica vazia semanas depois."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro que trabalha sozinho ou em barbearia pequena."
+    },
+    {
+      "texto": "O cliente abre o seu link e escolhe o serviço."
+    },
+    {
+      "texto": "Só aparecem os horários livres, e ele confirma."
+    },
+    {
+      "texto": "Não vai poder ir? Ele cancela ou remarca pelo mesmo link."
+    },
+    {
+      "texto": "Você recebe o aviso na hora, e o horário volta a ficar livre."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A volta marcada antes de sair."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você marca a volta antes de sair, ou deixa pra depois? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "volta",
+    "novo",
+    "horários",
+    "tarefa",
+    "remarcar",
+    "cadeira"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:Levantou",
+          "boca": "aberta",
+          "olhar": "frente"
+        },
+        {
+          "em": "1:volta",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Salva esse vídeo."
+      ],
+      "destaque": [
+        "Salva"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "Motivos pra marcar",
+        "antes de sair."
+      ],
+      "destaque": [
+        "antes"
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 3,
+        "em": "4:três"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "5",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "5:novo",
+        "rotulo": "Corte novo",
+        "titulo": "Já sei",
+        "texto": "quando volto"
+      },
+      "reacoes": [
+        {
+          "em": "6:sabe",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "8",
+      "linhas": [
+        "Os horários bons",
+        "somem."
+      ],
+      "destaque": [
+        "somem."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "9:Quem",
+          "boca": "torta",
+          "olhar": "lado"
+        },
+        {
+          "em": "10:sobra",
+          "boca": "torta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "11",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "11:tarefa",
+        "rotulo": "Tarefa",
+        "titulo": "Pra amanhã",
+        "texto": "sempre fica pra depois"
+      },
+      "reacoes": [
+        {
+          "em": "12:amanhã",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "Data incerta?",
+        "Marque assim mesmo."
+      ],
+      "destaque": [
+        "Marque"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "15",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "15:aproximada",
+        "rotulo": "Data",
+        "titulo": "Aproximada",
+        "texto": "vale mais que nenhuma"
+      },
+      "reacoes": [
+        {
+          "em": "16:esquecer",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "17",
+      "titulo": "Antes de sair",
+      "passos": [
+        {
+          "em": "17:novo",
+          "texto": "O corte ainda está novo"
+        },
+        {
+          "em": "17:horários",
+          "texto": "Os horários bons ficam seus"
+        },
+        {
+          "em": "17:tarefa",
+          "texto": "Uma tarefa a menos"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "18:garantido",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "19",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "19:esquece",
+        "rotulo": "Esqueci",
+        "titulo": "De voltar",
+        "texto": "e agora?"
+      },
+      "reacoes": [
+        {
+          "em": "19:esquece",
+          "boca": "aberta",
+          "olhar": "lado",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "20:vazia",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Matheus Lima",
+        "hora": "14:20",
+        "toques": {
+          "servico": "22:escolhe",
+          "dia": "23:horários",
+          "horario": "23:livres",
+          "confirmar": "23:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:link",
+          "texto": "Cliente abre o seu link"
+        },
+        {
+          "em": "23:livres",
+          "texto": "Só os horários livres"
+        },
+        {
+          "em": "23:confirma",
+          "texto": "Confirma sem te chamar"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "09:12",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:remarca",
+            "tipo": "cancelado",
+            "nome": "Matheus Lima",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}
