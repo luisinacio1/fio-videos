@@ -1,0 +1,459 @@
+{
+  "id": "2026-12-19-16h-combo-corte-e-barba",
+  "tipo": "conceito",
+  "tema": "combo-corte-e-barba",
+  "titulo": "O que é combo na barbearia",
+  "legenda": "Combo: dois serviços, um horário só. 💈\n\nCombo é quando o cliente marca dois serviços juntos, como corte e barba, num horário só. O tempo de um combo é a soma dos serviços, então ele precisa de um horário maior na agenda.\n\nPara o cliente, é uma ida só. Para o barbeiro, é um bloco de tempo sem buracos no meio.\n\nSalva pra usar no próximo combo.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual combo seu cliente mais pede? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Combo: dois serviços, um horário só."
+    },
+    {
+      "texto": "Você já pediu corte e barba juntos?"
+    },
+    {
+      "texto": "Então já fez um combo, e nem sabia o nome."
+    },
+    {
+      "texto": "Bora ver o que é, sem enrolação."
+    },
+    {
+      "texto": "Combo é quando o cliente marca dois serviços juntos."
+    },
+    {
+      "texto": "Como corte e barba, num horário só."
+    },
+    {
+      "texto": "Pro cliente, é uma ida só."
+    },
+    {
+      "texto": "Chega, resolve o cabelo e a barba, e vai embora."
+    },
+    {
+      "texto": "Mas pro barbeiro, tem uma conta importante."
+    },
+    {
+      "texto": "O tempo de um combo é a soma dos serviços."
+    },
+    {
+      "texto": "Pense assim: uma fatia de tempo pro corte, outra pra barba."
+    },
+    {
+      "texto": "As duas fatias ficam coladas, num bloco só."
+    },
+    {
+      "texto": "Por isso o combo precisa de um horário maior na agenda."
+    },
+    {
+      "texto": "Se marcar num horário curto, o próximo cliente fica esperando."
+    },
+    {
+      "texto": "E tem uma vantagem pro barbeiro."
+    },
+    {
+      "texto": "É um bloco de tempo sem buracos no meio."
+    },
+    {
+      "texto": "O cliente vê uma coisa só. O barbeiro vê a soma."
+    },
+    {
+      "texto": "Quanto tempo cada serviço leva? Isso o barbeiro conhece melhor que ninguém."
+    },
+    {
+      "texto": "Resumindo: combo é dois serviços, num horário só, com o tempo somado."
+    },
+    {
+      "texto": "Combo mal marcado vira atraso. O certo é o cliente ver só o horário que cabe."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Corte e barba entram juntos: ele escolhe, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Ninguém te chama no meio do corte."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Seu link avisa que tem horário."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual combo seu cliente mais pede? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "combo",
+    "soma",
+    "horário",
+    "buracos",
+    "agenda",
+    "atraso"
+  ],
+  "ponte": "20",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "1:combo",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "2:juntos",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Corte e barba",
+        "juntos é combo."
+      ],
+      "destaque": [
+        "combo."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "4:ver",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "5",
+      "esquerda": {
+        "titulo": "Separado",
+        "itens": [
+          "Marca o corte",
+          "Marca a barba"
+        ]
+      },
+      "direita": {
+        "titulo": "Combo",
+        "itens": [
+          "Corte e barba juntos",
+          "Um horário só"
+        ]
+      },
+      "vencedor": "direita",
+      "revela": [
+        "5:Combo",
+        "5:cliente",
+        "6:barba",
+        "6:horário"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "7",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "7:ida",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "8",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "8:embora",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "9",
+      "linhas": [
+        "Pro barbeiro,",
+        "tem uma conta."
+      ],
+      "destaque": [
+        "conta."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "10",
+      "titulo": "A soma do combo",
+      "passos": [
+        {
+          "em": "10",
+          "texto": "Tempo do corte"
+        },
+        {
+          "em": "11:corte",
+          "texto": "Mais o tempo da barba"
+        },
+        {
+          "em": "11:barba",
+          "texto": "É o tempo do combo"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "12:coladas",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "Combo pede",
+        "horário maior."
+      ],
+      "destaque": [
+        "maior."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "14",
+      "personagem": "bia",
+      "reacoes": [
+        {
+          "em": "14:esperando",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "15:vantagem",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "16",
+      "esquerda": {
+        "titulo": "Dois horários",
+        "itens": [
+          "Pode sobrar buraco",
+          "Cadeira parada"
+        ]
+      },
+      "direita": {
+        "titulo": "Combo",
+        "itens": [
+          "Bloco sem buracos",
+          "Tempo bem usado"
+        ]
+      },
+      "vencedor": "direita",
+      "revela": [
+        "16:bloco",
+        "16:buracos",
+        "16:tempo",
+        "16:meio"
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "17",
+      "personagem": "carlos",
+      "reacoes": [
+        {
+          "em": "17:soma",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "18:conhece",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Combo:",
+        "dois serviços,",
+        "um horário."
+      ],
+      "destaque": [
+        "horário."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "20",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "20:atraso",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "14:20",
+        "toques": {
+          "servico": "21:agenda",
+          "dia": "22:escolhe",
+          "horario": "22:livres",
+          "confirmar": "22:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:chama",
+          "texto": "Ninguém te chama no meio do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:véspera",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

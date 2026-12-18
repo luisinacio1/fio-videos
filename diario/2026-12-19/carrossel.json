@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-19-carrossel-boca-a-boca-indicacao",
+  "tema": "boca-a-boca-indicacao",
+  "rotulo": "Indicação",
+  "legenda": "Seu cliente indica você pra quem? 💈\n\nNuma pesquisa global da Nielsen, 83% das pessoas disseram confiar total ou parcialmente na indicação de amigos e família. Na mesma pesquisa, 66% disseram confiar em opiniões de consumidores publicadas na internet.\n\nNa barbearia, o cliente satisfeito indica quando alguém pergunta onde ele corta, mas só se for fácil passar o contato. E indicação que vira mensagem com link chega mais rápido que a que vira \"depois te passo o número\".\n\nFonte: pesquisa global da Nielsen sobre confiança na publicidade.\n\nSalve pra lembrar e mande pra outro barbeiro.\n\nLink na bio pra testar 7 dias grátis.\n\nComo foi que seu último cliente novo chegou até você?",
+  "slides": [
+    { "tipo": "capa", "titulo": "83% confiam na indicação de amigos e família", "curiosidade": "Sua melhor propaganda senta na cadeira.", "ilustracao": { "personagem": "rafa" } },
+    { "tipo": "texto", "titulo": "A propaganda que mais convence", "paragrafos": ["Numa pesquisa global da Nielsen, 83% das pessoas disseram confiar total ou parcialmente na indicação de amigos e família.", "Na mesma pesquisa, 66% disseram confiar em opiniões de consumidores publicadas na internet."], "puxada": "E na sua barbearia, isso funciona?", "fonte": "Nielsen, pesquisa global de confiança na publicidade" },
+    { "tipo": "texto", "titulo": "Na sua barbearia, indicação tem contexto", "paragrafos": ["Cliente satisfeito indica quando alguém pergunta onde ele corta.", "Mas só indica se for fácil passar o seu contato."], "puxada": "O que fazer pra facilitar?" },
+    { "tipo": "lista", "titulo": "4 jeitos de ganhar indicação", "itens": [
+      { "termo": "Pergunte", "texto": "descubra como o cliente novo chegou até você." },
+      { "termo": "Agradeça", "texto": "agradeça quem indicou." },
+      { "termo": "Facilite", "texto": "deixe o seu contato fácil de passar." },
+      { "termo": "Cumpra", "texto": "entregue o que o amigo prometeu." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "compara", "titulo": "Como a indicação chega até você?", "a": { "rotulo": "Passo depois", "linhas": ["Vira \"depois te passo o número\"", "Chega mais devagar"] }, "b": { "rotulo": "Com link", "linhas": ["Vira mensagem com link", "Chega mais rápido"] }, "puxada": "E como o link entra nisso?" },
+    { "tipo": "tela", "tela": { "nome": "link" }, "frase": "No Fio, o amigo recebe o link, vê só os horários livres e marca sozinho." },
+    { "tipo": "fecho", "frase": "Quem indica quer facilidade. O link do Fio leva o amigo direto pro horário." }
+  ]
+}

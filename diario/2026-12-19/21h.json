@@ -1,0 +1,459 @@
+{
+  "id": "2026-12-19-21h-burma-shave-placas-na-estrada",
+  "tipo": "curiosidade",
+  "tema": "burma-shave-placas-na-estrada",
+  "titulo": "Burma-Shave: o creme de barbear que vendia com placas de estrada",
+  "legenda": "Placas de estrada vendiam creme de barbear. 💈\n\nO Burma-Shave foi lançado em 1925 pela empresa Burma-Vita, de Minneapolis, nos Estados Unidos. As placas de estrada apareceram pela primeira vez em 1926, perto de Lakeville, em Minnesota.\n\nEm geral, eram seis placas pequenas seguidas, com uma rima, para quem passava de carro ler em sequência. A última placa quase sempre era só o nome do produto. Segundo o verbete, as placas foram uma peça central da propaganda da marca até 1963.\n\nFonte: verbete \"Burma-Shave\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQue propaganda antiga você ainda lembra? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Placas de estrada vendiam creme de barbear."
+    },
+    {
+      "texto": "Em geral, seis placas, uma rima e o nome do produto no fim."
+    },
+    {
+      "texto": "Era propaganda lida do carro, placa por placa."
+    },
+    {
+      "texto": "Bora ver como isso começou."
+    },
+    {
+      "texto": "O creme de barbear Burma-Shave foi lançado em mil novecentos e vinte e cinco."
+    },
+    {
+      "texto": "A empresa era a Burma-Vita, de Minneapolis, nos Estados Unidos."
+    },
+    {
+      "texto": "As placas de estrada apareceram pela primeira vez no ano seguinte."
+    },
+    {
+      "texto": "Foi perto de Lakeville, em Minnesota."
+    },
+    {
+      "texto": "Eram placas pequenas, uma depois da outra."
+    },
+    {
+      "texto": "Em geral, seis placas seguidas."
+    },
+    {
+      "texto": "Juntas, formavam uma rima."
+    },
+    {
+      "texto": "Quem passava de carro lia em sequência."
+    },
+    {
+      "texto": "Imagina a cena: você dirige, vê uma placa, e quer ler a próxima."
+    },
+    {
+      "texto": "É quase uma historinha contada em pedaços, e cada placa é uma linha da rima."
+    },
+    {
+      "texto": "E a última placa? Quase sempre era só o nome do produto."
+    },
+    {
+      "texto": "Ou seja: a rima prendia a atenção, e o nome vinha por último."
+    },
+    {
+      "texto": "As placas foram peça central da propaganda da marca até 1963, segundo o verbete."
+    },
+    {
+      "texto": "Uma rima de estrada que vendeu creme de barbear por muito tempo."
+    },
+    {
+      "texto": "A placa da estrada avisava de longe."
+    },
+    {
+      "texto": "Hoje o aviso do barbeiro é o link na bio: o cliente abre e marca sozinho."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Ninguém te chama no meio do corte."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Seu link avisa de longe."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Que propaganda antiga você ainda lembra? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Burma-Shave",
+    "placas",
+    "rima",
+    "estrada",
+    "Lakeville",
+    "link"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "sala",
+      "de": "1",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "1:estrada",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "2",
+      "titulo": "A estrada do creme",
+      "passos": [
+        {
+          "em": "2",
+          "texto": "Seis placas seguidas"
+        },
+        {
+          "em": "2:rima",
+          "texto": "Uma rima"
+        },
+        {
+          "em": "2:nome",
+          "texto": "O nome no fim"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "3",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "3:carro",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "4:começou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "5",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "1925",
+      "reacoes": [
+        {
+          "em": "5:creme",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "6",
+      "linhas": [
+        "Burma-Vita,",
+        "de Minneapolis."
+      ],
+      "destaque": [
+        "Minneapolis."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "7",
+      "marcos": [
+        {
+          "em": "7:placas",
+          "ano": "1925",
+          "texto": "Lançamento do creme"
+        },
+        {
+          "em": "7:primeira",
+          "ano": "1926",
+          "texto": "As primeiras placas"
+        },
+        {
+          "em": "8:Lakeville",
+          "ano": "Minnesota",
+          "texto": "Perto de Lakeville"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "9",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "9:pequenas",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "10",
+      "linhas": [
+        "Seis placas",
+        "seguidas."
+      ],
+      "destaque": [
+        "Seis"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "11",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "11:rima",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "12",
+      "personagem": "carlos",
+      "reacoes": [
+        {
+          "em": "12:carro",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "13",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "13:próxima",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "Cada placa:",
+        "uma linha da rima."
+      ],
+      "destaque": [
+        "rima."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "15",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "15:última",
+        "rotulo": "A última placa",
+        "titulo": "Só o nome",
+        "texto": "do produto"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "barbearia",
+      "de": "16",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "16:prendia",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "17",
+      "marcos": [
+        {
+          "em": "17:peça",
+          "ano": "1926",
+          "texto": "Placas na estrada"
+        },
+        {
+          "em": "17:marca",
+          "ano": "1963",
+          "texto": "Fim da peça central"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "18",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "18:vendeu",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "19:longe",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "20",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "20:link",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Matheus Lima",
+        "hora": "21:30",
+        "toques": {
+          "servico": "21:agenda",
+          "dia": "22:escolhe",
+          "horario": "22:livres",
+          "confirmar": "22:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:chama",
+          "texto": "Ninguém te chama no meio do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:véspera",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

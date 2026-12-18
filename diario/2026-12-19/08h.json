@@ -1,0 +1,470 @@
+{
+  "id": "2026-12-19-08h-mensalista",
+  "tipo": "conceito",
+  "tema": "mensalista",
+  "titulo": "O que é cliente mensalista na barbearia",
+  "legenda": "Mensalista: o cliente que se compromete com o mês. 💈\n\nMensalista é o cliente que paga um valor por mês e tem direito a uma quantidade de serviços combinada. O que entra no pacote, só o corte ou corte e barba, os dois combinam antes.\n\nE combinar logo os dias das idas evita que o mês acabe com serviços sem usar.\n\nSalva pra usar no próximo pacote.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já fechou pacote com algum cliente? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Mensalista: o cliente que se compromete com o mês."
+    },
+    {
+      "texto": "Você já ouviu esse nome na barbearia?"
+    },
+    {
+      "texto": "Parece complicado, mas é bem simples."
+    },
+    {
+      "texto": "Bora ver o que é, sem enrolação."
+    },
+    {
+      "texto": "Mensalista é o cliente que paga um valor por mês."
+    },
+    {
+      "texto": "E, em troca, tem direito a uma quantidade de serviços combinada."
+    },
+    {
+      "texto": "Ou seja: é um pacote, fechado entre o barbeiro e o cliente."
+    },
+    {
+      "texto": "É parecido com um pacote de aulas: você paga o mês e usa o que foi combinado."
+    },
+    {
+      "texto": "Mas o que entra nesse pacote?"
+    },
+    {
+      "texto": "Isso os dois combinam antes."
+    },
+    {
+      "texto": "Pode ser só o corte. Ou corte e barba."
+    },
+    {
+      "texto": "Combinado antes, ninguém leva susto no fim do mês."
+    },
+    {
+      "texto": "Agora vem a parte que muita gente esquece."
+    },
+    {
+      "texto": "Se os dias ficam soltos, o mês passa e sobra serviço."
+    },
+    {
+      "texto": "Combinando logo os dias das idas, isso não acontece."
+    },
+    {
+      "texto": "Cada ida já nasce com dia e hora. Ninguém precisa lembrar de cabeça."
+    },
+    {
+      "texto": "Pacote é bom pros dois lados: o cliente sabe o que tem, e o barbeiro sabe quem vem."
+    },
+    {
+      "texto": "Resumindo: mensalista é pacote do mês, com serviços combinados e dias marcados."
+    },
+    {
+      "texto": "Pacote só funciona com dia marcado, e cliente esquece até do que pagou."
+    },
+    {
+      "texto": "Aí o horário fica furado, e a cadeira fica vazia."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Ela mostra o seu dia, cada horário do começo ao fim."
+    },
+    {
+      "texto": "Folga ou horário fechado? Você bloqueia, e some do link."
+    },
+    {
+      "texto": "Quando alguém marca, chega o aviso no seu celular."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Cada ida, no dia certo."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você já fechou pacote com algum cliente? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "mensalista",
+    "pacote",
+    "combinado",
+    "dias",
+    "mês",
+    "cadeira"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:cliente",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "2:nome",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Parece complicado.",
+        "É simples."
+      ],
+      "destaque": [
+        "simples."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "4:ver",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "5",
+      "esquerda": {
+        "titulo": "Cliente avulso",
+        "itens": [
+          "Paga a cada ida",
+          "Serviço de cada vez"
+        ]
+      },
+      "direita": {
+        "titulo": "Mensalista",
+        "itens": [
+          "Paga por mês",
+          "Serviços combinados"
+        ]
+      },
+      "vencedor": "direita",
+      "revela": [
+        "5:cliente",
+        "5:paga",
+        "5:mês",
+        "6:serviços"
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "7",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "7:pacote",
+        "rotulo": "Pacote",
+        "titulo": "Fechado antes",
+        "texto": "barbeiro e cliente"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "barbearia",
+      "de": "8",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "8:combinado",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "9",
+      "linhas": [
+        "O que entra",
+        "no pacote?"
+      ],
+      "destaque": [
+        "pacote?"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "10",
+      "personagem": "bia",
+      "reacoes": [
+        {
+          "em": "10:combinam",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "11",
+      "titulo": "No pacote",
+      "passos": [
+        {
+          "em": "11",
+          "texto": "Só o corte"
+        },
+        {
+          "em": "11:barba",
+          "texto": "Ou corte e barba"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "12:susto",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "13",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "13:esquece",
+        "rotulo": "A parte que",
+        "titulo": "muita gente",
+        "texto": "esquece"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "compara",
+      "de": "14",
+      "esquerda": {
+        "titulo": "Dias soltos",
+        "itens": [
+          "O mês passa",
+          "Sobra serviço"
+        ]
+      },
+      "direita": {
+        "titulo": "Dias combinados",
+        "itens": [
+          "Cada ida no seu dia",
+          "Serviço no dia certo"
+        ]
+      },
+      "vencedor": "direita",
+      "revela": [
+        "14:passa",
+        "14:sobra",
+        "15:dias",
+        "15:idas"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16",
+      "linhas": [
+        "Cada ida",
+        "com dia e hora."
+      ],
+      "destaque": [
+        "hora."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "17:dois",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "18",
+      "linhas": [
+        "Mensalista:",
+        "pacote do mês."
+      ],
+      "destaque": [
+        "pacote"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "19",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "19:esquece",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "20:cadeira",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Matheus Lima",
+          "em": "22:dia"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "22:começo",
+          "texto": "Cada horário, do começo ao fim"
+        },
+        {
+          "em": "23:bloqueia",
+          "texto": "Horário fechado some do link"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:06",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:aviso",
+            "tipo": "novo",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino",
+            "quando": "seg 02/11 às 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "id": "2026-12-19-13h-cliente-sem-hora-marcada-sem-bagunca",
+  "tipo": "dica",
+  "tema": "cliente-sem-hora-marcada-sem-bagunca",
+  "titulo": "Cliente sem hora marcada: como atender sem bagunçar o dia",
+  "legenda": "Chegou sem marcar. E agora, barbeiro? ✂️\n\nEncaixar cliente sem hora marcada é normal, mas sem cuidado o dia vira bagunça. São 3 passos:\n\n1. Antes de aceitar, olhe a agenda e veja se cabe entre dois horários já marcados.\n2. Diga com clareza quanto tempo ele vai esperar, ou ofereça um horário marcado para outro momento.\n3. Quem já tem hora marcada tem prioridade: encaixar alguém não pode atrasar o próximo.\n\nSalva pra usar no próximo encaixe.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQuantos encaixes você faz por dia? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Chegou sem marcar. E agora, barbeiro?"
+    },
+    {
+      "texto": "Todo barbeiro já passou por isso."
+    },
+    {
+      "texto": "Se atender no impulso, o dia vira bagunça."
+    },
+    {
+      "texto": "São três passos pra encaixar sem confusão."
+    },
+    {
+      "texto": "Passo um: antes de aceitar, olhe a agenda."
+    },
+    {
+      "texto": "Veja se cabe entre dois horários já marcados."
+    },
+    {
+      "texto": "Se não cabe, não force. Encaixar no aperto atrasa todo mundo."
+    },
+    {
+      "texto": "Passo dois: seja claro com o cliente."
+    },
+    {
+      "texto": "Diga quanto tempo ele vai esperar."
+    },
+    {
+      "texto": "Nada de daqui a pouco. Fale o tempo de verdade."
+    },
+    {
+      "texto": "Ou ofereça um horário marcado pra outro momento."
+    },
+    {
+      "texto": "Às vezes o melhor encaixe é um horário marcado pra mais tarde."
+    },
+    {
+      "texto": "Passo três: quem já marcou vem primeiro."
+    },
+    {
+      "texto": "Quem já tem hora marcada tem prioridade."
+    },
+    {
+      "texto": "Encaixar alguém não pode atrasar o próximo."
+    },
+    {
+      "texto": "Pense no cliente que chegou no horário e ficou esperando por causa de um encaixe."
+    },
+    {
+      "texto": "Não é justo, e ele pode não voltar."
+    },
+    {
+      "texto": "Resumindo: olhe a agenda, fale o tempo e respeite quem marcou."
+    },
+    {
+      "texto": "Salva esse vídeo pro próximo encaixe."
+    },
+    {
+      "texto": "O encaixe só funciona se você enxerga o dia inteiro."
+    },
+    {
+      "texto": "Caderno rabiscado, no meio do corte, não ajuda."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Ela mostra o seu dia, cada horário do começo ao fim."
+    },
+    {
+      "texto": "Folga ou horário fechado? Você bloqueia, e some do link."
+    },
+    {
+      "texto": "Quando alguém marca, chega o aviso no seu celular."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O dia e a semana num lugar só."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Quantos encaixes você faz por dia? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "agenda",
+    "encaixe",
+    "aperto",
+    "prioridade",
+    "tempo",
+    "caderno"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:marcar",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "2:passou",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Atendeu no impulso?",
+        "O dia vira bagunça."
+      ],
+      "destaque": [
+        "bagunça."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "4:passos",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "5",
+      "esquerda": {
+        "titulo": "Cabe",
+        "itens": [
+          "Entre dois horários",
+          "Pode encaixar"
+        ]
+      },
+      "direita": {
+        "titulo": "Não cabe",
+        "itens": [
+          "Vai atrasar alguém",
+          "Não force"
+        ]
+      },
+      "vencedor": "esquerda",
+      "revela": [
+        "5:agenda",
+        "6:cabe",
+        "7:aperto",
+        "7:atrasa"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "8",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "8:claro",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "9",
+      "linhas": [
+        "Diga quanto",
+        "tempo vai esperar."
+      ],
+      "destaque": [
+        "tempo"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "10",
+      "personagem": "carlos",
+      "reacoes": [
+        {
+          "em": "10:verdade",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "11",
+      "titulo": "Duas respostas",
+      "passos": [
+        {
+          "em": "11",
+          "texto": "Diga o tempo de espera"
+        },
+        {
+          "em": "11:ofereça",
+          "texto": "Ou ofereça outro horário"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "12:melhor",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "Passo três:",
+        "quem marcou",
+        "vem primeiro."
+      ],
+      "destaque": [
+        "primeiro."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "14",
+      "personagem": "bia",
+      "pensamento": {
+        "em": "14:prioridade",
+        "rotulo": "Já marcou",
+        "titulo": "Tem prioridade",
+        "texto": "o encaixe espera"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "barbearia",
+      "de": "16",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "16:esperando",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "17",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "17:justo",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "18",
+      "titulo": "Encaixe sem bagunça",
+      "passos": [
+        {
+          "em": "18",
+          "texto": "Olhe a agenda"
+        },
+        {
+          "em": "18:tempo",
+          "texto": "Fale o tempo"
+        },
+        {
+          "em": "18:respeite",
+          "texto": "Respeite quem marcou"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "20:enxerga",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "21",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "21:rabiscado",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          }
+        ],
+        "destaque": {
+          "nome": "Davi Rocha",
+          "em": "23:dia"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "23:começo",
+          "texto": "Cada horário, do começo ao fim"
+        },
+        {
+          "em": "24:bloqueia",
+          "texto": "Horário fechado some do link"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:06",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:aviso",
+            "tipo": "novo",
+            "nome": "José Prado",
+            "servico": "Corte masculino",
+            "quando": "seg 02/11 às 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "26:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "27",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "28:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "29"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "27:manda",
+      "ate": "28:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "28:monta",
+      "ate": "28:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

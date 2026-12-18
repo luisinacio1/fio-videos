@@ -1,0 +1,473 @@
+{
+  "id": "2026-12-19-10h-tintura-de-cabelo-tres-mil-anos",
+  "tipo": "curiosidade",
+  "tema": "tintura-de-cabelo-tres-mil-anos",
+  "titulo": "Tinta de cabelo: do papiro ao laboratório",
+  "legenda": "Essa receita de tinta de cabelo está num papiro. 💈\n\nO papiro egípcio Ebers, de cerca de 1550 a.C., traz receitas para tingir cabelo grisalho e sobrancelhas. Na Antiguidade, as tintas vinham muitas vezes de plantas, e a hena é uma das mais conhecidas.\n\nEm 1856, William Henry Perkin descobriu por acaso o primeiro corante sintético, a malveína, quando tentava fazer quinino. E Eugène Schueller, fundador da L'Oréal, é reconhecido por criar a primeira tintura sintética de cabelo, em 1907.\n\nFonte: verbete \"Hair dye\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já tingiu o cabelo? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Essa receita de tinta de cabelo está num papiro."
+    },
+    {
+      "texto": "Parece coisa moderna, mas não é."
+    },
+    {
+      "texto": "Tem mais de três mil anos."
+    },
+    {
+      "texto": "Bora ver como a tinta chegou até o laboratório."
+    },
+    {
+      "texto": "O papiro se chama Ebers, e é do Egito."
+    },
+    {
+      "texto": "Ele é de cerca de mil quinhentos e cinquenta antes de Cristo."
+    },
+    {
+      "texto": "Lá tem receita pra tingir cabelo grisalho."
+    },
+    {
+      "texto": "E também pra tingir sobrancelha."
+    },
+    {
+      "texto": "Ou seja: tingir o grisalho é coisa bem antiga."
+    },
+    {
+      "texto": "Na Antiguidade, a tinta vinha muitas vezes de plantas."
+    },
+    {
+      "texto": "A hena é uma das mais conhecidas."
+    },
+    {
+      "texto": "Aí chega o ano de mil oitocentos e cinquenta e seis."
+    },
+    {
+      "texto": "William Henry Perkin tentava fazer quinino."
+    },
+    {
+      "texto": "E descobriu por acaso o primeiro corante sintético, a malveína."
+    },
+    {
+      "texto": "Sintético quer dizer feito pelo homem, e não tirado de planta."
+    },
+    {
+      "texto": "Pense nisso: a malveína nasceu de uma tentativa que deu outra coisa."
+    },
+    {
+      "texto": "Depois, em 1907, veio a primeira tintura sintética de cabelo."
+    },
+    {
+      "texto": "Quem é reconhecido por criar é Eugène Schueller, fundador da L'Oréal."
+    },
+    {
+      "texto": "Do papiro ao laboratório: plantas, um acaso e uma tintura sintética."
+    },
+    {
+      "texto": "Um caminho de mais de três mil anos, só pra cobrir um fio branco."
+    },
+    {
+      "texto": "Tinta pede tempo pra agir, e o barbeiro não larga tudo pra atender o celular que apita."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca pelo link e vê só os horários livres."
+    },
+    {
+      "texto": "Ninguém te chama no meio do corte, e a conversa segue."
+    },
+    {
+      "texto": "Quando alguém marca, o aviso chega na tela bloqueada do seu celular."
+    },
+    {
+      "texto": "Dá pra ver o nome, o serviço e o horário num olhar."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O aviso espera até a sua mão ficar livre."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você já tingiu o cabelo? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "papiro",
+    "grisalho",
+    "hena",
+    "malveína",
+    "laboratório",
+    "tinta"
+  ],
+  "ponte": "21",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "1:papiro",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "bia",
+      "reacoes": [
+        {
+          "em": "2:moderna",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Mais de",
+        "três mil anos."
+      ],
+      "destaque": [
+        "três"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "4:laboratório",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "5",
+      "marcos": [
+        {
+          "em": "5:Ebers",
+          "ano": "Egito",
+          "texto": "Papiro Ebers"
+        },
+        {
+          "em": "6:cerca",
+          "ano": "1550 a.C.",
+          "texto": "Receitas de tinta"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "7",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "7:grisalho",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "8",
+      "linhas": [
+        "Cabelo grisalho",
+        "e sobrancelha."
+      ],
+      "destaque": [
+        "sobrancelha."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "9",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "9:antiga",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "10",
+      "linhas": [
+        "Tinta de plantas.",
+        "A hena é famosa."
+      ],
+      "destaque": [
+        "hena"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "12",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "12:chega",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "13",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "13:tentava",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "Por acaso:",
+        "a malveína."
+      ],
+      "destaque": [
+        "malveína."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "compara",
+      "de": "15",
+      "esquerda": {
+        "titulo": "Sintético",
+        "itens": [
+          "Feito pelo homem",
+          "Como a malveína"
+        ]
+      },
+      "direita": {
+        "titulo": "De planta",
+        "itens": [
+          "Tirado de planta",
+          "Como a hena"
+        ]
+      },
+      "revela": [
+        "15:Sintético",
+        "15:homem",
+        "15:tirado",
+        "15:planta"
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "16",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "16:tentativa",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "17",
+      "marcos": [
+        {
+          "em": "17:Depois",
+          "ano": "1856",
+          "texto": "Primeiro corante sintético"
+        },
+        {
+          "em": "17:primeira",
+          "ano": "1907",
+          "texto": "Primeira tintura de cabelo"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "18:fundador",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Do papiro",
+        "ao laboratório."
+      ],
+      "destaque": [
+        "laboratório."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "20",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "20:branco",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "21",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "mensagens": [
+        {
+          "em": "21:celular",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        }
+      ],
+      "olhaCelular": "21:celular",
+      "reacoes": [
+        {
+          "em": "21:atender",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Bia Souza",
+        "hora": "10:06",
+        "toques": {
+          "servico": "23:marca",
+          "dia": "23:link",
+          "horario": "23:livres",
+          "confirmar": "24:segue"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "23:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "24:chama",
+          "texto": "Ninguém te chama no meio do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:06",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:aviso",
+            "tipo": "novo",
+            "nome": "Bia Souza",
+            "servico": "Corte masculino",
+            "quando": "ter 03/11 às 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "26",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "26:olhar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "27",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "28:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "29"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "27:manda",
+      "ate": "28:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "28:monta",
+      "ate": "28:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

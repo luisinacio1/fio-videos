@@ -1,0 +1,461 @@
+{
+  "id": "2026-12-19-11h-tranca-nago-cornrows-historia",
+  "tipo": "atracao-2d",
+  "tema": "tranca-nago-cornrows-historia",
+  "titulo": "Cornrows: a trança colada que atravessou milhares de anos",
+  "legenda": "Essa trança aparece em pinturas muito antigas. 💈\n\nSão os cornrows, a trança colada rente à cabeça. O verbete diz que pinturas da Idade da Pedra no planalto de Tassili, no Saara, mostram mulheres com o que parecem ser cornrows, datadas de até 3000 a.C. Um estilo parecido aparece em imagens de povos cuxitas do Chifre da África, de cerca de 2000 a.C., e na Núbia foram achados restos de uma menina com cornrows, entre 550 e 750 d.C.\n\nPessoas escravizadas podem ter usado cornrows para manter o cabelo arrumado e baixo durante o trabalho. A história de que as tranças passavam recados e desenhavam mapas de fuga é folclore, não fato provado. E os cornrows voltaram à moda nos Estados Unidos nos anos 1960 e 1970 e de novo nos anos 1990 e 2000.\n\nFonte: verbete \"Cornrows\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já fez ou já pediu uma trança dessas? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Essa trança aparece em pinturas muito antigas."
+    },
+    {
+      "texto": "São os cornrows, a trança colada rente à cabeça."
+    },
+    {
+      "texto": "E a história dela vem de milhares de anos."
+    },
+    {
+      "texto": "Bora ver como ela chegou até aqui."
+    },
+    {
+      "texto": "No Saara, no planalto de Tassili, tem pinturas da Idade da Pedra."
+    },
+    {
+      "texto": "Elas mostram mulheres com o que parecem ser cornrows."
+    },
+    {
+      "texto": "Datadas de até três mil antes de Cristo, segundo o verbete."
+    },
+    {
+      "texto": "Um estilo parecido aparece em imagens de povos cuxitas antigos."
+    },
+    {
+      "texto": "Eles viviam no Chifre da África, cerca de dois mil antes de Cristo."
+    },
+    {
+      "texto": "Na Núbia, acharam restos de uma menina com cornrows."
+    },
+    {
+      "texto": "Eles foram datados entre 550 e 750 depois de Cristo."
+    },
+    {
+      "texto": "O verbete cita ainda a civilização Nok, da Nigéria."
+    },
+    {
+      "texto": "E as culturas Mende, de Serra Leoa, e Dan, da Costa do Marfim."
+    },
+    {
+      "texto": "Segundo o verbete, pessoas escravizadas podem ter usado cornrows."
+    },
+    {
+      "texto": "Pra manter o cabelo arrumado e baixo durante o trabalho."
+    },
+    {
+      "texto": "Tem também uma história do folclore, que não é fato provado."
+    },
+    {
+      "texto": "A de que as tranças passavam recados e desenhavam mapas de fuga."
+    },
+    {
+      "texto": "Isso é folclore. Não dá pra afirmar que aconteceu."
+    },
+    {
+      "texto": "Já a volta à moda é registrada: nos Estados Unidos, nos anos 1960 e 1970."
+    },
+    {
+      "texto": "E de novo nos anos 1990 e 2000, segundo o verbete."
+    },
+    {
+      "texto": "De pinturas no Saara até o barbeiro de hoje: a trança atravessou milhares de anos."
+    },
+    {
+      "texto": "Trança é serviço que pede tempo e hora marcada."
+    },
+    {
+      "texto": "Cliente que esquece deixa um buraco grande na agenda."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Ninguém te chama no meio do corte."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Lembrete pronto, em um toque."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você já fez ou já pediu uma trança dessas? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "cornrows",
+    "Saara",
+    "Núbia",
+    "verbete",
+    "folclore",
+    "moda"
+  ],
+  "ponte": "22",
+  "fio": "24",
+  "cenas": [
+    {
+      "tipo": "sala",
+      "de": "1",
+      "personagem": "bia",
+      "reacoes": [
+        {
+          "em": "1:pinturas",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "2:colada",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Milhares",
+        "de anos."
+      ],
+      "destaque": [
+        "Milhares"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "4:ver",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "5",
+      "marcos": [
+        {
+          "em": "5:Saara",
+          "ano": "Saara",
+          "texto": "Pinturas da Idade da Pedra"
+        },
+        {
+          "em": "7:Datadas",
+          "ano": "3000 a.C.",
+          "texto": "Mulheres com cornrows"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "8",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "8:cuxitas",
+        "rotulo": "Povos cuxitas",
+        "titulo": "Chifre da África",
+        "texto": "cerca de 2000 a.C."
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "10",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "10:menina",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "Núbia: entre",
+        "550 e 750 d.C."
+      ],
+      "destaque": [
+        "Núbia:"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "12",
+      "personagem": "carlos",
+      "reacoes": [
+        {
+          "em": "12:Nok",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "13",
+      "titulo": "Outras culturas",
+      "passos": [
+        {
+          "em": "13",
+          "texto": "Nok, na Nigéria"
+        },
+        {
+          "em": "13:Mende",
+          "texto": "Mende, em Serra Leoa"
+        },
+        {
+          "em": "13:Dan",
+          "texto": "Dan, na Costa do Marfim"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "14",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "14:podem",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "15",
+      "linhas": [
+        "Cabelo arrumado",
+        "e baixo no trabalho."
+      ],
+      "destaque": [
+        "arrumado"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "16",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "16:folclore",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "Recados e mapas?",
+        "Folclore."
+      ],
+      "destaque": [
+        "Folclore."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "18",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "18:afirmar",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "19",
+      "marcos": [
+        {
+          "em": "19:volta",
+          "ano": "1960-70",
+          "texto": "Volta à moda nos EUA"
+        },
+        {
+          "em": "20:novo",
+          "ano": "1990-2000",
+          "texto": "Moda de novo"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "21",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "21:atravessou",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "22",
+      "personagem": "bia",
+      "reacoes": [
+        {
+          "em": "22:tempo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "23",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "23:buraco",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "24",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Bia Souza",
+        "hora": "16:40",
+        "toques": {
+          "servico": "24:agenda",
+          "dia": "25:escolhe",
+          "horario": "25:livres",
+          "confirmar": "25:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "24:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "25:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "26:chama",
+          "texto": "Ninguém te chama no meio do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "27",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "27:véspera",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "28",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "28:pronta",
+            "enviar": "28:enviar"
+          }
+        ],
+        "todos": "28:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "29",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "30:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "31"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "29:manda",
+      "ate": "30:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "30:monta",
+      "ate": "30:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

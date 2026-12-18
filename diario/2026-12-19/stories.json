@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Caderno",
+      "quadros": [
+        { "tipo": "dor", "titulo": "23h, cliente marcou no Zap. No caderno, você só vê amanhã.", "destaque": "só vê amanhã", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "No Fio, chega o aviso de novo agendamento no seu celular.", "destaque": "aviso de novo agendamento", "tela": { "nome": "aviso", "aviso": { "tipo": "novo", "nome": "Matheus Lima", "servico": "Corte masculino", "quando": "ter 03/11 às 11:00" }, "hora": "23:04", "data": "segunda-feira, 2 de novembro" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "O caderno não avisa. A agenda avisa. Teste pelo link.", "destaque": "A agenda avisa" }
+      ]
+    }
+  ]
+}

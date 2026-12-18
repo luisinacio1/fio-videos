@@ -1,0 +1,446 @@
+{
+  "id": "2026-12-19-18h-jean-harlow-e-o-loiro-platinado",
+  "tipo": "atracao-2d",
+  "tema": "jean-harlow-e-o-loiro-platinado",
+  "titulo": "Jean Harlow e o loiro que o cinema inventou",
+  "legenda": "Um filme mudou de nome por um cabelo. 💈\n\nO verbete diz que Jean Harlow ficou conhecida como \"Blonde Bombshell\" e \"Platinum Blonde\". Um filme dirigido por Frank Capra, com Loretta Young, se chamava Gallagher e foi renomeado Platinum Blonde para aproveitar a publicidade do empresário Howard Hughes sobre o cabelo de Harlow.\n\nA equipe de Hughes montou clubes do \"Platinum Blonde\" pelo país e ofereceu um prêmio em dinheiro a qualquer cabeleireira que igualasse o tom do cabelo dela. Ninguém ganhou, mas o apelido pegou. Muitas fãs começaram a tingir o cabelo para ficar igual ao dela. Harlow negava que o cabelo fosse descolorido.\n\nFonte: verbete \"Jean Harlow\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já mudou a cor do cabelo por causa de alguém? Conta aqui.",
+  "falas": [
+    {
+      "texto": "Um filme mudou de nome por um cabelo."
+    },
+    {
+      "texto": "O cabelo era da atriz Jean Harlow."
+    },
+    {
+      "texto": "E a cor dele virou moda entre as fãs."
+    },
+    {
+      "texto": "Bora ver essa história."
+    },
+    {
+      "texto": "O verbete diz que Jean Harlow ficou conhecida como Blonde Bombshell."
+    },
+    {
+      "texto": "E também como Platinum Blonde, o loiro platinado."
+    },
+    {
+      "texto": "Existe um filme dirigido por Frank Capra, com Loretta Young."
+    },
+    {
+      "texto": "O nome dele era Gallagher."
+    },
+    {
+      "texto": "Mas foi renomeado Platinum Blonde."
+    },
+    {
+      "texto": "Pra aproveitar a publicidade do empresário Howard Hughes sobre o cabelo de Harlow."
+    },
+    {
+      "texto": "Imagina o cartaz: um filme inteiro vendido por causa de um cabelo."
+    },
+    {
+      "texto": "A equipe de Hughes montou clubes do Platinum Blonde pelo país."
+    },
+    {
+      "texto": "E ofereceu um prêmio em dinheiro a qualquer cabeleireira que igualasse o tom do cabelo dela."
+    },
+    {
+      "texto": "Ninguém ganhou. Mas o apelido pegou."
+    },
+    {
+      "texto": "Muitas fãs começaram a tingir o cabelo pra ficar igual ao dela."
+    },
+    {
+      "texto": "E a Harlow? Ela negava que o cabelo fosse descolorido."
+    },
+    {
+      "texto": "Um filme, um apelido, clubes e fãs, tudo por causa de uma cor de cabelo."
+    },
+    {
+      "texto": "Quando uma cor vira moda, todo mundo pergunta a mesma coisa: tem horário?"
+    },
+    {
+      "texto": "A resposta tem que estar no link."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca pelo link e vê só os horários livres."
+    },
+    {
+      "texto": "Ninguém te chama no meio do corte, e a conversa segue."
+    },
+    {
+      "texto": "Quando alguém marca, o aviso chega na tela bloqueada do seu celular."
+    },
+    {
+      "texto": "Dá pra ver o nome, o serviço e o horário num olhar."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Horário vago vira cliente."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você já mudou a cor do cabelo por causa de alguém? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Harlow",
+    "Platinum",
+    "Hughes",
+    "clubes",
+    "fãs",
+    "link"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "1:cabelo",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "bia",
+      "reacoes": [
+        {
+          "em": "2:atriz",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Uma cor",
+        "virou moda."
+      ],
+      "destaque": [
+        "moda."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "4:história",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "5",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "5:conhecida",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "6",
+      "linhas": [
+        "Platinum Blonde:",
+        "o loiro platinado."
+      ],
+      "destaque": [
+        "platinado."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "7",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "7:Capra",
+        "rotulo": "Direção",
+        "titulo": "Frank Capra",
+        "texto": "com Loretta Young"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "texto",
+      "de": "8",
+      "linhas": [
+        "Gallagher virou",
+        "Platinum Blonde."
+      ],
+      "destaque": [
+        "Platinum"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "10:publicidade",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "11",
+      "personagem": "carlos",
+      "reacoes": [
+        {
+          "em": "11:cartaz",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "Clubes do",
+        "Platinum Blonde."
+      ],
+      "destaque": [
+        "clubes"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "13",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "13:prêmio",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "14",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "14:pegou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "15:tingir",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "16",
+      "personagem": "bia",
+      "pensamento": {
+        "em": "16:negava",
+        "rotulo": "Harlow negava",
+        "titulo": "Cabelo descolorido?",
+        "texto": "ela dizia que não"
+      },
+      "reacoes": []
+    },
+    {
+      "tipo": "passos",
+      "de": "17",
+      "titulo": "Tudo por uma cor",
+      "passos": [
+        {
+          "em": "17",
+          "texto": "Um filme"
+        },
+        {
+          "em": "17:apelido",
+          "texto": "Um apelido"
+        },
+        {
+          "em": "17:clubes",
+          "texto": "Clubes e fãs"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "mensagens": [
+        {
+          "em": "18:pergunta",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        },
+        {
+          "em": "18:coisa",
+          "de": "Lucas",
+          "texto": "E amanhã?"
+        }
+      ],
+      "olhaCelular": "18:horário",
+      "reacoes": [
+        {
+          "em": "18:vira",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "19",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "19:link",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Tomás Lima",
+        "hora": "16:40",
+        "toques": {
+          "servico": "21:marca",
+          "dia": "21:link",
+          "horario": "21:livres",
+          "confirmar": "22:segue"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "21:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "22:chama",
+          "texto": "Ninguém te chama no meio do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "16:40",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "23:aviso",
+            "tipo": "novo",
+            "nome": "Tomás Lima",
+            "servico": "Corte masculino",
+            "quando": "ter 03/11 às 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "24",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "24:olhar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}
