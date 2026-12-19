@@ -1,0 +1,472 @@
+{
+  "id": "2026-12-20-21h-cuidado-depois-da-navalha",
+  "tipo": "dica",
+  "tema": "cuidado-depois-da-navalha",
+  "titulo": "Depois da navalha: o que o cliente pode fazer em casa",
+  "legenda": "Saiu da navalha? Faça isto e não aquilo. ✂️\n\nDepois da navalha, o rosto fica sensível. São 4 coisas pra lembrar:\n\n1. Seque o rosto dando batidinhas, sem esfregar a toalha.\n2. Pergunte ao barbeiro qual pós-barba ele passou, pra saber o que combina com a sua pele.\n3. Evite coçar e mexer no rosto nas primeiras horas.\n4. Se a pele ficar muito incomodada, conte pro barbeiro: ele pode ajustar o jeito de fazer da próxima vez.\n\nSalva pra usar na próxima barba.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual é o seu pós-barba preferido?",
+  "falas": [
+    {
+      "texto": "Saiu da navalha? Faça isto e não aquilo."
+    },
+    {
+      "texto": "Depois da navalha, o rosto fica sensível."
+    },
+    {
+      "texto": "São quatro coisas pra lembrar quando você chega em casa."
+    },
+    {
+      "texto": "Salva esse vídeo, que você vai usar na próxima barba."
+    },
+    {
+      "texto": "Primeira: seque o rosto dando batidinhas."
+    },
+    {
+      "texto": "Batidinha com a toalha, sem esfregar."
+    },
+    {
+      "texto": "Porque o rosto está sensível, e esfregar irrita."
+    },
+    {
+      "texto": "Segunda: pergunte ao barbeiro qual pós-barba ele passou."
+    },
+    {
+      "texto": "Assim você fica sabendo o que combina com a sua pele."
+    },
+    {
+      "texto": "Pós-barba é o produto que se passa depois de fazer a barba."
+    },
+    {
+      "texto": "Terceira: evite coçar e mexer no rosto."
+    },
+    {
+      "texto": "Principalmente nas primeiras horas."
+    },
+    {
+      "texto": "A vontade de coçar vem, mas é melhor segurar."
+    },
+    {
+      "texto": "Quarta: se a pele ficar muito incomodada, conta pro barbeiro."
+    },
+    {
+      "texto": "Ele pode ajustar o jeito de fazer da próxima vez."
+    },
+    {
+      "texto": "Mas ele só fica sabendo se você falar."
+    },
+    {
+      "texto": "Recapitulando: seca com batidinha, pergunta o pós-barba, não coça e conta se incomodou."
+    },
+    {
+      "texto": "Cuidou depois, a próxima barba começa mais tranquila."
+    },
+    {
+      "texto": "O barbeiro gosta de saber como o cliente ficou, mas não dá pra escrever no meio do corte."
+    },
+    {
+      "texto": "Pelo link, a próxima vez já fica marcada antes de o cliente sair."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Não vai dar pra ir? Ele mesmo cancela ou remarca pelo link."
+    },
+    {
+      "texto": "E você recebe o aviso: agendamento cancelado pelo cliente."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A próxima vez já fica marcada."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual é o seu pós-barba preferido? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "navalha",
+    "batidinhas",
+    "pós-barba",
+    "coçar",
+    "pele",
+    "link"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "1:navalha",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "2:sensível",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Coisas pra lembrar",
+        "depois da navalha."
+      ],
+      "destaque": [
+        "depois"
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 4,
+        "em": "3:quatro"
+      }
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "Salva esse vídeo."
+      ],
+      "destaque": [
+        "Salva"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "5",
+      "personagem": "carlos",
+      "reacoes": [
+        {
+          "em": "5:batidinhas",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "6",
+      "esquerda": {
+        "titulo": "Batidinha",
+        "itens": [
+          "Seca sem irritar"
+        ]
+      },
+      "direita": {
+        "titulo": "Esfregar",
+        "itens": [
+          "Irrita o rosto"
+        ]
+      },
+      "revela": [
+        "6:Batidinha",
+        "6:esfregar"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "7:rosto",
+      "linhas": [
+        "Rosto sensível:",
+        "não esfregue."
+      ],
+      "destaque": [
+        "esfregue."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "8",
+      "personagem": "davi",
+      "pensamento": {
+        "em": "8:pergunte",
+        "rotulo": "Pergunte",
+        "titulo": "Qual pós-barba?",
+        "texto": "o que ele passou"
+      },
+      "reacoes": [
+        {
+          "em": "8:barbeiro",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "9:combina",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "10",
+      "linhas": [
+        "Pós-barba:",
+        "passa depois da barba."
+      ],
+      "destaque": [
+        "Pós-barba:"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "sala",
+      "de": "11",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "11:coçar",
+          "boca": "torta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "Primeiras horas:",
+        "mão longe do rosto."
+      ],
+      "destaque": [
+        "longe"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "13",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "13:segurar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "14",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "14:incomodada",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "15:ajustar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16",
+      "linhas": [
+        "Conta pro",
+        "barbeiro."
+      ],
+      "destaque": [
+        "Conta"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "passos",
+      "de": "17",
+      "titulo": "Depois da navalha",
+      "passos": [
+        {
+          "em": "17:seca",
+          "texto": "Seque com batidinhas"
+        },
+        {
+          "em": "17:pergunta",
+          "texto": "Pergunte o pós-barba"
+        },
+        {
+          "em": "17:coça",
+          "texto": "Não coce o rosto"
+        },
+        {
+          "em": "17:conta",
+          "texto": "Conte se incomodou"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "18:tranquila",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "19",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "19:saber",
+        "rotulo": "Barbeiro",
+        "titulo": "Quer saber",
+        "texto": "como o cliente ficou"
+      },
+      "reacoes": [
+        {
+          "em": "19:escrever",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "20:marcada",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Carlos Prado",
+        "hora": "17:45",
+        "toques": {
+          "servico": "21:agenda",
+          "dia": "22:escolhe",
+          "horario": "22:livres",
+          "confirmar": "22:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "17:50",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:aviso",
+            "tipo": "cancelado",
+            "nome": "Carlos Prado",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

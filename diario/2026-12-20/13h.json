@@ -1,0 +1,501 @@
+{
+  "id": "2026-12-20-13h-degrade-zero",
+  "tipo": "conceito",
+  "tema": "degrade-zero",
+  "titulo": "O que é degradê zero",
+  "legenda": "Degradê zero: quase na pele. O que muda? ✂️\n\nNo degradê zero, a parte de baixo é feita quase até a pele, e o cabelo vai aumentando aos poucos para cima.\n\nComo a parte rente à pele aparece mais, qualquer falha na transição fica visível. Por isso ele pede mais cuidado do barbeiro e perde a definição mais cedo que um degradê com mais cabelo.\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê prefere o degradê zero ou um com mais cabelo?",
+  "falas": [
+    {
+      "texto": "Degradê zero: quase na pele. O que muda?"
+    },
+    {
+      "texto": "Muita gente pede e nem sabe direito o que é."
+    },
+    {
+      "texto": "Vou explicar rapidinho, do jeito que o cliente precisa saber."
+    },
+    {
+      "texto": "Primeiro: o que é degradê."
+    },
+    {
+      "texto": "É quando o cabelo vai aumentando aos poucos, de baixo pra cima."
+    },
+    {
+      "texto": "Embaixo é curto. Em cima vai ficando mais comprido."
+    },
+    {
+      "texto": "Agora o zero. No degradê zero, a parte de baixo é feita quase até a pele."
+    },
+    {
+      "texto": "Quase até a pele: bem rente, sem cabelo sobrando."
+    },
+    {
+      "texto": "Depois o cabelo vai aumentando aos poucos pra cima."
+    },
+    {
+      "texto": "E tem uma consequência: o rente aparece mais, então qualquer falha na transição fica visível."
+    },
+    {
+      "texto": "Transição é a passagem do curto pro comprido."
+    },
+    {
+      "texto": "Nesse corte, qualquer falha aparece."
+    },
+    {
+      "texto": "Por isso o degradê zero pede mais cuidado do barbeiro."
+    },
+    {
+      "texto": "E tem outra: ele perde a definição mais cedo."
+    },
+    {
+      "texto": "Definição é aquele desenho limpo e bem marcado do corte."
+    },
+    {
+      "texto": "Ela se perde mais cedo que num degradê com mais cabelo."
+    },
+    {
+      "texto": "Resumindo: quase na pele embaixo, cabelo subindo aos poucos."
+    },
+    {
+      "texto": "Pede mais cuidado, e a definição vai embora mais cedo."
+    },
+    {
+      "texto": "Degradê zero perde a definição rápido."
+    },
+    {
+      "texto": "E o cliente esquece de voltar na hora de refazer."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Ninguém te chama no meio do corte."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O retorno lembrado, em um toque."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você prefere o degradê zero ou um com mais cabelo? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "pele",
+    "transição",
+    "definição",
+    "cuidado",
+    "véspera",
+    "WhatsApp"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "corte",
+      "de": "1",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "1:zero",
+          "estilo": "degrade-alto",
+          "rotulo": "Degradê zero"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "2:pede",
+        "rotulo": "Cliente",
+        "titulo": "Pede e não sabe",
+        "texto": "o que é"
+      },
+      "reacoes": [
+        {
+          "em": "2:Muita",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "3",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "3:explicar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "Primeiro:",
+        "o que é degradê."
+      ],
+      "destaque": [
+        "degradê."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "corte",
+      "de": "5",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "5:aumentando",
+          "estilo": "degrade-medio",
+          "rotulo": "Aumentando aos poucos"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "6",
+      "esquerda": {
+        "titulo": "Embaixo",
+        "itens": [
+          "Curto"
+        ]
+      },
+      "direita": {
+        "titulo": "Em cima",
+        "itens": [
+          "Mais comprido"
+        ]
+      },
+      "revela": [
+        "6:curto",
+        "6:comprido"
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "7",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "7:zero",
+          "estilo": "degrade-alto",
+          "rotulo": "Quase até a pele"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "8",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "8:rente",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "9",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "9:aumentando",
+          "estilo": "degrade-medio",
+          "rotulo": "Sobe aos poucos"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10:consequência",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "10:rente",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "10:falha",
+      "linhas": [
+        "Falha na transição",
+        "fica visível."
+      ],
+      "destaque": [
+        "visível."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "11",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "11:Transição",
+        "rotulo": "Transição",
+        "titulo": "Do curto ao comprido",
+        "texto": "a passagem"
+      },
+      "reacoes": [
+        {
+          "em": "11:passagem",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "12:aparece",
+          "boca": "torta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13:pede",
+      "linhas": [
+        "Mais cuidado",
+        "do barbeiro."
+      ],
+      "destaque": [
+        "cuidado"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "14",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "14:perde",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "15",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "15:Definição",
+        "rotulo": "Definição",
+        "titulo": "O desenho limpo",
+        "texto": "bem marcado do corte"
+      },
+      "reacoes": [
+        {
+          "em": "15:Definição",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "16",
+      "esquerda": {
+        "titulo": "Degradê zero",
+        "itens": [
+          "Perde a definição"
+        ]
+      },
+      "direita": {
+        "titulo": "Com mais cabelo",
+        "itens": [
+          "Perde mais tarde"
+        ]
+      },
+      "revela": [
+        "16:cedo",
+        "16:cabelo"
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "17",
+      "titulo": "Degradê zero",
+      "passos": [
+        {
+          "em": "17:pele",
+          "texto": "Quase na pele embaixo"
+        },
+        {
+          "em": "17:subindo",
+          "texto": "Cabelo subindo aos poucos"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "18",
+      "linhas": [
+        "Mais cuidado.",
+        "Perde a definição",
+        "mais cedo."
+      ],
+      "destaque": [
+        "cuidado."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "19:rápido",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "20",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "20:esquece",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "09:15",
+        "toques": {
+          "servico": "21:agenda",
+          "dia": "22:escolhe",
+          "horario": "22:livres",
+          "confirmar": "22:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:chama",
+          "texto": "Ninguém te chama no meio do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:véspera",
+            "tipo": "lembretes",
+            "quantidade": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

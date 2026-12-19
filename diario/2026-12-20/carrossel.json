@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-20-carrossel-servico-claro-no-link-evita-conversa",
+  "tema": "servico-claro-no-link-evita-conversa",
+  "rotulo": "Serviços",
+  "legenda": "Cliente que não sabe o que o serviço inclui pergunta no meio do corte. 💈\n\nQuando o cliente não sabe o que o serviço inclui, ele pergunta por mensagem, e o barbeiro responde com a máquina na mão. Cada serviço tem um tempo próprio, e o horário marcado precisa respeitar isso. Escrever o nome do serviço do mesmo jeito sempre ajuda o cliente a pedir sem dúvida.\n\nQuem vê o serviço antes de marcar chega sabendo o que vai pedir. Salve pra lembrar e mande pra outro barbeiro.\n\nLink na bio pra testar 7 dias grátis.\n\nQuantas vezes por dia você responde dúvida de serviço no Zap?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Serviço claro evita conversa no meio do corte", "curiosidade": "Máquina na mão e celular apitando.", "ilustracao": { "personagem": "juninho" } },
+    { "tipo": "texto", "titulo": "A dúvida chega na pior hora", "paragrafos": ["Quando o cliente não sabe o que o serviço inclui, ele pergunta por mensagem.", "E o barbeiro responde com a máquina na mão."], "puxada": "O que fazer, então?" },
+    { "tipo": "texto", "titulo": "Na sua barbearia, tempo também é serviço", "paragrafos": ["Cada serviço tem um tempo próprio.", "O horário marcado precisa respeitar isso.", "Quem vê o serviço antes de marcar chega sabendo o que vai pedir."], "puxada": "Como deixar tudo claro?" },
+    { "tipo": "lista", "titulo": "3 jeitos de deixar o serviço claro", "itens": [
+      { "termo": "Nome simples", "texto": "escreva o serviço do mesmo jeito sempre." },
+      { "termo": "O que inclui", "texto": "mostre o que cada serviço tem." },
+      { "termo": "Tempo", "texto": "respeite o tempo de cada serviço." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "compara", "titulo": "Serviço no Zap ou serviço à vista?", "a": { "rotulo": "No Zap", "linhas": ["Cliente pergunta", "Você responde no corte"] }, "b": { "rotulo": "À vista", "linhas": ["Cliente já sabe", "Chega sabendo o pedido"] }, "puxada": "E onde o cliente vê isso?" },
+    { "tipo": "tela", "tela": { "nome": "link" }, "frase": "No link do Fio, o cliente escolhe o serviço, o dia e o horário livre, e confirma." },
+    { "tipo": "fecho", "frase": "Serviço claro no link, menos pergunta no corte. Manda a lista que a gente monta." }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "id": "2026-12-20-16h-joana-darc-e-os-cortes",
+  "tipo": "curiosidade",
+  "tema": "joana-darc-e-os-cortes",
+  "titulo": "Joana d'Arc e dois cortes que voltaram à moda",
+  "legenda": "Joana d'Arc inspirou um corte de 1909. 💈\n\nO corte tigela foi muito popular entre os homens na primeira metade do século 15. Em fevereiro de 1429, Joana d'Arc cortou o cabelo nessa moda masculina, e em 1431 os registros do julgamento dela descreveram o cabelo como raspado em volta, como o de um jovem na moda.\n\nEm 1909, o cabeleireiro polonês Antoine de Paris lançou a moda do corte bob curto, que ele disse ter sido inspirado nos relatos sobre Joana d'Arc. Em meados dos anos 1920, o bob era o penteado feminino dominante no mundo ocidental.\n\nFontes: verbetes \"Bowl cut\" e \"Bob cut\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual corte você já pediu por causa de alguém famoso?",
+  "falas": [
+    {
+      "texto": "Joana d'Arc inspirou um corte de 1909."
+    },
+    {
+      "texto": "Sim, ela mesma. Calma que eu explico."
+    },
+    {
+      "texto": "Vem comigo: são dois cortes que voltaram à moda."
+    },
+    {
+      "texto": "O primeiro é o corte tigela."
+    },
+    {
+      "texto": "Na primeira metade do século quinze, ele foi muito popular entre os homens."
+    },
+    {
+      "texto": "Parece uma tigela virada na cabeça, daí o nome."
+    },
+    {
+      "texto": "Aí entra a Joana d'Arc."
+    },
+    {
+      "texto": "Em fevereiro de 1429, ela cortou o cabelo nessa moda masculina."
+    },
+    {
+      "texto": "Em 1431, o julgamento dela foi registrado."
+    },
+    {
+      "texto": "Os registros descrevem o cabelo raspado em volta, como o de um jovem na moda."
+    },
+    {
+      "texto": "Agora pula pra 1909."
+    },
+    {
+      "texto": "O cabeleireiro polonês Antoine de Paris lançou o corte bob curto."
+    },
+    {
+      "texto": "Ele disse que foi inspirado nos relatos sobre Joana d'Arc."
+    },
+    {
+      "texto": "Ou seja: uma moda de 1429 inspirou outra, segundo Antoine."
+    },
+    {
+      "texto": "Em meados dos anos 1920, o bob era o penteado feminino dominante no mundo ocidental."
+    },
+    {
+      "texto": "Dominante: o mais usado."
+    },
+    {
+      "texto": "Resumindo: tigela no século quinze, Joana d'Arc em 1429, bob em 1909."
+    },
+    {
+      "texto": "Dois cortes, e uma mesma moda no meio: a da Joana d'Arc."
+    },
+    {
+      "texto": "Um corte volta à moda e de repente todo mundo quer o mesmo horário."
+    },
+    {
+      "texto": "Se o cliente pergunta no direct, você responde a fila inteira."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Quando o link mostra só o que está livre, ninguém precisa perguntar."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, o dia e um horário livre."
+    },
+    {
+      "texto": "Coloca o nome, confirma. Sem aplicativo e sem conta."
+    },
+    {
+      "texto": "No seu celular, chega o aviso: novo agendamento."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O horário livre está no link."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual corte você já pediu por causa de alguém famoso? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Joana",
+    "tigela",
+    "bob",
+    "Antoine",
+    "dominante",
+    "direct"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "1:Joana",
+          "boca": "aberta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "2:ela",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Cortes que",
+        "voltaram à moda."
+      ],
+      "destaque": [
+        "moda."
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 2,
+        "em": "3:dois"
+      }
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "O primeiro:",
+        "corte tigela."
+      ],
+      "destaque": [
+        "tigela."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "5",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "5:popular",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "6",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "6:tigela",
+          "estilo": "social",
+          "rotulo": "Corte tigela"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "7",
+      "linhas": [
+        "Aí entra",
+        "Joana d'Arc."
+      ],
+      "destaque": [
+        "Joana"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "8",
+      "marcos": [
+        {
+          "em": "8:fevereiro",
+          "ano": "1429",
+          "texto": "Joana corta o cabelo assim"
+        },
+        {
+          "em": "9:julgamento",
+          "ano": "1431",
+          "texto": "Julgamento é registrado"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "10",
+      "personagem": "carlos",
+      "reacoes": [
+        {
+          "em": "10:raspado",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "Agora pula",
+        "pra 1909."
+      ],
+      "destaque": [
+        "1909."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "juninho",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "12:lançou",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "13",
+      "personagem": "bia",
+      "pensamento": {
+        "em": "13:inspirado",
+        "rotulo": "Bob curto",
+        "titulo": "Inspirado em Joana",
+        "texto": "segundo Antoine"
+      },
+      "reacoes": [
+        {
+          "em": "13:inspirado",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "14",
+      "esquerda": {
+        "titulo": "Tigela",
+        "itens": [
+          "Homens, século 15",
+          "Joana, em 1429"
+        ]
+      },
+      "direita": {
+        "titulo": "Bob curto",
+        "itens": [
+          "Lançado em 1909",
+          "Dominante nos anos 1920"
+        ]
+      },
+      "revela": [
+        "14:moda",
+        "14:outra",
+        "15:meados",
+        "15:dominante"
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "17",
+      "titulo": "Dois cortes",
+      "passos": [
+        {
+          "em": "17:tigela",
+          "texto": "Tigela, século 15"
+        },
+        {
+          "em": "17:Joana",
+          "texto": "Joana d'Arc, 1429"
+        },
+        {
+          "em": "17:bob",
+          "texto": "Bob, 1909"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "18:moda",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "juninho",
+      "mensagens": [
+        {
+          "em": "19:corte",
+          "de": "Diego",
+          "texto": "Quero esse corte!"
+        },
+        {
+          "em": "20:direct",
+          "de": "Lucas",
+          "texto": "Tem horário hoje?"
+        }
+      ],
+      "olhaCelular": "20:fila",
+      "reacoes": [
+        {
+          "em": "19:todo",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Bia Souza",
+        "hora": "15:30",
+        "toques": {
+          "servico": "23:serviço",
+          "dia": "23:dia",
+          "horario": "23:livre",
+          "nome": "24:nome",
+          "confirmar": "24:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "22:livre",
+          "texto": "Só mostra o que está livre"
+        },
+        {
+          "em": "24:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "15:32",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:aviso",
+            "tipo": "novo",
+            "nome": "Bia Souza",
+            "servico": "Corte masculino",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "id": "2026-12-20-10h-barbeiro-novo-na-equipe",
+  "tipo": "dica",
+  "tema": "barbeiro-novo-na-equipe",
+  "titulo": "Como apresentar um barbeiro novo aos clientes",
+  "legenda": "Barbeiro novo na casa? Apresente direito. ✂️\n\nSão 3 coisas pra fazer logo no começo:\n\n1. Poste uma foto dele trabalhando e três cortes que ele faz bem.\n2. Ofereça os primeiros horários dele para clientes que costumam esperar muito pelo dono.\n3. Combine desde o primeiro dia como vai ser a comissão.\n\nSalva pra usar quando chegar alguém novo.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nComo foi a apresentação do último barbeiro novo da sua barbearia?",
+  "falas": [
+    {
+      "texto": "Barbeiro novo na casa? Apresente direito."
+    },
+    {
+      "texto": "Contratou e ninguém ficou sabendo? Aí ele fica esperando cliente."
+    },
+    {
+      "texto": "São três coisas pra fazer logo no começo."
+    },
+    {
+      "texto": "Salva esse vídeo pra lembrar quando chegar alguém novo."
+    },
+    {
+      "texto": "Primeira: poste uma foto dele trabalhando."
+    },
+    {
+      "texto": "Foto de verdade, ele atendendo, com a máquina na mão."
+    },
+    {
+      "texto": "E ponha junto três cortes que ele faz bem."
+    },
+    {
+      "texto": "Assim o cliente já sabe o que esperar dele."
+    },
+    {
+      "texto": "Segunda: ofereça os primeiros horários dele."
+    },
+    {
+      "texto": "Pra quem? Pra clientes que costumam esperar muito pelo dono."
+    },
+    {
+      "texto": "Quem espera muito vai gostar de um horário mais perto."
+    },
+    {
+      "texto": "E o barbeiro novo já começa com a cadeira ocupada."
+    },
+    {
+      "texto": "Terceira: combine a comissão no primeiro dia."
+    },
+    {
+      "texto": "Comissão é a parte do valor do corte que fica pra ele."
+    },
+    {
+      "texto": "Conversa clara no começo evita chateação depois."
+    },
+    {
+      "texto": "Recapitulando: foto com três cortes, primeiros horários e comissão combinada."
+    },
+    {
+      "texto": "Apresentou direito, o barbeiro novo começa bem."
+    },
+    {
+      "texto": "Combinar a comissão é a parte fácil."
+    },
+    {
+      "texto": "Difícil é fazer essa conta no caderno, todo mês."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "No plano Equipe, a comissão de cada atendimento já entra na conta."
+    },
+    {
+      "texto": "Marcou como realizado, a comissão já entra."
+    },
+    {
+      "texto": "E o dono vê a comissão do mês de cada barbeiro."
+    },
+    {
+      "texto": "O cliente marca pelo link e só vê os horários livres."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A comissão de cada um, no fim do mês."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Como foi a apresentação do último barbeiro novo da sua barbearia? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "foto",
+    "horários",
+    "comissão",
+    "cadeira",
+    "dono",
+    "caderno"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:novo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "2:esperando",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Coisas pra fazer",
+        "logo no começo."
+      ],
+      "destaque": [
+        "logo"
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 3,
+        "em": "3:três"
+      }
+    },
+    {
+      "tipo": "texto",
+      "de": "4",
+      "linhas": [
+        "Salva esse vídeo."
+      ],
+      "destaque": [
+        "Salva"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "5",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "5:foto",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "6",
+      "titulo": "Na foto",
+      "passos": [
+        {
+          "em": "6:Foto",
+          "texto": "Ele trabalhando"
+        },
+        {
+          "em": "7:três",
+          "texto": "3 cortes que ele faz bem"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "8",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "8:cliente",
+        "rotulo": "Cliente",
+        "titulo": "Já sabe",
+        "texto": "o que esperar"
+      },
+      "reacoes": [
+        {
+          "em": "8:esperar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "9",
+      "linhas": [
+        "Segunda:",
+        "primeiros horários."
+      ],
+      "destaque": [
+        "horários."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "sala",
+      "de": "10",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "10:esperar",
+        "rotulo": "Cliente fiel",
+        "titulo": "Espera muito",
+        "texto": "pelo dono"
+      },
+      "reacoes": [
+        {
+          "em": "10:esperar",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "11",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "11:perto",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "12:ocupada",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "Terceira:",
+        "combine a comissão."
+      ],
+      "destaque": [
+        "comissão."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "14",
+      "personagem": "juninho",
+      "pensamento": {
+        "em": "14:Comissão",
+        "rotulo": "Comissão",
+        "titulo": "A parte dele",
+        "texto": "do valor do corte"
+      },
+      "reacoes": [
+        {
+          "em": "14:parte",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "15:chateação",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "16",
+      "titulo": "Apresente assim",
+      "passos": [
+        {
+          "em": "16:foto",
+          "texto": "Foto e três cortes"
+        },
+        {
+          "em": "16:primeiros",
+          "texto": "Primeiros horários"
+        },
+        {
+          "em": "16:comissão",
+          "texto": "Comissão combinada"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "rafa",
+      "cliente": "juninho",
+      "reacoes": [
+        {
+          "em": "17:começa",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "18",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "18:comissão",
+        "rotulo": "Comissão",
+        "titulo": "Combinar é fácil",
+        "texto": "a conta é que cansa"
+      },
+      "reacoes": [
+        {
+          "em": "18:fácil",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "19:caderno",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "equipe",
+        "contar": "22:comissão"
+      },
+      "frases": [
+        {
+          "em": "21:comissão",
+          "texto": "Comissão de cada atendimento"
+        },
+        {
+          "em": "22:realizado",
+          "texto": "Marcou realizado, já entra"
+        },
+        {
+          "em": "23:dono",
+          "texto": "Comissão do mês de cada um"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:20",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:marca",
+            "tipo": "novo",
+            "nome": "Matheus Lima",
+            "servico": "Corte masculino",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

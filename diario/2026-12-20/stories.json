@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Horário livre",
+      "quadros": [
+        { "tipo": "dor", "titulo": "Dois clientes pediram o mesmo horário no Zap. Um vai ficar sem.", "destaque": "mesmo horário", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "No Fio, o cliente só vê os horários livres no link e escolhe sozinho.", "destaque": "só vê os horários livres", "tela": { "nome": "horarios" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Horário livre à vista, sem confusão. Teste pelo link.", "destaque": "sem confusão" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "2026-12-20-08h-primeira-escola-de-barbeiro",
+  "tipo": "curiosidade",
+  "tema": "primeira-escola-de-barbeiro",
+  "titulo": "A primeira escola de barbeiro do mundo, e o que se aprende hoje",
+  "legenda": "A primeira escola de barbeiro abriu em 1893. 💈\n\nSegundo a enciclopédia, foi A. B. Moler quem abriu, em Chicago, a primeira escola para barbeiros do mundo. Só por volta de 1920 houve um esforço maior para profissionalizar o ofício.\n\nHoje, no Brasil, o curso público de barbeiro do Instituto Federal de Brasília tem 200 horas-aula e aceita alunos a partir de 15 anos. Além de corte, barba e acabamento, tem aulas de biossegurança, visagismo, empreendedorismo e produção de conteúdo digital. O plano do curso diz que o aluno sai pronto para atender clientes com postura profissional e organizar o próprio trabalho.\n\nFontes: verbete \"Barber\" (Wikipédia em inglês) e plano do curso de Barbeiro do Instituto Federal de Brasília.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nO que um barbeiro precisa aprender além do corte?",
+  "falas": [
+    {
+      "texto": "A primeira escola de barbeiro abriu em 1893."
+    },
+    {
+      "texto": "Hoje tem curso de barbeiro em todo canto."
+    },
+    {
+      "texto": "Mas nem sempre foi assim. Bora ver como começou."
+    },
+    {
+      "texto": "Foi em Chicago, nos Estados Unidos."
+    },
+    {
+      "texto": "Em 1893, A. B. Moler abriu uma escola só para barbeiros."
+    },
+    {
+      "texto": "Segundo a enciclopédia, a primeira do tipo no mundo."
+    },
+    {
+      "texto": "Ou seja: antes dela, nenhuma escola ensinava o ofício."
+    },
+    {
+      "texto": "Só por volta de 1920 houve um esforço maior pra profissionalizar."
+    },
+    {
+      "texto": "Profissionalizar é tratar o corte como profissão séria, com ensino."
+    },
+    {
+      "texto": "Agora pula pro Brasil de hoje."
+    },
+    {
+      "texto": "O Instituto Federal de Brasília tem um curso público de barbeiro."
+    },
+    {
+      "texto": "São duzentas horas-aula, e aceita aluno a partir de quinze anos."
+    },
+    {
+      "texto": "Tem corte, barba e acabamento, claro."
+    },
+    {
+      "texto": "Mas tem também biossegurança, que é cuidar da higiene e da saúde."
+    },
+    {
+      "texto": "Visagismo, que é combinar o corte com o rosto da pessoa."
+    },
+    {
+      "texto": "Empreendedorismo e produção de conteúdo digital."
+    },
+    {
+      "texto": "O plano do curso diz que o aluno sai pronto pra atender com postura profissional."
+    },
+    {
+      "texto": "E pra organizar o próprio trabalho."
+    },
+    {
+      "texto": "De 1893 até hoje, barbeiro virou profissão com escola, plano e matéria."
+    },
+    {
+      "texto": "O curso ensina até a organizar o trabalho."
+    },
+    {
+      "texto": "E organizar começa pelo básico: horário marcado e cliente lembrado na véspera."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Ninguém te chama no meio do corte."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A agenda organizada, o cliente lembrado."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "O que um barbeiro precisa aprender além do corte? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "escola",
+    "Chicago",
+    "Moler",
+    "visagismo",
+    "biossegurança",
+    "véspera"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "1893",
+      "reacoes": [
+        {
+          "em": "1:escola",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "2:curso",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "3",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "3:começou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "4",
+      "marcos": [
+        {
+          "em": "4:Chicago",
+          "ano": "Chicago",
+          "texto": "Estados Unidos"
+        },
+        {
+          "em": "5:abriu",
+          "ano": "1893",
+          "texto": "A. B. Moler abre a escola"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "7",
+      "linhas": [
+        "Antes dela,",
+        "nenhuma escola."
+      ],
+      "destaque": [
+        "nenhuma"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "8",
+      "marcos": [
+        {
+          "em": "8",
+          "ano": "1893",
+          "texto": "Primeira escola, em Chicago"
+        },
+        {
+          "em": "8:esforço",
+          "ano": "1920",
+          "texto": "Esforço pra profissionalizar"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "9:séria",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "10:Brasil",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "Instituto Federal",
+        "de Brasília."
+      ],
+      "destaque": [
+        "Brasília."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "horas-aula,",
+        "a partir de 15 anos."
+      ],
+      "destaque": [
+        "15"
+      ],
+      "fundo": "claro",
+      "numero": {
+        "de": 0,
+        "ate": 200,
+        "em": "12:duzentas"
+      }
+    },
+    {
+      "tipo": "passos",
+      "de": "13",
+      "titulo": "No curso",
+      "passos": [
+        {
+          "em": "13",
+          "texto": "Corte, barba e acabamento"
+        },
+        {
+          "em": "14:biossegurança",
+          "texto": "Biossegurança"
+        },
+        {
+          "em": "15:Visagismo",
+          "texto": "Visagismo"
+        },
+        {
+          "em": "16:Empreendedorismo",
+          "texto": "Empreendedorismo"
+        },
+        {
+          "em": "16:digital",
+          "texto": "Conteúdo digital"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "17",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "17:postura",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "18:organizar",
+          "boca": "neutra",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "De 1893 até hoje:",
+        "profissão com escola."
+      ],
+      "destaque": [
+        "escola."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "mensagens": [
+        {
+          "em": "21:horário",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        }
+      ],
+      "olhaCelular": "21:horário",
+      "reacoes": [
+        {
+          "em": "20:organizar",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Rocha",
+        "hora": "10:05",
+        "toques": {
+          "servico": "22:agenda",
+          "dia": "23:escolhe",
+          "horario": "23:livres",
+          "confirmar": "23:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "23:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "24:chama",
+          "texto": "Ninguém te chama no meio do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:véspera",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "26:pronta",
+            "enviar": "26:enviar"
+          }
+        ],
+        "todos": "26:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "27",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "28:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "29"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "27:manda",
+      "ate": "28:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "28:monta",
+      "ate": "28:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

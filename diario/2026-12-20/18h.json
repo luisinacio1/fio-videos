@@ -1,0 +1,436 @@
+{
+  "id": "2026-12-20-18h-hair-o-musical-do-cabelo-comprido",
+  "tipo": "atracao-2d",
+  "tema": "hair-o-musical-do-cabelo-comprido",
+  "titulo": "Hair: o musical que fez do cabelo comprido uma bandeira",
+  "legenda": "O cabelo comprido virou bandeira num musical. 💈\n\nO verbete diz que o musical Hair estreou fora da Broadway, no teatro The Public, em 17 de outubro de 1967, e chegou à Broadway em 29 de abril de 1968, no teatro Biltmore. A peça segue um grupo de hippies de cabelo comprido, politicamente ativos, em Nova York, que resistem ao alistamento na Guerra do Vietnã.\n\nO verbete cita um autor que escreveu que o cabelo era a bandeira dos hippies. A montagem da Broadway fez 1.750 apresentações e saiu de cartaz em 1º de julho de 1972.\n\nFonte: verbete \"Hair (musical)\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nCabelo curto ou comprido: qual é o seu?",
+  "falas": [
+    {
+      "texto": "O cabelo comprido virou bandeira num musical."
+    },
+    {
+      "texto": "Um musical em que o cabelo era o símbolo da história."
+    },
+    {
+      "texto": "O nome dele é Hair, que em inglês quer dizer cabelo."
+    },
+    {
+      "texto": "Bora ver como essa história começou."
+    },
+    {
+      "texto": "O verbete diz que Hair estreou fora da Broadway."
+    },
+    {
+      "texto": "No teatro The Public, em dezessete de outubro de 1967."
+    },
+    {
+      "texto": "Depois, chegou à Broadway em vinte e nove de abril de 1968, no teatro Biltmore."
+    },
+    {
+      "texto": "A peça segue um grupo de hippies de cabelo comprido."
+    },
+    {
+      "texto": "Eles eram politicamente ativos, em Nova York."
+    },
+    {
+      "texto": "E resistiam ao alistamento na Guerra do Vietnã."
+    },
+    {
+      "texto": "Alistamento é quando o governo chama os jovens pro exército."
+    },
+    {
+      "texto": "O verbete cita um autor que escreveu uma frase forte."
+    },
+    {
+      "texto": "Que o cabelo era a bandeira dos hippies."
+    },
+    {
+      "texto": "Bandeira: aquilo que mostra de que lado você está."
+    },
+    {
+      "texto": "A montagem da Broadway fez mil setecentas e cinquenta apresentações."
+    },
+    {
+      "texto": "E saiu de cartaz em primeiro de julho de 1972."
+    },
+    {
+      "texto": "Resumindo: um musical, hippies, o cabelo comprido como bandeira."
+    },
+    {
+      "texto": "Cabelo comprido cresce, e o cliente esquece de voltar pra aparar."
+    },
+    {
+      "texto": "Cadeira vazia no horário que era dele."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Quem já foi avisado fica marcado."
+    },
+    {
+      "texto": "O cliente ainda marca sozinho pelo link, sem baixar aplicativo."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Lembrete pronto, cliente de volta."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Cabelo curto ou comprido: qual é o seu? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Hair",
+    "hippies",
+    "alistamento",
+    "bandeira",
+    "Broadway",
+    "véspera"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "sala",
+      "de": "1",
+      "personagem": "bia",
+      "reacoes": [
+        {
+          "em": "1:comprido",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "2:símbolo",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3:Hair",
+      "linhas": [
+        "Hair, em inglês:",
+        "cabelo."
+      ],
+      "destaque": [
+        "cabelo."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "4:começou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "5",
+      "marcos": [
+        {
+          "em": "5:estreou",
+          "ano": "1967",
+          "texto": "Estreia fora da Broadway"
+        },
+        {
+          "em": "7:Broadway",
+          "ano": "1968",
+          "texto": "Chega à Broadway"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "8",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "8:hippies",
+        "rotulo": "Hippies",
+        "titulo": "Cabelo comprido",
+        "texto": "politicamente ativos"
+      },
+      "reacoes": [
+        {
+          "em": "8:hippies",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "9:ativos",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "10:resistiam",
+      "linhas": [
+        "Resistir ao",
+        "alistamento."
+      ],
+      "destaque": [
+        "alistamento."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "11",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "11:Alistamento",
+        "rotulo": "Alistamento",
+        "titulo": "Governo chama os jovens",
+        "texto": "pro exército"
+      },
+      "reacoes": [
+        {
+          "em": "11:governo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "12",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "12:forte",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "O cabelo era",
+        "a bandeira",
+        "dos hippies."
+      ],
+      "destaque": [
+        "bandeira"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "compara",
+      "de": "14",
+      "esquerda": {
+        "titulo": "Bandeira",
+        "itens": [
+          "Mostra o seu lado"
+        ]
+      },
+      "direita": {
+        "titulo": "Em Hair",
+        "itens": [
+          "Cabelo comprido"
+        ]
+      },
+      "revela": [
+        "14:mostra",
+        "14:está"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "15",
+      "linhas": [
+        "Na Broadway:",
+        "apresentações."
+      ],
+      "destaque": [
+        "apresentações."
+      ],
+      "fundo": "claro",
+      "numero": {
+        "de": 0,
+        "ate": 1750,
+        "em": "15:montagem"
+      }
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "16",
+      "marcos": [
+        {
+          "em": "16",
+          "ano": "1968",
+          "texto": "Chega à Broadway"
+        },
+        {
+          "em": "16:saiu",
+          "ano": "1972",
+          "texto": "Sai de cartaz, 1º de julho"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "17",
+      "titulo": "Hair",
+      "passos": [
+        {
+          "em": "17:musical",
+          "texto": "Um musical"
+        },
+        {
+          "em": "17:hippies",
+          "texto": "Hippies"
+        },
+        {
+          "em": "17:bandeira",
+          "texto": "Cabelo como bandeira"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "18:esquece",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "19:vazia",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "22:pronta",
+            "enviar": "22:enviar"
+          }
+        ],
+        "todos": "23:marcado"
+      },
+      "frases": [
+        {
+          "em": "20:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "21:lista",
+          "texto": "Lista de quem lembrar, às 18h"
+        },
+        {
+          "em": "22:pronta",
+          "texto": "Mensagem pronta, você só envia"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "10:20",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:sozinho",
+            "tipo": "novo",
+            "nome": "Bia Souza",
+            "servico": "Corte masculino",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

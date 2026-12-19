@@ -1,0 +1,462 @@
+{
+  "id": "2026-12-20-11h-maquina-de-cortar-cabelo-do-manual-ao-eletrico",
+  "tipo": "atracao-2d",
+  "tema": "maquina-de-cortar-cabelo-do-manual-ao-eletrico",
+  "titulo": "Da máquina manual à elétrica: a história da máquina de cortar cabelo",
+  "legenda": "A máquina de cortar cabelo nem sempre teve tomada. 💈\n\nSegundo o verbete, as máquinas manuais foram inventadas por volta de 1855 por Nikola Bizumić, um barbeiro sérvio. Leo J. Wahl inventou a primeira máquina elétrica, e em 1921 patenteou o desenho final de uma invenção que levou mais de uma década para ficar pronta. Em 1928, a John Oster Manufacturing Company entrou no mercado das máquinas elétricas e, em 1960, a Oster foi comprada pela Sunbeam Corporation.\n\nFonte: verbete \"Hair clipper\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já cortou cabelo com máquina manual?",
+  "falas": [
+    {
+      "texto": "A máquina de cortar cabelo nem sempre teve tomada."
+    },
+    {
+      "texto": "Hoje ela zumbe em toda barbearia."
+    },
+    {
+      "texto": "Mas antes de ligar na parede, ela era manual."
+    },
+    {
+      "texto": "Bora ver como a máquina chegou até aqui."
+    },
+    {
+      "texto": "Segundo o verbete, as máquinas manuais surgiram por volta de 1855."
+    },
+    {
+      "texto": "Quem inventou foi Nikola Bizumić, um barbeiro sérvio."
+    },
+    {
+      "texto": "Manual quer dizer sem motor: a força era da mão."
+    },
+    {
+      "texto": "Passa o tempo, e aparece a ideia de ligar na tomada."
+    },
+    {
+      "texto": "O nome por trás dela é Leo J. Wahl."
+    },
+    {
+      "texto": "Ele inventou a primeira máquina elétrica de cortar cabelo."
+    },
+    {
+      "texto": "E não foi rápido: levou mais de uma década pra ficar pronta."
+    },
+    {
+      "texto": "Em 1921, Wahl patenteou o desenho final."
+    },
+    {
+      "texto": "Patentear é registrar a invenção pra ninguém copiar."
+    },
+    {
+      "texto": "Aí chegou mais gente no mercado."
+    },
+    {
+      "texto": "Em 1928, a John Oster Manufacturing Company entrou nas máquinas elétricas."
+    },
+    {
+      "texto": "E em 1960, a Oster foi comprada pela Sunbeam Corporation."
+    },
+    {
+      "texto": "Do barbeiro sérvio até a tomada, a máquina andou bastante."
+    },
+    {
+      "texto": "Resumindo: manual, depois elétrica, depois marcas disputando o mercado."
+    },
+    {
+      "texto": "A máquina zumbe e o barbeiro não pode parar."
+    },
+    {
+      "texto": "Aí o celular apita: tem horário? E cliente nenhum quer esperar resposta."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "No link, o cliente vê os horários livres e marca sozinho."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "E o aviso de novo agendamento chega no seu celular."
+    },
+    {
+      "texto": "Você nem desliga a máquina."
+    },
+    {
+      "texto": "Fica tudo na agenda do dia e da semana."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O aviso chega sem parar o corte."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você já cortou cabelo com máquina manual? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "tomada",
+    "manual",
+    "Wahl",
+    "patenteou",
+    "Oster",
+    "horário"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "1:tomada",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "2:zumbe",
+          "boca": "aberta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "3",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "ano": "sempre",
+      "reacoes": [
+        {
+          "em": "3:manual",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "carlos",
+      "reacoes": [
+        {
+          "em": "4:chegou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "5",
+      "marcos": [
+        {
+          "em": "5:manuais",
+          "ano": "1855",
+          "texto": "Surgem as manuais"
+        },
+        {
+          "em": "6:Nikola",
+          "ano": "Sérvia",
+          "texto": "Nikola Bizumić, barbeiro"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "7",
+      "linhas": [
+        "Manual:",
+        "sem motor."
+      ],
+      "destaque": [
+        "motor."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "8",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "8:tomada",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "9",
+      "personagem": "davi",
+      "pensamento": {
+        "em": "9:Leo",
+        "rotulo": "Leo J. Wahl",
+        "titulo": "A primeira elétrica",
+        "texto": "inventada por ele"
+      },
+      "reacoes": [
+        {
+          "em": "9:Leo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "10",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "10:primeira",
+          "estilo": "degrade-baixo",
+          "rotulo": "A primeira elétrica"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11:levou",
+      "linhas": [
+        "Mais de uma década",
+        "pra ficar pronta."
+      ],
+      "destaque": [
+        "década"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "12",
+      "marcos": [
+        {
+          "em": "12",
+          "ano": "~1855",
+          "texto": "Máquinas manuais"
+        },
+        {
+          "em": "12:patenteou",
+          "ano": "1921",
+          "texto": "Wahl patenteia o desenho"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "13",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "13:Patentear",
+        "rotulo": "Patentear",
+        "titulo": "Registrar a invenção",
+        "texto": "pra ninguém copiar"
+      },
+      "reacoes": [
+        {
+          "em": "13:registrar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "14",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "14:gente",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "15",
+      "marcos": [
+        {
+          "em": "15:entrou",
+          "ano": "1928",
+          "texto": "Oster entra nas elétricas"
+        },
+        {
+          "em": "16:comprada",
+          "ano": "1960",
+          "texto": "Sunbeam compra a Oster"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "17",
+      "linhas": [
+        "Do barbeiro sérvio",
+        "à tomada."
+      ],
+      "destaque": [
+        "tomada."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "18",
+      "titulo": "A máquina",
+      "passos": [
+        {
+          "em": "18:manual",
+          "texto": "Manual"
+        },
+        {
+          "em": "18:elétrica",
+          "texto": "Elétrica"
+        },
+        {
+          "em": "18:marcas",
+          "texto": "Marcas no mercado"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "mensagens": [
+        {
+          "em": "20:apita",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        },
+        {
+          "em": "20:horário",
+          "de": "Lucas",
+          "texto": "Tem horário amanhã?"
+        }
+      ],
+      "olhaCelular": "20:horário",
+      "reacoes": [
+        {
+          "em": "19:zumbe",
+          "boca": "neutra",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Diego Alves",
+        "hora": "14:20",
+        "toques": {
+          "servico": "21:agenda",
+          "dia": "22:vê",
+          "horario": "22:livres",
+          "confirmar": "22:sozinho"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "14:21",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:aviso",
+            "tipo": "novo",
+            "nome": "Diego Alves",
+            "servico": "Corte masculino",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "25",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "25:desliga",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "27",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "28:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "29"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "27:manda",
+      "ate": "28:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "28:monta",
+      "ate": "28:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}
