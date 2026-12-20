@@ -6992,5 +6992,1368 @@
       "compara",
       "texto"
     ]
+  },
+  {
+    "id": "joia-de-cabelo-vitoriana",
+    "tipo": "curiosidade",
+    "titulo": "A joia feita com o cabelo de quem partiu",
+    "gancho": "Já houve joia feita de cabelo humano.",
+    "fatos": [
+      {
+        "texto": "Na era vitoriana, joias de cabelo eram uma forma de carregar o sentimento por quem morreu.",
+        "fonte": "https://en.wikipedia.org/wiki/Hairwork"
+      },
+      {
+        "texto": "Ao contrário de muitos materiais naturais, o cabelo humano não se decompõe com o passar do tempo.",
+        "fonte": "https://en.wikipedia.org/wiki/Hairwork"
+      },
+      {
+        "texto": "Revistas da época, como a Godey's Lady's Book, publicavam moldes dessas peças.",
+        "fonte": "https://en.wikipedia.org/wiki/Hairwork"
+      },
+      {
+        "texto": "Compradores de cabelo viajavam pelo campo e compravam cabelo de camponeses pobres.",
+        "fonte": "https://en.wikipedia.org/wiki/Hairwork"
+      },
+      {
+        "texto": "Em Våmhus, a arte do cabelo é feita sem parar há quase 200 anos.",
+        "fonte": "https://en.wikipedia.org/wiki/Hairwork"
+      }
+    ],
+    "ponte": "Antigamente, guardava-se um cacho para não esquecer ninguém. Hoje o que o cliente esquece é o horário. Na véspera chega a mensagem pronta, você aperta enviar, e ele lembra.",
+    "tela": "lembretes",
+    "pecas": [
+      "linhaDoTempo",
+      "barbeariaAntiga",
+      "compara"
+    ]
+  },
+  {
+    "id": "paradoxo-do-barbeiro",
+    "tipo": "curiosidade",
+    "titulo": "O barbeiro que não pode existir",
+    "gancho": "A lógica diz que esse barbeiro não existe.",
+    "fatos": [
+      {
+        "texto": "No paradoxo, o barbeiro é aquele que barbeia todos os que não se barbeiam sozinhos, e só esses.",
+        "fonte": "https://en.wikipedia.org/wiki/Barber_paradox"
+      },
+      {
+        "texto": "A pergunta é: esse barbeiro se barbeia?",
+        "fonte": "https://en.wikipedia.org/wiki/Barber_paradox"
+      },
+      {
+        "texto": "Na forma original, o paradoxo não tem solução, porque um barbeiro assim não pode existir.",
+        "fonte": "https://en.wikipedia.org/wiki/Barber_paradox"
+      },
+      {
+        "texto": "O paradoxo costuma ser atribuído por engano a Bertrand Russell.",
+        "fonte": "https://en.wikipedia.org/wiki/Barber_paradox"
+      }
+    ],
+    "ponte": "Esse barbeiro da lógica não existe. Já a pergunta 'quem vem amanhã?' existe em toda barbearia, e a resposta está na lista de amanhã, no celular.",
+    "tela": "lembretes",
+    "pecas": [
+      "passos",
+      "sala",
+      "texto"
+    ]
+  },
+  {
+    "id": "rabo-de-cavalo-militar",
+    "tipo": "curiosidade",
+    "titulo": "O dia em que mandaram soldados cortar o rabo de cavalo",
+    "gancho": "Já teve ordem para cortar o cabelo dos soldados.",
+    "fatos": [
+      {
+        "texto": "No século 18, soldados e marinheiros britânicos usavam o cabelo preso num rabo.",
+        "fonte": "https://en.wikipedia.org/wiki/Queue_(hairstyle)"
+      },
+      {
+        "texto": "Na Prússia, usar o rabo de soldado era obrigatório no reinado de Frederico Guilherme I.",
+        "fonte": "https://en.wikipedia.org/wiki/Queue_(hairstyle)"
+      },
+      {
+        "texto": "No exército dos Estados Unidos, o rabo foi usado desde a Revolução Americana até 1801.",
+        "fonte": "https://en.wikipedia.org/wiki/Queue_(hairstyle)"
+      },
+      {
+        "texto": "Na Marinha Real, os oficiais usaram o rabo até 1805, e as demais patentes até cerca de 1820.",
+        "fonte": "https://en.wikipedia.org/wiki/Queue_(hairstyle)"
+      }
+    ],
+    "ponte": "Antigamente o corte vinha por ordem de cima. Hoje quem decide é o cliente: ele abre o link, escolhe o dia e o horário que estão livres, e pronto.",
+    "tela": "agenda",
+    "pecas": [
+      "corte",
+      "linhaDoTempo",
+      "barbeariaAntiga"
+    ]
+  },
+  {
+    "id": "barbeiro-do-kaiser",
+    "tipo": "curiosidade",
+    "titulo": "O barbeiro que chegava ao palácio toda manhã",
+    "gancho": "O imperador tinha barbeiro com hora marcada todo dia.",
+    "fatos": [
+      {
+        "texto": "François Haby era um cabeleireiro de família huguenote que tinha um salão em Berlim desde 1880.",
+        "fonte": "https://www.berliner-zeitung.de/article/des-kaisers-bart-6027"
+      },
+      {
+        "texto": "Em 1890, Haby recebeu o título de cabeleireiro da corte.",
+        "fonte": "https://www.berliner-zeitung.de/article/des-kaisers-bart-6027"
+      },
+      {
+        "texto": "Segundo o texto, ele aparecia no palácio toda manhã com uma lata de cera para o bigode do imperador.",
+        "fonte": "https://www.berliner-zeitung.de/article/des-kaisers-bart-6027"
+      },
+      {
+        "texto": "Uma cinta de bigode chamada \"Es ist erreicht\" (\"está conseguido\") completava o kit; ela era usada à noite para manter as pontas no lugar.",
+        "fonte": "https://www.berliner-zeitung.de/article/des-kaisers-bart-6027"
+      },
+      {
+        "texto": "A pomada de barba do kit se chamava \"Donnerwetter, tadellos!\".",
+        "fonte": "https://www.berliner-zeitung.de/article/des-kaisers-bart-6027"
+      }
+    ],
+    "ponte": "Um cliente com hora fixa, todo dia, e o barbeiro sem esquecer. Poucos clientes são assim, mas todo barbeiro tem os fixos: um horário bloqueado e a agenda não bagunça.",
+    "tela": "bloqueio",
+    "pecas": [
+      "barbeariaAntiga",
+      "linhaDoTempo",
+      "sala"
+    ]
+  },
+  {
+    "id": "recordes-de-corte-por-hora",
+    "tipo": "curiosidade",
+    "titulo": "Quantos cortes cabem em uma hora?",
+    "gancho": "Quantos cortes de cabelo cabem em uma hora?",
+    "fatos": [
+      {
+        "texto": "O recorde de cortes de cabelo em uma hora, segundo o Guinness, é 34, de Ivan Zoot, em Austin, no Texas, em 22 de agosto de 2008.",
+        "fonte": "https://www.guinnessworldrecords.com/world-records/most-haircuts-in-an-hour-male"
+      },
+      {
+        "texto": "Em Swansea, o barbeiro Sam Ryan raspou 75 cabeças em 60 minutos.",
+        "fonte": "https://www.guinnessworldrecords.com/news/charity/2015/9/bar-restaurant-shaves-75-heads-in-60-mins-in-memory-of-regular-who-died-from-canc-396026"
+      },
+      {
+        "texto": "O recorde anterior de cabeças raspadas em uma hora era de 73, de David Alexander, no programa Today, da NBC, em 2014.",
+        "fonte": "https://www.guinnessworldrecords.com/news/charity/2015/9/bar-restaurant-shaves-75-heads-in-60-mins-in-memory-of-regular-who-died-from-canc-396026"
+      },
+      {
+        "texto": "O recorde de cortes debaixo d'água em uma hora é 28, de Andre Groenewald, em Pretoria, em 29 de novembro de 2025.",
+        "fonte": "https://www.guinnessworldrecords.com/world-records/most-haircuts-underwater-1-hour"
+      }
+    ],
+    "ponte": "Recorde é recorde. No dia a dia, cada cliente tem o seu horário, e o barbeiro não precisa parar o corte para responder 'tem horário?': o link mostra só o que está livre.",
+    "tela": "agenda",
+    "pecas": [
+      "compara",
+      "corte",
+      "barbearia"
+    ]
+  },
+  {
+    "id": "mecha-da-crianca-no-egito",
+    "tipo": "curiosidade",
+    "titulo": "No Egito antigo, o cabelo dizia quem era criança",
+    "gancho": "No Egito antigo, o penteado mostrava quem era criança.",
+    "fatos": [
+      {
+        "texto": "A mecha lateral era uma característica que identificava a criança no Egito antigo.",
+        "fonte": "https://en.wikipedia.org/wiki/Sidelock_of_youth"
+      },
+      {
+        "texto": "Ela era usada por crianças comuns e divinas, e pelos filhos dos faraós.",
+        "fonte": "https://en.wikipedia.org/wiki/Sidelock_of_youth"
+      },
+      {
+        "texto": "Nas imagens, os filhos reais aparecem com a cabeça toda raspada, menos a mecha.",
+        "fonte": "https://en.wikipedia.org/wiki/Sidelock_of_youth"
+      },
+      {
+        "texto": "A mecha era usada como atributo divino pelo menos desde o Reino Antigo.",
+        "fonte": "https://en.wikipedia.org/wiki/Sidelock_of_youth"
+      },
+      {
+        "texto": "O jovem Hórus usava a mecha como herdeiro do pai, Osíris.",
+        "fonte": "https://en.wikipedia.org/wiki/Sidelock_of_youth"
+      }
+    ],
+    "ponte": "Lá, um penteado já dizia tudo sobre a criança. Hoje, quem leva o filho ao barbeiro só precisa de um horário tranquilo e de um lembrete na véspera para não esquecer.",
+    "tela": "lembretes",
+    "pecas": [
+      "barbeariaAntiga",
+      "linhaDoTempo",
+      "corte"
+    ]
+  },
+  {
+    "id": "penteado-mais-antigo",
+    "tipo": "curiosidade",
+    "titulo": "O penteado mais antigo que a gente conhece",
+    "gancho": "Penteado em imagem: a mais antiga tem 30 mil anos.",
+    "fatos": [
+      {
+        "texto": "A imagem mais antiga que se conhece de um penteado é de tranças e tem cerca de 30 mil anos.",
+        "fonte": "https://en.wikipedia.org/wiki/Hairstyle"
+      },
+      {
+        "texto": "A Vênus de Willendorf tem 11,1 centímetros de altura e foi esculpida há cerca de 30 mil anos.",
+        "fonte": "https://en.wikipedia.org/wiki/Venus_of_Willendorf"
+      },
+      {
+        "texto": "Ela foi achada perto de Willendorf, na Baixa Áustria, em 7 de agosto de 1908.",
+        "fonte": "https://en.wikipedia.org/wiki/Venus_of_Willendorf"
+      },
+      {
+        "texto": "A cabeça tem faixas horizontais circulares que podem ser fileiras de cabelo trançado, ou talvez um tipo de touca.",
+        "fonte": "https://en.wikipedia.org/wiki/Venus_of_Willendorf"
+      }
+    ],
+    "ponte": "A imagem de penteado mais antiga que se conhece tem uns 30 mil anos. A pergunta de hoje é mais simples: 'tem horário?' O cliente vê a resposta no link, sem esperar o barbeiro largar a máquina.",
+    "tela": "agendamento",
+    "pecas": [
+      "linhaDoTempo",
+      "compara",
+      "barbeariaAntiga"
+    ]
+  },
+  {
+    "id": "festa-do-corte-na-grecia",
+    "tipo": "curiosidade",
+    "titulo": "Na Grécia antiga, cortar o cabelo era dia de festa",
+    "gancho": "Na Grécia antiga, o corte de cabelo tinha festa.",
+    "fatos": [
+      {
+        "texto": "O Apaturia, festival grego, durava três dias, seguidos de um quarto dia.",
+        "fonte": "https://en.wikipedia.org/wiki/Apaturia"
+      },
+      {
+        "texto": "No terceiro dia, os jovens cortavam o cabelo e o ofereciam aos deuses.",
+        "fonte": "https://en.wikipedia.org/wiki/Apaturia"
+      },
+      {
+        "texto": "Nesse dia, os pais ou responsáveis apresentavam as crianças nascidas desde o último festival.",
+        "fonte": "https://en.wikipedia.org/wiki/Apaturia"
+      },
+      {
+        "texto": "Os meninos que ainda estudavam declamavam trechos de poesia e ganhavam prêmios.",
+        "fonte": "https://en.wikipedia.org/wiki/Apaturia"
+      }
+    ],
+    "ponte": "Lá, o dia do corte já vinha marcado no calendário. Hoje cada um escolhe o seu: abre o link, vê o que está livre e marca em poucos toques.",
+    "tela": "agenda",
+    "pecas": [
+      "linhaDoTempo",
+      "barbeariaAntiga",
+      "passos"
+    ]
+  },
+  {
+    "id": "pelinhos-no-pescoco-depois-do-corte",
+    "tipo": "dica",
+    "titulo": "Pelinhos no pescoço depois do corte: o que fazer",
+    "gancho": "Saiu da barbearia e o pescoço coça?",
+    "fatos": [
+      {
+        "texto": "Depois do corte, pelinhos soltos grudam no pescoço e na gola, principalmente no suor ou no calor.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Antes de sair da cadeira, peça para o barbeiro passar o pincel ou o soprador no pescoço e na nuca.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Camisa de gola alta ou de tecido áspero deixa a coceira pior; se der, leve uma camiseta limpa.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Em casa, um banho ou um pano úmido no pescoço tira o que sobrou, sem esfregar a pele.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "A coceira passa no banho. Esquecer a próxima ida, não. Na véspera, o barbeiro recebe a lista de quem lembrar e manda a mensagem pronta no WhatsApp, em um toque.",
+    "tela": "lembretes",
+    "pecas": [
+      "quarto",
+      "passos",
+      "apresentaFio",
+      "final"
+    ]
+  },
+  {
+    "id": "corte-estranho-no-primeiro-dia",
+    "tipo": "dica",
+    "titulo": "Corte estranho no primeiro dia? Dê um tempo antes de reclamar",
+    "gancho": "Odiou o corte no espelho de casa?",
+    "fatos": [
+      {
+        "texto": "O cabelo recém-cortado costuma ficar mais armado e diferente do que fica depois de lavar e arrumar do seu jeito.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Muita gente só se acostuma com o corte novo depois de se ver nele por alguns dias.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se algo realmente incomodou, como um lado mais curto ou uma risca torta, volte e mostre ao barbeiro.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Um ajuste pequeno depois do corte é conversa normal de barbearia; fale sem constrangimento e com calma.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "O ajuste só funciona se o cliente consegue voltar sem enrolação. Pelo link, ele vê os horários livres da semana e marca o retorno na hora.",
+    "tela": "agenda",
+    "pecas": [
+      "quarto",
+      "compara",
+      "passos",
+      "final"
+    ]
+  },
+  {
+    "id": "foto-de-referencia-na-vespera",
+    "tipo": "dica",
+    "titulo": "Mande a foto do corte na véspera, e não no meio da cadeira",
+    "gancho": "Foto de referência: mande antes de chegar.",
+    "fatos": [
+      {
+        "texto": "A foto de referência ajuda mais quando mostra o corte de frente, de lado e de trás.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Mandar a foto na véspera dá tempo de o barbeiro avaliar se o corte combina com o seu cabelo.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se o seu cabelo for diferente do da foto, o barbeiro pode explicar o que dá para chegar perto.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Na cadeira, a foto ainda ajuda, mas a conversa já começa com o corte combinado.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "A véspera é o melhor momento para combinar o corte, e também para lembrar o cliente do horário. A mensagem vem pronta no WhatsApp, e o barbeiro só aperta enviar.",
+    "tela": "lembretes",
+    "pecas": [
+      "app",
+      "passos",
+      "apresentaFio",
+      "final"
+    ]
+  },
+  {
+    "id": "celular-na-cadeira",
+    "tipo": "dica",
+    "titulo": "Celular na cadeira: cabeça baixa atrapalha o corte",
+    "gancho": "Cabeça baixa no celular estraga o corte.",
+    "fatos": [
+      {
+        "texto": "O barbeiro corta olhando a sua cabeça reta; com o queixo no peito, a linha do corte muda.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Nuca e laterais são as partes mais difíceis de acertar com a cabeça inclinada para baixo.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se precisar atender uma mensagem, avise o barbeiro, que para a máquina e espera você terminar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Na cadeira, deixe o celular no bolso e a cabeça reta; o corte rende mais e termina mais rápido.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "O celular do barbeiro também vibra no meio do corte: alguém perguntando se tem horário. Com o link, a pessoa vê os horários livres sozinha e ele não larga a máquina.",
+    "tela": "agendamento",
+    "pecas": [
+      "barbearia",
+      "compara",
+      "apresentaFio",
+      "final"
+    ]
+  },
+  {
+    "id": "ficha-de-preferencias-do-cliente",
+    "tipo": "dica",
+    "titulo": "Anote o que cada cliente gosta, e não só o nome",
+    "gancho": "Barbeiro, você lembra o pente de cada cliente?",
+    "fatos": [
+      {
+        "texto": "Cliente volta mais satisfeito quando o barbeiro lembra o tipo de corte, o lado da risca e o pente que ele gosta.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Anotar logo depois do corte é mais seguro do que confiar na memória de uma semana cheia.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Vale anotar também o que o cliente não gosta, como máquina perto da orelha ou conversa demais.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Uma linha curta por cliente já basta; o importante é achar a anotação na hora certa.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Caderno com tudo misturado atrapalha na hora da pressa. Se você ainda anota no caderno, manda a lista pra gente no direct: a gente deixa os clientes prontos na agenda.",
+    "tela": "agenda",
+    "pecas": [
+      "sala",
+      "barbearia",
+      "apresentaFio",
+      "final"
+    ]
+  },
+  {
+    "id": "cabelo-crespo-ou-cacheado-pergunte",
+    "tipo": "dica",
+    "titulo": "Cabelo crespo ou cacheado: pergunte como o barbeiro corta",
+    "gancho": "Cabelo cacheado: pergunte antes de sentar.",
+    "fatos": [
+      {
+        "texto": "Cabelo crespo e cacheado se comporta de um jeito diferente do liso: o fio encolhe quando seca.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Alguns barbeiros preferem cortar com o cabelo seco para ver o volume real; outros molham. Pergunte como ele trabalha.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Vale ver fotos de cortes em cabelo parecido com o seu no perfil da barbearia antes de marcar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Na cadeira, diga como costuma usar o cabelo, solto, curto ou com definição, para o corte combinar.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Quem pergunta antes quase sempre quer marcar antes. Pelo link da barbearia, o cliente vê os horários livres e marca sozinho, sem mandar mensagem no meio do corte.",
+    "tela": "agendamento",
+    "pecas": [
+      "cidade",
+      "compara",
+      "passos",
+      "final"
+    ]
+  },
+  {
+    "id": "barba-grande-chegue-sem-aparar",
+    "tipo": "dica",
+    "titulo": "Barba grande: chegue sem aparar para o barbeiro ver",
+    "gancho": "Vai fazer a barba? Não apare antes.",
+    "fatos": [
+      {
+        "texto": "Para desenhar a barba, o barbeiro precisa ver o comprimento e a falha de cada lado.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se você aparar em casa antes, ele perde o que dava para aproveitar do desenho.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Barba muito comprida pode precisar de mais tempo na cadeira; avise ao marcar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se algo estiver incomodando, como fio encravado ou pele irritada, avise na hora.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Avisar ao marcar ajuda o barbeiro a reservar o tempo certo. Pelo link, o cliente escolhe o serviço e só aparecem os horários livres.",
+    "tela": "agenda",
+    "pecas": [
+      "quarto",
+      "barbearia",
+      "passos",
+      "final"
+    ]
+  },
+  {
+    "id": "contorno-da-barba-em-casa",
+    "tipo": "dica",
+    "titulo": "Aparando a barba em casa: deixe o contorno para o barbeiro",
+    "gancho": "Barba em casa: o contorno é a parte difícil.",
+    "fatos": [
+      {
+        "texto": "Em casa, o mais fácil é só aparar o comprimento com a máquina e um pente.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "O contorno do pescoço e da bochecha é a parte que mais dá errado quando feita sem prática.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se o contorno sair torto, o barbeiro precisa descer a linha e a barba fica menor do que você queria.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Deixe o desenho da bochecha e do pescoço para a próxima ida, e peça ao barbeiro para ensinar a manter.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "O contorno fica bom quando a visita é regular. O lembrete na véspera ajuda o cliente a não deixar passar a data e chegar com a barba fora do desenho.",
+    "tela": "lembretes",
+    "pecas": [
+      "barbearia",
+      "corte",
+      "apresentaFio",
+      "final"
+    ]
+  },
+  {
+    "id": "padrinhos-marquem-em-sequencia",
+    "tipo": "dica",
+    "titulo": "Casamento com padrinhos: marquem todos em sequência",
+    "gancho": "Padrinhos, marquem o corte no mesmo dia.",
+    "fatos": [
+      {
+        "texto": "Quando vários amigos vão ao mesmo evento, marcar todos em sequência evita que alguém fique sem horário.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Avise ao marcar que é um grupo, para o barbeiro reservar a sequência e calcular o tempo de cada corte.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Combinem o estilo antes de chegar: um corte parecido fica bom nas fotos.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Escolham um dia com folga antes da cerimônia, e não a manhã do evento.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Para o barbeiro, grupo grande é horário bom e bagunça possível. Com a agenda aberta, cada um escolhe o seu horário no link e o barbeiro vê quem já marcou.",
+    "tela": "agenda",
+    "pecas": [
+      "cidade",
+      "passos",
+      "apresentaFio",
+      "final"
+    ]
+  },
+  {
+    "id": "repita-o-pedido-antes-de-ligar-a-maquina",
+    "tipo": "dica",
+    "titulo": "Barbeiro, repita o pedido antes de ligar a máquina",
+    "gancho": "Repita o pedido antes de ligar a máquina.",
+    "fatos": [
+      {
+        "texto": "Muito corte dá errado porque o barbeiro entendeu uma coisa e o cliente pediu outra.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Repetir o pedido com as suas palavras, como 'baixo dos lados, tesoura em cima', fecha a conversa.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Mostre com a mão onde vai ficar o degradê, para o cliente confirmar antes do primeiro passe.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se o cliente hesitar, comece mais longo: tirar é fácil e recolocar não existe.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Pedido bem entendido poupa o corte, mas cliente que falta bagunça o dia. O barbeiro bloqueia o que está fechado, e isso some do link para ninguém marcar em cima.",
+    "tela": "bloqueio",
+    "pecas": [
+      "sala",
+      "compara",
+      "passos",
+      "final"
+    ]
+  },
+  {
+    "id": "mudou-de-ideia-avise-no-comeco",
+    "tipo": "dica",
+    "titulo": "Mudou de ideia sobre o corte? Avise no começo, não no meio",
+    "gancho": "Mudou de ideia? Fale antes da máquina.",
+    "fatos": [
+      {
+        "texto": "Mudar o pedido no meio do corte pode obrigar o barbeiro a refazer o que já estava pronto.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se bateu dúvida, avise antes de o barbeiro começar: o que ainda não foi cortado se resolve.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Depois que o cabelo é cortado, só dá para encurtar; para o cabelo voltar a ser comprido, só com tempo.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Peça uma opinião: o barbeiro vê o seu cabelo e diz se a mudança combina com você.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Cliente que muda de ideia no meio do corte atrasa o próximo. Cliente que desiste da ida avisa pelo link, e o barbeiro recebe o aviso de cancelamento no celular.",
+    "tela": "bloqueio",
+    "pecas": [
+      "barbearia",
+      "passos",
+      "app",
+      "final"
+    ]
+  },
+  {
+    "id": "soul-patch",
+    "tipo": "conceito",
+    "titulo": "O que é soul patch",
+    "gancho": "Soul patch: o tufinho abaixo do lábio.",
+    "fatos": [
+      {
+        "texto": "Soul patch é um pequeno tufo de pelos entre o lábio inferior e o queixo.",
+        "fonte": "https://en.wikipedia.org/wiki/Soul_patch"
+      },
+      {
+        "texto": "Ele também é chamado de mouche.",
+        "fonte": "https://en.wikipedia.org/wiki/Soul_patch"
+      },
+      {
+        "texto": "Num quadro de Frans Hals de cerca de 1625 já aparece esse estilo, que esteve na moda na Europa em várias épocas.",
+        "fonte": "https://en.wikipedia.org/wiki/Soul_patch"
+      },
+      {
+        "texto": "Nos anos 1950 e 1960, foi um estilo comum entre homens negros americanos, principalmente músicos de jazz.",
+        "fonte": "https://en.wikipedia.org/wiki/Soul_patch"
+      },
+      {
+        "texto": "Ele voltou à moda no começo dos anos 1990.",
+        "fonte": "https://en.wikipedia.org/wiki/Soul_patch"
+      }
+    ],
+    "ponte": "Um detalhe pequeno pede calma no acabamento. Com o horário bloqueado no Fio, ninguém marca em cima de quem está terminando o desenho.",
+    "tela": "bloqueio",
+    "pecas": [
+      "quarto",
+      "linhaDoTempo",
+      "final"
+    ]
+  },
+  {
+    "id": "bigode-fu-manchu",
+    "tipo": "conceito",
+    "titulo": "O que é bigode Fu Manchu",
+    "gancho": "Fu Manchu: o bigode que nasceu de um personagem.",
+    "fatos": [
+      {
+        "texto": "O Fu Manchu é um bigode cheio e reto, que começa embaixo do nariz e passa dos cantos da boca.",
+        "fonte": "https://en.wikipedia.org/wiki/Fu_Manchu_moustache"
+      },
+      {
+        "texto": "As pontas ficam penduradas em duas mechas afiladas, muitas vezes até a altura da mandíbula.",
+        "fonte": "https://en.wikipedia.org/wiki/Fu_Manchu_moustache"
+      },
+      {
+        "texto": "O nome vem de Fu Manchu, personagem criado pelo escritor inglês Sax Rohmer.",
+        "fonte": "https://en.wikipedia.org/wiki/Fu_Manchu_moustache"
+      },
+      {
+        "texto": "O personagem dos livros, curiosamente, não usava bigode.",
+        "fonte": "https://en.wikipedia.org/wiki/Fu_Manchu_moustache"
+      },
+      {
+        "texto": "O bigode apareceu pela primeira vez numa série britânica de 1929, The Mystery of Dr. Fu Manchu.",
+        "fonte": "https://en.wikipedia.org/wiki/Fu_Manchu_moustache"
+      }
+    ],
+    "ponte": "Bigode assim leva tempo para aparar e dar forma. Quando o cliente marca o horário certo, o barbeiro não corre, e quem esqueceu recebe o lembrete.",
+    "tela": "lembretes",
+    "pecas": [
+      "cidade",
+      "passos",
+      "app"
+    ]
+  },
+  {
+    "id": "coque-masculino",
+    "tipo": "conceito",
+    "titulo": "O que é coque e man bun",
+    "gancho": "Coque de homem já existia na China antiga.",
+    "fatos": [
+      {
+        "texto": "Coque é um penteado em que o cabelo é enrolado em volta de si mesmo, no alto ou atrás da cabeça.",
+        "fonte": "https://en.wikipedia.org/wiki/Man_bun"
+      },
+      {
+        "texto": "A palavra chignon vem do francês e quer dizer coque.",
+        "fonte": "https://en.wikipedia.org/wiki/Man_bun"
+      },
+      {
+        "texto": "Homens da China antiga usavam o cabelo preso num coque no alto da cabeça.",
+        "fonte": "https://en.wikipedia.org/wiki/Man_bun"
+      },
+      {
+        "texto": "O man bun moderno pode ter começado em Londres, por volta de 2010.",
+        "fonte": "https://en.wikipedia.org/wiki/Man_bun"
+      }
+    ],
+    "ponte": "Quem deixa o cabelo crescer para o coque ainda volta para aparar e acertar a nuca. O lembrete na véspera, em um toque no WhatsApp, ajuda a não deixar essa volta passar.",
+    "tela": "agenda",
+    "pecas": [
+      "barbeariaAntiga",
+      "linhaDoTempo",
+      "apresentaFio"
+    ]
+  },
+  {
+    "id": "franja-ou-fringe",
+    "tipo": "conceito",
+    "titulo": "Franja ou bangs: qual a diferença",
+    "gancho": "Franja ou bangs: é a mesma coisa?",
+    "fatos": [
+      {
+        "texto": "Franja, ou bangs, são mechas que caem sobre a linha da frente do cabelo e cobrem a testa, em geral logo acima das sobrancelhas.",
+        "fonte": "https://en.wikipedia.org/wiki/Bangs_(hair)"
+      },
+      {
+        "texto": "Bangs é o termo da América do Norte; fringe é o usado em inglês britânico, australiano e neozelandês.",
+        "fonte": "https://en.wikipedia.org/wiki/Bangs_(hair)"
+      },
+      {
+        "texto": "A palavra fringe vem da semelhança com a franja de enfeite de tecido.",
+        "fonte": "https://en.wikipedia.org/wiki/Bangs_(hair)"
+      },
+      {
+        "texto": "Homens e mulheres já usavam franja no Egito antigo, na Grécia antiga e no Império Romano.",
+        "fonte": "https://en.wikipedia.org/wiki/Bangs_(hair)"
+      }
+    ],
+    "ponte": "Franja pede acabamento de tempos em tempos, e é fácil esquecer. Na véspera, você manda o lembrete no WhatsApp com um toque.",
+    "tela": "lembretes",
+    "pecas": [
+      "compara",
+      "quarto",
+      "final"
+    ]
+  },
+  {
+    "id": "overbooking",
+    "tipo": "conceito",
+    "titulo": "O que é overbooking na barbearia",
+    "gancho": "Overbooking: dois clientes no mesmo horário.",
+    "fatos": [
+      {
+        "texto": "Overbooking é marcar mais clientes do que cabem no horário, esperando que alguém falte.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Na barbearia, se todo mundo aparece, um cliente espera e o outro fica sem atenção.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "O outro caminho é a agenda com cada horário de um só cliente, e o lembrete para reduzir as faltas.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "No link do Fio só aparecem os horários livres, então ninguém marca em cima de ninguém. E o lembrete na véspera, em um toque no WhatsApp, ajuda o cliente a não esquecer.",
+    "tela": "lembretes",
+    "pecas": [
+      "compara",
+      "cidade",
+      "apresentaFio"
+    ]
+  },
+  {
+    "id": "a-favor-ou-contra-o-pelo",
+    "tipo": "conceito",
+    "titulo": "Barbear a favor ou contra o pelo: qual a diferença",
+    "gancho": "Barba: passar a lâmina a favor ou contra?",
+    "fatos": [
+      {
+        "texto": "Barbear a favor do pelo é passar a lâmina no mesmo sentido em que o pelo cresce.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Barbear contra o pelo é passar no sentido oposto, o que deixa o rosto mais liso.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "O barbeiro costuma começar a favor do pelo e só depois passa contra, quando a pele permite.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "A direção do pelo muda em cada parte do rosto, e o barbeiro lê isso antes de começar.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Esse cuidado leva tempo, e o barbeiro não quer parar com a lâmina no rosto para responder mensagem. Pelo link, o cliente vê o horário livre sozinho.",
+    "tela": "agendamento",
+    "pecas": [
+      "passos",
+      "barbearia",
+      "app"
+    ]
+  },
+  {
+    "id": "trimmer-ou-maquina",
+    "tipo": "conceito",
+    "titulo": "Trimmer ou máquina de corte: qual a diferença",
+    "gancho": "Trimmer ou máquina: cada um faz um trabalho.",
+    "fatos": [
+      {
+        "texto": "A máquina de corte é a que faz o volume do cabelo, com pentes que definem o tamanho.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "O trimmer é uma máquina menor e de lâmina mais fina, usada no acabamento.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "É com o trimmer que o barbeiro faz contorno, pezinho, linha da barba e desenhos.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Muitos cortes usam as duas: a máquina primeiro, o trimmer no fim.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "O acabamento é a parte que o cliente mais nota, e leva tempo no fim do corte. Reservar o horário certo na agenda evita que o próximo cliente chegue em cima.",
+    "tela": "agenda",
+    "pecas": [
+      "compara",
+      "sala",
+      "final"
+    ]
+  },
+  {
+    "id": "hora-cheia-ou-quebrada",
+    "tipo": "conceito",
+    "titulo": "Horário cheio ou quebrado: qual a diferença",
+    "gancho": "Hora cheia ou hora quebrada: qual vale mais?",
+    "fatos": [
+      {
+        "texto": "Horário cheio é o que cai na hora redonda, como 9h ou 10h.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Horário quebrado é o que cai no meio, como 9h40.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Corte e barba juntos podem ocupar mais de uma hora, e um horário quebrado encaixa melhor o tempo que sobra.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Quando os horários são todos cheios, sobram buracos entre um serviço e outro.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "No Fio, o barbeiro define os horários de funcionamento e os bloqueios, e o link só mostra o que está livre. O buraco some antes de o cliente marcar.",
+    "tela": "bloqueio",
+    "pecas": [
+      "quarto",
+      "passos",
+      "cidade"
+    ]
+  },
+  {
+    "id": "nuca-redonda-ou-reta",
+    "tipo": "conceito",
+    "titulo": "Nuca redonda ou reta: qual a diferença",
+    "gancho": "Nuca redonda ou reta: como pedir?",
+    "fatos": [
+      {
+        "texto": "Nuca redonda é o acabamento em que o contorno do cabelo na nuca forma uma curva.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Nuca reta, ou quadrada, é o acabamento em linha reta, com cantos marcados.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "A nuca esfumada, ou natural, desce degradê até sumir na pele, sem linha marcada.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "O acabamento é o que o cliente mais nota, e ele quer manter a nuca limpa. Marcar a próxima ida antes de sair da cadeira, e receber o lembrete na véspera, ajuda a não deixar passar.",
+    "tela": "lembretes",
+    "pecas": [
+      "compara",
+      "barbeariaAntiga",
+      "app"
+    ]
+  },
+  {
+    "id": "barba-negra-o-pirata",
+    "tipo": "atracao-2d",
+    "titulo": "Barba Negra: o pirata que ficou famoso pela barba",
+    "gancho": "O apelido do pirata mais famoso era uma barba.",
+    "fatos": [
+      {
+        "texto": "Um depoimento da época descreveu Barba Negra como um homem alto e magro, com uma barba muito preta que ele usava bem longa.",
+        "fonte": "https://en.wikipedia.org/wiki/Blackbeard"
+      },
+      {
+        "texto": "Descrições posteriores dizem que a barba dele era trançada.",
+        "fonte": "https://en.wikipedia.org/wiki/Blackbeard"
+      },
+      {
+        "texto": "O apelido vem da barba preta e grossa e do aspecto ameaçador dele.",
+        "fonte": "https://en.wikipedia.org/wiki/Blackbeard"
+      },
+      {
+        "texto": "Contava-se que ele prendia pavios acesos debaixo do chapéu.",
+        "fonte": "https://en.wikipedia.org/wiki/Blackbeard"
+      },
+      {
+        "texto": "Ele foi morto em 22 de novembro de 1718, em Ocracoke Inlet, na Carolina do Norte, por uma pequena força de marinheiros liderada pelo tenente Robert Maynard.",
+        "fonte": "https://en.wikipedia.org/wiki/Blackbeard"
+      }
+    ],
+    "ponte": "Barba Negra deixava a barba falar por ele. O barbeiro de hoje não precisa parar o corte para responder 'tem horário?': o cliente abre o link e vê só os horários livres.",
+    "tela": "agenda",
+    "pecas": [
+      "quarto",
+      "linhaDoTempo",
+      "final"
+    ]
+  },
+  {
+    "id": "barba-ruiva-barbarossa",
+    "tipo": "atracao-2d",
+    "titulo": "Barbarossa: o imperador que ficou conhecido como Barba Ruiva",
+    "gancho": "Barba Ruiva: o apelido nasceu bem depois dele.",
+    "fatos": [
+      {
+        "texto": "Barbarossa é um apelido italiano e quer dizer Barba Ruiva.",
+        "fonte": "https://en.wikipedia.org/wiki/Frederick_Barbarossa"
+      },
+      {
+        "texto": "Em alemão, ele era chamado de Kaiser Rotbart, o Imperador Barba Ruiva.",
+        "fonte": "https://en.wikipedia.org/wiki/Frederick_Barbarossa"
+      },
+      {
+        "texto": "Os florentinos só usaram o apelido em 1298, para diferenciar o imperador de seu neto, Frederico II.",
+        "fonte": "https://en.wikipedia.org/wiki/Frederick_Barbarossa"
+      },
+      {
+        "texto": "O apelido nunca foi usado na Alemanha medieval.",
+        "fonte": "https://en.wikipedia.org/wiki/Frederick_Barbarossa"
+      }
+    ],
+    "ponte": "Foi preciso um apelido para ninguém confundir dois Fredericos. Na agenda, o nome e o horário de cada cliente fazem o mesmo: dois Joões às 10h não se misturam.",
+    "tela": "agenda",
+    "pecas": [
+      "cidade",
+      "compara",
+      "apresentaFio"
+    ]
+  },
+  {
+    "id": "leonard-autie-cabeleireiro-da-rainha",
+    "tipo": "atracao-2d",
+    "titulo": "Léonard Autié: o cabeleireiro favorito de Maria Antonieta",
+    "gancho": "O cabeleireiro da rainha tinha a corte na fila.",
+    "fatos": [
+      {
+        "texto": "Léonard Autié é descrito como o cabeleireiro favorito da rainha Maria Antonieta.",
+        "fonte": "https://en.wikipedia.org/wiki/L%C3%A9onard_Autier"
+      },
+      {
+        "texto": "Ele nasceu em Pamiers e trabalhou como cabeleireiro em Bordeaux antes de ir para Paris, em 1769.",
+        "fonte": "https://en.wikipedia.org/wiki/L%C3%A9onard_Autier"
+      },
+      {
+        "texto": "Em Paris, os penteados diferentes dele chamaram a atenção de mulheres da nobreza.",
+        "fonte": "https://en.wikipedia.org/wiki/L%C3%A9onard_Autier"
+      },
+      {
+        "texto": "Dizem que ele inventou o pouf, um penteado alto que a duquesa de Chartres usou pela primeira vez em abril de 1774, antes de Maria Antonieta popularizá-lo.",
+        "fonte": "https://en.wikipedia.org/wiki/L%C3%A9onard_Autier"
+      },
+      {
+        "texto": "Ele deixou a França durante a Revolução e só voltou em 1814.",
+        "fonte": "https://en.wikipedia.org/wiki/L%C3%A9onard_Autier"
+      }
+    ],
+    "ponte": "Quando todo mundo quer o mesmo cabeleireiro, a agenda enche. E agenda cheia só funciona se o cliente lembra: na véspera, o barbeiro aperta um botão e a mensagem já vai pronta no WhatsApp.",
+    "tela": "lembretes",
+    "pecas": [
+      "barbeariaAntiga",
+      "corte",
+      "app"
+    ]
+  },
+  {
+    "id": "tiradentes-a-barba-que-ninguem-viu",
+    "tipo": "atracao-2d",
+    "titulo": "Tiradentes: a barba de um rosto que ninguém chegou a ver",
+    "gancho": "Ninguém sabe como era o rosto de Tiradentes.",
+    "fatos": [
+      {
+        "texto": "Tiradentes era dentista, e foi essa atividade que lhe rendeu o apelido pelo qual ficou conhecido.",
+        "fonte": "https://pt.wikipedia.org/wiki/Tiradentes"
+      },
+      {
+        "texto": "Ele foi executado por enforcamento em 21 de abril de 1792, na cidade do Rio de Janeiro.",
+        "fonte": "https://pt.wikipedia.org/wiki/Tiradentes"
+      },
+      {
+        "texto": "Nenhum retrato da época nem descrição física precisa dele é conhecido.",
+        "fonte": "https://pt.wikipedia.org/wiki/Tiradentes"
+      },
+      {
+        "texto": "Mesmo assim, ele é frequentemente representado com barba longa e traços associados à figura de Jesus Cristo.",
+        "fonte": "https://pt.wikipedia.org/wiki/Tiradentes"
+      },
+      {
+        "texto": "Essa imagem se consolidou no período republicano, depois de 1889.",
+        "fonte": "https://pt.wikipedia.org/wiki/Tiradentes"
+      }
+    ],
+    "ponte": "Do rosto de Tiradentes só sobrou imaginação, porque ninguém anotou. Do seu cliente, anote: nome, serviço, dia e hora ficam na agenda, não na memória.",
+    "tela": "agenda",
+    "pecas": [
+      "cidade",
+      "linhaDoTempo",
+      "apresentaFio",
+      "final"
+    ]
+  },
+  {
+    "id": "irene-castle-e-o-corte-bob",
+    "tipo": "atracao-2d",
+    "titulo": "Irene Castle: a dançarina que levou o corte curto às americanas",
+    "gancho": "Uma dançarina apresentou o corte bob às americanas.",
+    "fatos": [
+      {
+        "texto": "Irene Castle e o marido formavam uma dupla de dança de salão e davam aulas de dança.",
+        "fonte": "https://en.wikipedia.org/wiki/Irene_Castle"
+      },
+      {
+        "texto": "Ela é creditada por apresentar o corte bob às mulheres americanas em 1913 ou 1914.",
+        "fonte": "https://en.wikipedia.org/wiki/Irene_Castle"
+      },
+      {
+        "texto": "O bob é o corte curto e de ar masculino que as melindrosas (flappers) preferiam nos anos 1920.",
+        "fonte": "https://en.wikipedia.org/wiki/Irene_Castle"
+      },
+      {
+        "texto": "O bob curto era a marca registrada dela, e no filme de 1939 Ginger Rogers se recusou a usá-lo.",
+        "fonte": "https://en.wikipedia.org/wiki/Irene_Castle"
+      }
+    ],
+    "ponte": "Quando um corte vira moda, a cadeira lota e todo mundo pergunta: tem horário? É nessa hora que o link da agenda responde sozinho, sem você largar a tesoura.",
+    "tela": "agendamento",
+    "pecas": [
+      "linhaDoTempo",
+      "quarto",
+      "app"
+    ]
+  },
+  {
+    "id": "mr-t-do-porteiro-ao-moicano",
+    "tipo": "atracao-2d",
+    "titulo": "Mr. T: do porteiro de boate ao moicano que virou marca",
+    "gancho": "O moicano do Mr. T veio de uma revista.",
+    "fatos": [
+      {
+        "texto": "Mr. T viu o corte pelo qual ficou famoso numa revista National Geographic, num guerreiro mandinga.",
+        "fonte": "https://en.wikipedia.org/wiki/Mr._T"
+      },
+      {
+        "texto": "Ele decidiu adotar o estilo como uma declaração poderosa sobre a sua origem africana.",
+        "fonte": "https://en.wikipedia.org/wiki/Mr._T"
+      },
+      {
+        "texto": "Ele trabalhou como segurança de porta na boate Dingbats Discotheque, na Rush Street.",
+        "fonte": "https://en.wikipedia.org/wiki/Mr._T"
+      },
+      {
+        "texto": "Ele começou a usar correntes de ouro porque clientes perdiam objetos no local.",
+        "fonte": "https://en.wikipedia.org/wiki/Mr._T"
+      },
+      {
+        "texto": "Em 1970, ele mudou legalmente o sobrenome para T.",
+        "fonte": "https://en.wikipedia.org/wiki/Mr._T"
+      }
+    ],
+    "ponte": "Um corte marcante virou a assinatura dele para o resto da vida. O cliente que gostou do seu corte só precisa de uma coisa: achar um horário livre no seu link.",
+    "tela": "agendamento",
+    "pecas": [
+      "sala",
+      "corte",
+      "apresentaFio"
+    ]
+  },
+  {
+    "id": "sumo-e-o-coque-chonmage",
+    "tipo": "atracao-2d",
+    "titulo": "Sumô: o coque que só sai numa cerimônia",
+    "gancho": "No sumô, cortar o coque é cerimônia de despedida.",
+    "fatos": [
+      {
+        "texto": "O chonmage é um tipo de coque tradicional japonês usado por homens.",
+        "fonte": "https://en.wikipedia.org/wiki/Chonmage"
+      },
+      {
+        "texto": "O verbete diz que o coque ajudava a prender o capacete do samurai e depois virou símbolo de status.",
+        "fonte": "https://en.wikipedia.org/wiki/Chonmage"
+      },
+      {
+        "texto": "A Associação de Sumô emprega cabeleireiros especializados, chamados tokoyama, para cortar e preparar o cabelo dos lutadores.",
+        "fonte": "https://en.wikipedia.org/wiki/Chonmage"
+      },
+      {
+        "texto": "Os lutadores podem afinar o cabelo do alto da cabeça ou raspar o topo, o nakazori, cerca de uma vez a cada três meses.",
+        "fonte": "https://en.wikipedia.org/wiki/Chonmage"
+      },
+      {
+        "texto": "Cortar o coque é o ponto central da cerimônia de aposentadoria do lutador: os convidados cortam uma mecha cada, e o treinador dá o último corte.",
+        "fonte": "https://en.wikipedia.org/wiki/Chonmage"
+      },
+      {
+        "texto": "O verbete diz que os únicos que ainda usam o chonmage são lutadores de sumô e atores de kabuki.",
+        "fonte": "https://en.wikipedia.org/wiki/Chonmage"
+      }
+    ],
+    "ponte": "No sumô, o último corte é uma cerimônia com data marcada e convidados. O corte do seu cliente também tem data, e o lembrete na véspera, no WhatsApp, evita que ele esqueça.",
+    "tela": "lembretes",
+    "pecas": [
+      "cidade",
+      "linhaDoTempo",
+      "final"
+    ]
+  },
+  {
+    "id": "floyd-o-barbeiro-de-mayberry",
+    "tipo": "atracao-2d",
+    "titulo": "Floyd, o barbeiro mais devagar da TV",
+    "gancho": "O barbeiro de Mayberry cortava sem pressa.",
+    "fatos": [
+      {
+        "texto": "Floyd Lawson, o Floyd barbeiro, é um personagem do seriado The Andy Griffith Show, da CBS.",
+        "fonte": "https://en.wikipedia.org/wiki/Floyd_Lawson"
+      },
+      {
+        "texto": "Ele é barbeiro na cidade fictícia de Mayberry e é descrito como devagar e meio distraído.",
+        "fonte": "https://en.wikipedia.org/wiki/Floyd_Lawson"
+      },
+      {
+        "texto": "Howard McNear o interpretou a partir de janeiro de 1961 e é o ator mais ligado ao papel.",
+        "fonte": "https://en.wikipedia.org/wiki/Floyd_Lawson"
+      },
+      {
+        "texto": "Ele nasceu e cresceu em Mayberry e descendia de um dos primeiros moradores da cidade, Daniel Lawson.",
+        "fonte": "https://en.wikipedia.org/wiki/Floyd_Lawson"
+      },
+      {
+        "texto": "Floyd foi membro fundador da banda da cidade e delegado voluntário.",
+        "fonte": "https://en.wikipedia.org/wiki/Floyd_Lawson"
+      },
+      {
+        "texto": "Ele apareceu pela última vez em 10 de abril de 1967, no episódio Goober's Contest.",
+        "fonte": "https://en.wikipedia.org/wiki/Floyd_Lawson"
+      }
+    ],
+    "ponte": "Floyd cortava sem pressa, e em Mayberry ninguém reclamava. Na vida real, o cliente manda no meio do seu corte: tem horário? O link responde por você, só com os horários livres.",
+    "tela": "agenda",
+    "pecas": [
+      "barbearia",
+      "app",
+      "linhaDoTempo"
+    ]
+  },
+  {
+    "id": "bob-ross-e-a-permanente",
+    "tipo": "atracao-2d",
+    "titulo": "Bob Ross: a permanente que nasceu para economizar",
+    "gancho": "A permanente de Bob Ross nasceu de economia.",
+    "fatos": [
+      {
+        "texto": "A permanente, marca registrada de Bob Ross, surgiu para economizar, quando os cortes de cabelo curto dele ficaram caros demais.",
+        "fonte": "https://en.wikipedia.org/wiki/Bob_Ross"
+      },
+      {
+        "texto": "Ele disse depois que não gostava do penteado, mas sentia que não podia mudar, porque ele aparecia no logotipo da empresa.",
+        "fonte": "https://en.wikipedia.org/wiki/Bob_Ross"
+      },
+      {
+        "texto": "The Joy of Painting foi ao ar de 11 de janeiro de 1983 a 17 de maio de 1994.",
+        "fonte": "https://en.wikipedia.org/wiki/Bob_Ross"
+      },
+      {
+        "texto": "O programa era produzido na WIPB, em Muncie, Indiana.",
+        "fonte": "https://en.wikipedia.org/wiki/Bob_Ross"
+      },
+      {
+        "texto": "Em 1989 ele voltou para a Flórida, mas continuou viajando a Muncie a cada três meses para gravar episódios.",
+        "fonte": "https://en.wikipedia.org/wiki/Bob_Ross"
+      }
+    ],
+    "ponte": "Bob Ross viajava a cada três meses para gravar. Na sua barbearia, dia de viagem ou de folga também pode ser bloqueado, e o que está fechado some do link.",
+    "tela": "bloqueio",
+    "pecas": [
+      "quarto",
+      "linhaDoTempo",
+      "apresentaFio"
+    ]
+  },
+  {
+    "id": "nihongami-penteados-das-gueixas",
+    "tipo": "atracao-2d",
+    "titulo": "Nihongami: os penteados que contavam quem você era",
+    "gancho": "No Japão antigo, o penteado dizia sua profissão.",
+    "fatos": [
+      {
+        "texto": "Nihongami, que quer dizer cabelo japonês, é o nome de vários penteados tradicionais do Japão.",
+        "fonte": "https://en.wikipedia.org/wiki/Nihongami"
+      },
+      {
+        "texto": "Os estilos variavam conforme o gênero, a idade, a profissão e a posição social.",
+        "fonte": "https://en.wikipedia.org/wiki/Nihongami"
+      },
+      {
+        "texto": "As maiko usam o próprio cabelo e, no aprendizado, costumam passar por cerca de cinco mudanças de penteado.",
+        "fonte": "https://en.wikipedia.org/wiki/Nihongami"
+      },
+      {
+        "texto": "As gueixas passaram a usar perucas, chamadas katsura, depois da Segunda Guerra Mundial, e isso continua.",
+        "fonte": "https://en.wikipedia.org/wiki/Nihongami"
+      },
+      {
+        "texto": "O verbete diz que ainda se conhece até 115 estilos.",
+        "fonte": "https://en.wikipedia.org/wiki/Nihongami"
+      },
+      {
+        "texto": "Esses penteados costumavam ser refeitos toda semana, e alguns exigiam dormir num travesseiro alto, o takamakura.",
+        "fonte": "https://en.wikipedia.org/wiki/Nihongami"
+      }
+    ],
+    "ponte": "Refazer o penteado toda semana pedia um dia fixo no calendário. Cliente de toda semana também precisa disso, e a agenda do Fio mostra o dia e só os horários livres.",
+    "tela": "agenda",
+    "pecas": [
+      "barbeariaAntiga",
+      "compara",
+      "cidade"
+    ]
+  },
+  {
+    "id": "beau-brummell-o-dandi-do-banho-diario",
+    "tipo": "atracao-2d",
+    "titulo": "Beau Brummell: o dândi que fez da barba feita uma moda",
+    "gancho": "Ele dizia gastar cinco horas por dia se arrumando.",
+    "fatos": [
+      {
+        "texto": "Beau Brummell nasceu em Londres em 7 de junho de 1778 e morreu em Caen, na França, em 30 de março de 1840.",
+        "fonte": "https://en.wikipedia.org/wiki/Beau_Brummell"
+      },
+      {
+        "texto": "O verbete diz que ele cuidava com muito rigor de limpar os dentes, fazer a barba e tomar banho todos os dias, e que a alta sociedade o copiava.",
+        "fonte": "https://en.wikipedia.org/wiki/Beau_Brummell"
+      },
+      {
+        "texto": "Ele preferia roupas sóbrias e sob medida às roupas enfeitadas.",
+        "fonte": "https://en.wikipedia.org/wiki/Beau_Brummell"
+      },
+      {
+        "texto": "Ele dizia gastar cerca de cinco horas por dia para se vestir.",
+        "fonte": "https://en.wikipedia.org/wiki/Beau_Brummell"
+      },
+      {
+        "texto": "O Príncipe Regente ficava horas vendo a rotina de Brummell no quarto de vestir.",
+        "fonte": "https://en.wikipedia.org/wiki/Beau_Brummell"
+      },
+      {
+        "texto": "O nome de Brummell virou sinônimo de dandismo.",
+        "fonte": "https://en.wikipedia.org/wiki/Beau_Brummell"
+      }
+    ],
+    "ponte": "Brummell fazia da aparência uma rotina diária. A do seu cliente é voltar a cada poucas semanas, e é aí que ele esquece: o lembrete vem pronto no WhatsApp, e você só aperta enviar.",
+    "tela": "lembretes",
+    "pecas": [
+      "sala",
+      "corte",
+      "passos"
+    ]
+  },
+  {
+    "id": "mundan-o-primeiro-corte-hindu",
+    "tipo": "atracao-2d",
+    "titulo": "Mundan: o primeiro corte de cabelo no hinduísmo",
+    "gancho": "Em alguns lugares, o primeiro corte é um ritual.",
+    "fatos": [
+      {
+        "texto": "O verbete chama a raspagem da cabeça no hinduísmo de tonsura, parte de vários ritos de passagem, luto, penitência e iniciação religiosa.",
+        "fonte": "https://en.wikipedia.org/wiki/Mundan"
+      },
+      {
+        "texto": "Ele diz que o ato simboliza purificação e transformação espiritual.",
+        "fonte": "https://en.wikipedia.org/wiki/Mundan"
+      },
+      {
+        "texto": "A chudakarana é a primeira raspagem da cabeça do bebê, tradicionalmente feita num rio sagrado, como o Ganges.",
+        "fonte": "https://en.wikipedia.org/wiki/Mundan"
+      },
+      {
+        "texto": "A chudakarana é um dos dezesseis samskaras, os principais ritos hindus.",
+        "fonte": "https://en.wikipedia.org/wiki/Mundan"
+      },
+      {
+        "texto": "Segundo o verbete, ela costuma acontecer entre 1 e 7 anos de idade.",
+        "fonte": "https://en.wikipedia.org/wiki/Mundan"
+      },
+      {
+        "texto": "Tirupati e Varanasi estão entre os locais de peregrinação conhecidos pela tonsura.",
+        "fonte": "https://en.wikipedia.org/wiki/Mundan"
+      }
+    ],
+    "ponte": "Um corte desses é combinado com a família, com dia e hora. Na barbearia, quem traz o filho para o primeiro corte também quer escolher o horário, sem baixar aplicativo.",
+    "tela": "agendamento",
+    "pecas": [
+      "quarto",
+      "passos",
+      "final"
+    ]
+  },
+  {
+    "id": "jheri-curl-o-cacho-do-cinema-e-da-musica",
+    "tipo": "atracao-2d",
+    "titulo": "Jheri curl: o cacho que foi de Michael Jackson ao cinema",
+    "gancho": "O cacho que dominou os anos 1980.",
+    "fatos": [
+      {
+        "texto": "O verbete credita ao químico Jheri Redding a invenção do penteado.",
+        "fonte": "https://en.wikipedia.org/wiki/Jheri_curl"
+      },
+      {
+        "texto": "Comer Cottrell fez depois um kit barato para usar em casa, o Curly Kit, para que gente de menos renda pudesse copiar o estilo.",
+        "fonte": "https://en.wikipedia.org/wiki/Jheri_curl"
+      },
+      {
+        "texto": "Michael Jackson usou o jheri curl na capa de Thriller, de 1982.",
+        "fonte": "https://en.wikipedia.org/wiki/Jheri_curl"
+      },
+      {
+        "texto": "O estilo foi popular nos anos 1980 e no começo dos anos 1990.",
+        "fonte": "https://en.wikipedia.org/wiki/Jheri_curl"
+      },
+      {
+        "texto": "Em Coming to America, de 1988, Eriq La Salle faz Darryl Jenks, herdeiro de um produto fictício chamado SoulGlo.",
+        "fonte": "https://en.wikipedia.org/wiki/Jheri_curl"
+      },
+      {
+        "texto": "Quem usava passava spray ativador de cachos todo dia, e ele é muito gorduroso e costuma manchar roupa e móveis.",
+        "fonte": "https://en.wikipedia.org/wiki/Jheri_curl"
+      }
+    ],
+    "ponte": "Esse penteado pedia cuidado todo dia e visita de tempos em tempos. O cliente que volta sempre também esquece a data, e o lembrete na véspera sai pronto no WhatsApp.",
+    "tela": "lembretes",
+    "pecas": [
+      "cidade",
+      "barbearia",
+      "texto"
+    ]
   }
 ]

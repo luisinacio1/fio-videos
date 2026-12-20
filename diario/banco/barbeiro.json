@@ -1408,5 +1408,205 @@
     ],
     "tela": "link",
     "ponte": "No link do Fio, o cliente escolhe o serviço, o dia e o horário livre, e confirma. Manda a lista pra gente no direct e a gente monta pra você."
+  },
+  {
+    "id": "fim-de-ano-planeje-antes-de-lotar",
+    "titulo": "Dezembro lota: planeje antes ou corra depois",
+    "capa": "Fim de ano chega sem avisar. Você planejou?",
+    "formato": "compara",
+    "fatos": [
+      {
+        "texto": "O Sebrae Paraná diz que o final de ano é a época de mais movimento e trabalho no mercado da beleza.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/como-preparar-seu-salao-para-o-final-do-ano"
+      },
+      {
+        "texto": "O mesmo artigo fala em aumento de 10%, 20%, 30% ou até mais nos atendimentos e sugere olhar a média de janeiro a outubro para estimar quanto vem a mais.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/como-preparar-seu-salao-para-o-final-do-ano"
+      },
+      {
+        "texto": "O artigo pede para você entender se tem capacidade de atender o movimento que está projetando.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/como-preparar-seu-salao-para-o-final-do-ano"
+      },
+      {
+        "texto": "Segundo o Jornal de Brasília, nas datas mais disputadas de Natal e Réveillon os clientes antecipam os agendamentos nos salões; setembro e outubro também costumam ter procura alta.",
+        "fonte": "https://jornaldebrasilia.com.br/brasilia/festas-de-fim-de-ano-aquecem-procura-por-saloes-de-beleza-no-df/"
+      }
+    ],
+    "quadro": [
+      "Sem plano: você descobre o aperto em cima da hora",
+      "Com plano: você já olhou a média dos meses",
+      "Sem plano: o horário bom some no improviso",
+      "Com plano: o cliente marca antes, pelo link"
+    ],
+    "tela": "agenda",
+    "ponte": "No Fio, o link mostra só os horários livres e você bloqueia o que não vai atender, então a procura de fim de ano cai numa agenda que você já organizou."
+  },
+  {
+    "id": "preco-a-vista-visivel-e-lei",
+    "titulo": "Preço à vista, bem à vista: a lei fala disso",
+    "capa": "Cliente não deveria descobrir o preço no caixa",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "A Lei 10.962, de 2004, regula as condições de oferta e afixação de preços de bens e serviços para o consumidor.",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm"
+      },
+      {
+        "texto": "No comércio eletrônico, a lei pede divulgação ostensiva do preço à vista, junto da imagem do produto ou da descrição do serviço.",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm"
+      },
+      {
+        "texto": "Quando não dá para afixar o preço como a lei prevê, ela admite uma lista de preços escrita, clara e acessível dos serviços oferecidos.",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm"
+      },
+      {
+        "texto": "Se o mesmo produto aparece com preços diferentes em meios diferentes usados pelo estabelecimento, a lei manda o consumidor pagar o menor.",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm"
+      },
+      {
+        "texto": "Preço combinado de boca, cada hora de um jeito, vira discussão na cadeira.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Preço junto de cada serviço",
+      "Mesma tabela na parede, no Instagram e no link",
+      "Combo escrito com o que inclui",
+      "Reajustou? Troque a tabela em todo lugar"
+    ],
+    "tela": "link",
+    "ponte": "No Fio o cliente escolhe o serviço pelo link antes de marcar, e a gente monta a lista com os serviços e os preços que você mandar pelo direct."
+  },
+  {
+    "id": "lgpd-peca-so-o-que-vai-usar",
+    "titulo": "Nome e telefone do cliente: peça só o que vai usar",
+    "capa": "Você guarda dado de cliente. Sabia?",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "A Lei Geral de Proteção de Dados (Lei 13.709, de 2018) define dado pessoal como informação relacionada a pessoa natural identificada ou identificável.",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      },
+      {
+        "texto": "Pelo princípio da necessidade, o uso do dado se limita ao mínimo necessário para cumprir a finalidade.",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      },
+      {
+        "texto": "Pelo princípio da finalidade, o motivo do uso do dado precisa ser legítimo, específico, explícito e informado ao cliente.",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      },
+      {
+        "texto": "Para marcar um corte, nome e telefone costumam bastar. Peça outro dado só se for usar.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Peça só o que vai usar",
+      "Diga ao cliente pra que serve o dado",
+      "Guarde a lista num lugar só",
+      "Não repasse contato de cliente sem avisar"
+    ],
+    "tela": "link",
+    "ponte": "No link do Fio o cliente coloca só nome e telefone e confirma, sem baixar app e sem criar conta."
+  },
+  {
+    "id": "pausa-na-agenda-cadeira-cansa",
+    "titulo": "Pausa na agenda: o dono também trabalha em pé",
+    "capa": "Cliente colado em cliente cansa o barbeiro",
+    "formato": "compara",
+    "fatos": [
+      {
+        "texto": "Uma revisão de 44 estudos sobre cabeleireiros, feita por pesquisadores de Hamburgo, na Alemanha, e publicada em 2019, olhou a saúde dos músculos e articulações da profissão. A maioria dos estudos é de países europeus.",
+        "fonte": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6698044"
+      },
+      {
+        "texto": "Nessa revisão, a região lombar teve a maior prevalência de problemas em 12 meses (de 13% a 76%, conforme o estudo), seguida de ombro (28% a 60%), pescoço (9% a 58%) e mão e punho (11% a 53%).",
+        "fonte": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6698044"
+      },
+      {
+        "texto": "Os autores dizem que a falta de pausas adequadas, as horas extras e o desgaste geral podem piorar a saúde e o desempenho dos cabeleireiros, e que pausas regulares raramente são respeitadas.",
+        "fonte": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6698044"
+      },
+      {
+        "texto": "Num estudo piloto em Portugal citado na revisão, 77% dos cabeleireiros disseram trabalhar em pé.",
+        "fonte": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6698044"
+      },
+      {
+        "texto": "A agência europeia de segurança e saúde no trabalho (EU-OSHA) conclui que várias tarefas e aspectos do trabalho dos cabeleireiros os colocam em risco significativo de lesões musculosqueléticas.",
+        "fonte": "https://osha.europa.eu/pt/publications/musculoskeletal-health-hairdressers/view"
+      }
+    ],
+    "quadro": [
+      "Sem pausa: um cliente atrás do outro até a noite",
+      "Com pausa: horário bloqueado no meio do dia",
+      "Sem pausa: você come em pé, entre um corte e outro",
+      "Com pausa: o almoço está na agenda, como um cliente"
+    ],
+    "tela": "agenda",
+    "ponte": "No Fio você bloqueia na agenda o horário da sua pausa, e o que está bloqueado some do link, então ninguém marca em cima do seu descanso."
+  },
+  {
+    "id": "reserva-de-caixa-pro-mes-fraco",
+    "titulo": "Reserva de caixa: o colchão pro mês fraco",
+    "capa": "Mês fraco vem. Você tem colchão?",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "Segundo o Sebrae Paraná, o fundo de reserva costuma representar de seis a 12 vezes o faturamento mensal.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/fundo-de-reserva-como-e-por-que-fazer"
+      },
+      {
+        "texto": "O artigo descreve a reserva como o dinheiro guardado para cobrir eventuais imprevistos, o recurso com que o empreendedor pode contar quando houver alguma surpresa.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/fundo-de-reserva-como-e-por-que-fazer"
+      },
+      {
+        "texto": "Se não dá para guardar o valor todo de uma vez, o artigo sugere ir guardando aos poucos, com pelo menos 10% separados a cada mês.",
+        "fonte": "https://sebraepr.com.br/comunidade/artigo/fundo-de-reserva-como-e-por-que-fazer"
+      },
+      {
+        "texto": "Para saber a meta, você precisa saber quanto o seu caixa fatura num mês normal.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Descubra quanto você fatura por mês",
+      "Defina a meta da reserva",
+      "Separe um valor todo mês, mesmo pequeno",
+      "Deixe a reserva longe do dinheiro do dia a dia"
+    ],
+    "tela": "agenda",
+    "ponte": "No Fio, você marca o atendimento como realizado e a receita entra no financeiro, então o faturamento do mês fica à mão pra fazer essa conta."
+  },
+  {
+    "id": "pix-dinheiro-debito-aceite-e-anote",
+    "titulo": "Pix, débito ou dinheiro: aceite o que o cliente usa",
+    "capa": "Como seu cliente paga? Você anota?",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "Na pesquisa 'O brasileiro e sua relação com o dinheiro', do Banco Central, divulgada em dezembro de 2024, o Pix era usado por 76,4% dos brasileiros.",
+        "fonte": "https://www.infomoney.com.br/?p=2691240"
+      },
+      {
+        "texto": "Na mesma pesquisa, o cartão de débito aparece com 69,1% e o dinheiro em espécie (cédulas e moedas) com 68,9% da população.",
+        "fonte": "https://www.infomoney.com.br/?p=2691240"
+      },
+      {
+        "texto": "A pesquisa ouviu duas mil pessoas, de 28 de maio a 1 de julho de 2024, incluindo mil caixas de estabelecimentos comerciais.",
+        "fonte": "https://www.infomoney.com.br/?p=2691240"
+      },
+      {
+        "texto": "Anotar como cada cliente pagou ajuda a conferir o caixa no fim do dia.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Aceite Pix, débito e dinheiro",
+      "Deixe a chave Pix à vista, sem cliente perguntar",
+      "Anote como cada cliente pagou",
+      "Confira o caixa no fim do dia"
+    ],
+    "tela": "agenda",
+    "ponte": "No Fio, ao marcar o atendimento como realizado você escolhe a forma de pagamento e a receita entra no financeiro. O Fio não recebe o pagamento por você."
   }
 ]
