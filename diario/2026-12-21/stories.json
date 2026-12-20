@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Link no Zap",
+      "quadros": [
+        { "tipo": "dor", "titulo": "Cliente só marca pelo Zap, e você responde com a máquina na mão.", "destaque": "responde com a máquina na mão", "personagem": "juninho", "boca": "torta" },
+        { "tipo": "prova", "titulo": "Manda o link no Zap: o cliente escolhe o dia e o horário livre sozinho.", "destaque": "escolhe o dia e o horário livre", "tela": { "nome": "link" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Seu Zap continua igual. O link marca por você. Teste agora.", "destaque": "O link marca por você" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "id": "2026-12-21-13h-toupee-palavra-que-nao-era-sobre-calvicie",
+  "tipo": "curiosidade",
+  "tema": "toupee-palavra-que-nao-era-sobre-calvicie",
+  "titulo": "Toupee: a palavra que nem era sobre calvície",
+  "legenda": "Toupee não quer dizer peruca de careca. Pelo menos, não era isso no começo. 💈\n\nSegundo o verbete, a palavra vem do francês toupet, que quer dizer tufo de cabelo, e o sentido original não tinha necessariamente a ver com cobrir calvície. O toupee se desenvolveu no século 18, e a popularidade dele caiu depois da Revolução Francesa.\n\nNos anos 1950, estimava-se que mais de 350 mil homens nos Estados Unidos usavam apliques. A melhoria do trabalho artesanal, com Max Factor à frente, ajudou a aceitação.\n\nFonte: verbete \"Toupee\" (Wikipédia).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê usaria um aplique?",
+  "falas": [
+    {
+      "texto": "Toupee não quer dizer peruca de careca."
+    },
+    {
+      "texto": "Pelo menos, não era isso no começo."
+    },
+    {
+      "texto": "Vem comigo que eu explico essa história."
+    },
+    {
+      "texto": "A palavra vem do francês toupet."
+    },
+    {
+      "texto": "Toupet quer dizer tufo de cabelo."
+    },
+    {
+      "texto": "Um tufo. Não uma peruca inteira, como muita gente imagina."
+    },
+    {
+      "texto": "Segundo o verbete, o sentido original não tinha necessariamente a ver com cobrir calvície."
+    },
+    {
+      "texto": "O toupee se desenvolveu no século 18."
+    },
+    {
+      "texto": "Só que a popularidade dele caiu depois da Revolução Francesa."
+    },
+    {
+      "texto": "Mas a história não acabou ali."
+    },
+    {
+      "texto": "Nos anos 1950, estimava-se que mais de 350 mil homens nos Estados Unidos usavam apliques."
+    },
+    {
+      "texto": "Trezentos e cinquenta mil. Era muita gente mesmo."
+    },
+    {
+      "texto": "E o que ajudou a aceitação? O trabalho artesanal ficou melhor."
+    },
+    {
+      "texto": "Com Max Factor à frente, segundo o verbete."
+    },
+    {
+      "texto": "Ou seja: o trabalho ficou melhor, e mais gente aceitou."
+    },
+    {
+      "texto": "Uma palavra que começou como tufo e acabou virando aplique."
+    },
+    {
+      "texto": "Serviço delicado pede tempo reservado."
+    },
+    {
+      "texto": "E ninguém quer outro cliente marcado em cima do seu horário."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Não vai dar pra ir? Ele mesmo cancela ou remarca pelo link."
+    },
+    {
+      "texto": "E você recebe o aviso: agendamento cancelado pelo cliente."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O horário reservado some do link."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você usaria um aplique? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "toupee",
+    "toupet",
+    "tufo",
+    "calvície",
+    "Revolução",
+    "monta"
+  ],
+  "ponte": "17",
+  "fio": "19",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "1:peruca",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2:não",
+      "linhas": [
+        "Não era isso",
+        "no começo."
+      ],
+      "destaque": [
+        "começo."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "3",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "3:explico",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "4:toupet",
+      "linhas": [
+        "toupet",
+        "quer dizer tufo de cabelo"
+      ],
+      "destaque": [
+        "toupet"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "6",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "6:inteira",
+          "boca": "aberta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "7",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "7:cobrir",
+        "rotulo": "Verbete",
+        "titulo": "Sentido original",
+        "texto": "não era só calvície"
+      },
+      "reacoes": [
+        {
+          "em": "7:calvície",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "8",
+      "marcos": [
+        {
+          "em": "8:século",
+          "ano": "Século 18",
+          "texto": "O toupee se desenvolve",
+          "objeto": "pente"
+        },
+        {
+          "em": "9:caiu",
+          "ano": "Depois",
+          "texto": "Cai após a Revolução Francesa",
+          "objeto": "tesoura"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "10:história",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "Nos anos 1950,",
+        "homens usavam apliques."
+      ],
+      "destaque": [
+        "apliques."
+      ],
+      "fundo": "escuro",
+      "numero": {
+        "de": 0,
+        "ate": 350,
+        "sufixo": " mil",
+        "em": "11:homens"
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "12:gente",
+          "boca": "aberta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "13",
+      "titulo": "Ajudou a aceitar",
+      "passos": [
+        {
+          "em": "13:trabalho",
+          "texto": "Trabalho artesanal melhor"
+        },
+        {
+          "em": "14:Max",
+          "texto": "Max Factor à frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "15:aceitou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16:começou",
+      "linhas": [
+        "Começou como tufo,",
+        "virou aplique."
+      ],
+      "destaque": [
+        "aplique."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "sala",
+      "de": "17",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "17:delicado",
+        "rotulo": "Serviço",
+        "titulo": "Delicado",
+        "texto": "pede tempo reservado"
+      },
+      "reacoes": [
+        {
+          "em": "17:tempo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "mensagens": [
+        {
+          "em": "18:marcado",
+          "de": "Diego",
+          "texto": "Tem horário às 15h?"
+        }
+      ],
+      "olhaCelular": "18:marcado",
+      "reacoes": [
+        {
+          "em": "18:ninguém",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "19",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Carlos Prado",
+        "hora": "13:10",
+        "toques": {
+          "servico": "19:agenda",
+          "dia": "20:escolhe",
+          "horario": "20:livres",
+          "confirmar": "20:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "19:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "20:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "21:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "22",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "17:50",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "23:aviso",
+            "tipo": "cancelado",
+            "nome": "Carlos Prado",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "24",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "25:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "26"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "24:manda",
+      "ate": "25:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "25:monta",
+      "ate": "25:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

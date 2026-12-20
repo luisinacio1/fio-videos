@@ -1,0 +1,461 @@
+{
+  "id": "2026-12-21-10h-quiff",
+  "tipo": "conceito",
+  "tema": "quiff",
+  "titulo": "O que é quiff",
+  "legenda": "Quiff e pompadour são o mesmo corte? Não. O quiff é parente, mas é uma mistura. 💈\n\nSegundo o verbete, o quiff combina o pompadour e o flattop dos anos 1950 e, às vezes, o mohawk. Nas versões modernas, o cabelo é mais longo na frente e vai diminuindo para mais curto atrás, com laterais e nuca aparadas.\n\nSurgiu como reação do pós-guerra aos cortes masculinos curtos e rígidos. Foi marca dos Teddy Boys britânicos, voltou a ser popular na Europa no início dos anos 1980 e teve nova alta nos anos 1990. A origem da palavra é incerta: entre as hipóteses estão o francês coiffe e o holandês kuif, que quer dizer crista.\n\nSalva pra mostrar ao barbeiro.\n\nFonte: verbete \"Quiff\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê usaria um quiff?",
+  "falas": [
+    {
+      "texto": "Quiff e pompadour são o mesmo corte? Não."
+    },
+    {
+      "texto": "O quiff é parente do pompadour. Mas é uma mistura."
+    },
+    {
+      "texto": "Hoje: o que é quiff, em poucos minutos."
+    },
+    {
+      "texto": "Segundo o verbete, o quiff combina o pompadour e o flattop dos anos 1950."
+    },
+    {
+      "texto": "E, às vezes, um pouco do mohawk."
+    },
+    {
+      "texto": "Ou seja: ele pega um pouco de cada e monta o seu."
+    },
+    {
+      "texto": "Agora o desenho. As versões modernas têm o cabelo mais longo na frente."
+    },
+    {
+      "texto": "Vai diminuindo para mais curto atrás."
+    },
+    {
+      "texto": "Com as laterais e a nuca aparadas."
+    },
+    {
+      "texto": "Então, na cadeira: longo na frente, curto atrás, lateral e nuca aparadas."
+    },
+    {
+      "texto": "E de onde ele veio? Do pós-guerra."
+    },
+    {
+      "texto": "Segundo o verbete, foi uma reação aos cortes masculinos curtos e rígidos."
+    },
+    {
+      "texto": "Depois virou marca dos Teddy Boys, um movimento britânico."
+    },
+    {
+      "texto": "Voltou a ser popular na Europa no início dos anos 1980."
+    },
+    {
+      "texto": "E teve nova alta nos anos 1990."
+    },
+    {
+      "texto": "E o nome? Ninguém sabe ao certo. A origem da palavra é incerta."
+    },
+    {
+      "texto": "Entre as hipóteses: o francês coiffe, ou o holandês kuif, que quer dizer crista."
+    },
+    {
+      "texto": "Resumindo: quiff é longo na frente, curto atrás, e nasceu como reação aos cortes rígidos."
+    },
+    {
+      "texto": "Quiff cresce e perde o formato em semanas."
+    },
+    {
+      "texto": "E o cliente esquece de voltar na hora certa."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca sozinho pelo link, escolhe o serviço e vê só os horários livres."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O lembrete certo, na hora certa."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você usaria um quiff? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "quiff",
+    "pompadour",
+    "flattop",
+    "Teddy",
+    "crista",
+    "lembrete"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "corte",
+      "de": "1",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "1:quiff",
+          "estilo": "topete",
+          "rotulo": "Quiff"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "2:parente",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "2:mistura",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3:o",
+      "linhas": [
+        "O que é",
+        "quiff?"
+      ],
+      "destaque": [
+        "quiff?"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "compara",
+      "de": "4",
+      "esquerda": {
+        "titulo": "Anos 1950",
+        "itens": [
+          "Pompadour",
+          "Flattop"
+        ]
+      },
+      "direita": {
+        "titulo": "Às vezes",
+        "itens": [
+          "Um pouco de mohawk"
+        ]
+      },
+      "revela": [
+        "4:pompadour",
+        "4:flattop",
+        "5:mohawk"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "6",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "6:pega",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "7",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "7:longo",
+          "estilo": "topete",
+          "rotulo": "Longo na frente"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "8",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "8:curto",
+          "estilo": "degrade-medio",
+          "rotulo": "Curto atrás"
+        },
+        {
+          "em": "9:laterais",
+          "estilo": "degrade-baixo",
+          "rotulo": "Laterais aparadas"
+        },
+        {
+          "em": "9:nuca",
+          "estilo": "pezinho",
+          "rotulo": "Nuca aparada"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "10",
+      "titulo": "O quiff moderno",
+      "passos": [
+        {
+          "em": "10",
+          "texto": "Longo na frente"
+        },
+        {
+          "em": "10:curto",
+          "texto": "Curto atrás"
+        },
+        {
+          "em": "10:lateral",
+          "texto": "Lateral e nuca aparadas"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "11",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "11:veio",
+        "rotulo": "Pós-guerra",
+        "titulo": "Cortes curtos",
+        "texto": "e rígidos"
+      },
+      "reacoes": [
+        {
+          "em": "11:veio",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "12",
+      "marcos": [
+        {
+          "em": "12",
+          "ano": "Pós-guerra",
+          "texto": "Reação aos cortes rígidos"
+        },
+        {
+          "em": "13:Teddy",
+          "ano": "Teddy Boys",
+          "texto": "Marca do movimento britânico"
+        },
+        {
+          "em": "14:início",
+          "ano": "Anos 1980",
+          "texto": "Volta a ser popular"
+        },
+        {
+          "em": "15:nova",
+          "ano": "Anos 1990",
+          "texto": "Nova alta"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16:origem",
+      "linhas": [
+        "A origem da",
+        "palavra é incerta."
+      ],
+      "destaque": [
+        "incerta."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "compara",
+      "de": "17",
+      "esquerda": {
+        "titulo": "Francês",
+        "itens": [
+          "coiffe"
+        ]
+      },
+      "direita": {
+        "titulo": "Holandês",
+        "itens": [
+          "kuif",
+          "quer dizer crista"
+        ]
+      },
+      "revela": [
+        "17:coiffe",
+        "17:kuif",
+        "17:crista"
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "18",
+      "titulo": "Quiff",
+      "passos": [
+        {
+          "em": "18:longo",
+          "texto": "Longo na frente"
+        },
+        {
+          "em": "18:curto",
+          "texto": "Curto atrás"
+        },
+        {
+          "em": "18:reação",
+          "texto": "Reação ao corte rígido"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "19",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "19:cresce",
+        "rotulo": "Semanas depois",
+        "titulo": "Perdeu o formato",
+        "texto": "hora de voltar"
+      },
+      "reacoes": [
+        {
+          "em": "19:perde",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "20:esquece",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Souza",
+        "hora": "10:05",
+        "toques": {
+          "servico": "22:marca",
+          "dia": "22:serviço",
+          "horario": "22:livres",
+          "confirmar": "23:criar"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

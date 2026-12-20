@@ -1,0 +1,470 @@
+{
+  "id": "2026-12-21-18h-sydney-guilaroff-cabeleireiro-das-estrelas",
+  "tipo": "atracao-2d",
+  "tema": "sydney-guilaroff-cabeleireiro-das-estrelas",
+  "titulo": "Sydney Guilaroff: o cabeleireiro das estrelas de Hollywood",
+  "legenda": "Ele penteava as estrelas de Hollywood por quarenta anos. 💈\n\nSegundo o verbete, Sydney Guilaroff nasceu em Londres, em 1907, filho de imigrantes russos. Foi chefe de cabeleireiros da MGM de 1934 até o fim dos anos 1970, com a ascensão apoiada pela atriz Joan Crawford.\n\nGreta Garbo, Judy Garland e Marilyn Monroe estão entre as clientes. Ele teria criado o corte bob marcante de Louise Brooks e as tranças de Judy Garland em O Mágico de Oz, e também penteou Grace Kelly no casamento dela, em 1956.\n\nFonte: verbete \"Sydney Guilaroff\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual estrela tem o cabelo mais famoso?",
+  "falas": [
+    {
+      "texto": "Ele penteava as estrelas de Hollywood por quarenta anos."
+    },
+    {
+      "texto": "Greta Garbo. Judy Garland. Marilyn Monroe."
+    },
+    {
+      "texto": "Todas passaram pela mão do mesmo cabeleireiro."
+    },
+    {
+      "texto": "Bora conhecer Sydney Guilaroff."
+    },
+    {
+      "texto": "Segundo o verbete, ele nasceu em Londres, em 1907."
+    },
+    {
+      "texto": "Filho de imigrantes russos."
+    },
+    {
+      "texto": "Anos depois, virou chefe de cabeleireiros da MGM."
+    },
+    {
+      "texto": "Foi de 1934 até o fim dos anos 1970."
+    },
+    {
+      "texto": "A ascensão dele foi apoiada pela atriz Joan Crawford."
+    },
+    {
+      "texto": "Uma atriz já famosa deu o empurrão."
+    },
+    {
+      "texto": "Na lista de clientes: Greta Garbo, Judy Garland e Marilyn Monroe."
+    },
+    {
+      "texto": "Ele teria criado o corte bob marcante de Louise Brooks."
+    },
+    {
+      "texto": "E as tranças de Judy Garland em O Mágico de Oz."
+    },
+    {
+      "texto": "Repara no teria. É assim que o verbete conta."
+    },
+    {
+      "texto": "E tem mais: ele penteou Grace Kelly no casamento dela, em 1956."
+    },
+    {
+      "texto": "Um dia só, e o penteado tinha que dar certo."
+    },
+    {
+      "texto": "De Londres ao cabeleireiro das estrelas."
+    },
+    {
+      "texto": "Quarenta anos de estúdio, uma cadeira, e cada estrela na sua hora."
+    },
+    {
+      "texto": "Estrela não espera. Cliente também não gosta de esperar."
+    },
+    {
+      "texto": "E o barbeiro precisa ver o dia inteiro num lugar só."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca sozinho pelo link, escolhe o serviço e vê só os horários livres."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O dia inteiro num lugar só."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual estrela tem o cabelo mais famoso? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Hollywood",
+    "Guilaroff",
+    "MGM",
+    "Garbo",
+    "Monroe",
+    "monta"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "1:Hollywood",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Garbo. Garland.",
+        "Monroe."
+      ],
+      "destaque": [
+        "Monroe."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "3",
+      "barbeiro": "juninho",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "3:mesmo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "4:conhecer",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "5",
+      "marcos": [
+        {
+          "em": "5:Londres",
+          "ano": "1907",
+          "texto": "Nasce em Londres",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "6:russos",
+          "ano": "Família",
+          "texto": "Filho de imigrantes russos"
+        },
+        {
+          "em": "7:MGM",
+          "ano": "1934",
+          "texto": "Chefe de cabeleireiros da MGM",
+          "objeto": "pente"
+        },
+        {
+          "em": "8:fim",
+          "ano": "Anos 1970",
+          "texto": "Fica até o fim da década"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "9",
+      "personagem": "bia",
+      "pensamento": {
+        "em": "9:Crawford",
+        "rotulo": "Joan Crawford",
+        "titulo": "Apoiou",
+        "texto": "a subida dele"
+      },
+      "reacoes": [
+        {
+          "em": "9:Crawford",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "10:empurrão",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "11",
+      "titulo": "Clientes",
+      "passos": [
+        {
+          "em": "11:Garbo",
+          "texto": "Greta Garbo"
+        },
+        {
+          "em": "11:Garland",
+          "texto": "Judy Garland"
+        },
+        {
+          "em": "11:Monroe",
+          "texto": "Marilyn Monroe"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "12:bob",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "13",
+      "linhas": [
+        "As tranças de",
+        "O Mágico de Oz."
+      ],
+      "destaque": [
+        "tranças"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "14",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "14:teria",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "15",
+      "marcos": [
+        {
+          "em": "15:Grace",
+          "ano": "1956",
+          "texto": "Penteia Grace Kelly",
+          "objeto": "pente"
+        },
+        {
+          "em": "15:casamento",
+          "ano": "Casamento",
+          "texto": "No dia do casamento dela"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16",
+      "linhas": [
+        "Um dia só.",
+        "Tinha que dar certo."
+      ],
+      "destaque": [
+        "só."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "17:estrelas",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "18",
+      "titulo": "Quarenta anos",
+      "passos": [
+        {
+          "em": "18:Quarenta",
+          "texto": "Estúdio"
+        },
+        {
+          "em": "18:cadeira",
+          "texto": "Uma cadeira"
+        },
+        {
+          "em": "18:estrela",
+          "texto": "Cada estrela na hora"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "mensagens": [
+        {
+          "em": "19:Estrela",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        }
+      ],
+      "olhaCelular": "19:Estrela",
+      "reacoes": [
+        {
+          "em": "19:esperar",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "20",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "20:dia",
+        "rotulo": "Barbeiro",
+        "titulo": "O dia inteiro",
+        "texto": "num lugar só"
+      },
+      "reacoes": [
+        {
+          "em": "20:lugar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Bia Torres",
+        "hora": "18:40",
+        "toques": {
+          "servico": "22:marca",
+          "dia": "22:serviço",
+          "horario": "22:livres",
+          "confirmar": "23:criar"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

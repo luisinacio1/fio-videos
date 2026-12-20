@@ -1,0 +1,479 @@
+{
+  "id": "2026-12-21-08h-foto-do-corte-pronto-vira-vitrine",
+  "tipo": "dica",
+  "tema": "foto-do-corte-pronto-vira-vitrine",
+  "titulo": "A foto do corte pronto é a vitrine da barbearia",
+  "legenda": "Seu melhor anúncio já está na cadeira. 📸\n\nO corte que você acabou de fazer vale mais que muito post pago. É só virar vitrine:\n\n1. Peça o ok do cliente e fotografe o corte pronto: de frente, de lado e de trás.\n2. Cuide da luz e do fundo. Luz boa e fundo limpo fazem o corte aparecer, não a bagunça da barbearia.\n3. A foto mostra o seu estilo antes de o cliente chegar e ajuda quem não sabe o que pedir.\n4. Guarde tudo num lugar só, pra achar rápido quando alguém perguntar.\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual foi o seu melhor corte da semana?",
+  "falas": [
+    {
+      "texto": "Seu melhor anúncio já está na cadeira."
+    },
+    {
+      "texto": "Não é post pago. É o corte que você acabou de fazer, ainda na cadeira."
+    },
+    {
+      "texto": "Só que muito barbeiro deixa esse anúncio ir embora, e nem percebe."
+    },
+    {
+      "texto": "Hoje eu mostro, em quatro passos, como transformar corte pronto em vitrine."
+    },
+    {
+      "texto": "Primeiro: peça o ok do cliente."
+    },
+    {
+      "texto": "Com o ok dele, fotografe o corte pronto."
+    },
+    {
+      "texto": "De frente, de lado e de trás."
+    },
+    {
+      "texto": "Segundo: cuide da luz e do fundo."
+    },
+    {
+      "texto": "Luz boa e fundo limpo fazem o corte aparecer."
+    },
+    {
+      "texto": "Quem olha vê o corte, não a bagunça da barbearia."
+    },
+    {
+      "texto": "Terceiro: lembre pra que serve essa foto."
+    },
+    {
+      "texto": "Ela mostra o seu estilo antes de o cliente chegar."
+    },
+    {
+      "texto": "E ajuda quem não sabe o que pedir, porque já vê o resultado."
+    },
+    {
+      "texto": "O cliente aponta a foto e diz: quero igual a esse."
+    },
+    {
+      "texto": "Quarto: guarde tudo num lugar só."
+    },
+    {
+      "texto": "Assim, quando alguém perguntar, você acha rápido e manda na hora."
+    },
+    {
+      "texto": "Recapitulando: peça o ok, cuide da luz, mostre o estilo e guarde."
+    },
+    {
+      "texto": "Foto bonita traz cliente novo. Mas ele precisa conseguir marcar."
+    },
+    {
+      "texto": "Se ele chega e ninguém responde, a vitrine não serviu de nada."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca sozinho pelo link, escolhe o serviço e vê só os horários livres."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A foto atrai, o link marca."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual foi o seu melhor corte da semana? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "anúncio",
+    "foto",
+    "luz",
+    "fundo",
+    "vitrine",
+    "monta"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "1:anúncio",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "1:cadeira",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Não é post pago.",
+        "É o corte pronto."
+      ],
+      "destaque": [
+        "corte"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "3",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "3:embora",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "4:vitrine",
+        "rotulo": "Barbeiro",
+        "titulo": "Vitrine",
+        "texto": "corte pronto"
+      },
+      "reacoes": [
+        {
+          "em": "4:hoje",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "5",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "5:ok",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "6",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "6:fotografe",
+          "estilo": "degrade-medio",
+          "rotulo": "Corte pronto"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "7",
+      "titulo": "Três ângulos",
+      "passos": [
+        {
+          "em": "7",
+          "texto": "De frente"
+        },
+        {
+          "em": "7:lado",
+          "texto": "De lado"
+        },
+        {
+          "em": "7:trás",
+          "texto": "De trás"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "8:cuide",
+      "linhas": [
+        "Cuide da luz",
+        "e do fundo."
+      ],
+      "destaque": [
+        "luz"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "9:aparecer",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "10",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "10:olha",
+        "rotulo": "Quem olha",
+        "titulo": "Vê o corte",
+        "texto": "não a bagunça"
+      },
+      "reacoes": [
+        {
+          "em": "10:bagunça",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "Terceiro: pra que",
+        "serve essa foto?"
+      ],
+      "destaque": [
+        "serve"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "12",
+      "titulo": "A foto mostra",
+      "passos": [
+        {
+          "em": "12",
+          "texto": "O seu estilo"
+        },
+        {
+          "em": "12:chegar",
+          "texto": "Antes de o cliente chegar"
+        },
+        {
+          "em": "13:pedir",
+          "texto": "Ajuda a saber o que pedir"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "14",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "14:foto",
+          "boca": "aberta",
+          "olhar": "celular"
+        },
+        {
+          "em": "14:igual",
+          "boca": "sorriso",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "15",
+      "linhas": [
+        "Quarto: guarde tudo",
+        "num lugar só."
+      ],
+      "destaque": [
+        "lugar"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "16",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "16:acha",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "17",
+      "titulo": "Vitrine do corte",
+      "passos": [
+        {
+          "em": "17:ok",
+          "texto": "Peça o ok"
+        },
+        {
+          "em": "17:luz",
+          "texto": "Cuide da luz"
+        },
+        {
+          "em": "17:estilo",
+          "texto": "Mostre o estilo"
+        },
+        {
+          "em": "17:guarde",
+          "texto": "Guarde num lugar só"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "mensagens": [
+        {
+          "em": "18:novo",
+          "de": "Diego",
+          "texto": "Vi sua foto. Tem horário?"
+        }
+      ],
+      "olhaCelular": "18:marcar",
+      "reacoes": [
+        {
+          "em": "18:cliente",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "19:ninguém",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Matheus Lima",
+        "hora": "14:20",
+        "toques": {
+          "servico": "21:marca",
+          "dia": "21:serviço",
+          "horario": "21:livres",
+          "confirmar": "22:criar"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "21:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "22:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "23:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "24:pronta",
+            "enviar": "24:enviar"
+          }
+        ],
+        "todos": "24:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

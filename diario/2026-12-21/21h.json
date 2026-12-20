@@ -1,0 +1,413 @@
+{
+  "id": "2026-12-21-21h-cavanhaque-ou-van-dyke",
+  "tipo": "conceito",
+  "tema": "cavanhaque-ou-van-dyke",
+  "titulo": "Cavanhaque ou Van Dyke: qual a diferença",
+  "legenda": "Cavanhaque e Van Dyke: são a mesma barba? Parecem, mas não são. 💈\n\nSegundo o verbete, o Van Dyke tem bigode e cavanhaque, com os pelos das bochechas raspados. O nome homenageia Anthony van Dyck (1599–1641), pintor flamengo do século 17, e às vezes o estilo foi chamado de \"Charlie\", por causa de Carlos 1 da Inglaterra, que van Dyck pintou com essa barba. Foi popular na Europa no século 17.\n\nJá o cavanhaque, em inglês goatee, era até o fim do século 20 só um tufo de pelo no queixo, nome dado por lembrar o queixo de um bode. Nos anos 1990, a palavra virou termo geral para estilos com pelo no queixo e sem pelo nas bochechas.\n\nSalva pra mostrar uma foto ao barbeiro.\n\nFonte: verbete \"Van Dyke beard\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê usa cavanhaque ou Van Dyke?",
+  "falas": [
+    {
+      "texto": "Cavanhaque e Van Dyke: são a mesma barba?"
+    },
+    {
+      "texto": "Parecem. Mas não são. Vem ver a diferença."
+    },
+    {
+      "texto": "Começa pelo Van Dyke."
+    },
+    {
+      "texto": "Segundo o verbete, ele tem bigode e cavanhaque."
+    },
+    {
+      "texto": "E as bochechas ficam raspadas."
+    },
+    {
+      "texto": "O nome homenageia Anthony van Dyck, pintor flamengo do século 17."
+    },
+    {
+      "texto": "Ele pintou Carlos 1 da Inglaterra com essa barba."
+    },
+    {
+      "texto": "Por isso, às vezes, o estilo foi chamado de Charlie."
+    },
+    {
+      "texto": "O estilo foi popular na Europa no século 17."
+    },
+    {
+      "texto": "Agora o cavanhaque, que em inglês é goatee."
+    },
+    {
+      "texto": "Até o fim do século 20, goatee era só um tufo de pelo no queixo."
+    },
+    {
+      "texto": "O nome veio por lembrar o queixo de um bode."
+    },
+    {
+      "texto": "Nos anos 1990, a palavra virou um termo geral."
+    },
+    {
+      "texto": "Valia para estilos com pelo no queixo e sem pelo nas bochechas."
+    },
+    {
+      "texto": "Então a diferença é essa."
+    },
+    {
+      "texto": "Van Dyke: bigode e cavanhaque. Goatee antigo: só o tufo no queixo."
+    },
+    {
+      "texto": "Hoje as palavras se misturam. Por isso, mostre uma foto ao barbeiro."
+    },
+    {
+      "texto": "Barba desenhada pede acabamento, e acabamento pede tempo."
+    },
+    {
+      "texto": "Por isso o horário certo precisa estar reservado."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Não vai dar pra ir? Ele mesmo cancela ou remarca pelo link."
+    },
+    {
+      "texto": "E você recebe o aviso: agendamento cancelado pelo cliente."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O horário certo para cada barba."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você usa cavanhaque ou Van Dyke? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Van Dyke",
+    "bigode",
+    "cavanhaque",
+    "goatee",
+    "bode",
+    "agenda"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "1:mesma",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Parecem.",
+        "Mas não são."
+      ],
+      "destaque": [
+        "não"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "4",
+      "titulo": "Van Dyke",
+      "passos": [
+        {
+          "em": "4:bigode",
+          "texto": "Bigode"
+        },
+        {
+          "em": "4:cavanhaque",
+          "texto": "Cavanhaque"
+        },
+        {
+          "em": "5:bochechas",
+          "texto": "Bochechas raspadas"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "6",
+      "marcos": [
+        {
+          "em": "6:Anthony",
+          "ano": "Século 17",
+          "texto": "Anthony van Dyck, pintor flamengo",
+          "objeto": "pente"
+        },
+        {
+          "em": "7:Carlos",
+          "ano": "Carlos 1",
+          "texto": "Pintado com essa barba"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "8:às",
+      "linhas": [
+        "Às vezes:",
+        "\"Charlie\"."
+      ],
+      "destaque": [
+        "Charlie"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "9:popular",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "10:cavanhaque",
+      "linhas": [
+        "Cavanhaque,",
+        "em inglês: goatee."
+      ],
+      "destaque": [
+        "goatee."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "11",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "11:tufo",
+        "rotulo": "Goatee",
+        "titulo": "Antes",
+        "texto": "só um tufo"
+      },
+      "reacoes": [
+        {
+          "em": "11:queixo",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "12:bode",
+          "boca": "aberta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "13",
+      "esquerda": {
+        "titulo": "Antes",
+        "itens": [
+          "Só o tufo no queixo"
+        ]
+      },
+      "direita": {
+        "titulo": "Depois",
+        "itens": [
+          "Termo geral"
+        ]
+      },
+      "revela": [
+        "13:anos",
+        "13:geral"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "15",
+      "linhas": [
+        "Então a",
+        "diferença é essa."
+      ],
+      "destaque": [
+        "diferença"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "compara",
+      "de": "16",
+      "esquerda": {
+        "titulo": "Van Dyke",
+        "itens": [
+          "Bigode e cavanhaque"
+        ]
+      },
+      "direita": {
+        "titulo": "Goatee antigo",
+        "itens": [
+          "Só o tufo no queixo"
+        ]
+      },
+      "revela": [
+        "16:bigode",
+        "16:tufo"
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "17:foto",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "18:acabamento",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "19",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "19:horário",
+        "rotulo": "Barbeiro",
+        "titulo": "Horário reservado",
+        "texto": "pra cada barba"
+      },
+      "reacoes": [
+        {
+          "em": "19:reservado",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Carlos Prado",
+        "hora": "21:05",
+        "toques": {
+          "servico": "20:agenda",
+          "dia": "21:escolhe",
+          "horario": "21:livres",
+          "confirmar": "21:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "21:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "22:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "17:50",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:aviso",
+            "tipo": "cancelado",
+            "nome": "Carlos Prado",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

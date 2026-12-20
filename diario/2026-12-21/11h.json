@@ -1,0 +1,467 @@
+{
+  "id": "2026-12-21-11h-beehive-o-penteado-colmeia",
+  "tipo": "atracao-2d",
+  "tema": "beehive-o-penteado-colmeia",
+  "titulo": "Beehive: o penteado que subiu nos anos 1960",
+  "legenda": "O penteado colmeia nasceu de um pedido de revista. 💈\n\nSegundo o verbete, Margaret Vinci Heldt, que tinha um salão no centro de Chicago, criou o beehive em 1960. Os editores de uma revista de salões queriam um penteado novo, que refletisse a década que vinha chegando. Ela não deu o nome: tinha colocado um grampo de chapéu em forma de abelha, e um repórter perguntou se poderiam chamar de beehive.\n\nÉ um cone arredondado de cabelo empilhado no alto da cabeça, e quanto mais comprido o cabelo, mais alto ele fica. Foi popular nos anos 1960, principalmente nos Estados Unidos. Audrey Hepburn em Bonequinha de Luxo, as Ronettes e Amy Winehouse usaram.\n\nFonte: verbete \"Beehive (hairstyle)\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual penteado antigo você queria ver de volta?",
+  "falas": [
+    {
+      "texto": "O penteado colmeia nasceu de um pedido de revista."
+    },
+    {
+      "texto": "E o nome? Veio de um grampo de abelha."
+    },
+    {
+      "texto": "Bora ver como isso aconteceu."
+    },
+    {
+      "texto": "Estamos em 1960, no centro de Chicago."
+    },
+    {
+      "texto": "Lá, Margaret Vinci Heldt tinha um salão."
+    },
+    {
+      "texto": "Os editores de uma revista de salões fizeram um pedido."
+    },
+    {
+      "texto": "Queriam um penteado novo, que refletisse a década que vinha chegando."
+    },
+    {
+      "texto": "Margaret criou o beehive naquele ano."
+    },
+    {
+      "texto": "Mas ela não deu o nome."
+    },
+    {
+      "texto": "Ela tinha colocado um grampo de chapéu em forma de abelha."
+    },
+    {
+      "texto": "Um repórter viu e perguntou: podemos chamar de beehive?"
+    },
+    {
+      "texto": "Beehive, em inglês, quer dizer colmeia."
+    },
+    {
+      "texto": "E como é esse penteado? Um cone arredondado de cabelo, empilhado no alto da cabeça."
+    },
+    {
+      "texto": "E tem uma regra: quanto mais comprido o cabelo, mais alto ele fica."
+    },
+    {
+      "texto": "Foi popular durante os anos 1960, principalmente nos Estados Unidos e em outros países ocidentais."
+    },
+    {
+      "texto": "Quem usou? Audrey Hepburn, em Bonequinha de Luxo, de 1961."
+    },
+    {
+      "texto": "As Ronettes. E, mais tarde, Amy Winehouse."
+    },
+    {
+      "texto": "Um pedido de revista e um grampo de abelha deram nome a um penteado."
+    },
+    {
+      "texto": "Um penteado marcante muda a conversa na cadeira."
+    },
+    {
+      "texto": "Todo mundo quer saber: tem horário?"
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Não vai dar pra ir? Ele mesmo cancela ou remarca pelo link."
+    },
+    {
+      "texto": "E você recebe o aviso: agendamento cancelado pelo cliente."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Seu link avisa que tem horário."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual penteado antigo você queria ver de volta? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "colmeia",
+    "Chicago",
+    "grampo",
+    "abelha",
+    "Hepburn",
+    "horário"
+  ],
+  "ponte": "19",
+  "fio": "21",
+  "cenas": [
+    {
+      "tipo": "sala",
+      "de": "1",
+      "personagem": "bia",
+      "pensamento": {
+        "em": "1:colmeia",
+        "rotulo": "Beehive",
+        "titulo": "Colmeia",
+        "texto": "penteado de 1960"
+      },
+      "reacoes": [
+        {
+          "em": "1:revista",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "O nome veio",
+        "de um grampo."
+      ],
+      "destaque": [
+        "grampo."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "3",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "3:ver",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "4",
+      "marcos": [
+        {
+          "em": "4:Chicago",
+          "ano": "1960",
+          "texto": "Salão no centro de Chicago",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "6:revista",
+          "ano": "Revista",
+          "texto": "Pede um penteado novo",
+          "objeto": "pente"
+        },
+        {
+          "em": "7:década",
+          "ano": "Anos 1960",
+          "texto": "Um penteado pra nova década"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "8",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "8:criou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "9",
+      "linhas": [
+        "Mas ela não deu",
+        "o nome."
+      ],
+      "destaque": [
+        "nome."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "passos",
+      "de": "10",
+      "titulo": "O grampo",
+      "passos": [
+        {
+          "em": "10:grampo",
+          "texto": "Grampo de chapéu"
+        },
+        {
+          "em": "10:forma",
+          "texto": "Em forma de abelha"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "11",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "11:perguntou",
+          "boca": "aberta",
+          "olhar": "frente"
+        },
+        {
+          "em": "11:chamar",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12",
+      "linhas": [
+        "Beehive",
+        "quer dizer colmeia."
+      ],
+      "destaque": [
+        "colmeia."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "13",
+      "personagem": "bia",
+      "pensamento": {
+        "em": "13:cone",
+        "rotulo": "Beehive",
+        "titulo": "Cone de cabelo",
+        "texto": "no alto da cabeça"
+      },
+      "reacoes": [
+        {
+          "em": "13:alto",
+          "boca": "aberta",
+          "olhar": "cima"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "14",
+      "esquerda": {
+        "titulo": "Mais comprido",
+        "itens": [
+          "Cabelo comprido"
+        ]
+      },
+      "direita": {
+        "titulo": "Mais alto",
+        "itens": [
+          "Penteado alto"
+        ]
+      },
+      "revela": [
+        "14:comprido",
+        "14:alto"
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "15",
+      "marcos": [
+        {
+          "em": "15:popular",
+          "ano": "Anos 1960",
+          "texto": "Popular nos Estados Unidos"
+        },
+        {
+          "em": "15:ocidentais",
+          "ano": "Ocidente",
+          "texto": "E em outros países"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16:Audrey",
+      "linhas": [
+        "Audrey Hepburn",
+        "Bonequinha de Luxo"
+      ],
+      "destaque": [
+        "Audrey"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "17",
+      "barbeiro": "juninho",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "17:Ronettes",
+          "boca": "sorriso",
+          "olhar": "frente"
+        },
+        {
+          "em": "17:Winehouse",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "18",
+      "titulo": "Como nasceu",
+      "passos": [
+        {
+          "em": "18:pedido",
+          "texto": "Pedido de uma revista"
+        },
+        {
+          "em": "18:grampo",
+          "texto": "Grampo de abelha"
+        },
+        {
+          "em": "18:nome",
+          "texto": "O nome beehive"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "19:conversa",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "mensagens": [
+        {
+          "em": "20:todo",
+          "de": "Diego",
+          "texto": "Tem horário?"
+        },
+        {
+          "em": "20:saber",
+          "de": "Lucas",
+          "texto": "E amanhã?"
+        }
+      ],
+      "olhaCelular": "20:todo",
+      "reacoes": [
+        {
+          "em": "20:horário",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "21",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Bia Torres",
+        "hora": "11:30",
+        "toques": {
+          "servico": "21:agenda",
+          "dia": "22:escolhe",
+          "horario": "22:livres",
+          "confirmar": "22:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "21:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "17:50",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:aviso",
+            "tipo": "cancelado",
+            "nome": "Bia Torres",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

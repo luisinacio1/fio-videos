@@ -1,0 +1,451 @@
+{
+  "id": "2026-12-21-16h-primeira-vez-na-barbearia",
+  "tipo": "dica",
+  "tema": "primeira-vez-na-barbearia",
+  "titulo": "Primeira vez numa barbearia? Faça isso antes",
+  "legenda": "Primeira vez numa barbearia? Quatro coisas deixam tudo mais tranquilo: ✂️\n\n1. Olhe as fotos e o perfil da barbearia para ver se o estilo combina com o que você quer.\n2. Ao chegar, diga que é a primeira vez: o barbeiro explica como funciona.\n3. Leve uma foto do corte que quer e diga o que não quer de jeito nenhum.\n4. No fim, diga o que achou. Se gostou, já marque a volta.\n\nSalva pra usar na sua primeira vez.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nComo foi a sua primeira vez numa barbearia?",
+  "falas": [
+    {
+      "texto": "Primeira vez numa barbearia? Faça isso antes."
+    },
+    {
+      "texto": "Dá aquele frio na barriga, né? Sem saber o que esperar, nem como vai ser o corte."
+    },
+    {
+      "texto": "Quatro coisas deixam tudo mais tranquilo."
+    },
+    {
+      "texto": "Salva esse vídeo pra não esquecer."
+    },
+    {
+      "texto": "Primeira: olhe as fotos e o perfil da barbearia."
+    },
+    {
+      "texto": "Veja se o estilo combina com o que você quer."
+    },
+    {
+      "texto": "Isso evita a surpresa na hora de sentar na cadeira."
+    },
+    {
+      "texto": "Segunda: ao chegar, diga que é a primeira vez."
+    },
+    {
+      "texto": "O barbeiro explica como funciona."
+    },
+    {
+      "texto": "Ninguém precisa fingir que já conhece o lugar. Ninguém nasce sabendo."
+    },
+    {
+      "texto": "Terceira: leve uma foto do corte que quer."
+    },
+    {
+      "texto": "E diga o que você não quer de jeito nenhum."
+    },
+    {
+      "texto": "A foto mostra o que você quer. A frase evita o que você não quer."
+    },
+    {
+      "texto": "Quarta: no fim, diga o que achou."
+    },
+    {
+      "texto": "Se gostou, já marque a volta."
+    },
+    {
+      "texto": "Assim você sai da cadeira com a próxima vez garantida, sem precisar lembrar depois."
+    },
+    {
+      "texto": "Recapitulando: olhe o perfil, diga que é a primeira vez, leve foto e marque a volta."
+    },
+    {
+      "texto": "Quem chega pela primeira vez pergunta muito, e quase sempre pelo celular."
+    },
+    {
+      "texto": "Tem horário? Como marca? Quando dá pra ir?"
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente escolhe o serviço, vê só os horários livres e confirma."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Não vai dar pra ir? Ele mesmo cancela ou remarca pelo link."
+    },
+    {
+      "texto": "E você recebe o aviso: agendamento cancelado pelo cliente."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A primeira vez já sai marcada."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Como foi a sua primeira vez numa barbearia? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "primeira",
+    "perfil",
+    "foto",
+    "frio",
+    "volta",
+    "monta"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "sala",
+      "de": "1",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "1:primeira",
+        "rotulo": "Primeira vez",
+        "titulo": "Barbearia",
+        "texto": "e agora?"
+      },
+      "reacoes": [
+        {
+          "em": "2:frio",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Quatro coisas."
+      ],
+      "destaque": [
+        "Quatro"
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 4,
+        "em": "3:Quatro"
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "4",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "4:salva",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "5",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "5:fotos",
+        "rotulo": "Perfil",
+        "titulo": "Veja as fotos",
+        "texto": "do estilo da barbearia"
+      },
+      "reacoes": [
+        {
+          "em": "6:combina",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "7",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "7:surpresa",
+          "boca": "aberta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "8",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "8:primeira",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "9",
+      "linhas": [
+        "O barbeiro",
+        "explica."
+      ],
+      "destaque": [
+        "explica."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "10",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "10:fingir",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "11",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "11:foto",
+          "estilo": "topete",
+          "rotulo": "A foto do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "12",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "12:jeito",
+          "estilo": "degrade-alto",
+          "rotulo": "Não quero isso"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "13",
+      "esquerda": {
+        "titulo": "A foto",
+        "itens": [
+          "Mostra o que quer"
+        ]
+      },
+      "direita": {
+        "titulo": "A frase",
+        "itens": [
+          "Evita o que não quer"
+        ]
+      },
+      "revela": [
+        "13:foto",
+        "13:frase"
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "14",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "14:achou",
+        "rotulo": "Depois do corte",
+        "titulo": "Diga",
+        "texto": "o que achou"
+      },
+      "reacoes": [
+        {
+          "em": "14:achou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "15:marque",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16:próxima",
+      "linhas": [
+        "Próxima vez",
+        "garantida."
+      ],
+      "destaque": [
+        "garantida."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "17",
+      "titulo": "Primeira vez",
+      "passos": [
+        {
+          "em": "17:perfil",
+          "texto": "Olhe o perfil"
+        },
+        {
+          "em": "17:primeira",
+          "texto": "Diga que é a primeira vez"
+        },
+        {
+          "em": "17:foto",
+          "texto": "Leve uma foto"
+        },
+        {
+          "em": "17:volta",
+          "texto": "Marque a volta"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "18",
+      "personagem": "matheus",
+      "mensagem": {
+        "em": "18:pergunta",
+        "para": "Barbearia",
+        "texto": "Tem horário?"
+      },
+      "reacoes": [
+        {
+          "em": "18:pergunta",
+          "boca": "aberta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "juninho",
+      "mensagens": [
+        {
+          "em": "19:marca",
+          "de": "Matheus",
+          "texto": "Como marca?"
+        }
+      ],
+      "olhaCelular": "19:Como",
+      "reacoes": [
+        {
+          "em": "19:marca",
+          "boca": "aberta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Matheus Lima",
+        "hora": "16:20",
+        "toques": {
+          "servico": "20:agenda",
+          "dia": "21:escolhe",
+          "horario": "21:livres",
+          "confirmar": "21:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "21:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "22:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "17:50",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:aviso",
+            "tipo": "cancelado",
+            "nome": "Matheus Lima",
+            "quando": "ter 03/11 às 11:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

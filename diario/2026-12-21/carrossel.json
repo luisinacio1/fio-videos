@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-21-carrossel-fidelidade-cartao-vs-retorno-marcado",
+  "tema": "fidelidade-cartao-vs-retorno-marcado",
+  "rotulo": "Fidelidade",
+  "legenda": "Cartão de fidelidade ou retorno já marcado? Escolha o que cabe na sua barbearia. 💈\n\nO Sebrae Paraná cita o modelo de uma recompensa a cada dez serviços, geralmente com cartão de carimbos. Cita também um banco de créditos: o cliente compra R$ 600 em créditos pagando R$ 400 e gasta aos poucos. Outro exemplo é recompensar quem responde uma pesquisa de satisfação ou agenda o retorno.\n\nO problema do cartão de papel é que ele some na carteira. O horário marcado fica na agenda dos dois.\n\nFonte: Sebrae Paraná, \"Três dicas para fidelizar clientes no mercado da beleza\".\n\nLink na bio pra testar 7 dias grátis.\n\nVocê usa cartão, crédito ou marca o retorno? Conta aqui.",
+  "slides": [
+    { "tipo": "capa", "titulo": "Cartão de fidelidade ou retorno marcado?", "curiosidade": "Qual dos dois segura o cliente?", "ilustracao": { "objeto": "pente" } },
+    { "tipo": "compara", "titulo": "O cartão de carimbos", "a": { "rotulo": "Cartão", "linhas": ["Recompensa a cada dez serviços", "Carimbo no papel", "Some na carteira"] }, "b": { "rotulo": "Retorno", "linhas": ["O próximo corte já tem dia", "Fica na agenda dos dois", "Ninguém perde papel"] }, "puxada": "E o banco de créditos?" },
+    { "tipo": "compara", "titulo": "O banco de créditos", "a": { "rotulo": "Crédito", "linhas": ["Paga R$ 400, leva R$ 600", "Cliente gasta aos poucos", "Exige caixa da sua parte"] }, "b": { "rotulo": "Retorno", "linhas": ["Não pede adiantamento", "Cliente já tem dia e hora", "Você planeja a semana"] }, "puxada": "Dá pra premiar o retorno?" },
+    { "tipo": "compara", "titulo": "Quem ganha recompensa", "a": { "rotulo": "Só carimbo", "linhas": ["Premia quem vem muito", "Depende de lembrar do cartão"] }, "b": { "rotulo": "Retorno", "linhas": ["Premia quem agenda o retorno", "O pedido vem com a data"] }, "puxada": "Então como decidir?" },
+    { "tipo": "lista", "titulo": "Como escolher o seu modelo", "itens": [
+      { "termo": "Cartão", "texto": "dá recompensa, mas some no bolso." },
+      { "termo": "Crédito", "texto": "prende o cliente, mas exige caixa." },
+      { "termo": "Retorno marcado", "texto": "o próximo corte já tem dia." },
+      { "termo": "Combine", "texto": "o que cabe no seu bolso." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "tela", "tela": { "nome": "link" }, "frase": "No link do Fio, o cliente marca o próximo corte a qualquer hora, e você recebe o aviso." },
+    { "tipo": "fecho", "frase": "Retorno marcado não some na carteira. Manda a lista que a gente monta." }
+  ]
+}
