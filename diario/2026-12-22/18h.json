@@ -1,0 +1,488 @@
+{
+  "id": "2026-12-22-18h-leonard-autie-cabeleireiro-da-rainha",
+  "tipo": "atracao-2d",
+  "tema": "leonard-autie-cabeleireiro-da-rainha",
+  "titulo": "Léonard Autié: o cabeleireiro favorito de Maria Antonieta",
+  "legenda": "O cabeleireiro da rainha tinha a corte na fila. 💈\n\nLéonard Autié é descrito como o cabeleireiro favorito da rainha Maria Antonieta. Nasceu em Pamiers e trabalhou em Bordeaux antes de ir para Paris, em 1769. Lá, os penteados diferentes dele chamaram a atenção de mulheres da nobreza.\n\nDizem que ele inventou o pouf, um penteado alto que a duquesa de Chartres usou pela primeira vez em abril de 1774, antes de Maria Antonieta popularizá-lo. Ele deixou a França durante a Revolução e só voltou em 1814.\n\nFonte: verbete \"Léonard Autié\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê pediria um penteado alto?",
+  "falas": [
+    {
+      "texto": "O cabeleireiro da rainha tinha a corte na fila."
+    },
+    {
+      "texto": "A rainha era Maria Antonieta. E o cabeleireiro era ele: Léonard."
+    },
+    {
+      "texto": "Bora ver como ele chegou lá."
+    },
+    {
+      "texto": "Léonard Autié é descrito como o cabeleireiro favorito da rainha."
+    },
+    {
+      "texto": "Mas ele não nasceu no palácio."
+    },
+    {
+      "texto": "Nasceu em Pamiers, e trabalhou como cabeleireiro em Bordeaux."
+    },
+    {
+      "texto": "Em 1769, foi para Paris."
+    },
+    {
+      "texto": "E em Paris, algo aconteceu."
+    },
+    {
+      "texto": "Os penteados diferentes dele chamaram a atenção de mulheres da nobreza."
+    },
+    {
+      "texto": "Penteado diferente chamou a atenção. E a nobreza foi atrás."
+    },
+    {
+      "texto": "Agora vem a parte mais famosa: o pouf."
+    },
+    {
+      "texto": "Dizem que foi Léonard quem inventou o pouf."
+    },
+    {
+      "texto": "Pouf era um penteado alto."
+    },
+    {
+      "texto": "A duquesa de Chartres usou o pouf pela primeira vez em abril de 1774."
+    },
+    {
+      "texto": "Antes de Maria Antonieta popularizar."
+    },
+    {
+      "texto": "Ou seja: a rainha não foi a primeira a usar. Ela fez o penteado virar moda."
+    },
+    {
+      "texto": "Depois, veio a Revolução. Léonard deixou a França."
+    },
+    {
+      "texto": "E só voltou em 1814."
+    },
+    {
+      "texto": "Um cabeleireiro que começou em Pamiers e chegou até a rainha."
+    },
+    {
+      "texto": "Quando todo mundo quer o mesmo cabeleireiro, o horário vira disputa."
+    },
+    {
+      "texto": "E horário disputado só vale se o cliente aparece."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca sozinho pelo link e vê só os horários livres."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. A agenda que diminui as faltas."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você pediria um penteado alto? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "rainha",
+    "Pamiers",
+    "nobreza",
+    "pouf",
+    "Revolução",
+    "monta"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "juninho",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "1:rainha",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2:Maria",
+      "linhas": [
+        "Maria Antonieta",
+        "e Léonard."
+      ],
+      "destaque": [
+        "Léonard."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "3",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "3:Bora",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "4",
+      "personagem": "bia",
+      "pensamento": {
+        "em": "4:favorito",
+        "rotulo": "Rainha",
+        "titulo": "Cabeleireiro favorito",
+        "texto": "Léonard Autié"
+      },
+      "reacoes": [
+        {
+          "em": "4:favorito",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "5",
+      "linhas": [
+        "Não nasceu",
+        "no palácio."
+      ],
+      "destaque": [
+        "palácio."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "6",
+      "marcos": [
+        {
+          "em": "6:Nasceu",
+          "ano": "Pamiers",
+          "texto": "Onde ele nasceu",
+          "objeto": "pente"
+        },
+        {
+          "em": "6:Bordeaux",
+          "ano": "Bordeaux",
+          "texto": "Cabeleireiro antes de Paris",
+          "objeto": "tesoura"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "7",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "ano": "1769",
+      "reacoes": [
+        {
+          "em": "7:Paris",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "8",
+      "personagem": "carlos",
+      "reacoes": [
+        {
+          "em": "8:aconteceu",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "9",
+      "personagem": "bia",
+      "pensamento": {
+        "em": "9:nobreza",
+        "rotulo": "Paris",
+        "titulo": "Penteados diferentes",
+        "texto": "chamam a atenção"
+      },
+      "reacoes": [
+        {
+          "em": "9:atenção",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "10",
+      "titulo": "Em Paris",
+      "passos": [
+        {
+          "em": "10:diferente",
+          "texto": "Penteado diferente"
+        },
+        {
+          "em": "10:nobreza",
+          "texto": "Cliente nobre"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "11",
+      "linhas": [
+        "Agora:",
+        "o pouf."
+      ],
+      "destaque": [
+        "pouf."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "12",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "12:inventou",
+          "boca": "aberta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "13",
+      "marcos": [
+        {
+          "em": "13:Pouf",
+          "ano": "Pouf",
+          "texto": "Um penteado alto",
+          "objeto": "pente"
+        },
+        {
+          "em": "14:duquesa",
+          "ano": "Abril de 1774",
+          "texto": "Duquesa de Chartres usa",
+          "objeto": "tesoura"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "bia",
+      "ano": "1774",
+      "reacoes": [
+        {
+          "em": "15:Maria",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16:Ela",
+      "linhas": [
+        "Ela fez o penteado",
+        "virar moda."
+      ],
+      "destaque": [
+        "moda."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "17",
+      "marcos": [
+        {
+          "em": "17:Revolução",
+          "ano": "Revolução",
+          "texto": "Ele deixa a França"
+        },
+        {
+          "em": "18:voltou",
+          "ano": "1814",
+          "texto": "Só volta em 1814"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "juninho",
+      "cliente": "bia",
+      "reacoes": [
+        {
+          "em": "19:Pamiers",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "20",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "20:mesmo",
+        "rotulo": "Todo mundo",
+        "titulo": "Mesmo cabeleireiro",
+        "texto": "horário vira disputa"
+      },
+      "reacoes": [
+        {
+          "em": "20:disputa",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "21",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "mensagens": [
+        {
+          "em": "21:disputado",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        }
+      ],
+      "olhaCelular": "21:disputado",
+      "reacoes": [
+        {
+          "em": "21:aparece",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Matheus Lima",
+        "hora": "18:10",
+        "toques": {
+          "servico": "23:marca",
+          "dia": "23:link",
+          "horario": "23:livres",
+          "confirmar": "24:criar"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "23:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "24:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "26:pronta",
+            "enviar": "26:enviar"
+          }
+        ],
+        "todos": "26:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "27",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "28:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "29"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "27:manda",
+      "ate": "28:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "28:monta",
+      "ate": "28:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

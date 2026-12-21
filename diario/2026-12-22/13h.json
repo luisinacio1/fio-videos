@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-22-13h-padrinhos-marquem-em-sequencia",
+  "tipo": "dica",
+  "tema": "padrinhos-marquem-em-sequencia",
+  "titulo": "Casamento com padrinhos: marquem todos em sequência",
+  "legenda": "Padrinhos, marquem o corte no mesmo dia. ✂️\n\n1. Marquem todos em sequência: quando vários amigos vão ao mesmo evento, isso evita que alguém fique sem horário.\n2. Avise ao marcar que é um grupo, para o barbeiro reservar a sequência e calcular o tempo de cada corte.\n3. Combinem o estilo antes de chegar: um corte parecido fica bom nas fotos.\n4. Escolham um dia com folga antes da cerimônia, e não a manhã do evento.\n\nSalva pra mandar pro grupo dos padrinhos.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já foi padrinho? Como foi o corte?",
+  "falas": [
+    {
+      "texto": "Padrinhos, marquem o corte no mesmo dia."
+    },
+    {
+      "texto": "Casamento chegando e ninguém marcou? Cuidado."
+    },
+    {
+      "texto": "Quatro dicas pra todo mundo sair bem na foto."
+    },
+    {
+      "texto": "Salva esse vídeo e manda pro grupo dos padrinhos."
+    },
+    {
+      "texto": "Primeira: marquem todos em sequência."
+    },
+    {
+      "texto": "Quando vários amigos vão ao mesmo evento, isso evita que alguém fique sem horário."
+    },
+    {
+      "texto": "Um atrás do outro, e ninguém sobra. Fica tudo organizado."
+    },
+    {
+      "texto": "Segunda: avise ao marcar que é um grupo."
+    },
+    {
+      "texto": "Assim o barbeiro reserva a sequência."
+    },
+    {
+      "texto": "E calcula o tempo de cada corte."
+    },
+    {
+      "texto": "Terceira: combinem o estilo antes de chegar."
+    },
+    {
+      "texto": "Um corte parecido fica bom nas fotos."
+    },
+    {
+      "texto": "Todo mundo no mesmo estilo, e a foto agradece."
+    },
+    {
+      "texto": "Quarta: escolham um dia com folga antes da cerimônia."
+    },
+    {
+      "texto": "E não a manhã do evento. Nada de deixar pra última hora."
+    },
+    {
+      "texto": "Assim ninguém corre no dia mais importante."
+    },
+    {
+      "texto": "Recapitulando: marquem em sequência, avisem que é grupo, combinem o estilo e escolham um dia com folga."
+    },
+    {
+      "texto": "Para o barbeiro, grupo grande é horário bom e bagunça possível."
+    },
+    {
+      "texto": "Com a agenda aberta, cada um escolhe o horário no link, e o barbeiro vê quem já marcou."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Cada padrinho abre o link, escolhe o serviço e vê só os horários livres."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "E na sua agenda você vê quem já marcou, um atrás do outro."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O grupo todo na mesma agenda."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você já foi padrinho? Como foi o corte? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "padrinhos",
+    "sequência",
+    "grupo",
+    "estilo",
+    "folga",
+    "monta"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:Padrinhos",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "2",
+      "personagem": "davi",
+      "pensamento": {
+        "em": "2:Casamento",
+        "rotulo": "Casamento",
+        "titulo": "Chegando",
+        "texto": "e ninguém marcou?"
+      },
+      "reacoes": [
+        {
+          "em": "2:ninguém",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3",
+      "linhas": [
+        "Quatro dicas."
+      ],
+      "destaque": [
+        "Quatro"
+      ],
+      "fundo": "acento",
+      "numero": {
+        "de": 0,
+        "ate": 4,
+        "em": "3:Quatro"
+      }
+    },
+    {
+      "tipo": "barbearia",
+      "de": "4",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "4:Salva",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "5:marquem",
+      "linhas": [
+        "Marquem todos",
+        "em sequência."
+      ],
+      "destaque": [
+        "sequência."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "6",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "6:sem",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "7",
+      "titulo": "Em sequência",
+      "passos": [
+        {
+          "em": "7:atrás",
+          "texto": "Um atrás do outro"
+        },
+        {
+          "em": "7:ninguém",
+          "texto": "Ninguém sobra"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "8",
+      "personagem": "matheus",
+      "mensagem": {
+        "em": "8:avise",
+        "para": "Barbearia",
+        "texto": "Somos um grupo de padrinhos."
+      },
+      "reacoes": [
+        {
+          "em": "8:grupo",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "9",
+      "titulo": "O barbeiro",
+      "passos": [
+        {
+          "em": "9:reserva",
+          "texto": "Reserva a sequência"
+        },
+        {
+          "em": "10:calcula",
+          "texto": "Calcula o tempo de cada corte"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "11",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "11:estilo",
+          "estilo": "social",
+          "rotulo": "Combinem o estilo"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "12",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "12:parecido",
+          "estilo": "social",
+          "rotulo": "Corte parecido"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "13",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "13:foto",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14:um",
+      "linhas": [
+        "Um dia com folga",
+        "antes da cerimônia."
+      ],
+      "destaque": [
+        "folga"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "15:manhã",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "16",
+      "personagem": "davi",
+      "reacoes": [
+        {
+          "em": "16:ninguém",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "17",
+      "titulo": "Padrinhos",
+      "passos": [
+        {
+          "em": "17:marquem",
+          "texto": "Marquem em sequência"
+        },
+        {
+          "em": "17:avisem",
+          "texto": "Avisem que é grupo"
+        },
+        {
+          "em": "17:combinem",
+          "texto": "Combinem o estilo"
+        },
+        {
+          "em": "17:folga",
+          "texto": "Dia com folga"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "mensagens": [
+        {
+          "em": "18:bagunça",
+          "de": "Diego",
+          "texto": "Tem horário pra todo mundo?"
+        }
+      ],
+      "olhaCelular": "18:bagunça",
+      "reacoes": [
+        {
+          "em": "18:bagunça",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19:cada",
+      "linhas": [
+        "Cada um escolhe",
+        "o horário no link."
+      ],
+      "destaque": [
+        "link."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "09:45",
+            "nome": "Matheus Lima",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:30",
+            "nome": "José Prado",
+            "servico": "Corte + barba"
+          }
+        ],
+        "destaque": {
+          "nome": "Matheus Lima",
+          "em": "23:marcou"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "21:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "23:marcou",
+          "texto": "Você vê quem já marcou"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

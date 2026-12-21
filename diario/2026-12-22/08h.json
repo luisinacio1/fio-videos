@@ -1,0 +1,466 @@
+{
+  "id": "2026-12-22-08h-bloquear-a-agenda",
+  "tipo": "conceito",
+  "tema": "bloquear-a-agenda",
+  "titulo": "O que é bloquear a agenda",
+  "legenda": "Bloquear a agenda: horário que ninguém pega. 💈\n\nBloquear a agenda é marcar um período em que o barbeiro não atende. Serve para almoço, folga, feriado, curso ou qualquer compromisso. Com o horário bloqueado, ninguém consegue marcar nele.\n\nNo Fio, o que você bloqueia some do link: o cliente só vê os horários que estão livres.\n\nSalva pra lembrar de fechar o seu horário.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nE você, bloqueia o horário do almoço?",
+  "falas": [
+    {
+      "texto": "Bloquear a agenda: horário que ninguém pega."
+    },
+    {
+      "texto": "Parece simples. Mas é o que protege o seu dia."
+    },
+    {
+      "texto": "Hoje: o que é bloquear a agenda, em poucos minutos."
+    },
+    {
+      "texto": "Bloquear a agenda é marcar um período em que o barbeiro não atende."
+    },
+    {
+      "texto": "Só isso. Um espaço no dia que fica fechado."
+    },
+    {
+      "texto": "Pense na placa da porta virada para fechado, só que por algumas horas."
+    },
+    {
+      "texto": "E para que serve? Para o almoço, por exemplo."
+    },
+    {
+      "texto": "O barbeiro também precisa comer, e com calma."
+    },
+    {
+      "texto": "Serve para folga. E serve para feriado."
+    },
+    {
+      "texto": "O dia em que a cadeira descansa."
+    },
+    {
+      "texto": "Serve para curso, quando o barbeiro vai aprender uma técnica nova."
+    },
+    {
+      "texto": "E serve para qualquer compromisso que tirar você da cadeira."
+    },
+    {
+      "texto": "Agora a parte mais importante: com o horário bloqueado, ninguém consegue marcar nele."
+    },
+    {
+      "texto": "Ninguém. Nem o cliente mais fiel."
+    },
+    {
+      "texto": "Sem bloqueio, o horário parece livre. E alguém marca bem na hora do seu almoço."
+    },
+    {
+      "texto": "Com bloqueio, é como uma porta fechada. Ninguém entra."
+    },
+    {
+      "texto": "Resumindo: bloquear é marcar um período em que você não atende, e ninguém marca nele."
+    },
+    {
+      "texto": "Mas no caderno, o horário fechado continua parecendo livre para o cliente."
+    },
+    {
+      "texto": "Já no Fio, o que você bloqueia some do link."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Você bloqueia o almoço, a folga ou o curso, e o horário some do link."
+    },
+    {
+      "texto": "O cliente só vê os horários que estão livres."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "E cada horário novo chega como aviso no seu celular."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O que você fecha, o cliente não vê."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "E você, bloqueia o horário do almoço? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "bloquear",
+    "período",
+    "almoço",
+    "folga",
+    "link",
+    "monta"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:ninguém",
+          "boca": "torta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Parece simples.",
+        "Protege o seu dia."
+      ],
+      "destaque": [
+        "Protege"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "3",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "3:hoje",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "4",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "4:período",
+          "boca": "neutra",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "5:Um",
+      "linhas": [
+        "Um espaço no dia",
+        "que fica fechado."
+      ],
+      "destaque": [
+        "fechado."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "6",
+      "titulo": "Placa na porta",
+      "passos": [
+        {
+          "em": "6:placa",
+          "texto": "Placa virada"
+        },
+        {
+          "em": "6:fechado",
+          "texto": "Fechado por algumas horas"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "7",
+      "barbeiro": "juninho",
+      "reacoes": [
+        {
+          "em": "7:almoço",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "8",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "8:comer",
+        "rotulo": "Almoço",
+        "titulo": "Hora de comer",
+        "texto": "com calma"
+      },
+      "reacoes": [
+        {
+          "em": "8:calma",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "9",
+      "titulo": "Bloqueia",
+      "passos": [
+        {
+          "em": "9:folga",
+          "texto": "Folga"
+        },
+        {
+          "em": "9:feriado",
+          "texto": "Feriado"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "10",
+      "personagem": "carlos",
+      "reacoes": [
+        {
+          "em": "10:descansa",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "11",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "11:técnica",
+          "estilo": "risco",
+          "rotulo": "Curso: técnica nova"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12:qualquer",
+      "linhas": [
+        "Qualquer",
+        "compromisso."
+      ],
+      "destaque": [
+        "compromisso."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "13",
+      "barbeiro": "rafa",
+      "mensagens": [
+        {
+          "em": "13:marcar",
+          "de": "Diego",
+          "texto": "Tem horário ao meio-dia?"
+        }
+      ],
+      "reacoes": [
+        {
+          "em": "13:ninguém",
+          "boca": "aberta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14",
+      "linhas": [
+        "Ninguém",
+        "marca."
+      ],
+      "destaque": [
+        "Ninguém"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "compara",
+      "de": "15",
+      "esquerda": {
+        "titulo": "Sem bloqueio",
+        "itens": [
+          "Parece livre",
+          "Alguém marca"
+        ]
+      },
+      "direita": {
+        "titulo": "Bloqueado",
+        "itens": [
+          "Porta fechada",
+          "Ninguém entra"
+        ]
+      },
+      "vencedor": "direita",
+      "revela": [
+        "15:livre",
+        "15:alguém",
+        "16:porta",
+        "16:ninguém"
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "17",
+      "titulo": "Bloquear a agenda",
+      "passos": [
+        {
+          "em": "17:marcar",
+          "texto": "Marcar um período"
+        },
+        {
+          "em": "17:atende",
+          "texto": "Você não atende"
+        },
+        {
+          "em": "17:ninguém",
+          "texto": "Ninguém marca nele"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "mensagens": [
+        {
+          "em": "18:livre",
+          "de": "Diego",
+          "texto": "Tem horário às 12h?"
+        }
+      ],
+      "olhaCelular": "18:parecendo",
+      "reacoes": [
+        {
+          "em": "18:livre",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19:o",
+      "linhas": [
+        "O que você bloqueia",
+        "some do link."
+      ],
+      "destaque": [
+        "some"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Davi Rocha",
+          "em": "21:bloqueia"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "21:bloqueia",
+          "texto": "Bloqueou? Some do link"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "11:50",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:aviso",
+            "tipo": "novo",
+            "nome": "Davi Souza",
+            "servico": "Corte masculino",
+            "quando": "seg 02/11 às 14:00"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-22-carrossel-avise-as-folgas-com-antecedencia",
+  "tema": "avise-as-folgas-com-antecedencia",
+  "rotulo": "Folgas",
+  "legenda": "Vai fechar? O cliente precisa saber antes. 💈\n\nCliente que chega e acha a barbearia fechada dificilmente esquece, e pode procurar outro barbeiro. Quem já marcou para um dia em que você vai fechar precisa ser avisado e ganhar outro horário.\n\nDizer quando você volta ajuda o cliente a guardar a ida seguinte. E folga ou feriado bloqueados na agenda evitam marcação em dia que você não atende.\n\nLink na bio pra testar 7 dias grátis.\n\nVocê avisa os clientes antes de fechar? Conta aqui.",
+  "slides": [
+    { "tipo": "capa", "titulo": "Vai fechar? O cliente precisa saber antes", "curiosidade": "Porta fechada o cliente não esquece.", "ilustracao": { "personagem": "juninho" } },
+    { "tipo": "texto", "titulo": "Porta fechada, cliente perdido", "paragrafos": ["Cliente que chega e acha a barbearia fechada dificilmente esquece.", "E pode procurar outro barbeiro."], "puxada": "E quem já tinha horário marcado?" },
+    { "tipo": "texto", "titulo": "Na sua barbearia, folga também é aviso", "paragrafos": ["Quem já marcou para um dia em que você vai fechar precisa ser avisado.", "E ganhar outro horário."], "puxada": "O que fazer, então?" },
+    { "tipo": "lista", "titulo": "3 passos antes de fechar", "itens": [
+      { "termo": "Avise", "texto": "a folga com antecedência." },
+      { "termo": "Remarque", "texto": "quem já tinha horário." },
+      { "termo": "Diga", "texto": "a data em que você volta." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "texto", "titulo": "Dizer quando volta ajuda", "paragrafos": ["Dizer quando você volta ajuda o cliente a guardar a ida seguinte.", "Ele sai sabendo quando te ver de novo."], "puxada": "E a agenda pode ajudar." },
+    { "tipo": "tela", "tela": { "nome": "aviso", "aviso": { "tipo": "cancelado", "nome": "Diego Souza", "quando": "ter 03/11 às 11:00" }, "hora": "18:24", "data": "segunda-feira, 2 de novembro" }, "frase": "No Fio, o dia bloqueado some do link. Se alguém cancelar, você recebe o aviso." },
+    { "tipo": "fecho", "frase": "Dia fechado, aviso dado. Manda a lista que a gente monta." }
+  ]
+}

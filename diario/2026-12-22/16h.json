@@ -1,0 +1,488 @@
+{
+  "id": "2026-12-22-16h-ivy-league",
+  "tipo": "conceito",
+  "tema": "ivy-league",
+  "titulo": "O que é corte Ivy League",
+  "legenda": "Ivy League: o corte do cabelo repartido curto. ✂️\n\nSegundo o verbete, o Ivy League é um tipo de crew cut em que o cabelo da frente do topo é longo o bastante para repartir de lado, e a coroa da cabeça fica curta. Em geral, as laterais e a nuca são afinadas em tamanho curto, semicurto ou médio. Ele também é conhecido como \"Harvard Clip\" ou \"Princeton\".\n\nTradicionalmente, o penteado é fixado com butch wax. O verbete mostra fotos do corte em um remador da Cornell em 1955 e em um estudante de Yale em 1959.\n\nSalva pra mostrar ao barbeiro.\n\nFonte: verbete \"Ivy League (haircut)\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual repartido é o seu: de lado ou no meio?",
+  "falas": [
+    {
+      "texto": "Ivy League: o corte do cabelo repartido curto."
+    },
+    {
+      "texto": "Parece só um corte social. Mas tem nome e história."
+    },
+    {
+      "texto": "Hoje: o que é corte Ivy League, em poucos minutos."
+    },
+    {
+      "texto": "Segundo o verbete, é um tipo de crew cut."
+    },
+    {
+      "texto": "Crew cut é o nome em inglês de um corte curto."
+    },
+    {
+      "texto": "Só que no Ivy League, o cabelo da frente do topo é longo o bastante para repartir de lado."
+    },
+    {
+      "texto": "Ou seja: dá pra fazer um repartido de lado."
+    },
+    {
+      "texto": "Já a coroa da cabeça fica curta."
+    },
+    {
+      "texto": "Então: frente com comprimento para repartir, coroa curta."
+    },
+    {
+      "texto": "E as laterais e a nuca? Em geral, são afinadas."
+    },
+    {
+      "texto": "Em tamanho curto, semicurto ou médio."
+    },
+    {
+      "texto": "Esse corte também tem outros nomes: Harvard Clip, ou Princeton."
+    },
+    {
+      "texto": "Tradicionalmente, o penteado é fixado com butch wax."
+    },
+    {
+      "texto": "Butch wax é uma cera de pentear."
+    },
+    {
+      "texto": "E o corte é antigo. O verbete mostra a foto de um remador da Cornell, em 1955."
+    },
+    {
+      "texto": "E de um estudante de Yale, em 1959."
+    },
+    {
+      "texto": "Resumindo: Ivy League é um crew cut com frente que dá pra repartir de lado, coroa curta e laterais afinadas."
+    },
+    {
+      "texto": "Corte de repartido limpo mostra rápido quando passou da hora."
+    },
+    {
+      "texto": "Na véspera, o barbeiro envia o lembrete no WhatsApp, em um toque."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca sozinho pelo link e vê só os horários livres."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Corte em dia, lembrete em um toque."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Qual repartido é o seu: de lado ou no meio? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "Ivy",
+    "crew",
+    "repartir",
+    "coroa",
+    "butch",
+    "lembrete"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "corte",
+      "de": "1",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "1:repartido",
+          "estilo": "social",
+          "rotulo": "Ivy League"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "2",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "2:social",
+          "boca": "aberta",
+          "olhar": "lado"
+        },
+        {
+          "em": "2:história",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "3:o",
+      "linhas": [
+        "O que é",
+        "Ivy League?"
+      ],
+      "destaque": [
+        "League?"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "4",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "4:tipo",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "5",
+      "linhas": [
+        "Crew cut:",
+        "corte curto."
+      ],
+      "destaque": [
+        "curto."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "corte",
+      "de": "6",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "6:frente",
+          "estilo": "social",
+          "rotulo": "Frente: dá pra repartir"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "7",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "7:repartido",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "8",
+      "personagem": "davi",
+      "estilos": [
+        {
+          "em": "8:coroa",
+          "estilo": "degrade-medio",
+          "rotulo": "Coroa curta"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "9",
+      "titulo": "Ivy League",
+      "passos": [
+        {
+          "em": "9:frente",
+          "texto": "Frente: repartir de lado"
+        },
+        {
+          "em": "9:coroa",
+          "texto": "Coroa curta"
+        }
+      ]
+    },
+    {
+      "tipo": "corte",
+      "de": "10",
+      "personagem": "matheus",
+      "estilos": [
+        {
+          "em": "10:laterais",
+          "estilo": "degrade-baixo",
+          "rotulo": "Laterais afinadas"
+        },
+        {
+          "em": "10:nuca",
+          "estilo": "pezinho",
+          "rotulo": "E a nuca"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "11",
+      "titulo": "Tamanho",
+      "passos": [
+        {
+          "em": "11:curto",
+          "texto": "Curto"
+        },
+        {
+          "em": "11:semicurto",
+          "texto": "Semicurto"
+        },
+        {
+          "em": "11:médio",
+          "texto": "Médio"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "12:Harvard",
+      "linhas": [
+        "Harvard Clip",
+        "ou Princeton."
+      ],
+      "destaque": [
+        "Harvard"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "sala",
+      "de": "13",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "13:butch",
+        "rotulo": "Tradição",
+        "titulo": "Butch wax",
+        "texto": "fixa o penteado"
+      },
+      "reacoes": [
+        {
+          "em": "13:Tradicionalmente",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "14",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "14:cera",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbeariaAntiga",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "ano": "1955",
+      "reacoes": [
+        {
+          "em": "15:remador",
+          "boca": "sorriso"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "16",
+      "marcos": [
+        {
+          "em": "16",
+          "ano": "1955",
+          "texto": "Remador da Cornell",
+          "objeto": "pente"
+        },
+        {
+          "em": "16:estudante",
+          "ano": "1959",
+          "texto": "Estudante de Yale",
+          "objeto": "tesoura"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "17",
+      "titulo": "Ivy League",
+      "passos": [
+        {
+          "em": "17:crew",
+          "texto": "Um crew cut"
+        },
+        {
+          "em": "17:frente",
+          "texto": "Frente que reparte"
+        },
+        {
+          "em": "17:coroa",
+          "texto": "Coroa curta"
+        },
+        {
+          "em": "17:laterais",
+          "texto": "Laterais afinadas"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "18",
+      "personagem": "matheus",
+      "pensamento": {
+        "em": "18:passou",
+        "rotulo": "Repartido limpo",
+        "titulo": "Passou da hora",
+        "texto": "dá pra ver rápido"
+      },
+      "reacoes": [
+        {
+          "em": "18:rápido",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "19",
+      "personagem": "rafa",
+      "mensagem": {
+        "em": "19:envia",
+        "para": "Matheus",
+        "texto": "Amanhã às 16h é o seu corte."
+      },
+      "reacoes": [
+        {
+          "em": "19:toque",
+          "boca": "sorriso",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Souza",
+        "hora": "16:05",
+        "toques": {
+          "servico": "21:marca",
+          "dia": "21:link",
+          "horario": "21:livres",
+          "confirmar": "22:criar"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "21:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "22:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "23",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "23:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "24:pronta",
+            "enviar": "24:enviar"
+          }
+        ],
+        "todos": "24:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "25",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "26:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "27"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "25:manda",
+      "ate": "26:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "26:monta",
+      "ate": "26:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

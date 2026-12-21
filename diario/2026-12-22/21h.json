@@ -1,0 +1,496 @@
+{
+  "id": "2026-12-22-21h-paradoxo-do-barbeiro",
+  "tipo": "curiosidade",
+  "tema": "paradoxo-do-barbeiro",
+  "titulo": "O barbeiro que não pode existir",
+  "legenda": "A lógica diz que esse barbeiro não existe. 💈\n\nNo paradoxo do barbeiro, ele é aquele que barbeia todos os que não se barbeiam sozinhos, e só esses. A pergunta é: esse barbeiro se barbeia? Na forma original, o paradoxo não tem saída, porque um barbeiro assim não pode existir.\n\nE um detalhe: o paradoxo costuma ser atribuído por engano a Bertrand Russell.\n\nFonte: verbete \"Barber paradox\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nE você, se barbeia sozinho ou vai ao barbeiro?",
+  "falas": [
+    {
+      "texto": "A lógica diz que esse barbeiro não existe."
+    },
+    {
+      "texto": "Um barbeiro que não pode existir. Parece piada, mas é um paradoxo."
+    },
+    {
+      "texto": "Paradoxo é uma ideia que parece lógica, mas se contradiz."
+    },
+    {
+      "texto": "Vem comigo que eu explico."
+    },
+    {
+      "texto": "Imagine um barbeiro com uma regra."
+    },
+    {
+      "texto": "Ele barbeia todos os que não se barbeiam sozinhos."
+    },
+    {
+      "texto": "E só esses."
+    },
+    {
+      "texto": "Quem faz a própria barba não vai na cadeira dele."
+    },
+    {
+      "texto": "Quem não faz, vai."
+    },
+    {
+      "texto": "Parece uma regra simples."
+    },
+    {
+      "texto": "Agora vem a pergunta: esse barbeiro se barbeia?"
+    },
+    {
+      "texto": "Se ele se barbeia sozinho, a regra diz que ele não pode barbear ele mesmo."
+    },
+    {
+      "texto": "Se ele não se barbeia sozinho, a regra diz que ele tem que se barbear."
+    },
+    {
+      "texto": "Ou seja: nos dois casos, a regra se contradiz."
+    },
+    {
+      "texto": "Na forma original, o paradoxo não tem saída."
+    },
+    {
+      "texto": "Porque um barbeiro assim não pode existir."
+    },
+    {
+      "texto": "E tem mais: o paradoxo costuma ser atribuído por engano a Bertrand Russell."
+    },
+    {
+      "texto": "Então, quando alguém falar que é do Russell, já sabe: é engano."
+    },
+    {
+      "texto": "Resumindo: um barbeiro que barbeia todos que não se barbeiam sozinhos, e só esses, não existe."
+    },
+    {
+      "texto": "Esse barbeiro da lógica não existe."
+    },
+    {
+      "texto": "Mas a pergunta quem vem amanhã existe em toda barbearia, e a resposta está na lista de amanhã, no celular."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente marca sozinho pelo link e vê só os horários livres."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Quem vem amanhã, na lista."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "E você, se barbeia sozinho ou vai ao barbeiro? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "paradoxo",
+    "regra",
+    "sozinhos",
+    "Russell",
+    "amanhã",
+    "monta"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "1:existe",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Um barbeiro que",
+        "não pode existir."
+      ],
+      "destaque": [
+        "existir."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "3",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "3:Paradoxo",
+        "rotulo": "Paradoxo",
+        "titulo": "Parece lógico",
+        "texto": "mas se contradiz"
+      },
+      "reacoes": [
+        {
+          "em": "3:contradiz",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "4",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "4:explico",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "5",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "5:regra",
+        "rotulo": "A regra",
+        "titulo": "Barbeiro",
+        "texto": "com uma regra só"
+      },
+      "reacoes": [
+        {
+          "em": "5:regra",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "6",
+      "titulo": "A regra do barbeiro",
+      "passos": [
+        {
+          "em": "6:barbeia",
+          "texto": "Barbeia quem não se barbeia"
+        },
+        {
+          "em": "7:esses",
+          "texto": "E só esses"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "8",
+      "esquerda": {
+        "titulo": "Se barbeia",
+        "itens": [
+          "Não vai na cadeira"
+        ]
+      },
+      "direita": {
+        "titulo": "Não se barbeia",
+        "itens": [
+          "Vai na cadeira"
+        ]
+      },
+      "revela": [
+        "8:cadeira",
+        "9:vai"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "10",
+      "linhas": [
+        "Uma regra",
+        "simples."
+      ],
+      "destaque": [
+        "simples."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "sala",
+      "de": "11",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "11:pergunta",
+        "rotulo": "A pergunta",
+        "titulo": "Ele se barbeia?",
+        "texto": "esse barbeiro"
+      },
+      "reacoes": [
+        {
+          "em": "11:barbeia",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "12",
+      "titulo": "Se ele se barbeia",
+      "passos": [
+        {
+          "em": "12:sozinho",
+          "texto": "Se barbeia sozinho"
+        },
+        {
+          "em": "12:diz",
+          "texto": "A regra diz: não pode"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "13",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "13:regra",
+        "rotulo": "Se não se barbeia",
+        "titulo": "Tem que se barbear",
+        "texto": "diz a regra"
+      },
+      "reacoes": [
+        {
+          "em": "13:tem",
+          "boca": "aberta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14:nos",
+      "linhas": [
+        "Nos dois casos,",
+        "a regra quebra."
+      ],
+      "destaque": [
+        "quebra."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "15:saída",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "16:um",
+      "linhas": [
+        "Um barbeiro assim",
+        "não pode existir."
+      ],
+      "destaque": [
+        "existir."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "sala",
+      "de": "17",
+      "personagem": "ze",
+      "pensamento": {
+        "em": "17:atribuído",
+        "rotulo": "Atribuição",
+        "titulo": "Bertrand Russell",
+        "texto": "por engano"
+      },
+      "reacoes": [
+        {
+          "em": "17:engano",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "18:do",
+      "linhas": [
+        "Do Russell?",
+        "É engano."
+      ],
+      "destaque": [
+        "engano."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "passos",
+      "de": "19",
+      "titulo": "O barbeiro do paradoxo",
+      "passos": [
+        {
+          "em": "19:barbeia",
+          "texto": "Barbeia quem não se barbeia"
+        },
+        {
+          "em": "19:esses",
+          "texto": "E só esses"
+        },
+        {
+          "em": "19:existe",
+          "texto": "Não existe"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "20",
+      "barbeiro": "rafa",
+      "reacoes": [
+        {
+          "em": "20:existe",
+          "boca": "neutra",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "21",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "21:amanhã",
+        "rotulo": "Pergunta",
+        "titulo": "Quem vem amanhã?",
+        "texto": "em toda barbearia"
+      },
+      "reacoes": [
+        {
+          "em": "21:celular",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Souza",
+        "hora": "21:15",
+        "toques": {
+          "servico": "23:marca",
+          "dia": "23:link",
+          "horario": "23:livres",
+          "confirmar": "24:criar"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "23:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "24:aplicativo",
+          "texto": "Sem aplicativo e sem conta"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "25:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "26:pronta",
+            "enviar": "26:enviar"
+          }
+        ],
+        "todos": "26:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "27",
+      "personagem": "juninho",
+      "reacoes": [
+        {
+          "em": "28:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "29"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "27:manda",
+      "ate": "28:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "28:monta",
+      "ate": "28:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

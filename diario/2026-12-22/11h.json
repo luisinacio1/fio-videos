@@ -1,0 +1,487 @@
+{
+  "id": "2026-12-22-11h-barba-negra-o-pirata",
+  "tipo": "atracao-2d",
+  "tema": "barba-negra-o-pirata",
+  "titulo": "Barba Negra: o pirata que ficou famoso pela barba",
+  "legenda": "O apelido do pirata mais famoso era uma barba. 💈\n\nUm depoimento da época descreveu Barba Negra como um homem alto e magro, com uma barba muito preta que ele usava bem longa. Descrições posteriores dizem que ela era trançada. O apelido vem da barba preta e grossa e do aspecto ameaçador dele. Contava-se que ele prendia pavios acesos debaixo do chapéu.\n\nEle foi morto em 22 de novembro de 1718, em Ocracoke Inlet, na Carolina do Norte, por uma pequena força de marinheiros liderada pelo tenente Robert Maynard.\n\nFonte: verbete \"Blackbeard\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nE você, deixaria a barba crescer assim?",
+  "falas": [
+    {
+      "texto": "O apelido do pirata mais famoso era uma barba."
+    },
+    {
+      "texto": "Barba Negra. O nome já diz tudo."
+    },
+    {
+      "texto": "Mas por que essa barba assustava tanta gente?"
+    },
+    {
+      "texto": "Bora ver essa história."
+    },
+    {
+      "texto": "Um depoimento da época descreveu o pirata como um homem alto e magro."
+    },
+    {
+      "texto": "Com uma barba muito preta, que ele usava bem longa."
+    },
+    {
+      "texto": "Alto, magro e com uma barba enorme. Já dá pra imaginar a cena."
+    },
+    {
+      "texto": "Descrições posteriores dizem que a barba dele era trançada."
+    },
+    {
+      "texto": "Trançada, como quem faz uma trança no cabelo."
+    },
+    {
+      "texto": "O apelido vem justamente dela: a barba preta e grossa."
+    },
+    {
+      "texto": "E também do aspecto ameaçador dele."
+    },
+    {
+      "texto": "Barba preta, grossa e longa, e cara de poucos amigos."
+    },
+    {
+      "texto": "E tem mais. Contava-se que ele prendia pavios acesos debaixo do chapéu."
+    },
+    {
+      "texto": "Pavios acesos, bem pertinho do rosto. Ninguém queria ver isso chegando."
+    },
+    {
+      "texto": "Contava-se, repare. É o que dizem, não é certeza."
+    },
+    {
+      "texto": "O fim dele veio em 22 de novembro de 1718."
+    },
+    {
+      "texto": "Em Ocracoke Inlet, na Carolina do Norte."
+    },
+    {
+      "texto": "Ele foi morto por uma pequena força de marinheiros, liderada pelo tenente Robert Maynard."
+    },
+    {
+      "texto": "Mas a barba ficou. É por ela que a gente ainda lembra do pirata."
+    },
+    {
+      "texto": "Barba Negra deixava a barba falar por ele."
+    },
+    {
+      "texto": "O barbeiro de hoje não precisa parar o corte para responder: tem horário?"
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "O cliente abre o link e vê só os horários livres."
+    },
+    {
+      "texto": "Escolhe o serviço, o dia e confirma. Sem aplicativo e sem conta."
+    },
+    {
+      "texto": "Ninguém te chama no meio do corte. A conversa segue."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. Seu link avisa que tem horário."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "E você, deixaria a barba crescer assim? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "apelido",
+    "barba",
+    "trançada",
+    "pavios",
+    "1718",
+    "link"
+  ],
+  "ponte": "20",
+  "fio": "22",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "1:apelido",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Barba Negra.",
+        "O nome diz tudo."
+      ],
+      "destaque": [
+        "Negra."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "3",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "3:assustava",
+          "boca": "aberta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "4",
+      "barbeiro": "juninho",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "4:Bora",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "5",
+      "titulo": "O depoimento da época",
+      "passos": [
+        {
+          "em": "5:alto",
+          "texto": "Alto"
+        },
+        {
+          "em": "5:magro",
+          "texto": "Magro"
+        },
+        {
+          "em": "6:preta",
+          "texto": "Barba muito preta"
+        },
+        {
+          "em": "6:longa",
+          "texto": "Usada bem longa"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "7",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "7:imaginar",
+        "rotulo": "Imagina",
+        "titulo": "Alto, magro",
+        "texto": "e barba enorme"
+      },
+      "reacoes": [
+        {
+          "em": "7:enorme",
+          "boca": "aberta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "8:barba",
+      "linhas": [
+        "Barba",
+        "trançada."
+      ],
+      "destaque": [
+        "trançada."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "9",
+      "barbeiro": "juninho",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "9:trança",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "10",
+      "esquerda": {
+        "titulo": "A barba",
+        "itens": [
+          "Preta",
+          "Grossa"
+        ]
+      },
+      "direita": {
+        "titulo": "O aspecto",
+        "itens": [
+          "Ameaçador"
+        ]
+      },
+      "revela": [
+        "10:preta",
+        "10:grossa",
+        "11:ameaçador"
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "12",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "12:amigos",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "13",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "13:pavios",
+          "boca": "aberta",
+          "olhar": "frente",
+          "sacode": true
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "14",
+      "titulo": "Debaixo do chapéu",
+      "passos": [
+        {
+          "em": "14:Pavios",
+          "texto": "Pavios acesos"
+        },
+        {
+          "em": "14:rosto",
+          "texto": "Pertinho do rosto"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "15",
+      "linhas": [
+        "Contava-se.",
+        "Não é certeza."
+      ],
+      "destaque": [
+        "certeza."
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "16",
+      "marcos": [
+        {
+          "em": "16:dele",
+          "ano": "22 nov 1718",
+          "texto": "O fim do pirata"
+        },
+        {
+          "em": "17:Ocracoke",
+          "ano": "Ocracoke Inlet",
+          "texto": "Carolina do Norte"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "18",
+      "personagem": "rafa",
+      "pensamento": {
+        "em": "18:Maynard",
+        "rotulo": "Tenente",
+        "titulo": "Robert Maynard",
+        "texto": "liderou a força"
+      },
+      "reacoes": [
+        {
+          "em": "18:morto",
+          "boca": "neutra",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "19",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "19:ficou",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "20:deixava",
+      "linhas": [
+        "A barba",
+        "falava por ele."
+      ],
+      "destaque": [
+        "falava"
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "21",
+      "barbeiro": "rafa",
+      "cliente": "matheus",
+      "mensagens": [
+        {
+          "em": "21:responder",
+          "de": "Diego",
+          "texto": "Tem horário hoje?"
+        },
+        {
+          "em": "21:horário",
+          "de": "Lucas",
+          "texto": "E amanhã?"
+        }
+      ],
+      "olhaCelular": "21:responder",
+      "reacoes": [
+        {
+          "em": "21:parar",
+          "boca": "torta",
+          "olhar": "celular"
+        }
+      ]
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "22",
+      "tela": {
+        "nome": "agendamento",
+        "cliente": "Davi Souza",
+        "hora": "11:20",
+        "toques": {
+          "servico": "23:abre",
+          "dia": "23:só",
+          "horario": "24:serviço",
+          "confirmar": "24:confirma"
+        }
+      },
+      "frases": [
+        {
+          "em": "22:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "23:livres",
+          "texto": "Só os horários livres aparecem"
+        },
+        {
+          "em": "25:chama",
+          "texto": "Ninguém te chama no meio do corte"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "26",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "26:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "27",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "27:pronta",
+            "enviar": "27:enviar"
+          }
+        ],
+        "todos": "27:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "28",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "29:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "30"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "28:manda",
+      "ate": "29:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "29:monta",
+      "ate": "29:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

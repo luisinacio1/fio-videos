@@ -1,0 +1,461 @@
+{
+  "id": "2026-12-22-10h-bigode-do-dali-veio-de-velazquez",
+  "tipo": "curiosidade",
+  "tema": "bigode-do-dali-veio-de-velazquez",
+  "titulo": "O bigode do Dalí veio de um pintor do século 17",
+  "legenda": "O bigode do Dalí tem um pintor por trás. 💈\n\nSegundo o verbete, Salvador Dalí usou um bigode bem aparado em meados dos anos 1920. Nas décadas seguintes, passou a cultivar um bigode mais exuberante, no estilo do pintor espanhol do século 17 Diego Velázquez. Esse bigode virou um dos ícones mais conhecidos de Dalí.\n\nFonte: verbete \"Salvador Dalí\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê deixaria o bigode crescer como o do Dalí?",
+  "falas": [
+    {
+      "texto": "O bigode do Dalí tem um pintor por trás."
+    },
+    {
+      "texto": "Você conhece esse bigode. Todo mundo conhece."
+    },
+    {
+      "texto": "Mas ele nem sempre foi assim."
+    },
+    {
+      "texto": "Vem comigo que eu conto de onde ele veio."
+    },
+    {
+      "texto": "Salvador Dalí usou um bigode bem aparado em meados dos anos 1920."
+    },
+    {
+      "texto": "Aparado, comportado. Nada de pontas para o céu."
+    },
+    {
+      "texto": "Um bigode comum, bem aparado."
+    },
+    {
+      "texto": "Aí vieram as décadas seguintes."
+    },
+    {
+      "texto": "E ele passou a cultivar um bigode mais exuberante."
+    },
+    {
+      "texto": "Exuberante quer dizer cheio, caprichado, que aparece."
+    },
+    {
+      "texto": "E o modelo? Um pintor espanhol do século 17: Diego Velázquez."
+    },
+    {
+      "texto": "Ele cultivou o bigode no estilo de Velázquez."
+    },
+    {
+      "texto": "Ou seja: um pintor do século 17 deu o estilo do bigode de outro pintor."
+    },
+    {
+      "texto": "E o resultado? Segundo o verbete, virou um dos ícones mais conhecidos de Dalí."
+    },
+    {
+      "texto": "Um bigode que virou assinatura."
+    },
+    {
+      "texto": "Antes: aparado. Depois: exuberante. Uma mudança só de bigode."
+    },
+    {
+      "texto": "No fim, o bigode do Dalí tem um pintor do século 17 por trás."
+    },
+    {
+      "texto": "Bigode caprichado pede acabamento, e acabamento é serviço curto."
+    },
+    {
+      "texto": "Cabe entre dois clientes, se você enxergar o dia inteiro."
+    },
+    {
+      "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+    },
+    {
+      "texto": "Na agenda, você vê o dia inteiro e onde cada serviço cabe."
+    },
+    {
+      "texto": "O cliente marca sozinho pelo link e só vê os horários livres."
+    },
+    {
+      "texto": "Sem baixar aplicativo e sem criar conta."
+    },
+    {
+      "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+    },
+    {
+      "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+    },
+    {
+      "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+    },
+    {
+      "texto": "A gente monta a sua agenda pra você. Sem custo."
+    },
+    {
+      "pausa": 0.3,
+      "texto": "Fio. O dia inteiro num lugar só."
+    },
+    {
+      "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+    },
+    {
+      "texto": "Você deixaria o bigode crescer como o do Dalí? Conta aqui."
+    }
+  ],
+  "chaves": [
+    "bigode",
+    "aparado",
+    "exuberante",
+    "Velázquez",
+    "ícones",
+    "monta"
+  ],
+  "ponte": "18",
+  "fio": "20",
+  "cenas": [
+    {
+      "tipo": "barbearia",
+      "de": "1",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "1:bigode",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "2",
+      "linhas": [
+        "Você conhece",
+        "esse bigode."
+      ],
+      "destaque": [
+        "bigode."
+      ],
+      "fundo": "escuro"
+    },
+    {
+      "tipo": "sala",
+      "de": "3",
+      "personagem": "matheus",
+      "reacoes": [
+        {
+          "em": "3:sempre",
+          "boca": "torta",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "4",
+      "barbeiro": "juninho",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "4:conto",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "5",
+      "personagem": "carlos",
+      "pensamento": {
+        "em": "5:meados",
+        "rotulo": "Anos 1920",
+        "titulo": "Bigode",
+        "texto": "bem aparado"
+      },
+      "reacoes": [
+        {
+          "em": "5:aparado",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "6",
+      "linhas": [
+        "Aparado,",
+        "comportado."
+      ],
+      "destaque": [
+        "comportado."
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "7",
+      "barbeiro": "rafa",
+      "cliente": "ze",
+      "reacoes": [
+        {
+          "em": "7:comum",
+          "boca": "neutra",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "linhaDoTempo",
+      "de": "8",
+      "marcos": [
+        {
+          "em": "8:décadas",
+          "ano": "Anos 1920",
+          "texto": "Bigode bem aparado",
+          "objeto": "tesoura"
+        },
+        {
+          "em": "9:cultivar",
+          "ano": "Décadas depois",
+          "texto": "Bigode mais exuberante",
+          "objeto": "pente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "10",
+      "titulo": "Exuberante",
+      "passos": [
+        {
+          "em": "10:cheio",
+          "texto": "Cheio"
+        },
+        {
+          "em": "10:caprichado",
+          "texto": "Caprichado"
+        },
+        {
+          "em": "10:aparece",
+          "texto": "Que aparece"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "11",
+      "barbeiro": "juninho",
+      "cliente": "matheus",
+      "reacoes": [
+        {
+          "em": "11:espanhol",
+          "boca": "aberta",
+          "olhar": "lado"
+        }
+      ]
+    },
+    {
+      "tipo": "compara",
+      "de": "12",
+      "esquerda": {
+        "titulo": "Dalí",
+        "itens": [
+          "Cultivou o bigode",
+          "Bigode exuberante"
+        ]
+      },
+      "direita": {
+        "titulo": "Velázquez",
+        "itens": [
+          "Pintor espanhol",
+          "Século 17"
+        ]
+      },
+      "revela": [
+        "12:cultivou",
+        "12:bigode",
+        "12:Velázquez",
+        "13:século"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "14:virou",
+      "linhas": [
+        "Um dos ícones",
+        "mais conhecidos."
+      ],
+      "destaque": [
+        "ícones"
+      ],
+      "fundo": "acento"
+    },
+    {
+      "tipo": "barbearia",
+      "de": "15",
+      "barbeiro": "rafa",
+      "cliente": "davi",
+      "reacoes": [
+        {
+          "em": "15:assinatura",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "de": "16",
+      "titulo": "Antes e depois",
+      "passos": [
+        {
+          "em": "16:Antes",
+          "texto": "Antes: aparado"
+        },
+        {
+          "em": "16:Depois",
+          "texto": "Depois: exuberante"
+        }
+      ]
+    },
+    {
+      "tipo": "sala",
+      "de": "17",
+      "personagem": "ze",
+      "reacoes": [
+        {
+          "em": "17:pintor",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "barbearia",
+      "de": "18",
+      "barbeiro": "rafa",
+      "cliente": "carlos",
+      "reacoes": [
+        {
+          "em": "18:curto",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "de": "19",
+      "linhas": [
+        "Cabe entre",
+        "dois clientes."
+      ],
+      "destaque": [
+        "dois"
+      ],
+      "fundo": "claro"
+    },
+    {
+      "tipo": "apresentaFio",
+      "de": "20",
+      "tela": {
+        "nome": "agenda",
+        "clientes": [
+          {
+            "hora": "09:00",
+            "nome": "Davi Rocha",
+            "servico": "Corte masculino"
+          },
+          {
+            "hora": "10:00",
+            "nome": "Matheus Lima",
+            "servico": "Corte + barba"
+          },
+          {
+            "hora": "11:00",
+            "nome": "José Prado",
+            "servico": "Corte masculino"
+          }
+        ],
+        "destaque": {
+          "nome": "Matheus Lima",
+          "em": "21:inteiro"
+        }
+      },
+      "frases": [
+        {
+          "em": "20:agenda",
+          "texto": "A agenda do barbeiro"
+        },
+        {
+          "em": "21:inteiro",
+          "texto": "O dia inteiro numa tela só"
+        },
+        {
+          "em": "22:livres",
+          "texto": "Só os horários livres aparecem"
+        }
+      ]
+    },
+    {
+      "tipo": "app",
+      "de": "24",
+      "tela": {
+        "nome": "bloqueio",
+        "hora": "18:00",
+        "data": "segunda-feira, 2 de novembro",
+        "avisos": [
+          {
+            "em": "24:seis",
+            "tipo": "lembretes",
+            "quantidade": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "app",
+      "de": "25",
+      "entrada": "subir",
+      "tela": {
+        "nome": "lembretes",
+        "toques": [
+          {
+            "toque": "25:pronta",
+            "enviar": "25:enviar"
+          }
+        ],
+        "todos": "25:toque"
+      }
+    },
+    {
+      "tipo": "sala",
+      "de": "26",
+      "personagem": "rafa",
+      "reacoes": [
+        {
+          "em": "27:monta",
+          "boca": "sorriso",
+          "olhar": "frente"
+        }
+      ]
+    },
+    {
+      "tipo": "final",
+      "de": "28"
+    }
+  ],
+  "extras": [
+    {
+      "tipo": "zap",
+      "em": "26:manda",
+      "ate": "27:fim",
+      "de": "Você",
+      "texto": "@agendafio, segue minha lista de clientes e serviços."
+    },
+    {
+      "tipo": "zap",
+      "em": "27:monta",
+      "ate": "27:fim",
+      "de": "@agendafio",
+      "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+    }
+  ]
+}

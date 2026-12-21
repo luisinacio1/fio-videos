@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Lembretes",
+      "quadros": [
+        { "tipo": "dor", "titulo": "15h: o cliente esqueceu e a cadeira ficou parada.", "destaque": "esqueceu e a cadeira ficou parada", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "Às 18h chega a lista de amanhã. A mensagem vem pronta, você só envia.", "destaque": "A mensagem vem pronta", "tela": { "nome": "lembretes" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Um toque por cliente. Teste pelo link na bio.", "destaque": "Um toque por cliente" }
+      ]
+    }
+  ]
+}
