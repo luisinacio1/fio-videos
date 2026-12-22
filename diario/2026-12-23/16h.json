@@ -1,0 +1,461 @@
+{
+ "id": "2026-12-23-16h-quarteto-de-barbearia",
+ "tipo": "curiosidade",
+ "tema": "quarteto-de-barbearia",
+ "titulo": "Por que existe música com nome de barbearia",
+ "legenda": "Tem um estilo de música com nome de barbearia. 💈\n\nO quarteto de barbearia é um grupo de quatro pessoas que canta à capela, sem instrumentos. Uma explicação para o nome: as barbearias eram centros da comunidade, onde os homens se reuniam para conversar e cantar. Pesquisas apontam ainda uma forte tradição de jovens afro-americanos que se reuniam para harmonizar. Em 1938, em Tulsa, surgiu uma sociedade para salvar esse jeito de cantar, que perdia espaço para o rádio.\n\nFonte: verbete \"Barbershop music\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nSeu barbeiro canta enquanto corta?",
+ "falas": [
+  {
+   "texto": "Tem um estilo de música com nome de barbearia."
+  },
+  {
+   "texto": "E não é brincadeira: se chama quarteto de barbearia."
+  },
+  {
+   "texto": "Quarteto porque são quatro pessoas cantando juntas."
+  },
+  {
+   "texto": "E elas cantam à capela."
+  },
+  {
+   "texto": "Ou seja: sem nenhum instrumento. Só a voz."
+  },
+  {
+   "texto": "Mas por que justo barbearia no nome?"
+  },
+  {
+   "texto": "Uma das explicações vem do que acontecia lá dentro."
+  },
+  {
+   "texto": "A barbearia era um centro da comunidade."
+  },
+  {
+   "texto": "Os homens se reuniam ali pra conversar e cantar."
+  },
+  {
+   "texto": "Enquanto um cortava o cabelo, o resto puxava uma cantoria."
+  },
+  {
+   "texto": "E tem outra parte importante dessa história."
+  },
+  {
+   "texto": "Pesquisas apontam a tradição de jovens afro-americanos que se reuniam."
+  },
+  {
+   "texto": "O objetivo era harmonizar: encaixar uma voz na outra."
+  },
+  {
+   "texto": "Com o tempo, apareceu um concorrente forte: o rádio."
+  },
+  {
+   "texto": "E aquele jeito de cantar foi perdendo espaço."
+  },
+  {
+   "texto": "Aí, em 1938, em Tulsa, nos Estados Unidos, veio a reação."
+  },
+  {
+   "texto": "Surgiu uma sociedade só pra salvar esse jeito de cantar."
+  },
+  {
+   "texto": "Tudo isso com um nome que lembra a cadeira do barbeiro."
+  },
+  {
+   "texto": "Encontro bom tem hora marcada, e alguém que lembra todo mundo."
+  },
+  {
+   "texto": "Sem lembrete, um esquece, e a cadeira fica sem voz nenhuma."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente escolhe serviço, dia e horário livre pelo link, e confirma."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+  },
+  {
+   "texto": "Você toca em lembrar, e o WhatsApp abre com a mensagem pronta."
+  },
+  {
+   "texto": "Aí é só apertar enviar. Um toque por cliente."
+  },
+  {
+   "texto": "Quem já foi avisado fica marcado na lista."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Lembrete na véspera, em um toque.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Seu barbeiro canta enquanto corta? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "música",
+  "quatro",
+  "cantar",
+  "rádio",
+  "barbearia"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "1:música",
+     "boca": "aberta",
+     "olhar": "lado"
+    },
+    {
+     "em": "1:barbearia",
+     "boca": "sorriso"
+    }
+   ],
+   "de": "1"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Não é",
+    "brincadeira."
+   ],
+   "destaque": [
+    "brincadeira."
+   ],
+   "fundo": "acento",
+   "de": "2"
+  },
+  {
+   "tipo": "passos",
+   "titulo": "O quarteto",
+   "passos": [
+    {
+     "em": "3",
+     "texto": "Quatro pessoas"
+    },
+    {
+     "em": "3:cantando",
+     "texto": "Cantando juntas"
+    },
+    {
+     "em": "4:capela",
+     "texto": "À capela"
+    },
+    {
+     "em": "5:instrumento",
+     "texto": "Sem instrumento"
+    }
+   ],
+   "de": "3"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "6:barbearia",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ],
+   "de": "6"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "7:dentro",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "de": "7"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "O centro da",
+    "comunidade."
+   ],
+   "destaque": [
+    "comunidade."
+   ],
+   "fundo": "escuro",
+   "de": "8"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "9:conversar",
+     "boca": "aberta",
+     "olhar": "lado"
+    },
+    {
+     "em": "9:cantar",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ],
+   "de": "9"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "10:cantoria",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ],
+   "cliente": "davi",
+   "de": "10"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "11:importante",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ],
+   "de": "11"
+  },
+  {
+   "tipo": "passos",
+   "titulo": "O que as pesquisas apontam",
+   "passos": [
+    {
+     "em": "12",
+     "texto": "Jovens afro-americanos"
+    },
+    {
+     "em": "12:reuniam",
+     "texto": "Se reuniam"
+    },
+    {
+     "em": "13:harmonizar",
+     "texto": "Para harmonizar"
+    }
+   ],
+   "de": "12"
+  },
+  {
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "Cantoria",
+    "itens": [
+     "Quatro vozes",
+     "Ao vivo"
+    ]
+   },
+   "direita": {
+    "titulo": "Rádio",
+    "itens": [
+     "Ganhou espaço"
+    ]
+   },
+   "revela": [
+    "14:tempo",
+    "14:concorrente",
+    "14:forte"
+   ],
+   "de": "14"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "15:perdendo",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ],
+   "de": "15"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "16",
+     "ano": "1938",
+     "texto": "Tulsa, nos Estados Unidos",
+     "objeto": "pente"
+    },
+    {
+     "em": "16:Tulsa",
+     "ano": "Sociedade",
+     "texto": "Para salvar o jeito de cantar"
+    }
+   ],
+   "de": "16"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Uma sociedade",
+    "pra salvar o canto."
+   ],
+   "destaque": [
+    "salvar"
+   ],
+   "fundo": "claro",
+   "de": "17"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "juninho",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "18:cadeira",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "de": "18"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "19:marcada",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus",
+   "de": "19"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "20:esquece",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "de": "20"
+  },
+  {
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "19:30",
+    "toques": {
+     "servico": "22:serviço",
+     "dia": "22:dia",
+     "horario": "22:horário",
+     "confirmar": "22:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "21:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "22:livre",
+     "texto": "Só aparece horário livre"
+    },
+    {
+     "em": "23:lembrar",
+     "texto": "Às 18h, a lista de quem lembrar"
+    }
+   ],
+   "de": "21"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "23:seis",
+      "tipo": "lembretes",
+      "quantidade": 4
+     }
+    ]
+   },
+   "de": "23"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "24:toca",
+      "enviar": "25:enviar"
+     }
+    ],
+    "todos": "26:fica"
+   },
+   "de": "24"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "28:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "de": "27"
+  },
+  {
+   "tipo": "final",
+   "de": "29"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "27:manda",
+   "ate": "28:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "28:monta",
+   "ate": "28:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

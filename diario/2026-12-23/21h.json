@@ -1,0 +1,469 @@
+{
+ "id": "2026-12-23-21h-corte-estranho-no-primeiro-dia",
+ "tipo": "dica",
+ "tema": "corte-estranho-no-primeiro-dia",
+ "titulo": "Corte estranho no primeiro dia? Dê um tempo antes de reclamar",
+ "legenda": "Corte estranho no primeiro dia? Calma. ✂️\n\n1. O cabelo recém-cortado costuma ficar mais armado. Lave e arrume do seu jeito antes de julgar.\n2. Muita gente só se acostuma depois de se ver com o corte por alguns dias.\n3. Se algo realmente incomodou, como um lado mais curto ou uma risca torta, volte e mostre ao barbeiro.\n4. Ajuste depois do corte é conversa normal de barbearia: fale com calma e sem constrangimento.\n\nSalva pra lembrar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual corte você só gostou dias depois?",
+ "falas": [
+  {
+   "texto": "Odiou o corte no primeiro dia? Calma."
+  },
+  {
+   "texto": "Antes de se desesperar no espelho, escuta isso."
+  },
+  {
+   "texto": "O cabelo recém-cortado costuma ficar mais armado."
+  },
+  {
+   "texto": "Ele fica diferente do que vai ficar depois."
+  },
+  {
+   "texto": "Lave, arrume do seu jeito e só depois olhe no espelho de novo, com calma."
+  },
+  {
+   "texto": "Muita gente estranha simplesmente porque mudou."
+  },
+  {
+   "texto": "O olho ainda está procurando o cabelo de antes, aquele que você já conhecia."
+  },
+  {
+   "texto": "Tem quem só se acostume depois de alguns dias."
+  },
+  {
+   "texto": "Então dê esse tempo antes de reclamar."
+  },
+  {
+   "texto": "Mas atenção: tem coisa que não é costume."
+  },
+  {
+   "texto": "Um lado mais curto que o outro, por exemplo."
+  },
+  {
+   "texto": "Ou uma risca torta."
+  },
+  {
+   "texto": "Se algo realmente incomodou, volte e mostre ao barbeiro."
+  },
+  {
+   "texto": "Mostre direto no seu cabelo onde está o problema."
+  },
+  {
+   "texto": "Um ajuste pequeno depois do corte é conversa normal de barbearia."
+  },
+  {
+   "texto": "Fale sem vergonha e com calma. Ninguém precisa brigar."
+  },
+  {
+   "texto": "Barbeiro bom prefere ouvir do que perder o cliente calado."
+  },
+  {
+   "texto": "Só que o ajuste funciona se o cliente consegue voltar sem enrolação."
+  },
+  {
+   "texto": "Se depende de resposta no chat, o retorno vai ficando pra depois."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Pelo link, ele escolhe o serviço e vê os horários livres da semana."
+  },
+  {
+   "texto": "Coloca o nome, confirma, e o retorno está marcado."
+  },
+  {
+   "texto": "No seu celular, chega o aviso de novo agendamento."
+  },
+  {
+   "texto": "E ele aparece na sua agenda, junto com o resto da semana."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Voltar pro ajuste ficou fácil.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Qual corte você só gostou dias depois? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "armado",
+  "dias",
+  "risca",
+  "ajuste",
+  "calma"
+ ],
+ "ponte": "18",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "1:Odiou",
+     "boca": "torta",
+     "sacode": true
+    },
+    {
+     "em": "1:Calma",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus",
+   "de": "1"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2:espelho",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "de": "2"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "O cabelo",
+    "recém-cortado."
+   ],
+   "destaque": [
+    "recém-cortado."
+   ],
+   "fundo": "acento",
+   "de": "3"
+  },
+  {
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "Dia do corte",
+    "itens": [
+     "Mais armado",
+     "Diferente"
+    ]
+   },
+   "direita": {
+    "titulo": "Depois",
+    "itens": [
+     "Lavado",
+     "Do seu jeito"
+    ]
+   },
+   "revela": [
+    "4:diferente",
+    "4:depois",
+    "5:Lave",
+    "5:jeito"
+   ],
+   "vencedor": "direita",
+   "de": "4"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "6:estranha",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ],
+   "de": "6"
+  },
+  {
+   "tipo": "corte",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "7",
+     "estilo": "topete",
+     "rotulo": "O de antes"
+    },
+    {
+     "em": "7:cabelo",
+     "estilo": "social",
+     "rotulo": "O de agora"
+    }
+   ],
+   "de": "7"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Se acostumar",
+    "leva tempo."
+   ],
+   "destaque": [
+    "tempo."
+   ],
+   "fundo": "claro",
+   "de": "8"
+  },
+  {
+   "tipo": "passos",
+   "titulo": "Antes de reclamar",
+   "passos": [
+    {
+     "em": "9",
+     "texto": "Dê um tempo"
+    },
+    {
+     "em": "9:tempo",
+     "texto": "Lave e arrume"
+    },
+    {
+     "em": "9:antes",
+     "texto": "Olhe de novo"
+    }
+   ],
+   "de": "9"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "10:atenção",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi",
+   "de": "10"
+  },
+  {
+   "tipo": "corte",
+   "personagem": "matheus",
+   "estilos": [
+    {
+     "em": "11",
+     "estilo": "degrade-baixo",
+     "rotulo": "Um lado assim"
+    },
+    {
+     "em": "11:outro",
+     "estilo": "degrade-alto",
+     "rotulo": "O outro assim?"
+    },
+    {
+     "em": "12:uma",
+     "estilo": "risco",
+     "rotulo": "A risca saiu certa?"
+    }
+   ],
+   "de": "11"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "13:incomodou",
+     "boca": "torta"
+    },
+    {
+     "em": "13:mostre",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus",
+   "de": "13"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "14:cabelo",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ],
+   "de": "14"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "15:ajuste",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi",
+   "de": "15"
+  },
+  {
+   "tipo": "passos",
+   "titulo": "Na hora de falar",
+   "passos": [
+    {
+     "em": "16",
+     "texto": "Sem constrangimento"
+    },
+    {
+     "em": "16:calma",
+     "texto": "Com calma"
+    },
+    {
+     "em": "16:Ninguém",
+     "texto": "Sem briga"
+    }
+   ],
+   "de": "16"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "17:ouvir",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "17:calado",
+     "boca": "torta"
+    }
+   ],
+   "cliente": "matheus",
+   "de": "17"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "18:voltar",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus",
+   "de": "18"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "19:resposta",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "mensagem": {
+    "em": "19:chat",
+    "para": "Barbeiro",
+    "texto": "Tem horário pra um ajuste?"
+   },
+   "de": "19"
+  },
+  {
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "09:15",
+    "toques": {
+     "servico": "21:serviço",
+     "dia": "21:semana",
+     "horario": "21:livres",
+     "nome": "22:nome",
+     "confirmar": "22:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "20:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "21:livres",
+     "texto": "Vê os horários livres da semana"
+    },
+    {
+     "em": "22:confirma",
+     "texto": "Marca o retorno na hora"
+    }
+   ],
+   "de": "20"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "09:16",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "23:aviso",
+      "tipo": "novo",
+      "nome": "Matheus Lima",
+      "servico": "Corte masculino",
+      "quando": "qui 05/11 às 10:00"
+     }
+    ]
+   },
+   "de": "23"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "agenda",
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "24:agenda"
+    }
+   },
+   "de": "24"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "de": "25"
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

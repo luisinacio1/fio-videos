@@ -1,0 +1,436 @@
+{
+ "id": "2026-12-23-13h-overbooking",
+ "tipo": "conceito",
+ "tema": "overbooking",
+ "titulo": "O que é overbooking na barbearia",
+ "legenda": "Overbooking: dois clientes no mesmo horário. 💈\n\nOverbooking é marcar mais clientes do que cabem no horário, esperando que alguém falte. Na barbearia, se todo mundo aparece, um espera e o outro fica sem atenção. O outro caminho: cada horário de um só cliente, e lembrete para reduzir as faltas.\n\nSalva pra não cair nessa na próxima semana cheia.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já esperou porque marcaram dois juntos?",
+ "falas": [
+  {
+   "texto": "Overbooking: dois clientes no mesmo horário."
+  },
+  {
+   "texto": "A palavra é em inglês, mas a ideia é bem simples."
+  },
+  {
+   "texto": "É marcar mais clientes do que cabem naquele horário."
+  },
+  {
+   "texto": "Mas por que um barbeiro faria uma coisa dessas?"
+  },
+  {
+   "texto": "Porque ele espera que um dos clientes falte e não apareça."
+  },
+  {
+   "texto": "Funciona como uma aposta: marca dois e torce pra vir um."
+  },
+  {
+   "texto": "Se um falta mesmo, a cadeira não fica vazia."
+  },
+  {
+   "texto": "Parece esperto. Mas e o dia em que os dois aparecem?"
+  },
+  {
+   "texto": "Aí a conta chega, e chega na frente do cliente."
+  },
+  {
+   "texto": "Um senta na cadeira, e o outro fica esperando."
+  },
+  {
+   "texto": "Quem senta é atendido correndo, e quem espera fica sem atenção."
+  },
+  {
+   "texto": "E quem marcou certinho é quem paga o preço."
+  },
+  {
+   "texto": "Ele reservou um horário e ganhou uma espera."
+  },
+  {
+   "texto": "Então existe outro caminho, sem aposta nenhuma."
+  },
+  {
+   "texto": "Cada horário da agenda é de um cliente só."
+  },
+  {
+   "texto": "E pra ninguém esquecer, vai um lembrete antes."
+  },
+  {
+   "texto": "Assim as faltas diminuem, e você não precisa apostar em nada."
+  },
+  {
+   "texto": "O problema era o medo da falta. Resolva a falta, não o horário."
+  },
+  {
+   "texto": "Quando cada um vê só o que está livre, ninguém marca em cima."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "No link, o cliente escolhe serviço, dia e um horário livre."
+  },
+  {
+   "texto": "Coloca o nome, confirma, e aquele horário é só dele."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+  },
+  {
+   "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+  },
+  {
+   "texto": "E se alguém cancelar pelo link, você recebe o aviso."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Um horário, um cliente.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você já esperou porque marcaram dois juntos? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "overbooking",
+  "falte",
+  "espera",
+  "horário",
+  "lembrete"
+ ],
+ "ponte": "18",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "1:clientes",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "1:mesmo",
+     "de": "Lucas",
+     "texto": "Cheguei! Sou o das três."
+    }
+   ],
+   "cliente": "matheus",
+   "de": "1"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "O que é",
+    "overbooking?"
+   ],
+   "destaque": [
+    "overbooking?"
+   ],
+   "fundo": "acento",
+   "de": "2"
+  },
+  {
+   "tipo": "passos",
+   "titulo": "Como funciona",
+   "passos": [
+    {
+     "em": "3",
+     "texto": "Um horário só"
+    },
+    {
+     "em": "3:mais",
+     "texto": "Mais clientes do que cabem"
+    },
+    {
+     "em": "3:horário",
+     "texto": "Torcer para alguém faltar"
+    }
+   ],
+   "de": "3"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "4:coisa",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ],
+   "de": "4"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Uma aposta:",
+    "dois por um."
+   ],
+   "destaque": [
+    "aposta:"
+   ],
+   "fundo": "escuro",
+   "de": "6"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "7:vazia",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi",
+   "de": "7"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "8:aparecem",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ],
+   "de": "8"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "9:conta",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi",
+   "de": "9"
+  },
+  {
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "Um",
+    "itens": [
+     "Senta na cadeira",
+     "Atendido correndo"
+    ]
+   },
+   "direita": {
+    "titulo": "O outro",
+    "itens": [
+     "Fica esperando",
+     "Sem atenção"
+    ]
+   },
+   "revela": [
+    "10:Um",
+    "10:cadeira",
+    "11:senta",
+    "11:espera"
+   ],
+   "de": "10"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "12:certinho",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ],
+   "de": "12"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Reservou horário,",
+    "ganhou espera."
+   ],
+   "destaque": [
+    "espera."
+   ],
+   "fundo": "acento",
+   "de": "13"
+  },
+  {
+   "tipo": "cidade",
+   "sentido": "ida",
+   "de": "14"
+  },
+  {
+   "tipo": "passos",
+   "titulo": "O outro caminho",
+   "passos": [
+    {
+     "em": "15",
+     "texto": "Um horário, um cliente"
+    },
+    {
+     "em": "16:lembrete",
+     "texto": "Lembrete antes"
+    },
+    {
+     "em": "17:faltas",
+     "texto": "Menos faltas"
+    }
+   ],
+   "de": "15"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "18:medo",
+     "boca": "torta"
+    },
+    {
+     "em": "18:Resolva",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus",
+   "de": "18"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "19:livre",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi",
+   "de": "19"
+  },
+  {
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Souza",
+    "hora": "15:10",
+    "toques": {
+     "servico": "21:serviço",
+     "dia": "21:dia",
+     "horario": "21:livre",
+     "nome": "22:nome",
+     "confirmar": "22:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "20:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "21:livre",
+     "texto": "Só aparece horário livre"
+    },
+    {
+     "em": "22:confirma",
+     "texto": "Ninguém marca em cima de ninguém"
+    }
+   ],
+   "de": "20"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "23:seis",
+      "tipo": "lembretes",
+      "quantidade": 3
+     }
+    ]
+   },
+   "de": "23"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "24:pronta",
+      "enviar": "24:enviar"
+     }
+    ],
+    "todos": "24:toque"
+   },
+   "de": "24"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:20",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "25:cancelar",
+      "tipo": "cancelado",
+      "nome": "Davi Souza",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   },
+   "de": "25"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "de": "26"
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

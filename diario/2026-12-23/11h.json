@@ -1,0 +1,482 @@
+{
+ "id": "2026-12-23-11h-cadeira-de-barbeiro-feita-em-etapas",
+ "tipo": "atracao-2d",
+ "tema": "cadeira-de-barbeiro-feita-em-etapas",
+ "titulo": "A cadeira do barbeiro: de 1850 à alavanca hidráulica",
+ "legenda": "A cadeira do barbeiro foi inventada aos poucos. 💈\n\nAs primeiras feitas em fábrica são de cerca de 1850. Na época da Guerra Civil americana, o assento era alto, estofado e com apoio para os pés. Em 1878, a Archer Company patenteou a primeira reclinável de uma peça só (uma nota do verbete dá 1873). Eugene Berninghaus, de Cincinnati, fez a Paragon, a primeira reclinável e giratória. Theodore Koch, de Chicago, juntou as ideias e vendeu mais de 35 mil cadeiras antes de 1885. Em 1900, Ernest Koken criou a cadeira hidráulica e patenteou a alavanca lateral.\n\nFonte: verbete \"Barber chair\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nA cadeira do seu barbeiro é antiga ou moderna?",
+ "falas": [
+  {
+   "texto": "A cadeira do barbeiro foi inventada em etapas."
+  },
+  {
+   "texto": "Essa que sobe, deita e gira não nasceu pronta."
+  },
+  {
+   "texto": "Cada pedaço apareceu numa hora. Bora montar essa história."
+  },
+  {
+   "texto": "As primeiras feitas em fábrica são de cerca de 1850."
+  },
+  {
+   "texto": "Depois veio a época da Guerra Civil americana."
+  },
+  {
+   "texto": "Ali a cadeira tinha assento alto e estofado."
+  },
+  {
+   "texto": "E já tinha apoio para os pés."
+  },
+  {
+   "texto": "Mas faltava uma coisa importante: deitar o cliente."
+  },
+  {
+   "texto": "Em 1878, a Archer Company patenteou uma cadeira reclinável."
+  },
+  {
+   "texto": "Era a primeira de uma peça só, com apoio para os pés."
+  },
+  {
+   "texto": "Uma nota diz 1873, então a data tem essa dúvida."
+  },
+  {
+   "texto": "Aí entra Eugene Berninghaus, de Cincinnati."
+  },
+  {
+   "texto": "Ele fez a Paragon: a primeira que reclinava e também girava."
+  },
+  {
+   "texto": "Depois Theodore Koch, de Chicago, juntou essas ideias."
+  },
+  {
+   "texto": "E vendeu mais de trinta e cinco mil cadeiras antes de 1885."
+  },
+  {
+   "texto": "Em 1900 veio Ernest Koken, um imigrante alemão."
+  },
+  {
+   "texto": "Ele criou uma cadeira movida a hidráulica."
+  },
+  {
+   "texto": "E patenteou a alavanca do lado, tipo um joystick."
+  },
+  {
+   "texto": "Hoje o barbeiro puxa a alavanca e nem pensa nisso."
+  },
+  {
+   "texto": "Só que cadeira boa, quando fica vazia, não rende nada."
+  },
+  {
+   "texto": "Horário furado é cadeira parada, por mais bonita que ela seja."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente marca pelo link, só nos horários livres."
+  },
+  {
+   "texto": "E o dia e a semana aparecem num lugar só."
+  },
+  {
+   "texto": "Folga ou compromisso, você bloqueia, e aquilo some do link."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+  },
+  {
+   "texto": "A mensagem vem pronta, e você aperta enviar no WhatsApp."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Cadeira marcada, lembrete em um toque.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "A cadeira do seu barbeiro é antiga ou moderna? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "cadeira",
+  "reclinável",
+  "giratória",
+  "alavanca",
+  "fábrica"
+ ],
+ "ponte": "20",
+ "fio": "22",
+ "cenas": [
+  {
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "1:cadeira",
+     "boca": "sorriso"
+    },
+    {
+     "em": "1:etapas",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ],
+   "de": "1"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "2:deita",
+     "boca": "aberta",
+     "olhar": "cima"
+    },
+    {
+     "em": "2:pronta",
+     "boca": "torta"
+    }
+   ],
+   "cliente": "davi",
+   "de": "2"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Uma cadeira,",
+    "várias etapas."
+   ],
+   "destaque": [
+    "etapas."
+   ],
+   "fundo": "acento",
+   "de": "3"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "4",
+     "ano": "c. 1850",
+     "texto": "Primeiras cadeiras de fábrica"
+    }
+   ],
+   "de": "4"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "5:Guerra",
+     "boca": "neutra",
+     "olhar": "lado"
+    }
+   ],
+   "de": "5"
+  },
+  {
+   "tipo": "passos",
+   "titulo": "Na Guerra Civil",
+   "passos": [
+    {
+     "em": "6",
+     "texto": "Assento alto"
+    },
+    {
+     "em": "6:estofado",
+     "texto": "Estofado"
+    },
+    {
+     "em": "7:apoio",
+     "texto": "Apoio para os pés"
+    }
+   ],
+   "de": "6"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "8:faltava",
+     "boca": "torta",
+     "olhar": "cima"
+    },
+    {
+     "em": "8:deitar",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ],
+   "de": "8"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "9",
+     "ano": "c. 1850",
+     "texto": "Primeiras de fábrica"
+    },
+    {
+     "em": "9:Archer",
+     "ano": "1878",
+     "texto": "Reclinável de uma peça só"
+    }
+   ],
+   "de": "9"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "ano": "1878",
+   "reacoes": [
+    {
+     "em": "10:peça",
+     "boca": "sorriso"
+    }
+   ],
+   "de": "10"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "1878",
+    "ou 1873?"
+   ],
+   "destaque": [
+    "1873?"
+   ],
+   "fundo": "claro",
+   "de": "11"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "12:Eugene",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "de": "12"
+  },
+  {
+   "tipo": "passos",
+   "titulo": "A Paragon",
+   "passos": [
+    {
+     "em": "13",
+     "texto": "Feita em Cincinnati"
+    },
+    {
+     "em": "13:reclinava",
+     "texto": "Reclina"
+    },
+    {
+     "em": "13:também",
+     "texto": "E gira"
+    }
+   ],
+   "de": "13"
+  },
+  {
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "Berninghaus",
+    "itens": [
+     "Reclina e gira"
+    ]
+   },
+   "direita": {
+    "titulo": "Koch",
+    "itens": [
+     "Juntou ideias",
+     "Vendeu muito"
+    ]
+   },
+   "revela": [
+    "14:Theodore",
+    "14:juntou",
+    "15:vendeu"
+   ],
+   "de": "14"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "16",
+     "ano": "1878",
+     "texto": "Reclinável patenteada"
+    },
+    {
+     "em": "16:Ernest",
+     "ano": "1900",
+     "texto": "Cadeira hidráulica de Koken"
+    }
+   ],
+   "de": "16"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "1900",
+   "reacoes": [
+    {
+     "em": "17:hidráulica",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ],
+   "de": "17"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "E patenteou",
+    "a alavanca."
+   ],
+   "destaque": [
+    "alavanca"
+   ],
+   "fundo": "escuro",
+   "de": "18"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "19:alavanca",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi",
+   "de": "19"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "20:vazia",
+     "boca": "torta"
+    }
+   ],
+   "de": "20"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "21:furado",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "de": "21"
+  },
+  {
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agenda"
+   },
+   "frases": [
+    {
+     "em": "22:agenda",
+     "texto": "Dia e semana num lugar só"
+    },
+    {
+     "em": "23:livres",
+     "texto": "Cliente marca nos horários livres"
+    },
+    {
+     "em": "25:bloqueia",
+     "texto": "Bloqueou, sumiu do link"
+    }
+   ],
+   "de": "22"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "26:seis",
+      "tipo": "lembretes",
+      "quantidade": 4
+     }
+    ]
+   },
+   "de": "26"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "27:pronta",
+      "enviar": "27:enviar"
+     }
+    ],
+    "todos": "27:WhatsApp"
+   },
+   "de": "27"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "29:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "de": "28"
+  },
+  {
+   "tipo": "final",
+   "de": "30"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "28:manda",
+   "ate": "29:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "29:monta",
+   "ate": "29:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-23-carrossel-fim-de-ano-planeje-antes-de-lotar",
+  "tema": "fim-de-ano-planeje-antes-de-lotar",
+  "rotulo": "Fim de ano",
+  "legenda": "Dezembro lota: planeje antes ou corra depois. 💈\n\nSegundo o Sebrae Paraná, o fim de ano é a época de mais movimento no mercado da beleza. O artigo sugere olhar a média de janeiro a outubro para estimar quanto vem a mais, e ver se você dá conta desse movimento.\n\nFontes: Sebrae Paraná e Jornal de Brasília.\n\nLink na bio pra testar 7 dias grátis.\n\nVocê já olhou quantos atendimentos aguenta nesta semana? Conta aqui.",
+  "slides": [
+    { "tipo": "capa", "titulo": "Fim de ano chega sem avisar. Você planejou?", "curiosidade": "Planeje antes ou corra depois.", "ilustracao": { "personagem": "rafa" } },
+    { "tipo": "compara", "titulo": "Quanto vem a mais?", "a": { "rotulo": "Sem plano", "linhas": ["Você chuta o movimento", "Descobre o aperto na hora"] }, "b": { "rotulo": "Com plano", "linhas": ["Olha a média dos meses", "Estima antes de lotar"] }, "puxada": "E a cadeira dá conta?" },
+    { "tipo": "compara", "titulo": "Cabe na agenda?", "a": { "rotulo": "Sem plano", "linhas": ["Aceita tudo no susto", "Atende correndo"] }, "b": { "rotulo": "Com plano", "linhas": ["Sabe sua capacidade", "Marca só o que cabe"] }, "puxada": "E quando o cliente pede horário?" },
+    { "tipo": "compara", "titulo": "Natal e Réveillon", "a": { "rotulo": "Sem plano", "linhas": ["Espera a véspera", "Horário no improviso"] }, "b": { "rotulo": "Com plano", "linhas": ["Abre a agenda cedo", "Cliente marca antes"] }, "puxada": "Nessas datas, o cliente se antecipa." },
+    { "tipo": "compara", "titulo": "Seu descanso", "a": { "rotulo": "Sem plano", "linhas": ["Folga decidida na hora", "Cliente sem saber"] }, "b": { "rotulo": "Com plano", "linhas": ["Folga já bloqueada", "Ninguém marca nela"] }, "puxada": "Salve pra lembrar." },
+    { "tipo": "tela", "tela": { "nome": "agenda" }, "frase": "No Fio, o link mostra só horários livres e o que você bloqueia some." },
+    { "tipo": "fecho", "frase": "Agenda organizada antes da correria. O Fio ajuda você nisso." }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+ "id": "2026-12-23-18h-black-power-orgulho-crespo",
+ "tipo": "atracao-2d",
+ "tema": "black-power-orgulho-crespo",
+ "titulo": "Black power: o cabelo que virou orgulho",
+ "legenda": "O cabelo crespo solto virou um recado. 💈\n\nO black power, também chamado de afro, se popularizou nas décadas de 1960 e 1970 e nasce do crescimento natural do cabelo crespo. No Brasil, ganhou forte simbolismo político e de identidade a partir das décadas de 1970 e 1980. O cabelo crespo, alvo de termos pejorativos como \"cabelo bombril\", deixou de ser tratado como sinal de inferioridade. E desde 2015 acontece todo ano a Marcha do Orgulho Crespo.\n\nFonte: verbete \"Cabelo black power\" (Wikipédia em português).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual cabelo você já assumiu com orgulho?",
+ "falas": [
+  {
+   "texto": "O cabelo crespo solto virou um recado."
+  },
+  {
+   "texto": "Um recado dito sem abrir a boca, só com o cabelo."
+  },
+  {
+   "texto": "O nome dele você conhece: black power."
+  },
+  {
+   "texto": "Também chamam de afro. Bora entender essa história."
+  },
+  {
+   "texto": "O estilo ficou popular nas décadas de 1960 e 1970."
+  },
+  {
+   "texto": "E a base dele é simples: o cabelo crespo crescendo natural."
+  },
+  {
+   "texto": "Em vez de esconder o volume, a ideia é deixar aparecer."
+  },
+  {
+   "texto": "Isso muda o jeito de se olhar no espelho."
+  },
+  {
+   "texto": "No Brasil, o estilo ganhou um peso ainda maior."
+  },
+  {
+   "texto": "A partir das décadas de 1970 e 1980, virou símbolo político."
+  },
+  {
+   "texto": "Símbolo de identidade: dizer quem se é, com orgulho."
+  },
+  {
+   "texto": "Porque o cabelo crespo também já ouviu muito insulto."
+  },
+  {
+   "texto": "Um deles era o termo pejorativo cabelo bombril."
+  },
+  {
+   "texto": "Com o tempo, o crespo deixou de ser tratado como inferior."
+  },
+  {
+   "texto": "No lugar da vergonha, entrou o orgulho de cabelo assumido."
+  },
+  {
+   "texto": "E desde 2015 tem até data marcada todo ano."
+  },
+  {
+   "texto": "É a Marcha do Orgulho Crespo."
+  },
+  {
+   "texto": "Um cabelo que cresce natural e carrega uma história inteira."
+  },
+  {
+   "texto": "E cada cliente que senta na cadeira traz a sua história."
+  },
+  {
+   "texto": "Pra fazer direito, o barbeiro precisa de tempo, sem encaixe apertado."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente abre o link e vê só os horários livres."
+  },
+  {
+   "texto": "Ele escolhe o serviço, e o dia fica organizado pra você."
+  },
+  {
+   "texto": "Coloca nome e telefone, confirma, e não baixa aplicativo."
+  },
+  {
+   "texto": "Na agenda, você vê quem vem, o serviço e a hora."
+  },
+  {
+   "texto": "E quando atende, marca como realizado, e a receita entra."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Cada cliente com o seu tempo.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Qual cabelo você já assumiu com orgulho? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "crespo",
+  "black",
+  "orgulho",
+  "identidade",
+  "Marcha"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "1:crespo",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "1:recado",
+     "boca": "aberta"
+    }
+   ],
+   "cliente": "davi",
+   "de": "1"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Um recado",
+    "sem falar nada."
+   ],
+   "destaque": [
+    "recado"
+   ],
+   "fundo": "acento",
+   "de": "2"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "3:black",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "de": "3"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Black power",
+    "ou afro."
+   ],
+   "destaque": [
+    "afro."
+   ],
+   "fundo": "escuro",
+   "de": "4"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "5",
+     "ano": "Anos 1960",
+     "texto": "O estilo se populariza"
+    },
+    {
+     "em": "5:popular",
+     "ano": "Anos 1970",
+     "texto": "Segue em alta"
+    }
+   ],
+   "de": "5"
+  },
+  {
+   "tipo": "passos",
+   "titulo": "A base do estilo",
+   "passos": [
+    {
+     "em": "6",
+     "texto": "Cabelo crespo"
+    },
+    {
+     "em": "6:crescendo",
+     "texto": "Deixar crescer"
+    },
+    {
+     "em": "6:crespo",
+     "texto": "Do jeito natural"
+    }
+   ],
+   "de": "6"
+  },
+  {
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "Antes",
+    "itens": [
+     "Esconder o volume"
+    ]
+   },
+   "direita": {
+    "titulo": "Black power",
+    "itens": [
+     "Deixar aparecer"
+    ]
+   },
+   "revela": [
+    "7:esconder",
+    "7:ideia"
+   ],
+   "vencedor": "direita",
+   "de": "7"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "8:olhar",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "de": "8"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "9:Brasil",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "davi",
+   "de": "9"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "10",
+     "ano": "1960-1970",
+     "texto": "O estilo se populariza"
+    },
+    {
+     "em": "10:décadas",
+     "ano": "1970-1980",
+     "texto": "No Brasil, vira símbolo"
+    }
+   ],
+   "de": "10"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Símbolo de",
+    "identidade."
+   ],
+   "destaque": [
+    "identidade."
+   ],
+   "fundo": "acento",
+   "de": "11"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "12:insulto",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ],
+   "de": "12"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Um apelido",
+    "que ofende."
+   ],
+   "destaque": [
+    "ofende."
+   ],
+   "fundo": "escuro",
+   "de": "13"
+  },
+  {
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "O insulto",
+    "itens": [
+     "Visto como inferior"
+    ]
+   },
+   "direita": {
+    "titulo": "O orgulho",
+    "itens": [
+     "Cabelo assumido",
+     "Com identidade"
+    ]
+   },
+   "revela": [
+    "14:tempo",
+    "15:vergonha",
+    "15:entrou"
+   ],
+   "vencedor": "direita",
+   "de": "14"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "16:data",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus",
+   "de": "16"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "17",
+     "ano": "Desde 2015",
+     "texto": "Marcha do Orgulho Crespo"
+    },
+    {
+     "em": "17:Marcha",
+     "ano": "Todo ano",
+     "texto": "O orgulho nas ruas"
+    }
+   ],
+   "de": "17"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "18:natural",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "18:história",
+     "boca": "sorriso"
+    }
+   ],
+   "cliente": "davi",
+   "de": "18"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "19:cadeira",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus",
+   "de": "19"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "20:tempo",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "20:encaixe",
+     "de": "Lucas",
+     "texto": "Me encaixa agora?"
+    }
+   ],
+   "cliente": "davi",
+   "de": "20"
+  },
+  {
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agenda"
+   },
+   "frases": [
+    {
+     "em": "21:agenda",
+     "texto": "Quem vem, qual serviço e a que horas"
+    },
+    {
+     "em": "22:livres",
+     "texto": "Só os horários livres no link"
+    },
+    {
+     "em": "24:confirma",
+     "texto": "Sem aplicativo e sem conta"
+    }
+   ],
+   "de": "21"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Souza",
+    "hora": "11:20",
+    "toques": {
+     "servico": "23:serviço",
+     "dia": "23:dia",
+     "horario": "23:organizado",
+     "confirmar": "24:confirma"
+    }
+   },
+   "de": "23"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "agenda",
+    "destaque": {
+     "nome": "Davi Souza",
+     "em": "25:quem"
+    },
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Souza",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ]
+   },
+   "de": "25"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "agenda",
+    "realizar": {
+     "nome": "Matheus Lima",
+     "em": "26:atende"
+    },
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Souza",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ]
+   },
+   "de": "26"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "28:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "de": "27"
+  },
+  {
+   "tipo": "final",
+   "de": "29"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "27:manda",
+   "ate": "28:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "28:monta",
+   "ate": "28:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

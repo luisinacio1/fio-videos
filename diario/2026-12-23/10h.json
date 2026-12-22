@@ -1,0 +1,464 @@
+{
+ "id": "2026-12-23-10h-celular-na-cadeira",
+ "tipo": "dica",
+ "tema": "celular-na-cadeira",
+ "titulo": "Celular na cadeira: cabeça baixa atrapalha o corte",
+ "legenda": "Cabeça baixa no celular estraga o corte. ✂️\n\nNa cadeira:\n1. O barbeiro corta olhando a sua cabeça reta. Com o queixo no peito, a linha do corte muda.\n2. Nuca e laterais são as partes mais difíceis de acertar com a cabeça inclinada.\n3. Precisa responder uma mensagem? Avise, que o barbeiro para a máquina e espera.\n4. Celular no bolso e cabeça reta: o corte rende mais e termina mais rápido.\n\nSalva pra lembrar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê mexe no celular na cadeira?",
+ "falas": [
+  {
+   "texto": "Cabeça baixa no celular estraga o corte."
+  },
+  {
+   "texto": "Você senta, pega o telefone e vai abaixando sem perceber."
+  },
+  {
+   "texto": "Quando vê, o queixo já está encostado no peito."
+  },
+  {
+   "texto": "E aí o seu barbeiro tem um problema."
+  },
+  {
+   "texto": "Ele corta olhando a sua cabeça reta."
+  },
+  {
+   "texto": "É assim que ele enxerga a altura e o desenho."
+  },
+  {
+   "texto": "Vamos comparar as duas posições."
+  },
+  {
+   "texto": "Com o queixo no peito, a linha do corte muda."
+  },
+  {
+   "texto": "Ou seja: o que parece certo abaixado pode sair torto quando você levanta."
+  },
+  {
+   "texto": "As partes que mais sofrem são a nuca e as laterais."
+  },
+  {
+   "texto": "São as mais difíceis de acertar com a cabeça inclinada."
+  },
+  {
+   "texto": "Mas e se chegar uma mensagem que não pode esperar?"
+  },
+  {
+   "texto": "Simples: avise o barbeiro antes de olhar."
+  },
+  {
+   "texto": "Ele para a máquina e espera você terminar."
+  },
+  {
+   "texto": "Ninguém fica chateado. O que atrapalha é mexer sem avisar."
+  },
+  {
+   "texto": "O melhor mesmo é deixar o celular no bolso e a cabeça reta."
+  },
+  {
+   "texto": "Assim o corte rende mais e termina mais rápido."
+  },
+  {
+   "texto": "Só que o celular do barbeiro também vibra no meio do corte."
+  },
+  {
+   "texto": "É alguém perguntando se tem horário. E ele, parar ou não?"
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente abre o link, escolhe serviço, dia e um horário livre."
+  },
+  {
+   "texto": "Coloca o nome, o telefone e confirma. Pronto."
+  },
+  {
+   "texto": "A pessoa marca sozinha, e o barbeiro não larga a máquina."
+  },
+  {
+   "texto": "Depois ele vê o aviso de novo agendamento no celular."
+  },
+  {
+   "texto": "E confere o dia todo na agenda, com calma."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Menos toque no celular, mais corte.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você mexe no celular na cadeira? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "cabeça",
+  "queixo",
+  "nuca",
+  "bolso",
+  "máquina"
+ ],
+ "ponte": "18",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "1:baixa",
+     "boca": "torta",
+     "olhar": "celular"
+    },
+    {
+     "em": "1:estraga",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ],
+   "cliente": "matheus",
+   "de": "1"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2:telefone",
+     "boca": "neutra",
+     "olhar": "celular"
+    },
+    {
+     "em": "2:perceber",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "de": "2"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Quando vê:",
+    "queixo baixo."
+   ],
+   "destaque": [
+    "queixo"
+   ],
+   "fundo": "acento",
+   "de": "3"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "4:problema",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi",
+   "de": "4"
+  },
+  {
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "Cabeça reta",
+    "itens": [
+     "O barbeiro enxerga"
+    ]
+   },
+   "direita": {
+    "titulo": "Cabeça baixa",
+    "itens": [
+     "A linha muda"
+    ]
+   },
+   "revela": [
+    "5:reta",
+    "8:queixo"
+   ],
+   "de": "5"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "9:certo",
+     "boca": "sorriso"
+    },
+    {
+     "em": "9:torto",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ],
+   "cliente": "juninho",
+   "de": "9"
+  },
+  {
+   "tipo": "corte",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "10:partes",
+     "estilo": "degrade-medio",
+     "rotulo": "As que mais sofrem"
+    },
+    {
+     "em": "10:nuca",
+     "estilo": "pezinho",
+     "rotulo": "A nuca"
+    },
+    {
+     "em": "10:e",
+     "estilo": "degrade-baixo",
+     "rotulo": "As laterais"
+    }
+   ],
+   "de": "10"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Nuca e laterais:",
+    "as mais difíceis."
+   ],
+   "destaque": [
+    "difíceis."
+   ],
+   "fundo": "escuro",
+   "de": "11"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "12:mensagem",
+     "boca": "aberta",
+     "olhar": "celular"
+    }
+   ],
+   "de": "12"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "13:avise",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi",
+   "de": "13"
+  },
+  {
+   "tipo": "passos",
+   "titulo": "Chegou mensagem?",
+   "passos": [
+    {
+     "em": "14",
+     "texto": "Avise o barbeiro"
+    },
+    {
+     "em": "14:máquina",
+     "texto": "Ele para a máquina",
+     "objeto": "maquina"
+    },
+    {
+     "em": "14:espera",
+     "texto": "Você responde com calma"
+    }
+   ],
+   "de": "14"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "15:chateado",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "15:mexer",
+     "boca": "torta"
+    }
+   ],
+   "cliente": "matheus",
+   "de": "15"
+  },
+  {
+   "tipo": "passos",
+   "titulo": "Na cadeira",
+   "passos": [
+    {
+     "em": "16",
+     "texto": "Celular no bolso"
+    },
+    {
+     "em": "16:bolso",
+     "texto": "Cabeça reta"
+    }
+   ],
+   "de": "16"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Corte rende mais",
+    "e termina antes."
+   ],
+   "destaque": [
+    "rende",
+    "antes."
+   ],
+   "fundo": "claro",
+   "de": "17"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "18:vibra",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "18:vibra",
+     "de": "Diego",
+     "texto": "Tem horário hoje?"
+    }
+   ],
+   "olhaCelular": "18:vibra",
+   "cliente": "matheus",
+   "de": "18"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "19:parar",
+     "boca": "aberta",
+     "olhar": "celular"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "19:horário",
+     "de": "Lucas",
+     "texto": "Tem vaga amanhã?"
+    }
+   ],
+   "cliente": "matheus",
+   "de": "19"
+  },
+  {
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "14:20",
+    "toques": {
+     "servico": "21:serviço",
+     "dia": "21:dia",
+     "horario": "21:livre",
+     "nome": "22:nome",
+     "confirmar": "22:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "20:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "21:livre",
+     "texto": "Só aparece horário livre"
+    },
+    {
+     "em": "23:máquina",
+     "texto": "Ele não larga a máquina"
+    }
+   ],
+   "de": "20"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "14:25",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:aviso",
+      "tipo": "novo",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba",
+      "quando": "qua 04/11 às 16:00"
+     }
+    ]
+   },
+   "de": "24"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "agenda",
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "25:dia"
+    }
+   },
+   "de": "25"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "de": "26"
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

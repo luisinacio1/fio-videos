@@ -1,0 +1,511 @@
+{
+ "id": "2026-12-23-08h-recordes-de-corte-por-hora",
+ "tipo": "curiosidade",
+ "tema": "recordes-de-corte-por-hora",
+ "titulo": "Quantos cortes cabem em uma hora?",
+ "legenda": "Quantos cortes de cabelo cabem em uma hora? 💈\n\nSegundo o Guinness, o recorde é 34, de Ivan Zoot, em Austin, no Texas, em 22 de agosto de 2008. Em Swansea, o barbeiro Sam Ryan raspou 75 cabeças em 60 minutos, passando os 73 de David Alexander, em 2014. E até debaixo d'água tem recorde: 28 cortes, de Andre Groenewald, em Pretoria, em 29 de novembro de 2025.\n\nFontes: Guinness World Records (páginas de recordes e notícias).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nE o seu barbeiro, é rápido ou é caprichoso?",
+ "falas": [
+  {
+   "texto": "Quantos cortes de cabelo cabem em uma hora?"
+  },
+  {
+   "texto": "Pensa no seu barbeiro. Quantos você acha que ele faz?"
+  },
+  {
+   "texto": "Guarda o seu palpite, porque o número do recorde é alto."
+  },
+  {
+   "texto": "Segundo o Guinness, o recorde é de trinta e quatro cortes."
+  },
+  {
+   "texto": "Quem fez foi Ivan Zoot, em Austin, no Texas."
+  },
+  {
+   "texto": "Isso foi no dia 22 de agosto de 2008."
+  },
+  {
+   "texto": "Dá menos de dois minutos para cada cabeça."
+  },
+  {
+   "texto": "Agora muda a prova: em vez de cortar, raspar."
+  },
+  {
+   "texto": "Em Swansea, o barbeiro Sam Ryan raspou setenta e cinco cabeças."
+  },
+  {
+   "texto": "Tudo isso em sessenta minutos."
+  },
+  {
+   "texto": "O recorde anterior era de setenta e três."
+  },
+  {
+   "texto": "Era de David Alexander, feito na televisão, no programa Today, em 2014."
+  },
+  {
+   "texto": "Ou seja: por duas cabeças, o recorde mudou de dono."
+  },
+  {
+   "texto": "E tem recorde que parece mentira: corte debaixo d'água."
+  },
+  {
+   "texto": "Em uma hora, foram vinte e oito cortes, todos embaixo d'água."
+  },
+  {
+   "texto": "Foi Andre Groenewald, em Pretoria, em novembro de 2025."
+  },
+  {
+   "texto": "Se a água não para o barbeiro, o que para?"
+  },
+  {
+   "texto": "Recorde é recorde. No dia a dia, o que para o corte é outra coisa."
+  },
+  {
+   "texto": "É o celular apitando: alguém querendo saber se tem horário."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro, com link de agendamento."
+  },
+  {
+   "texto": "O cliente abre, escolhe o serviço e vê só os horários livres."
+  },
+  {
+   "texto": "Coloca o nome, confirma, e o horário fica marcado."
+  },
+  {
+   "texto": "Não precisa baixar aplicativo nem criar conta."
+  },
+  {
+   "texto": "No seu celular, chega o aviso de novo agendamento."
+  },
+  {
+   "texto": "E na sua agenda, o dia inteiro aparece num lugar só."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Seu link responde que tem horário.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "E o seu barbeiro, é rápido ou é caprichoso? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "recorde",
+  "cabeças",
+  "Guinness",
+  "água",
+  "horário"
+ ],
+ "ponte": "18",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "1:cortes",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "davi",
+   "de": "1"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2:acha",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ],
+   "de": "2"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Guarda o seu",
+    "palpite."
+   ],
+   "destaque": [
+    "palpite."
+   ],
+   "fundo": "acento",
+   "de": "3"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Segundo o",
+    "Guinness:"
+   ],
+   "destaque": [
+    "Guinness:"
+   ],
+   "fundo": "escuro",
+   "numero": {
+    "de": 0,
+    "ate": 34,
+    "em": "4:recorde"
+   },
+   "de": "4"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "5:Texas",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus",
+   "de": "5"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "6",
+     "ano": "2008",
+     "texto": "34 cortes em uma hora",
+     "objeto": "tesoura"
+    },
+    {
+     "em": "6:dia",
+     "ano": "22 ago",
+     "texto": "Austin, no Texas"
+    }
+   ],
+   "de": "6"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Menos de",
+    "2 minutos",
+    "por cabeça."
+   ],
+   "destaque": [
+    "2"
+   ],
+   "fundo": "claro",
+   "de": "7"
+  },
+  {
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "Cortar",
+    "itens": [
+     "Recorde: 34"
+    ],
+    "objeto": "tesoura"
+   },
+   "direita": {
+    "titulo": "Raspar",
+    "itens": [
+     "Outra prova"
+    ],
+    "objeto": "maquina"
+   },
+   "revela": [
+    "8:cortar",
+    "8:vez"
+   ],
+   "de": "8"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "9:Sam",
+     "boca": "sorriso"
+    },
+    {
+     "em": "9:cabeças",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ],
+   "cliente": "carlos",
+   "de": "9"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Cabeças em",
+    "60 minutos."
+   ],
+   "destaque": [
+    "60"
+   ],
+   "fundo": "acento",
+   "numero": {
+    "de": 0,
+    "ate": 75,
+    "em": "10:sessenta"
+   },
+   "de": "10"
+  },
+  {
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "Antes",
+    "itens": [
+     "73 cabeças"
+    ]
+   },
+   "direita": {
+    "titulo": "Sam Ryan",
+    "itens": [
+     "75 cabeças"
+    ]
+   },
+   "revela": [
+    "11:anterior",
+    "11:setenta"
+   ],
+   "vencedor": "direita",
+   "de": "11"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "12:David",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "pensamento": {
+    "em": "12:televisão",
+    "rotulo": "Na TV",
+    "titulo": "David Alexander",
+    "texto": "73 cabeças"
+   },
+   "de": "12"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Por duas",
+    "cabeças."
+   ],
+   "destaque": [
+    "duas"
+   ],
+   "fundo": "escuro",
+   "de": "13"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "14:mentira",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ],
+   "de": "14"
+  },
+  {
+   "tipo": "texto",
+   "linhas": [
+    "Em uma hora,",
+    "mergulhados."
+   ],
+   "destaque": [
+    "mergulhados."
+   ],
+   "fundo": "acento",
+   "numero": {
+    "de": 0,
+    "ate": 28,
+    "em": "15:vinte"
+   },
+   "de": "15"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "16",
+     "ano": "2008",
+     "texto": "34 cortes em uma hora",
+     "objeto": "tesoura"
+    },
+    {
+     "em": "16:Andre",
+     "ano": "2025",
+     "texto": "28 cortes debaixo d'água"
+    }
+   ],
+   "de": "16"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "17:água",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus",
+   "de": "17"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "18:para",
+     "boca": "torta"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "18:outra",
+     "de": "Diego",
+     "texto": "Tem horário hoje?"
+    }
+   ],
+   "olhaCelular": "18:outra",
+   "cliente": "davi",
+   "de": "18"
+  },
+  {
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "19:apitando",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "19:apitando",
+     "de": "Lucas",
+     "texto": "Tem horário amanhã?"
+    },
+    {
+     "em": "19:horário",
+     "de": "Pedro",
+     "texto": "E sábado?"
+    }
+   ],
+   "olhaCelular": "19:apitando",
+   "cliente": "davi",
+   "de": "19"
+  },
+  {
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "10:05",
+    "toques": {
+     "servico": "21:serviço",
+     "dia": "21:vê",
+     "horario": "21:livres",
+     "nome": "22:nome",
+     "confirmar": "22:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "20:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "21:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "23:aplicativo",
+     "texto": "Sem aplicativo e sem conta"
+    }
+   ],
+   "de": "20"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "10:06",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:aviso",
+      "tipo": "novo",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   },
+   "de": "24"
+  },
+  {
+   "tipo": "app",
+   "tela": {
+    "nome": "agenda",
+    "destaque": {
+     "nome": "Davi Rocha",
+     "em": "25:dia"
+    }
+   },
+   "de": "25"
+  },
+  {
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "de": "26"
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

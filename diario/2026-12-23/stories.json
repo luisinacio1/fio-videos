@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Fim de ano",
+      "quadros": [
+        { "tipo": "dor", "titulo": "Véspera de festa: o Zap não para e você com a máquina na mão.", "destaque": "o Zap não para", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "No link, o cliente vê só os horários livres e escolhe sozinho.", "destaque": "só os horários livres", "tela": { "nome": "horarios" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Deixe o link marcar na semana mais corrida. Teste agora.", "destaque": "o link marcar" }
+      ]
+    }
+  ]
+}
