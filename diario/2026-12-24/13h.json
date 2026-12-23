@@ -1,0 +1,445 @@
+{
+ "id": "2026-12-24-13h-cirurgiao-chamado-de-senhor",
+ "tipo": "curiosidade",
+ "tema": "cirurgiao-chamado-de-senhor",
+ "titulo": "Por que cirurgião inglês é chamado de senhor, e não de doutor",
+ "legenda": "No Reino Unido, cirurgião é chamado de senhor, e não de doutor. A culpa é de uma história que passa pelos barbeiros. 💈\n\nEm 1540, os cirurgiões de Londres se juntaram à Companhia dos Barbeiros e formaram a Companhia dos Barbeiros-Cirurgiões. Em 1745, sob pressão dos médicos, os cirurgiões se separaram. Até hoje o cirurgião formado é chamado de \"Mr.\", costume da época em que cirurgião não tinha estudo universitário.\n\nFontes: verbetes \"Barbeiro-cirurgião\" (Wikipédia em português), \"Barber surgeon\" e \"Barber\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê sabia que barbeiro e cirurgião já foram da mesma companhia?",
+ "falas": [
+  {
+   "texto": "Na Inglaterra, cirurgião não é chamado de doutor."
+  },
+  {
+   "texto": "Ele é chamado de senhor. Isso mesmo, senhor."
+  },
+  {
+   "texto": "E o motivo passa pela cadeira do barbeiro."
+  },
+  {
+   "texto": "Bora voltar quase quinhentos anos."
+  },
+  {
+   "texto": "Em 1540, os cirurgiões de Londres fizeram uma mudança grande."
+  },
+  {
+   "texto": "Eles se juntaram à Companhia dos Barbeiros."
+  },
+  {
+   "texto": "Nasceu a Companhia dos Barbeiros-Cirurgiões."
+  },
+  {
+   "texto": "Barbeiro e cirurgião, no mesmo grupo."
+  },
+  {
+   "texto": "Naquela época, cirurgião não tinha estudo universitário."
+  },
+  {
+   "texto": "Por isso, não levava o título de doutor."
+  },
+  {
+   "texto": "E tem um detalhe que vai te surpreender."
+  },
+  {
+   "texto": "O barbeiro ganhava mais que o cirurgião."
+  },
+  {
+   "texto": "Isso só mudou quando cirurgiões passaram a embarcar nos navios de guerra britânicos."
+  },
+  {
+   "texto": "Depois, os médicos começaram a pressionar."
+  },
+  {
+   "texto": "E em 1745, os cirurgiões se separaram dos barbeiros."
+  },
+  {
+   "texto": "Cada lado foi pro seu canto, e os cirurgiões criaram a própria companhia."
+  },
+  {
+   "texto": "Mas o costume ficou."
+  },
+  {
+   "texto": "Até hoje, no Reino Unido, o cirurgião formado é chamado de senhor."
+  },
+  {
+   "texto": "Hoje barbeiro e cirurgião seguem caminhos diferentes."
+  },
+  {
+   "texto": "Mas os dois vivem de horário marcado e cumprido."
+  },
+  {
+   "texto": "Pra ajudar o barbeiro nisso, existe o Fio."
+  },
+  {
+   "texto": "Às seis da tarde, chega o aviso: lembretes de amanhã."
+  },
+  {
+   "texto": "A lista mostra quem vem no dia seguinte."
+  },
+  {
+   "texto": "Você toca em lembrar, e a mensagem já vem pronta no WhatsApp."
+  },
+  {
+   "texto": "Aí é só apertar enviar. Um toque por cliente."
+  },
+  {
+   "texto": "Se o cliente cancelar pelo link, você recebe o aviso."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "pausa": 0.3,
+   "texto": "Fio. Lembrete pronto, falta a menos."
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você sabia que barbeiro e cirurgião já andaram juntos? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "senhor",
+  "doutor",
+  "Londres",
+  "separaram",
+  "lembrar",
+  "monta"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "1:cirurgião",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "carlos"
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Senhor.",
+    "Não doutor."
+   ],
+   "destaque": [
+    "Senhor."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "sala",
+   "de": "3",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "3:barbeiro",
+     "boca": "aberta",
+     "olhar": "cima",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "cidade",
+   "de": "4",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "5",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "1540",
+   "reacoes": [
+    {
+     "em": "5:mudança",
+     "boca": "aberta"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "6",
+   "linhas": [
+    "Juntos com",
+    "os barbeiros."
+   ],
+   "destaque": [
+    "barbeiros."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "passos",
+   "de": "7",
+   "titulo": "Londres, 1540",
+   "passos": [
+    {
+     "em": "7",
+     "texto": "Companhia dos Barbeiros-Cirurgiões"
+    },
+    {
+     "em": "8:Barbeiro",
+     "texto": "Barbeiro"
+    },
+    {
+     "em": "8:cirurgião",
+     "texto": "Cirurgião"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "9",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "9:estudo",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "Faculdade?",
+    "Nenhuma."
+   ],
+   "destaque": [
+    "Nenhuma."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "sala",
+   "de": "11",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "11:surpreender",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "12",
+   "esquerda": {
+    "titulo": "Barbeiro",
+    "itens": [
+     "Ganhava mais"
+    ]
+   },
+   "direita": {
+    "titulo": "Cirurgião",
+    "itens": [
+     "Ganhava menos"
+    ]
+   },
+   "revela": [
+    "12:barbeiro",
+    "12:ganhava"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "13",
+   "linhas": [
+    "Virada",
+    "em alto-mar."
+   ],
+   "destaque": [
+    "alto-mar."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "14",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "14:pressionar",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "15",
+   "marcos": [
+    {
+     "em": "15",
+     "ano": "1540",
+     "texto": "Barbeiros e cirurgiões juntos"
+    },
+    {
+     "em": "15:separaram",
+     "ano": "1745",
+     "texto": "Cada um no seu canto"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "17",
+   "linhas": [
+    "O costume",
+    "ficou."
+   ],
+   "destaque": [
+    "ficou."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "18:senhor",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "carlos"
+  },
+  {
+   "tipo": "texto",
+   "de": "19",
+   "linhas": [
+    "Cada um",
+    "pro seu lado."
+   ],
+   "destaque": [
+    "lado."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "20",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "20:horário",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "22:aviso",
+      "tipo": "lembretes",
+      "quantidade": 4
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "21:existe",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "22:lembretes",
+     "texto": "Às 18h, o aviso de quem lembrar"
+    },
+    {
+     "em": "22:amanhã",
+     "texto": "A lista de amanhã pronta"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "23",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "24:lembrar",
+      "enviar": "24:pronta"
+     }
+    ],
+    "todos": "25:toque"
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "app",
+   "de": "26",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "09:12",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "26:cancelar",
+      "tipo": "cancelado",
+      "nome": "Matheus Lima",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "27",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "28:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "29"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "27:manda",
+   "ate": "28:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "28:monta",
+   "ate": "28:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

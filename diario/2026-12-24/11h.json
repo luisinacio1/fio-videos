@@ -1,0 +1,461 @@
+{
+ "id": "2026-12-24-11h-tiradentes-a-barba-que-ninguem-viu",
+ "tipo": "atracao-2d",
+ "tema": "tiradentes-a-barba-que-ninguem-viu",
+ "titulo": "Tiradentes: a barba de um rosto que ninguém chegou a ver",
+ "legenda": "Ninguém sabe como era o rosto de Tiradentes. Então de onde veio aquela barba? 💈\n\nTiradentes era dentista, e foi essa atividade que lhe rendeu o apelido. Foi executado por enforcamento em 21 de abril de 1792, no Rio de Janeiro. Nenhum retrato da época nem descrição física precisa dele é conhecido. Mesmo assim, costuma aparecer de barba longa e com traços associados a Jesus Cristo, imagem que se consolidou na República, depois de 1889.\n\nFonte: verbete \"Tiradentes\" (Wikipédia em português).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nComo você imaginava o Tiradentes?",
+ "falas": [
+  {
+   "texto": "Ninguém sabe como era o rosto de Tiradentes."
+  },
+  {
+   "texto": "Mas fecha o olho e pensa nele. Veio a barba, né?"
+  },
+  {
+   "texto": "Barba longa, cabelo comprido, cara séria."
+  },
+  {
+   "texto": "Então de onde saiu esse rosto? Bora ver."
+  },
+  {
+   "texto": "Primeiro, quem era ele. Tiradentes era dentista."
+  },
+  {
+   "texto": "E foi essa atividade que deu o apelido que todo mundo conhece."
+  },
+  {
+   "texto": "Ou seja: o nome famoso veio do trabalho dele."
+  },
+  {
+   "texto": "A história dele termina de um jeito duro."
+  },
+  {
+   "texto": "Em 21 de abril de 1792, ele foi executado por enforcamento."
+  },
+  {
+   "texto": "Isso aconteceu na cidade do Rio de Janeiro."
+  },
+  {
+   "texto": "E agora vem a parte que pega muita gente."
+  },
+  {
+   "texto": "Nenhum retrato feito naquela época é conhecido."
+  },
+  {
+   "texto": "Nem uma descrição física precisa dele."
+  },
+  {
+   "texto": "Ninguém deixou anotado como era o nariz, o queixo, o cabelo."
+  },
+  {
+   "texto": "Mesmo assim, ele aparece muito com barba longa."
+  },
+  {
+   "texto": "E com traços que lembram a figura de Jesus Cristo."
+  },
+  {
+   "texto": "Essa imagem se firmou bem depois, no período republicano."
+  },
+  {
+   "texto": "Ou seja, depois de 1889. Quase um século depois da morte dele."
+  },
+  {
+   "texto": "A barba mais famosa da escola é, no fundo, imaginação."
+  },
+  {
+   "texto": "Do rosto dele ficou só a imaginação, porque ninguém anotou."
+  },
+  {
+   "texto": "Do seu cliente, anota: nome, serviço, dia e hora."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Cada horário marcado fica na agenda, não na sua memória."
+  },
+  {
+   "texto": "Você vê o dia e a semana num lugar só."
+  },
+  {
+   "texto": "E quando atende, marca como realizado, e a receita entra no financeiro."
+  },
+  {
+   "texto": "O cliente também marca sozinho, pelo link, só em horário livre."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "pausa": 0.3,
+   "texto": "Fio. Seu dia anotado, não na memória."
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "E você, como imaginava o Tiradentes? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "rosto",
+  "barba",
+  "dentista",
+  "retrato",
+  "imaginação",
+  "monta"
+ ],
+ "ponte": "20",
+ "fio": "22",
+ "cenas": [
+  {
+   "tipo": "sala",
+   "de": "1",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "1:rosto",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ],
+   "pensamento": {
+    "em": "1:Tiradentes",
+    "rotulo": "Tiradentes",
+    "titulo": "Como era?",
+    "texto": "ninguém sabe"
+   }
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Fecha o olho.",
+    "Veio a barba?"
+   ],
+   "destaque": [
+    "barba?"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "corte",
+   "de": "3",
+   "personagem": "matheus",
+   "estilos": [
+    {
+     "em": "3",
+     "estilo": "topete",
+     "rotulo": "E o cabelo?"
+    },
+    {
+     "em": "3:séria",
+     "estilo": "social",
+     "rotulo": "Cara séria?"
+    }
+   ]
+  },
+  {
+   "tipo": "cidade",
+   "de": "4",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "5",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "5:dentista",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "6",
+   "linhas": [
+    "Nome famoso:",
+    "pura profissão."
+   ],
+   "destaque": [
+    "profissão."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "7",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "7:trabalho",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "texto",
+   "de": "8",
+   "linhas": [
+    "Final",
+    "trágico."
+   ],
+   "destaque": [
+    "trágico."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "9",
+   "marcos": [
+    {
+     "em": "9",
+     "ano": "1792",
+     "texto": "Executado em 21 de abril"
+    },
+    {
+     "em": "10:Rio",
+     "ano": "Rio",
+     "texto": "Na cidade do Rio de Janeiro"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "11",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "11:pega",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "12",
+   "linhas": [
+    "Nenhum retrato",
+    "da época."
+   ],
+   "destaque": [
+    "Nenhum"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "passos",
+   "de": "13",
+   "titulo": "Ninguém anotou",
+   "passos": [
+    {
+     "em": "13",
+     "texto": "Sem descrição precisa"
+    },
+    {
+     "em": "14:nariz",
+     "texto": "O nariz?"
+    },
+    {
+     "em": "14:queixo",
+     "texto": "O queixo?"
+    },
+    {
+     "em": "14:cabelo",
+     "texto": "O cabelo?"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "Mesmo assim:",
+    "barba longa."
+   ],
+   "destaque": [
+    "barba"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "16",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "16:traços",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "17",
+   "marcos": [
+    {
+     "em": "17",
+     "ano": "1792",
+     "texto": "A morte dele"
+    },
+    {
+     "em": "17:republicano",
+     "ano": "República",
+     "texto": "A imagem se firma"
+    },
+    {
+     "em": "18:Quase",
+     "ano": "1889",
+     "texto": "Quase um século depois"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "19",
+   "linhas": [
+    "A barba famosa",
+    "é imaginação."
+   ],
+   "destaque": [
+    "imaginação."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "sala",
+   "de": "20",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "20:anotou",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "21",
+   "titulo": "Do seu cliente, anota",
+   "passos": [
+    {
+     "em": "21",
+     "texto": "Nome"
+    },
+    {
+     "em": "21:serviço",
+     "texto": "Serviço"
+    },
+    {
+     "em": "21:dia",
+     "texto": "Dia e hora"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "22",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "realizar": {
+     "nome": "Davi Rocha",
+     "em": "25:marca"
+    }
+   },
+   "frases": [
+    {
+     "em": "23:horário",
+     "texto": "Cada horário fica na agenda"
+    },
+    {
+     "em": "24:semana",
+     "texto": "O dia e a semana num lugar só"
+    },
+    {
+     "em": "25:receita",
+     "texto": "A receita entra no financeiro"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "26",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "20:15",
+    "toques": {
+     "servico": "26:cliente",
+     "dia": "26:marca",
+     "horario": "26:link",
+     "confirmar": "26:livre"
+    }
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "sala",
+   "de": "27",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "28:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "29"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "27:manda",
+   "ate": "28:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "28:monta",
+   "ate": "28:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

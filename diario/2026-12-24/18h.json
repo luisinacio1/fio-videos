@@ -1,0 +1,445 @@
+{
+ "id": "2026-12-24-18h-bob-ross-e-a-permanente",
+ "tipo": "atracao-2d",
+ "tema": "bob-ross-e-a-permanente",
+ "titulo": "Bob Ross: a permanente que nasceu para economizar",
+ "legenda": "O cabelo mais famoso da pintura na TV nasceu de economia. 💈\n\nA permanente de Bob Ross surgiu para economizar, quando os cortes curtos ficaram caros demais. Ele disse depois que não gostava do penteado, mas sentia que não podia mudar, porque ele aparecia no logotipo da empresa. O programa The Joy of Painting foi ao ar de 1983 a 1994.\n\nFonte: verbete \"Bob Ross\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já manteve um corte que nem gostava?",
+ "falas": [
+  {
+   "texto": "A permanente de Bob Ross nasceu de economia."
+  },
+  {
+   "texto": "Sim, aquele cabelo redondo e cheio de cachos."
+  },
+  {
+   "texto": "Ele virou marca registrada do pintor da TV."
+  },
+  {
+   "texto": "Mas a ideia não era ficar famoso. Era gastar menos."
+  },
+  {
+   "texto": "Os cortes de cabelo curto dele ficaram caros demais."
+  },
+  {
+   "texto": "Então ele fez uma permanente pra economizar."
+  },
+  {
+   "texto": "Só que o cabelo acabou virando a cara dele."
+  },
+  {
+   "texto": "O programa dele se chamava The Joy of Painting."
+  },
+  {
+   "texto": "Foi ao ar de janeiro de 1983 até maio de 1994."
+  },
+  {
+   "texto": "Era produzido em Muncie, uma cidade de Indiana."
+  },
+  {
+   "texto": "Em 1989, ele voltou a morar na Flórida."
+  },
+  {
+   "texto": "Mas continuou viajando até Muncie pra gravar."
+  },
+  {
+   "texto": "A cada três meses, lá ia ele fazer episódios."
+  },
+  {
+   "texto": "E a permanente ia junto, firme e forte."
+  },
+  {
+   "texto": "Agora vem a parte que quase ninguém sabe."
+  },
+  {
+   "texto": "Depois, ele disse que não gostava do penteado."
+  },
+  {
+   "texto": "Mas sentia que não podia mudar."
+  },
+  {
+   "texto": "O motivo? O cabelo aparecia no logotipo da empresa."
+  },
+  {
+   "texto": "O corte pra economizar virou um corte que ele não podia largar."
+  },
+  {
+   "texto": "Bob Ross viajava a cada três meses pra gravar."
+  },
+  {
+   "texto": "Você também tem dia de viagem, de folga, de resolver a vida."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Você bloqueia o dia, e o que está fechado some do link."
+  },
+  {
+   "texto": "O cliente só vê os horários livres de verdade."
+  },
+  {
+   "texto": "Ele escolhe o serviço, o dia e a hora, e confirma."
+  },
+  {
+   "texto": "Quando alguém marca, o aviso chega no seu celular, se ativado."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "pausa": 0.3,
+   "texto": "Fio. Folga sua, link fechado."
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "E você, já manteve um corte que nem gostava? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "economia",
+  "permanente",
+  "cachos",
+  "logotipo",
+  "folga",
+  "monta"
+ ],
+ "ponte": "20",
+ "fio": "22",
+ "cenas": [
+  {
+   "tipo": "sala",
+   "de": "1",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "1:economia",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Cabelo redondo,",
+    "cheio de cachos."
+   ],
+   "destaque": [
+    "cachos."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "3",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "3:pintor",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Motivo:",
+    "economia."
+   ],
+   "destaque": [
+    "economia."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "5",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "5:caros",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ],
+   "pensamento": {
+    "em": "5:cortes",
+    "rotulo": "Corte curto",
+    "titulo": "Caro demais",
+    "texto": "pra manter"
+   }
+  },
+  {
+   "tipo": "compara",
+   "de": "6",
+   "esquerda": {
+    "titulo": "Corte curto",
+    "itens": [
+     "Caro demais"
+    ]
+   },
+   "direita": {
+    "titulo": "Permanente",
+    "itens": [
+     "Pra economizar"
+    ]
+   },
+   "revela": [
+    "6",
+    "6:fez"
+   ],
+   "vencedor": "direita"
+  },
+  {
+   "tipo": "texto",
+   "de": "7",
+   "linhas": [
+    "Virou marca",
+    "pessoal."
+   ],
+   "destaque": [
+    "marca"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "texto",
+   "de": "8",
+   "linhas": [
+    "Programa",
+    "sobre pintura."
+   ],
+   "destaque": [
+    "pintura."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "9",
+   "marcos": [
+    {
+     "em": "9",
+     "ano": "1983",
+     "texto": "O programa estreia"
+    },
+    {
+     "em": "9:maio",
+     "ano": "1994",
+     "texto": "O programa sai do ar"
+    }
+   ]
+  },
+  {
+   "tipo": "cidade",
+   "de": "10",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "11",
+   "marcos": [
+    {
+     "em": "11",
+     "ano": "Flórida",
+     "texto": "Volta a morar lá"
+    },
+    {
+     "em": "12:Muncie",
+     "ano": "Muncie",
+     "texto": "Segue gravando lá"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "13",
+   "linhas": [
+    "A cada",
+    "três meses."
+   ],
+   "destaque": [
+    "três"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "14",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "14:firme",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "sala",
+   "de": "15",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "15:sabe",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "16",
+   "linhas": [
+    "Ele não gostava",
+    "do penteado."
+   ],
+   "destaque": [
+    "não"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "17",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "17:mudar",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "texto",
+   "de": "18",
+   "linhas": [
+    "Símbolo",
+    "oficial."
+   ],
+   "destaque": [
+    "Símbolo"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "sala",
+   "de": "19",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "19:largar",
+     "boca": "torta"
+    }
+   ]
+  },
+  {
+   "tipo": "quarto",
+   "de": "20",
+   "personagem": "rafa",
+   "hora": "07:00",
+   "placa": "FECHADO",
+   "reacoes": [
+    {
+     "em": "21:folga",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "22",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "20:10",
+    "toques": {
+     "servico": "25:serviço",
+     "dia": "25:dia",
+     "horario": "25:hora",
+     "confirmar": "25:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "23:bloqueia",
+     "texto": "Bloqueie viagem e folga"
+    },
+    {
+     "em": "23:some",
+     "texto": "O que fecha some do link"
+    },
+    {
+     "em": "24:livres",
+     "texto": "Só aparece horário livre"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "26",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "20:11",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "26:aviso",
+      "tipo": "novo",
+      "nome": "Matheus Lima",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "27",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "28:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "29"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "27:manda",
+   "ate": "28:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "28:monta",
+   "ate": "28:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

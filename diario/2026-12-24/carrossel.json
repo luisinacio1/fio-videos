@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-24-carrossel-reserva-de-caixa-pro-mes-fraco",
+  "tema": "reserva-de-caixa-pro-mes-fraco",
+  "rotulo": "Caixa",
+  "legenda": "Mês fraco vem, e é melhor que ele te encontre com um colchão.\n\nSegundo o Sebrae Paraná, o fundo de reserva costuma representar de seis a 12 vezes o faturamento mensal. Se não dá pra guardar tudo de uma vez, a sugestão é separar pelo menos 10% a cada mês.\n\nFonte: Sebrae Paraná.\n\nLink na bio pra testar 7 dias grátis.\n\nVocê já guarda uma parte todo mês?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Mês fraco vem. Você tem colchão?", "curiosidade": "A conta começa pelo seu faturamento.", "ilustracao": { "personagem": "rafa" } },
+    { "tipo": "texto", "titulo": "A meta: seis a 12 meses de faturamento", "paragrafos": ["O fundo de reserva costuma representar de seis a 12 vezes o faturamento mensal.", "É o dinheiro guardado pra cobrir imprevistos."], "puxada": "E na sua barbearia, como fica?", "fonte": "Sebrae Paraná" },
+    { "tipo": "texto", "titulo": "Na barbearia, é o que segura a surpresa", "paragrafos": ["Mês parado, conserto, qualquer susto: a reserva é o dinheiro com que você conta.", "Sem saber quanto fatura, não dá pra ter meta."], "puxada": "Então, por onde começar?" },
+    { "tipo": "lista", "titulo": "4 passos pra montar a reserva", "itens": [
+      { "termo": "Faturamento", "texto": "descubra quanto entra num mês normal." },
+      { "termo": "Meta", "texto": "defina o tamanho da reserva." },
+      { "termo": "Todo mês", "texto": "separe um valor, mesmo pequeno." },
+      { "termo": "Separado", "texto": "longe do dinheiro do dia a dia." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "texto", "titulo": "Não precisa juntar tudo de uma vez", "paragrafos": ["O Sebrae Paraná sugere ir guardando aos poucos.", "A sugestão é separar pelo menos 10% a cada mês."], "puxada": "Começar pequeno é começar.", "fonte": "Sebrae Paraná" },
+    { "tipo": "tela", "tela": { "nome": "agenda" }, "frase": "No Fio, atendimento marcado como realizado entra no financeiro." },
+    { "tipo": "fecho", "frase": "Saber quanto entra é o começo da reserva. O Fio ajuda nisso." }
+  ]
+}

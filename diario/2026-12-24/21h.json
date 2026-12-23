@@ -1,0 +1,451 @@
+{
+ "id": "2026-12-24-21h-nuca-redonda-ou-reta",
+ "tipo": "conceito",
+ "tema": "nuca-redonda-ou-reta",
+ "titulo": "Nuca redonda ou reta: qual a diferença",
+ "legenda": "Nuca redonda, reta ou esfumada: como pedir? 💈\n\n• Redonda: o contorno do cabelo na nuca forma uma curva.\n• Reta, ou quadrada: linha reta, com cantos marcados.\n• Esfumada, ou natural: desce em degradê até sumir na pele, sem linha marcada.\n\nSalva pra pedir certo no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nA sua é redonda, reta ou esfumada?",
+ "falas": [
+  {
+   "texto": "Nuca redonda ou reta: como pedir?"
+  },
+  {
+   "texto": "É a parte do corte que você quase não vê."
+  },
+  {
+   "texto": "Mas quem está atrás de você vê muito bem."
+  },
+  {
+   "texto": "E na hora de pedir, muita gente só diz: faz normal."
+  },
+  {
+   "texto": "Só que existe mais de um jeito de acabar a nuca."
+  },
+  {
+   "texto": "Primeiro: a nuca redonda."
+  },
+  {
+   "texto": "O contorno do cabelo na nuca forma uma curva."
+  },
+  {
+   "texto": "Sem canto, sem ponta. Só o arco."
+  },
+  {
+   "texto": "Segundo: a nuca reta, também chamada de quadrada."
+  },
+  {
+   "texto": "O acabamento é uma linha reta."
+  },
+  {
+   "texto": "E os cantos ficam bem marcados."
+  },
+  {
+   "texto": "Lado a lado: a redonda faz curva. A reta faz canto."
+  },
+  {
+   "texto": "Terceiro: a nuca esfumada, ou natural."
+  },
+  {
+   "texto": "Ela desce em degradê, ficando cada vez mais curta."
+  },
+  {
+   "texto": "Até sumir na pele, sem linha marcada."
+  },
+  {
+   "texto": "Recapitulando: curva, linha reta ou esfumado."
+  },
+  {
+   "texto": "Agora você pede pelo nome, sem gesto e sem adivinhação."
+  },
+  {
+   "texto": "Salva esse vídeo pra mostrar na próxima vez."
+  },
+  {
+   "texto": "Nuca limpa é o que o cliente mais quer manter."
+  },
+  {
+   "texto": "Então marcar a próxima ida antes de sair ajuda muito."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente marca pelo link, e só vê horários livres."
+  },
+  {
+   "texto": "Às seis da tarde, o barbeiro recebe os lembretes de amanhã."
+  },
+  {
+   "texto": "Aí ele toca em lembrar, e a mensagem vem pronta."
+  },
+  {
+   "texto": "É só apertar enviar no WhatsApp. Um toque por cliente."
+  },
+  {
+   "texto": "Não vai dar pra ir? O cliente remarca pelo link."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "pausa": 0.3,
+   "texto": "Fio. A agenda que diminui as faltas."
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "A sua nuca é redonda, reta ou esfumada? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "curva",
+  "cantos",
+  "esfumada",
+  "degradê",
+  "lembrete",
+  "monta"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "corte",
+   "de": "1",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "1",
+     "estilo": "pezinho",
+     "rotulo": "Redonda ou reta?"
+    },
+    {
+     "em": "1:pedir",
+     "estilo": "degrade-medio",
+     "rotulo": "Como pedir?"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "2:vê",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "3",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "3:bem",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Pedido",
+    "vago."
+   ],
+   "destaque": [
+    "vago."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "texto",
+   "de": "5",
+   "linhas": [
+    "Mais de um",
+    "jeito."
+   ],
+   "destaque": [
+    "jeito."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "passos",
+   "de": "6",
+   "titulo": "Nuca redonda",
+   "passos": [
+    {
+     "em": "6",
+     "texto": "Contorno na nuca"
+    },
+    {
+     "em": "7:forma",
+     "texto": "Forma uma curva"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "8",
+   "linhas": [
+    "Sem canto.",
+    "Só o arco."
+   ],
+   "destaque": [
+    "arco."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "corte",
+   "de": "9",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "9",
+     "estilo": "pezinho",
+     "rotulo": "Reta ou quadrada"
+    },
+    {
+     "em": "10:linha",
+     "estilo": "pezinho",
+     "rotulo": "Linha reta"
+    },
+    {
+     "em": "11:cantos",
+     "estilo": "pezinho",
+     "rotulo": "Cantos marcados"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "12",
+   "esquerda": {
+    "titulo": "Redonda",
+    "itens": [
+     "Faz curva",
+     "Sem ponta"
+    ]
+   },
+   "direita": {
+    "titulo": "Reta",
+    "itens": [
+     "Faz canto",
+     "Linha marcada"
+    ]
+   },
+   "revela": [
+    "12:redonda",
+    "12:curva",
+    "12:reta",
+    "12:faz#2"
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "13",
+   "titulo": "Nuca esfumada",
+   "passos": [
+    {
+     "em": "13",
+     "texto": "Ou nuca natural"
+    },
+    {
+     "em": "14:desce",
+     "texto": "Desce em degradê"
+    },
+    {
+     "em": "15:sumir",
+     "texto": "Some na pele"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "16",
+   "titulo": "Três acabamentos",
+   "passos": [
+    {
+     "em": "16",
+     "texto": "Redonda: curva"
+    },
+    {
+     "em": "16:linha",
+     "texto": "Reta: cantos"
+    },
+    {
+     "em": "16:ou",
+     "texto": "Esfumada: sem linha"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "17",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "17:nome",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "texto",
+   "de": "18",
+   "linhas": [
+    "Salva",
+    "esse vídeo."
+   ],
+   "destaque": [
+    "Salva"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "19",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "19:limpa",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "20",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "20:ajuda",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "19:40",
+    "toques": {
+     "servico": "22:cliente",
+     "dia": "22:marca",
+     "horario": "22:link",
+     "confirmar": "22:livres"
+    }
+   },
+   "frases": [
+    {
+     "em": "21:existe",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "22:link",
+     "texto": "Cliente marca pelo link"
+    },
+    {
+     "em": "22:livres",
+     "texto": "Só aparecem os horários livres"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "23",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "23:tarde",
+      "tipo": "lembretes",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "24:lembrar",
+      "enviar": "25:enviar"
+     }
+    ]
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "app",
+   "de": "26",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "09:12",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "26:remarca",
+      "tipo": "cancelado",
+      "nome": "Davi Rocha",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "27",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "28:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "29"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "27:manda",
+   "ate": "28:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "28:monta",
+   "ate": "28:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

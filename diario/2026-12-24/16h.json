@@ -1,0 +1,444 @@
+{
+ "id": "2026-12-24-16h-gorjeta-e-avaliacao",
+ "tipo": "dica",
+ "tema": "gorjeta-e-avaliacao",
+ "titulo": "Como agradecer um bom corte: gorjeta, avaliação e indicação",
+ "legenda": "Gostou do corte? Dá pra agradecer de um jeito que ajuda de verdade. 💈\n\n1. Gorjeta é voluntária e vale o quanto você achar justo, sem obrigação.\n2. Volte no horário combinado: o barbeiro planeja o dia em cima disso.\n3. Indique pra um amigo: traz cliente novo de graça.\n4. Deixe uma avaliação ou poste uma foto marcando a barbearia.\n\nSalva pra lembrar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nComo você agradece quando o corte fica bom?",
+ "falas": [
+  {
+   "texto": "Gostou do corte? Agradeça do jeito que ajuda."
+  },
+  {
+   "texto": "Dizer valeu na saída é bom. Mas dá pra fazer bem mais do que isso."
+  },
+  {
+   "texto": "São quatro jeitos de agradecer, e três deles não custam nada a mais."
+  },
+  {
+   "texto": "Primeiro: a gorjeta."
+  },
+  {
+   "texto": "Ela é voluntária, de verdade. Ninguém é obrigado a dar nada."
+  },
+  {
+   "texto": "E se você quiser dar, vale o quanto você achar justo."
+  },
+  {
+   "texto": "Segundo: volte no horário combinado."
+  },
+  {
+   "texto": "Parece pouco, mas o barbeiro planeja o dia em cima disso."
+  },
+  {
+   "texto": "Cliente que chega na hora deixa o dia inteiro dele andar direitinho."
+  },
+  {
+   "texto": "Terceiro: indica o barbeiro pra um amigo."
+  },
+  {
+   "texto": "Essa indicação traz cliente novo pra ele, e de graça."
+  },
+  {
+   "texto": "Aquele amigo que sempre pergunta onde você cortou? É ele."
+  },
+  {
+   "texto": "Quarto: deixa uma avaliação contando como foi o atendimento."
+  },
+  {
+   "texto": "Ou posta uma foto marcando a barbearia."
+  },
+  {
+   "texto": "Isso aparece pra quem ainda não conhece o trabalho."
+  },
+  {
+   "texto": "Recapitulando: gorjeta se quiser, pontualidade, indicação e avaliação."
+  },
+  {
+   "texto": "Quem indica um amigo quer mandar um jeito fácil de marcar."
+  },
+  {
+   "texto": "Em vez de chama no zap, ele manda o link da barbearia."
+  },
+  {
+   "texto": "Esse link é o do Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O amigo abre, escolhe o serviço e só vê horários livres."
+  },
+  {
+   "texto": "Coloca nome e telefone, confirma, e está marcado."
+  },
+  {
+   "texto": "Sem baixar aplicativo e sem criar conta."
+  },
+  {
+   "texto": "No celular do barbeiro, chega o aviso de novo agendamento, se ativado."
+  },
+  {
+   "texto": "E o barbeiro não precisa parar o corte pra responder."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "pausa": 0.3,
+   "texto": "Fio. O amigo indicado marca sozinho."
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "E você, como agradece um corte bom? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "gorjeta",
+  "horário",
+  "indicação",
+  "avaliação",
+  "link",
+  "monta"
+ ],
+ "ponte": "17",
+ "fio": "19",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "1:corte",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "corte",
+   "de": "2",
+   "personagem": "matheus",
+   "estilos": [
+    {
+     "em": "2",
+     "estilo": "degrade-medio",
+     "rotulo": "Ficou bom"
+    },
+    {
+     "em": "2:mais",
+     "estilo": "topete",
+     "rotulo": "Dá pra agradecer"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Jeitos de",
+    "agradecer."
+   ],
+   "destaque": [
+    "agradecer."
+   ],
+   "fundo": "acento",
+   "numero": {
+    "de": 0,
+    "ate": 4,
+    "em": "3:quatro"
+   }
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "1. Gorjeta"
+   ],
+   "destaque": [
+    "Gorjeta"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "5",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "5:voluntária",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "carlos"
+  },
+  {
+   "tipo": "sala",
+   "de": "6",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "6:justo",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ],
+   "pensamento": {
+    "em": "6:vale",
+    "rotulo": "Gorjeta",
+    "titulo": "Se quiser",
+    "texto": "o quanto achar justo"
+   }
+  },
+  {
+   "tipo": "texto",
+   "de": "7",
+   "linhas": [
+    "2. Volte",
+    "no horário."
+   ],
+   "destaque": [
+    "horário."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "8",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "8:planeja",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "texto",
+   "de": "9",
+   "linhas": [
+    "Cliente pontual,",
+    "dia que anda."
+   ],
+   "destaque": [
+    "anda."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "10",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "10:amigo",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "texto",
+   "de": "11",
+   "linhas": [
+    "Indicação:",
+    "cliente novo."
+   ],
+   "destaque": [
+    "novo."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "sala",
+   "de": "12",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "12:pergunta",
+     "boca": "aberta",
+     "olhar": "celular"
+    }
+   ],
+   "mensagem": {
+    "em": "12:amigo",
+    "para": "Amigo",
+    "texto": "Corta lá na barbearia do Rafa!"
+   }
+  },
+  {
+   "tipo": "passos",
+   "de": "13",
+   "titulo": "Mostre o trabalho",
+   "passos": [
+    {
+     "em": "13",
+     "texto": "Deixe uma avaliação"
+    },
+    {
+     "em": "14:foto",
+     "texto": "Poste uma foto marcando"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "Vitrine",
+    "para novatos."
+   ],
+   "destaque": [
+    "Vitrine"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "passos",
+   "de": "16",
+   "titulo": "Para agradecer",
+   "passos": [
+    {
+     "em": "16",
+     "texto": "Gorjeta, se quiser"
+    },
+    {
+     "em": "16:pontualidade",
+     "texto": "Pontualidade"
+    },
+    {
+     "em": "16:indicação",
+     "texto": "Indicação"
+    },
+    {
+     "em": "16:avaliação",
+     "texto": "Avaliação"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "17",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "17:amigo",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "18",
+   "linhas": [
+    "Indicação",
+    "fácil."
+   ],
+   "destaque": [
+    "fácil."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "19",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "14:20",
+    "toques": {
+     "servico": "20:serviço",
+     "dia": "20:vê",
+     "horario": "20:livres",
+     "nome": "21:nome",
+     "confirmar": "21:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "19:agenda",
+     "texto": "O link da agenda do barbeiro"
+    },
+    {
+     "em": "20:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "22:aplicativo",
+     "texto": "Sem aplicativo e sem conta"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "23",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "10:06",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "23:aviso",
+      "tipo": "novo",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "barbearia",
+   "de": "24",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "24:responder",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

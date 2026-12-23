@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Remarcação",
+      "quadros": [
+        { "tipo": "dor", "titulo": "Cliente desistiu e você só soube com a cadeira vazia.", "destaque": "cadeira vazia", "personagem": "juninho", "boca": "torta" },
+        { "tipo": "prova", "titulo": "Se ele cancela pelo link, o aviso chega no seu celular.", "destaque": "o aviso chega", "tela": { "nome": "aviso", "aviso": { "tipo": "cancelado", "nome": "Matheus Lima", "quando": "ter 03/11 às 11:00" }, "hora": "09:12", "data": "segunda-feira, 2 de novembro" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Deixe o cliente avisar pelo link. Teste agora.", "destaque": "avisar pelo link" }
+      ]
+    }
+  ]
+}

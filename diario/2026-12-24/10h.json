@@ -1,0 +1,438 @@
+{
+ "id": "2026-12-24-10h-hora-cheia-ou-quebrada",
+ "tipo": "conceito",
+ "tema": "hora-cheia-ou-quebrada",
+ "titulo": "Horário cheio ou quebrado: qual a diferença",
+ "legenda": "Hora cheia ou hora quebrada: qual encaixa melhor na sua agenda? 💈\n\nHorário cheio é o que cai na hora redonda, como 9h ou 10h. Horário quebrado é o que cai no meio, como 9h40.\n\nCorte e barba juntos podem ocupar mais de uma hora, e um horário quebrado encaixa melhor o tempo que sobra. Com todos os horários cheios, sobram buracos entre um serviço e outro.\n\nSalva pra pensar na sua agenda.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nNa sua barbearia, é hora cheia ou quebrada?",
+ "falas": [
+  {
+   "texto": "Hora cheia ou hora quebrada: qual vale mais?"
+  },
+  {
+   "texto": "Parece só um número no relógio. Mas muda o dia inteiro."
+  },
+  {
+   "texto": "Vamos separar as duas, bem rapidinho."
+  },
+  {
+   "texto": "Horário cheio é o que cai na hora redonda."
+  },
+  {
+   "texto": "Tipo nove horas, ou dez horas. Fácil de lembrar."
+  },
+  {
+   "texto": "Horário quebrado é o que cai no meio."
+  },
+  {
+   "texto": "Por exemplo: nove e quarenta."
+  },
+  {
+   "texto": "Parece estranho de falar, mas tem um motivo."
+  },
+  {
+   "texto": "Corte e barba juntos podem ocupar mais de uma hora."
+  },
+  {
+   "texto": "Aí, se tudo só começa na hora redonda, o que acontece?"
+  },
+  {
+   "texto": "O serviço termina no meio, e o próximo espera a hora virar."
+  },
+  {
+   "texto": "Sobram buracos entre um serviço e outro."
+  },
+  {
+   "texto": "Buraco é cadeira parada e barbeiro olhando pro relógio."
+  },
+  {
+   "texto": "Já o horário quebrado encaixa melhor o tempo que sobra."
+  },
+  {
+   "texto": "Termina um serviço, o outro pode começar logo depois."
+  },
+  {
+   "texto": "Então a cheia é fácil de lembrar. A quebrada aproveita a sobra."
+  },
+  {
+   "texto": "O melhor é olhar quanto dura cada serviço seu."
+  },
+  {
+   "texto": "E montar o dia em cima disso, não só em cima do relógio."
+  },
+  {
+   "texto": "Só que fazer essa conta de cabeça, no meio do corte, com o celular apitando, ninguém merece."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Você define os horários de funcionamento e os bloqueios."
+  },
+  {
+   "texto": "O cliente abre o link e só vê o que está livre."
+  },
+  {
+   "texto": "Ele escolhe o serviço, o dia e o horário, e confirma."
+  },
+  {
+   "texto": "O que está fechado some do link. Ninguém marca em cima."
+  },
+  {
+   "texto": "E o seu dia aparece inteiro na agenda, num lugar só."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "pausa": 0.3,
+   "texto": "Fio. O link só mostra o que está livre."
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Na sua barbearia, é hora cheia ou quebrada? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "cheio",
+  "quebrado",
+  "buracos",
+  "sobra",
+  "livre",
+  "monta"
+ ],
+ "ponte": "19",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "sala",
+   "de": "1",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "1:quebrada",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "pensamento": {
+    "em": "1:cheia",
+    "rotulo": "Qual vale mais?",
+    "titulo": "9h ou 9h40",
+    "texto": "cheia ou quebrada"
+   }
+  },
+  {
+   "tipo": "barbearia",
+   "de": "2",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "2:muda",
+     "boca": "aberta",
+     "olhar": "lado",
+     "sacode": true
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Cheia",
+    "ou quebrada?"
+   ],
+   "destaque": [
+    "quebrada?"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Cheia:",
+    "hora redonda."
+   ],
+   "destaque": [
+    "redonda."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "passos",
+   "de": "5",
+   "titulo": "Horário cheio",
+   "passos": [
+    {
+     "em": "5",
+     "texto": "9h"
+    },
+    {
+     "em": "5:dez",
+     "texto": "10h"
+    },
+    {
+     "em": "5:fácil",
+     "texto": "Fácil de lembrar"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "6",
+   "linhas": [
+    "Quebrada:",
+    "cai no meio."
+   ],
+   "destaque": [
+    "meio."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "texto",
+   "de": "7",
+   "linhas": [
+    "9h40"
+   ],
+   "destaque": [
+    "9h40"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "8",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "8:motivo",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "sala",
+   "de": "9",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "9:barba",
+     "boca": "aberta"
+    }
+   ],
+   "pensamento": {
+    "em": "9:ocupar",
+    "rotulo": "Corte + barba",
+    "titulo": "Mais de 1h",
+    "texto": "pode passar da hora"
+   }
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "Apenas horas",
+    "cheias?"
+   ],
+   "destaque": [
+    "cheias?"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "11",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "11:espera",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "12",
+   "esquerda": {
+    "titulo": "Só cheios",
+    "itens": [
+     "Sobram buracos",
+     "Cadeira parada"
+    ]
+   },
+   "direita": {
+    "titulo": "Com quebrados",
+    "itens": [
+     "Aproveita a sobra",
+     "Começa logo"
+    ]
+   },
+   "revela": [
+    "12:buracos",
+    "13:parada",
+    "14:sobra",
+    "15:começar"
+   ],
+   "vencedor": "direita"
+  },
+  {
+   "tipo": "texto",
+   "de": "16",
+   "linhas": [
+    "Cheia: lembrar.",
+    "Quebrada: aproveitar."
+   ],
+   "destaque": [
+    "aproveitar."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "passos",
+   "de": "17",
+   "titulo": "Monte o seu dia",
+   "passos": [
+    {
+     "em": "17",
+     "texto": "Veja quanto dura cada serviço"
+    },
+    {
+     "em": "18:montar",
+     "texto": "Monte o dia em cima disso"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "19:cabeça",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "olhaCelular": "19:conta",
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "20",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "20:10",
+    "toques": {
+     "servico": "23:serviço",
+     "dia": "23:dia",
+     "horario": "23:horário",
+     "confirmar": "23:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "21:horários",
+     "texto": "Você define os horários"
+    },
+    {
+     "em": "22:livre",
+     "texto": "O cliente só vê o que está livre"
+    },
+    {
+     "em": "23:escolhe",
+     "texto": "Ele marca sozinho pelo link"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "09:12",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:fechado",
+      "tipo": "novo",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba",
+      "quando": "seg 02/11 às 09:40"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "app",
+   "de": "25",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "09:45",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "25:inteiro"
+    }
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

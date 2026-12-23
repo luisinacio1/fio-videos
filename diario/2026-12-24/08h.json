@@ -1,0 +1,429 @@
+{
+ "id": "2026-12-24-08h-leve-o-avo-avise-ao-marcar",
+ "tipo": "dica",
+ "tema": "leve-o-avo-avise-ao-marcar",
+ "titulo": "Vai levar o pai ou o avô ao barbeiro? Avise ao marcar",
+ "legenda": "Vai levar o pai ou o avô ao barbeiro? Um aviso na hora de marcar muda a visita inteira. 💈\n\n1. Se a pessoa anda devagar ou precisa de ajuda para sentar, avise ao marcar.\n2. Assim o barbeiro reserva um tempo maior e ninguém precisa correr.\n3. Pergunte se a barbearia tem degrau na entrada e lugar para esperar sentado.\n\nSalva pra usar na próxima visita.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQuem você costuma levar pra cortar o cabelo?",
+ "falas": [
+  {
+   "texto": "Vai levar o avô ao barbeiro? Avise antes."
+  },
+  {
+   "texto": "Parece detalhe, mas muda a visita inteira."
+  },
+  {
+   "texto": "Levar o pai ou o avô pra cortar é um carinho."
+  },
+  {
+   "texto": "Mas tem coisa que o barbeiro não adivinha pelo nome na agenda."
+  },
+  {
+   "texto": "Primeira: ele anda devagar? Fala isso na hora de marcar."
+  },
+  {
+   "texto": "Precisa de ajuda pra sentar na cadeira? Fala também."
+  },
+  {
+   "texto": "Não é reclamação, nem frescura. É informação."
+  },
+  {
+   "texto": "Com esse aviso, o barbeiro reserva um tempo maior pra ele."
+  },
+  {
+   "texto": "Aí ninguém precisa correr. Nem o barbeiro, nem o seu avô."
+  },
+  {
+   "texto": "Sem aviso, o horário fica curto e o próximo cliente já está esperando."
+  },
+  {
+   "texto": "Segunda: pergunte se a barbearia tem degrau na entrada."
+  },
+  {
+   "texto": "Um degrau parece pouco, mas pra quem anda devagar faz diferença."
+  },
+  {
+   "texto": "Terceira: pergunte se tem lugar pra esperar sentado."
+  },
+  {
+   "texto": "Ficar de pé esperando cansa, e o passeio perde a graça."
+  },
+  {
+   "texto": "Então anota: o aviso, o degrau e o lugar pra sentar."
+  },
+  {
+   "texto": "Três perguntas simples, e a visita sai tranquila."
+  },
+  {
+   "texto": "Cliente que avisa ajuda o barbeiro a organizar o dia."
+  },
+  {
+   "texto": "E marcar fica mais fácil quando dá pra ver o que está livre."
+  },
+  {
+   "texto": "É assim no link do Fio, a agenda do seu barbeiro."
+  },
+  {
+   "texto": "Você escolhe o serviço, o dia e um horário livre."
+  },
+  {
+   "texto": "Coloca o nome e o telefone, confirma, e pronto."
+  },
+  {
+   "texto": "Não baixa aplicativo e não precisa criar conta."
+  },
+  {
+   "texto": "O aviso sobre o avô você manda direto pro barbeiro, antes da visita."
+  },
+  {
+   "texto": "No celular dele, chega o aviso de novo agendamento, se estiver ativado."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "pausa": 0.3,
+   "texto": "Fio. O horário certo, sem correria."
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "E você, quem costuma levar pra cortar o cabelo? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "avô",
+  "devagar",
+  "degrau",
+  "sentado",
+  "horários",
+  "monta"
+ ],
+ "ponte": "17",
+ "fio": "19",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "1:avô",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Parece detalhe.",
+    "Muda a visita."
+   ],
+   "destaque": [
+    "Muda"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "sala",
+   "de": "3",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "3:carinho",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "4",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "4:adivinha",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "5",
+   "titulo": "Avise ao marcar",
+   "passos": [
+    {
+     "em": "5",
+     "texto": "Anda devagar?"
+    },
+    {
+     "em": "6:ajuda",
+     "texto": "Precisa de ajuda pra sentar?"
+    },
+    {
+     "em": "7:informação",
+     "texto": "É informação, não frescura"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "8",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "8:tempo",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "texto",
+   "de": "9",
+   "linhas": [
+    "Ninguém",
+    "precisa correr."
+   ],
+   "destaque": [
+    "correr."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "compara",
+   "de": "10",
+   "esquerda": {
+    "titulo": "Sem aviso",
+    "itens": [
+     "Horário curto",
+     "Próximo esperando"
+    ]
+   },
+   "direita": {
+    "titulo": "Com aviso",
+    "itens": [
+     "Tempo maior",
+     "Sem correria"
+    ]
+   },
+   "revela": [
+    "10:aviso",
+    "10:horário",
+    "10:curto",
+    "10:próximo"
+   ],
+   "vencedor": "direita"
+  },
+  {
+   "tipo": "texto",
+   "de": "11",
+   "linhas": [
+    "Degraus",
+    "no caminho?"
+   ],
+   "destaque": [
+    "Degraus"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "sala",
+   "de": "12",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "12:devagar",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "13:lugar",
+   "linhas": [
+    "Lugar pra",
+    "esperar sentado?"
+   ],
+   "destaque": [
+    "sentado?"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "sala",
+   "de": "14",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "14:cansa",
+     "boca": "torta"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "15",
+   "titulo": "Antes da visita",
+   "passos": [
+    {
+     "em": "15",
+     "texto": "Avise que ele precisa de tempo"
+    },
+    {
+     "em": "15:degrau",
+     "texto": "Tem degrau?"
+    },
+    {
+     "em": "15:lugar",
+     "texto": "Tem onde sentar?"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "16",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "16:tranquila",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "17",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "17:avisa",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "texto",
+   "de": "18",
+   "linhas": [
+    "Horários livres",
+    "à vista."
+   ],
+   "destaque": [
+    "livres"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "19",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "14:20",
+    "toques": {
+     "servico": "20:serviço",
+     "dia": "20:dia",
+     "horario": "20:livre",
+     "nome": "21:nome",
+     "confirmar": "21:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "19:link",
+     "texto": "Marca pelo link do barbeiro"
+    },
+    {
+     "em": "20:livre",
+     "texto": "Só aparecem os horários livres"
+    },
+    {
+     "em": "22:aplicativo",
+     "texto": "Sem aplicativo e sem conta"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "23",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "23:avô",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ],
+   "mensagem": {
+    "em": "23:manda",
+    "para": "Barbeiro",
+    "texto": "Meu avô anda devagar, tá?"
+   }
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "14:21",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:aviso",
+      "tipo": "novo",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}
