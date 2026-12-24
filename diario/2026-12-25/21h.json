@@ -1,0 +1,535 @@
+{
+ "id": "2026-12-25-21h-penteado-mais-antigo",
+ "tipo": "curiosidade",
+ "tema": "penteado-mais-antigo",
+ "titulo": "O penteado mais antigo que a gente conhece",
+ "legenda": "A imagem de penteado mais antiga que se conhece é de tranças. 💈\n\nEla tem cerca de 30 mil anos. Da mesma época é a Vênus de Willendorf, uma estatueta de 11,1 centímetros achada perto de Willendorf, na Baixa Áustria, em 7 de agosto de 1908. A cabeça dela tem faixas em círculo que podem ser fileiras de cabelo trançado, ou talvez um tipo de touca.\n\nFontes: verbetes \"Hairstyle\" e \"Venus of Willendorf\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nPra você é trança ou é touca?",
+ "falas": [
+  {
+   "texto": "Trança é coisa de trinta mil anos atrás."
+  },
+  {
+   "texto": "É essa a idade da imagem de penteado mais antiga que se conhece."
+  },
+  {
+   "texto": "E o que aparece nela são tranças."
+  },
+  {
+   "texto": "Bem antes de qualquer barbearia, alguém já arrumava o cabelo."
+  },
+  {
+   "texto": "Da mesma época, existe uma estatueta famosa."
+  },
+  {
+   "texto": "Ela se chama Vênus de Willendorf."
+  },
+  {
+   "texto": "E é pequena: tem só onze centímetros de altura."
+  },
+  {
+   "texto": "Foi achada na Áustria, perto de um lugar chamado Willendorf."
+  },
+  {
+   "texto": "O achado aconteceu em agosto de mil novecentos e oito."
+  },
+  {
+   "texto": "Agora, o detalhe curioso está na cabeça dela."
+  },
+  {
+   "texto": "Tem faixas em círculo, uma em cima da outra."
+  },
+  {
+   "texto": "Podem ser fileiras de cabelo trançado."
+  },
+  {
+   "texto": "Ou talvez um tipo de touca. Ninguém crava."
+  },
+  {
+   "texto": "E olha que a imagem não veio com legenda explicando."
+  },
+  {
+   "texto": "O que se vê são as formas, e a gente tenta entender."
+  },
+  {
+   "texto": "Por isso o verbete fala em talvez, e não em certeza."
+  },
+  {
+   "texto": "Já as tranças seguem aí, na cabeça de muita gente."
+  },
+  {
+   "texto": "Coisa antiga que continua com cara de nova."
+  },
+  {
+   "texto": "É um mistério de trinta mil anos."
+  },
+  {
+   "texto": "Mas uma coisa dá pra dizer das tranças daquela imagem."
+  },
+  {
+   "texto": "Cuidar do cabelo é assunto muito, muito antigo."
+  },
+  {
+   "texto": "Já a pergunta de hoje é bem mais simples: tem horário?"
+  },
+  {
+   "texto": "E o cliente quer a resposta sem esperar você largar a máquina."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente abre o seu link e escolhe serviço, dia e horário."
+  },
+  {
+   "texto": "Aparecem só os livres. Ele confirma em poucos toques."
+  },
+  {
+   "texto": "O aviso chega no seu celular, e o corte segue."
+  },
+  {
+   "texto": "E se ele cancelar pelo link, você também fica sabendo."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Marcar leva poucos toques.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Pra você é trança ou é touca? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "tranças",
+  "penteado",
+  "Vênus",
+  "Áustria",
+  "touca",
+  "link"
+ ],
+ "ponte": "22",
+ "fio": "24",
+ "cenas": [
+  {
+   "tipo": "sala",
+   "de": "1",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "1:trinta",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Anos atrás,",
+    "mais ou menos."
+   ],
+   "destaque": [
+    "atrás,"
+   ],
+   "fundo": "escuro",
+   "numero": {
+    "de": 0,
+    "ate": 30000,
+    "em": "2:idade"
+   }
+  },
+  {
+   "tipo": "barbearia",
+   "de": "3",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "3:tranças",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "4",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "4:arrumava",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "5",
+   "linhas": [
+    "Uma estatueta",
+    "famosa."
+   ],
+   "destaque": [
+    "famosa."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "texto",
+   "de": "6",
+   "linhas": [
+    "Vênus de",
+    "Willendorf"
+   ],
+   "destaque": [
+    "Vênus"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "compara",
+   "de": "7",
+   "esquerda": {
+    "titulo": "Tamanho",
+    "itens": [
+     "Só 11 cm"
+    ]
+   },
+   "direita": {
+    "titulo": "Idade",
+    "itens": [
+     "Uns 30 mil anos"
+    ]
+   },
+   "revela": [
+    "7:onze",
+    "7:altura"
+   ]
+  },
+  {
+   "tipo": "cidade",
+   "de": "8",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "9",
+   "marcos": [
+    {
+     "em": "9",
+     "ano": "30 mil anos",
+     "texto": "A estatueta é esculpida"
+    },
+    {
+     "em": "9:agosto",
+     "ano": "1908",
+     "texto": "Achada na Baixa Áustria"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "10",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "10:curioso",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "11",
+   "titulo": "A cabeça",
+   "passos": [
+    {
+     "em": "11",
+     "texto": "Faixas em círculo"
+    },
+    {
+     "em": "12:fileiras",
+     "texto": "Podem ser cabelo trançado"
+    },
+    {
+     "em": "13:touca",
+     "texto": "Ou um tipo de touca"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "13",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "13:touca",
+     "boca": "torta",
+     "olhar": "lado"
+    },
+    {
+     "em": "13:crava",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "14",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "14:legenda",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "O que será",
+    "que é?"
+   ],
+   "destaque": [
+    "será"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "compara",
+   "de": "16",
+   "esquerda": {
+    "titulo": "Trança",
+    "itens": [
+     "Fileiras de cabelo"
+    ]
+   },
+   "direita": {
+    "titulo": "Touca",
+    "itens": [
+     "Algo na cabeça"
+    ]
+   },
+   "revela": [
+    "16:talvez",
+    "16:certeza"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "17",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "17:tranças",
+     "boca": "sorriso",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "18",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "18:nova",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "19",
+   "linhas": [
+    "Trança",
+    "ou touca?"
+   ],
+   "destaque": [
+    "touca?"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "sala",
+   "de": "20",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "20:dizer",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "21",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "21:antigo",
+     "boca": "sorriso",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "22",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "22:horário",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "23",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "mensagens": [
+    {
+     "em": "23:resposta",
+     "de": "Diego",
+     "texto": "Tem horário hoje?"
+    },
+    {
+     "em": "23:máquina",
+     "de": "Diego",
+     "texto": "Alô?"
+    }
+   ],
+   "olhaCelular": "23:máquina",
+   "reacoes": [
+    {
+     "em": "23:esperar",
+     "boca": "torta"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "24",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "10:05",
+    "toques": {
+     "servico": "25:serviço",
+     "dia": "25:dia",
+     "horario": "25:horário",
+     "nome": "26:livres",
+     "confirmar": "26:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "24:existe",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "25:link",
+     "texto": "Cliente marca sozinho pelo link"
+    },
+    {
+     "em": "26:livres",
+     "texto": "Só os horários livres aparecem"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "27",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "10:06",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "27:aviso",
+      "tipo": "novo",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino",
+      "quando": "qua 04/11 às 15:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "app",
+   "de": "28",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "10:30",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "28:cancelar",
+      "tipo": "cancelado",
+      "nome": "Davi Rocha",
+      "quando": "qua 04/11 às 15:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "29",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "30:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "31"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "29:manda",
+   "ate": "30:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "30:monta",
+   "ate": "30:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

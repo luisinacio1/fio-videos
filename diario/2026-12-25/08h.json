@@ -1,0 +1,541 @@
+{
+ "id": "2026-12-25-08h-moicano-ou-fauxhawk",
+ "tipo": "conceito",
+ "tema": "moicano-ou-fauxhawk",
+ "titulo": "Moicano, fauxhawk e outras versões: qual a diferença",
+ "legenda": "Moicano, fauxhawk, nohawk: você sabe a diferença? ✂️\n\nMoicano (mohawk): laterais raspadas e uma faixa de cabelo mais longa no centro.\nFauxhawk: imita o moicano sem raspar as laterais e geralmente é mais curto.\nEuro-hawk: um fauxhawk com o centro mais longo que os lados.\nNohawk, o moicano reverso: uma faixa raspada da testa até a nuca.\n\nSalva pra mostrar no próximo corte.\n\nFonte: verbete \"Mohawk hairstyle\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual desses você teria coragem de usar?",
+ "falas": [
+  {
+   "texto": "Dá pra ter moicano sem raspar os lados?"
+  },
+  {
+   "texto": "Moicano, fauxhawk, nohawk. Parece tudo igual, né?"
+  },
+  {
+   "texto": "Mas cada nome pede um corte diferente na cadeira."
+  },
+  {
+   "texto": "Começa pelo moicano de verdade, o mohawk."
+  },
+  {
+   "texto": "Os lados da cabeça são raspados."
+  },
+  {
+   "texto": "E no centro fica uma faixa de cabelo bem mais longa."
+  },
+  {
+   "texto": "Agora o fauxhawk. Ele copia o moicano, mas sem raspar os lados."
+  },
+  {
+   "texto": "Geralmente é mais curto, muitas vezes com uma pequena ponta."
+  },
+  {
+   "texto": "Lado a lado, a diferença fica clara."
+  },
+  {
+   "texto": "Tem também o euro-hawk."
+  },
+  {
+   "texto": "É um fauxhawk com o cabelo do meio mais longo que o dos lados."
+  },
+  {
+   "texto": "E o nohawk? É o moicano ao contrário."
+  },
+  {
+   "texto": "Uma faixa raspada vai da testa até a nuca."
+  },
+  {
+   "texto": "E o cabelo fica dos dois lados."
+  },
+  {
+   "texto": "Nos anos setenta, o moicano apareceu na turma do punk."
+  },
+  {
+   "texto": "Repara que a diferença quase sempre está nas laterais."
+  },
+  {
+   "texto": "Raspou dos lados, é uma coisa. Não raspou, já é outra."
+  },
+  {
+   "texto": "E o nome certo evita susto na hora de olhar no espelho."
+  },
+  {
+   "texto": "Na dúvida, leve uma foto do jeito que você quer."
+  },
+  {
+   "texto": "Então, antes de pedir, diga qual deles você quer."
+  },
+  {
+   "texto": "Cada versão pede um acabamento, e isso se explica na cadeira."
+  },
+  {
+   "texto": "Não no WhatsApp, com o celular apitando no meio de outro corte."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente marca sozinho pelo seu link, e chega o aviso pra você."
+  },
+  {
+   "texto": "Ele vê só os horários livres, escolhe e confirma, sem baixar aplicativo."
+  },
+  {
+   "texto": "E na sua agenda você enxerga o dia inteiro, sem folhear caderno nenhum."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. O cliente marca, você segue cortando.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Qual desses você teria coragem de usar? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "moicano",
+  "fauxhawk",
+  "raspadas",
+  "nohawk",
+  "punk",
+  "horário"
+ ],
+ "ponte": "21",
+ "fio": "23",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "1:moicano",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2:igual",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "3",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "3:diferente",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Moicano",
+    "de verdade."
+   ],
+   "destaque": [
+    "Moicano"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "passos",
+   "de": "5",
+   "titulo": "Moicano",
+   "passos": [
+    {
+     "em": "5",
+     "texto": "Laterais raspadas"
+    },
+    {
+     "em": "6:faixa",
+     "texto": "Faixa no centro"
+    },
+    {
+     "em": "6:longa",
+     "texto": "O centro bem mais longo"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "7",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "7:copia",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "7:raspar",
+     "boca": "aberta",
+     "olhar": "lado",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "8",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "8:ponta",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "9",
+   "esquerda": {
+    "titulo": "Moicano",
+    "itens": [
+     "Lados raspados",
+     "Faixa longa"
+    ]
+   },
+   "direita": {
+    "titulo": "Fauxhawk",
+    "itens": [
+     "Sem raspar",
+     "Mais curto"
+    ]
+   },
+   "revela": [
+    "9:Lado",
+    "9:lado#2",
+    "9:diferença",
+    "9:clara"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "Euro-hawk."
+   ],
+   "destaque": [
+    "Euro-hawk."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "11",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "11:longo",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "12",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "12:contrário",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "13",
+   "titulo": "Nohawk",
+   "passos": [
+    {
+     "em": "13",
+     "texto": "Faixa raspada no meio"
+    },
+    {
+     "em": "13:testa",
+     "texto": "Começa na testa"
+    },
+    {
+     "em": "13:nuca",
+     "texto": "Vai até a nuca"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "14",
+   "linhas": [
+    "Cabelo dos",
+    "dois lados."
+   ],
+   "destaque": [
+    "dois"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "15",
+   "marcos": [
+    {
+     "em": "15",
+     "ano": "Anos 1970",
+     "texto": "O moicano na cena punk"
+    },
+    {
+     "em": "15:punk",
+     "ano": "Punk",
+     "texto": "Vira marca da turma"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "16",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "16:laterais",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "17",
+   "esquerda": {
+    "titulo": "Raspou",
+    "itens": [
+     "É moicano"
+    ]
+   },
+   "direita": {
+    "titulo": "Não raspou",
+    "itens": [
+     "É fauxhawk"
+    ]
+   },
+   "revela": [
+    "17:Raspou",
+    "17:Não"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "18:susto",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "19",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "19:foto",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "20",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "20:pedir",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "21",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "21:explica",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "22",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "mensagens": [
+    {
+     "em": "22:WhatsApp",
+     "de": "Diego",
+     "texto": "Tem horário hoje?"
+    },
+    {
+     "em": "22:apitando",
+     "de": "Lucas",
+     "texto": "Dá pra fazer moicano?"
+    }
+   ],
+   "olhaCelular": "22:apitando",
+   "reacoes": [
+    {
+     "em": "22:corte",
+     "boca": "torta"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "23",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "10:05",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:aviso",
+      "tipo": "novo",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "23:existe",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "24:sozinho",
+     "texto": "O cliente marca sozinho pelo link"
+    },
+    {
+     "em": "24:aviso",
+     "texto": "O aviso chega no seu celular"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "25",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "10:04",
+    "toques": {
+     "servico": "25:vê",
+     "dia": "25:horários",
+     "horario": "25:livres",
+     "nome": "25:escolhe",
+     "confirmar": "25:confirma"
+    }
+   }
+  },
+  {
+   "tipo": "app",
+   "de": "26",
+   "tela": {
+    "nome": "agenda",
+    "destaque": {
+     "nome": "Davi Rocha",
+     "em": "26:dia"
+    },
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "11:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "14:00",
+      "nome": "Carlos Souza",
+      "servico": "Corte + barba"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "27",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "28:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "29"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "27:manda",
+   "ate": "28:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "28:monta",
+   "ate": "28:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

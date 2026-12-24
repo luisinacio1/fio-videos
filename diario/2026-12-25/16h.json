@@ -1,0 +1,533 @@
+{
+ "id": "2026-12-25-16h-coque-masculino",
+ "tipo": "conceito",
+ "tema": "coque-masculino",
+ "titulo": "O que é coque e man bun",
+ "legenda": "Coque de homem já existia na China antiga. 💈\n\nCoque é o penteado em que o cabelo é enrolado em volta de si mesmo, no alto ou atrás da cabeça. Chignon, do francês, quer dizer coque. Homens da China antiga prendiam o cabelo num coque no alto da cabeça. Já o man bun moderno pode ter começado em Londres, por volta de 2010.\n\nFonte: verbete \"Man bun\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nCoque em homem: você usaria?",
+ "falas": [
+  {
+   "texto": "Coque de homem não é moda nova, não."
+  },
+  {
+   "texto": "Tem gente que acha que nasceu ontem."
+  },
+  {
+   "texto": "Mas essa história é bem mais comprida que o cabelo."
+  },
+  {
+   "texto": "Primeiro: o que é um coque?"
+  },
+  {
+   "texto": "É o cabelo enrolado em volta dele mesmo."
+  },
+  {
+   "texto": "Pode ficar no alto ou atrás da cabeça."
+  },
+  {
+   "texto": "Repara: pra fazer coque, o cabelo precisa ter comprimento."
+  },
+  {
+   "texto": "Sem comprimento, não tem o que enrolar."
+  },
+  {
+   "texto": "Por isso o coque costuma vir depois de um tempo deixando crescer."
+  },
+  {
+   "texto": "E aí cada um escolhe: no alto da cabeça ou mais atrás."
+  },
+  {
+   "texto": "Dos dois jeitos é coque, só muda o lugar."
+  },
+  {
+   "texto": "E tem um nome chique pra isso: chignon."
+  },
+  {
+   "texto": "A palavra vem do francês e quer dizer coque."
+  },
+  {
+   "texto": "Agora volta bastante no tempo."
+  },
+  {
+   "texto": "Na China antiga, os homens já prendiam o cabelo assim."
+  },
+  {
+   "texto": "Era um coque bem no alto da cabeça."
+  },
+  {
+   "texto": "Muito tempo depois, apareceu o tal do man bun."
+  },
+  {
+   "texto": "Man é homem, bun é coque. Coque masculino."
+  },
+  {
+   "texto": "A versão moderna pode ter começado em Londres."
+  },
+  {
+   "texto": "Isso por volta de dois mil e dez."
+  },
+  {
+   "texto": "Ou seja: o que parece novidade já tem muita estrada."
+  },
+  {
+   "texto": "E quem deixa o cabelo crescer pro coque ainda volta."
+  },
+  {
+   "texto": "Volta pra aparar e acertar a nuca. Essa data não pode passar."
+  },
+  {
+   "texto": "Pra cuidar disso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Você abre e vê o dia e a semana, sem folhear nada."
+  },
+  {
+   "texto": "Marcou folga ou bloqueio? O horário fechado some do link."
+  },
+  {
+   "texto": "Na véspera, chega a lista de quem você precisa lembrar."
+  },
+  {
+   "texto": "A mensagem vem pronta. Você aperta enviar, um toque por cliente."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Sua semana inteira na tela.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Coque em homem: você usaria? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "coque",
+  "chignon",
+  "China",
+  "Londres",
+  "man bun",
+  "lembrete"
+ ],
+ "ponte": "22",
+ "fio": "24",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "1:moda",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "2:ontem",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "História",
+    "comprida."
+   ],
+   "destaque": [
+    "comprida."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "sala",
+   "de": "4",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "4:coque",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "5",
+   "titulo": "O coque",
+   "passos": [
+    {
+     "em": "5:cabelo",
+     "texto": "Junta o cabelo"
+    },
+    {
+     "em": "5:enrolado",
+     "texto": "Enrola em volta dele mesmo"
+    },
+    {
+     "em": "6:alto",
+     "texto": "No alto ou atrás da cabeça"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "7",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "7:comprimento",
+     "boca": "neutra",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "8",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "8:enrolar",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "9",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "9:crescer",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "10",
+   "esquerda": {
+    "titulo": "No alto",
+    "itens": [
+     "Topo da cabeça"
+    ]
+   },
+   "direita": {
+    "titulo": "Atrás",
+    "itens": [
+     "Parte de trás"
+    ]
+   },
+   "revela": [
+    "10:alto",
+    "10:atrás"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "11",
+   "linhas": [
+    "Muda só",
+    "o lugar."
+   ],
+   "destaque": [
+    "lugar."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "texto",
+   "de": "12",
+   "linhas": [
+    "Chignon"
+   ],
+   "destaque": [
+    "Chignon"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "compara",
+   "de": "13",
+   "esquerda": {
+    "titulo": "Francês",
+    "itens": [
+     "Chignon"
+    ]
+   },
+   "direita": {
+    "titulo": "Português",
+    "itens": [
+     "Coque"
+    ]
+   },
+   "revela": [
+    "13:francês",
+    "13:coque"
+   ]
+  },
+  {
+   "tipo": "cidade",
+   "de": "14",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "15",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "15:homens",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "16",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "16:alto",
+     "boca": "aberta",
+     "olhar": "cima",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "17",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "17:apareceu",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "18",
+   "titulo": "Man bun",
+   "passos": [
+    {
+     "em": "18:homem",
+     "texto": "Man: homem"
+    },
+    {
+     "em": "18:coque",
+     "texto": "Bun: coque"
+    },
+    {
+     "em": "18:masculino",
+     "texto": "Coque masculino"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "19",
+   "linhas": [
+    "Londres,",
+    "talvez."
+   ],
+   "destaque": [
+    "Londres,"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "20",
+   "marcos": [
+    {
+     "em": "20",
+     "ano": "China antiga",
+     "texto": "Coque no alto da cabeça"
+    },
+    {
+     "em": "20:volta",
+     "ano": "Cerca de 2010",
+     "texto": "O man bun moderno"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "21",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "21:novidade",
+     "boca": "aberta",
+     "olhar": "frente"
+    },
+    {
+     "em": "21:estrada",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "22",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "22:volta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "23",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "23:nuca",
+     "boca": "neutra",
+     "olhar": "lado"
+    },
+    {
+     "em": "23:passar",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "24",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "13:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "16:00",
+      "nome": "Carlos Souza",
+      "servico": "Barba"
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "24:existe",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "25:semana",
+     "texto": "O dia e a semana num lugar só"
+    },
+    {
+     "em": "26:fechado",
+     "texto": "O que está fechado some do link"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "27",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "27:lista",
+      "tipo": "lembretes",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "app",
+   "de": "28",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "28:pronta",
+      "enviar": "28:enviar"
+     }
+    ],
+    "todos": "28:toque"
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "29",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "30:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "31"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "29:manda",
+   "ate": "30:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "30:monta",
+   "ate": "30:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-25-carrossel-pausa-na-agenda-cadeira-cansa",
+  "tema": "pausa-na-agenda-cadeira-cansa",
+  "rotulo": "Pausa",
+  "legenda": "Cliente colado em cliente cansa, e o dono da cadeira também precisa parar.\n\nUma revisão de 44 estudos sobre cabeleireiros, publicada em 2019, aponta que a falta de pausas adequadas pode piorar a saúde e o desempenho. A lombar foi a região com mais problemas.\n\nFontes: revisão de pesquisadores de Hamburgo (PMC) e EU-OSHA.\n\nLink na bio pra testar 7 dias grátis.\n\nVocê consegue parar pra almoçar ou come entre um corte e outro?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Cliente colado em cliente cansa o barbeiro", "curiosidade": "E o corpo cobra essa conta.", "ilustracao": { "personagem": "juninho" } },
+    { "tipo": "compara", "titulo": "Como fica o seu dia", "a": { "rotulo": "Sem pausa", "linhas": ["Um cliente atrás do outro", "Vai assim até a noite"] }, "b": { "rotulo": "Com pausa", "linhas": ["Horário bloqueado", "Bem no meio do dia"] }, "puxada": "E o almoço?" },
+    { "tipo": "compara", "titulo": "A hora de comer", "a": { "rotulo": "Sem pausa", "linhas": ["Você come em pé", "Entre um corte e outro"] }, "b": { "rotulo": "Com pausa", "linhas": ["Almoço está na agenda", "Como se fosse um cliente"] }, "puxada": "E o corpo, sente?" },
+    { "tipo": "compara", "titulo": "O que os estudos olharam", "a": { "rotulo": "Lombar", "linhas": ["Problemas em 12 meses", "De 13% a 76%"] }, "b": { "rotulo": "Ombro", "linhas": ["Problemas em 12 meses", "De 28% a 60%"] }, "puxada": "Os números mudam de estudo pra estudo." },
+    { "tipo": "compara", "titulo": "Pausa faz diferença", "a": { "rotulo": "Sem pausa", "linhas": ["Saúde pode piorar", "Desempenho também"] }, "b": { "rotulo": "Com pausa", "linhas": ["Tempo pra sentar", "Tempo pra respirar"] }, "puxada": "Salve e marque a sua pausa." },
+    { "tipo": "tela", "tela": { "nome": "agenda" }, "frase": "No Fio, você bloqueia a pausa na agenda e ela some do link." },
+    { "tipo": "fecho", "frase": "Sua pausa também é horário marcado. No Fio, ninguém marca em cima." }
+  ]
+}

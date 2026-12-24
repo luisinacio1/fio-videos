@@ -1,0 +1,478 @@
+{
+ "id": "2026-12-25-18h-floyd-o-barbeiro-de-mayberry",
+ "tipo": "atracao-2d",
+ "tema": "floyd-o-barbeiro-de-mayberry",
+ "titulo": "Floyd, o barbeiro mais devagar da TV",
+ "legenda": "Tem um barbeiro da TV famoso por não ter pressa. 💈\n\nFloyd Lawson é o barbeiro de Mayberry, cidade fictícia do seriado The Andy Griffith Show, da CBS. Ele é descrito como devagar e meio distraído. Na história, nasceu e cresceu ali, descendia de um dos primeiros moradores, Daniel Lawson, foi membro fundador da banda da cidade e delegado voluntário. Howard McNear o interpretou a partir de janeiro de 1961, e a última aparição do personagem foi em 10 de abril de 1967.\n\nFonte: verbete \"Floyd Lawson\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nSeu barbeiro é rápido ou é do time do Floyd?",
+ "falas": [
+  {
+   "texto": "Esse barbeiro da TV não tinha pressa nenhuma."
+  },
+  {
+   "texto": "O nome dele: Floyd Lawson, o Floyd barbeiro."
+  },
+  {
+   "texto": "Ele é um personagem de um seriado americano."
+  },
+  {
+   "texto": "O seriado é The Andy Griffith Show, do canal CBS."
+  },
+  {
+   "texto": "A cidade se chama Mayberry, e ela não existe."
+  },
+  {
+   "texto": "Lá, o Floyd é descrito como devagar e meio distraído."
+  },
+  {
+   "texto": "Imagina o cliente na cadeira, esperando a tesoura voltar."
+  },
+  {
+   "texto": "Quem deu vida a ele foi o ator Howard McNear."
+  },
+  {
+   "texto": "McNear começou no papel em janeiro de mil novecentos e sessenta e um."
+  },
+  {
+   "texto": "E virou o rosto mais ligado ao barbeiro."
+  },
+  {
+   "texto": "Na história, Floyd nasceu e cresceu em Mayberry."
+  },
+  {
+   "texto": "E descendia de um dos primeiros moradores da cidade."
+  },
+  {
+   "texto": "Ele ainda fundou a banda local e era delegado voluntário."
+  },
+  {
+   "texto": "Ou seja, o barbeiro fazia bem mais que cortar cabelo."
+  },
+  {
+   "texto": "Tocar na banda e ainda ser delegado? Haja função pra um barbeiro só."
+  },
+  {
+   "texto": "E, mesmo assim, o corte ia no ritmo dele."
+  },
+  {
+   "texto": "A última aparição dele foi em abril de sessenta e sete."
+  },
+  {
+   "texto": "Barbeiro que todo mundo conhece: a cidade pequena tem."
+  },
+  {
+   "texto": "Em Mayberry, o barbeiro cortava sem pressa."
+  },
+  {
+   "texto": "Na vida real, chega mensagem no meio do corte: tem horário?"
+  },
+  {
+   "texto": "Pra responder isso existe o Fio, com um link."
+  },
+  {
+   "texto": "O cliente abre, escolhe o serviço e vê só os horários livres."
+  },
+  {
+   "texto": "Coloca o nome, confirma, e o horário cai na sua agenda."
+  },
+  {
+   "texto": "Sem baixar aplicativo e sem criar conta."
+  },
+  {
+   "texto": "Na agenda, você vê o dia inteiro e corta com calma."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Corte com calma, hora marcada.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Seu barbeiro é rápido ou é do time do Floyd? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "Floyd",
+  "barbeiro",
+  "Mayberry",
+  "distraído",
+  "banda",
+  "horário"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "1:pressa",
+     "boca": "sorriso",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Floyd,",
+    "o barbeiro."
+   ],
+   "destaque": [
+    "Floyd,"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "cidade",
+   "de": "3",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "The Andy",
+    "Griffith Show"
+   ],
+   "destaque": [
+    "Griffith"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "compara",
+   "de": "5",
+   "esquerda": {
+    "titulo": "Na TV",
+    "itens": [
+     "Mayberry"
+    ]
+   },
+   "direita": {
+    "titulo": "No mapa",
+    "itens": [
+     "Não existe"
+    ]
+   },
+   "revela": [
+    "5:Mayberry",
+    "5:existe"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "6",
+   "barbeiro": "rafa",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "6:devagar",
+     "boca": "neutra",
+     "olhar": "cima"
+    },
+    {
+     "em": "6:distraído",
+     "boca": "aberta",
+     "olhar": "lado",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "7",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "7:esperando",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "8",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "8:ator",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "9",
+   "marcos": [
+    {
+     "em": "9",
+     "ano": "1961",
+     "texto": "Howard McNear vira o Floyd"
+    },
+    {
+     "em": "9:janeiro",
+     "ano": "Janeiro",
+     "texto": "Começo no papel"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "O rosto",
+    "do Floyd."
+   ],
+   "destaque": [
+    "rosto"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "sala",
+   "de": "11",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "11:cresceu",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "12",
+   "titulo": "Quem é o Floyd",
+   "passos": [
+    {
+     "em": "12",
+     "texto": "De uma família antiga da cidade"
+    },
+    {
+     "em": "13:banda",
+     "texto": "Fundador da banda"
+    },
+    {
+     "em": "13:delegado",
+     "texto": "Delegado voluntário"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "14",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "14:cabelo",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "15",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "15:delegado",
+     "boca": "aberta",
+     "olhar": "cima",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "16",
+   "barbeiro": "rafa",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "16:ritmo",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "17",
+   "marcos": [
+    {
+     "em": "17",
+     "ano": "1961",
+     "texto": "McNear entra no papel"
+    },
+    {
+     "em": "17:abril",
+     "ano": "1967",
+     "texto": "Última aparição do Floyd"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "18:conhece",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "19",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "19:pressa",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "20",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "mensagens": [
+    {
+     "em": "20:mensagem",
+     "de": "Diego",
+     "texto": "Tem horário?"
+    },
+    {
+     "em": "20:horário",
+     "de": "Lucas",
+     "texto": "E sábado?"
+    }
+   ],
+   "olhaCelular": "20:horário",
+   "reacoes": [
+    {
+     "em": "20:corte",
+     "boca": "torta"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "14:20",
+    "toques": {
+     "servico": "22:serviço",
+     "dia": "22:vê",
+     "horario": "22:livres",
+     "nome": "23:nome",
+     "confirmar": "23:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "21:link",
+     "texto": "O link responde: tem horário"
+    },
+    {
+     "em": "22:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "24:aplicativo",
+     "texto": "Sem aplicativo e sem conta"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "25",
+   "tela": {
+    "nome": "agenda",
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "25:dia"
+    },
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "14:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "16:00",
+      "nome": "Carlos Souza",
+      "servico": "Barba"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

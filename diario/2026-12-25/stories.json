@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Folga",
+      "quadros": [
+        { "tipo": "dor", "titulo": "Dia de folga, meio-dia, e o Zap pedindo horário.", "destaque": "pedindo horário", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "No link, o cliente vê só os horários livres e escolhe sozinho.", "destaque": "horários livres", "tela": { "nome": "horarios" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Folga é folga. Deixe o link responder por você.", "destaque": "o link responder" }
+      ]
+    }
+  ]
+}

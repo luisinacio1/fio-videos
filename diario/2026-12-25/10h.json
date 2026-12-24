@@ -1,0 +1,500 @@
+{
+ "id": "2026-12-25-10h-livros-na-barbearia",
+ "tipo": "curiosidade",
+ "tema": "livros-na-barbearia",
+ "titulo": "A barbearia que virou cantinho de leitura",
+ "legenda": "Nos Estados Unidos, tem barbearia que virou cantinho de leitura. 📚\n\nO projeto Barbershop Books monta espaços de leitura em barbearias de bairro, para incentivar meninos negros a ler por prazer. Segundo o projeto, são mais de 200 barbearias parceiras e mais de 23 mil meninos atendidos por mês. As barbearias recebem livros aprovados pelos próprios meninos, e os barbeiros ganham um treinamento.\n\nFonte: site do projeto Barbershop Books.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQue livro você deixaria na sua barbearia?",
+ "falas": [
+  {
+   "texto": "Nos Estados Unidos, barbearia virou lugar de ler."
+  },
+  {
+   "texto": "Isso mesmo. Entre a tesoura e a máquina, tem livro."
+  },
+  {
+   "texto": "Imagina o menino esperando a vez dele."
+  },
+  {
+   "texto": "Em vez de só olhar pro teto, ele abre uma história."
+  },
+  {
+   "texto": "Essa é a ideia de um projeto chamado Barbershop Books."
+  },
+  {
+   "texto": "Ele monta cantinhos de leitura dentro de barbearias de bairro."
+  },
+  {
+   "texto": "E o objetivo é bonito."
+  },
+  {
+   "texto": "Incentivar meninos negros a ler por prazer."
+  },
+  {
+   "texto": "Não é dever de casa. É vontade de saber o fim."
+  },
+  {
+   "texto": "E o projeto cresceu bastante."
+  },
+  {
+   "texto": "Segundo eles, já são mais de duzentas barbearias parceiras."
+  },
+  {
+   "texto": "E mais de vinte e três mil meninos atendidos por mês."
+  },
+  {
+   "texto": "As barbearias recebem livros aprovados pelos próprios meninos."
+  },
+  {
+   "texto": "E os barbeiros ainda ganham um treinamento."
+  },
+  {
+   "texto": "Repara no detalhe: quem aprova os livros são os meninos."
+  },
+  {
+   "texto": "Aí a chance de o livro agradar é bem maior."
+  },
+  {
+   "texto": "O lugar do corte vira também um lugar de história."
+  },
+  {
+   "texto": "E o barbeiro vira um incentivo a mais pra leitura."
+  },
+  {
+   "texto": "Faz sentido: barbearia é lugar de conversa e de confiança."
+  },
+  {
+   "texto": "Ali, um corte pode terminar com uma página virada."
+  },
+  {
+   "texto": "Barbearia é lugar onde a gente espera. Espera boa tem livro."
+  },
+  {
+   "texto": "Espera ruim é chegar e descobrir que não tinha horário."
+  },
+  {
+   "texto": "Pra evitar isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente abre o link e escolhe serviço, dia e horário."
+  },
+  {
+   "texto": "Ele vê só os livres, coloca o nome e confirma."
+  },
+  {
+   "texto": "Sem baixar aplicativo e sem criar conta."
+  },
+  {
+   "texto": "E no seu celular chega o aviso de novo agendamento."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Esperar, só com horário marcado.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Que livro você deixaria na sua barbearia? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "livros",
+  "leitura",
+  "meninos",
+  "parceiras",
+  "treinamento",
+  "horário"
+ ],
+ "ponte": "21",
+ "fio": "23",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "1:ler",
+     "boca": "sorriso",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Tem livro",
+    "na barbearia."
+   ],
+   "destaque": [
+    "livro"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "sala",
+   "de": "3",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "3:esperando",
+     "boca": "neutra",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "4",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "4:teto",
+     "boca": "torta",
+     "olhar": "cima"
+    },
+    {
+     "em": "4:abre",
+     "boca": "sorriso",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "5",
+   "linhas": [
+    "Barbershop",
+    "Books"
+   ],
+   "destaque": [
+    "Books"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "6",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "6:leitura",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "7",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "7:bonito",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "8",
+   "linhas": [
+    "Ler por",
+    "prazer."
+   ],
+   "destaque": [
+    "prazer."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "compara",
+   "de": "9",
+   "esquerda": {
+    "titulo": "Dever",
+    "itens": [
+     "Lê por obrigação"
+    ]
+   },
+   "direita": {
+    "titulo": "Prazer",
+    "itens": [
+     "Lê porque quer"
+    ]
+   },
+   "revela": [
+    "9:dever",
+    "9:vontade"
+   ],
+   "vencedor": "direita"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "10",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "10:cresceu",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "11",
+   "linhas": [
+    "Barbearias",
+    "parceiras"
+   ],
+   "destaque": [
+    "parceiras"
+   ],
+   "fundo": "escuro",
+   "numero": {
+    "de": 0,
+    "ate": 200,
+    "prefixo": "+",
+    "em": "11:mais"
+   }
+  },
+  {
+   "tipo": "texto",
+   "de": "12",
+   "linhas": [
+    "Meninos",
+    "por mês"
+   ],
+   "destaque": [
+    "mês"
+   ],
+   "fundo": "acento",
+   "numero": {
+    "de": 0,
+    "ate": 23000,
+    "prefixo": "+",
+    "em": "12:mais"
+   }
+  },
+  {
+   "tipo": "passos",
+   "de": "13",
+   "titulo": "O cantinho",
+   "passos": [
+    {
+     "em": "13",
+     "texto": "Livros para os meninos"
+    },
+    {
+     "em": "13:aprovados",
+     "texto": "Aprovados por eles mesmos"
+    },
+    {
+     "em": "14:treinamento",
+     "texto": "Treinamento para o barbeiro"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "15",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "15:meninos",
+     "boca": "sorriso",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "16",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "16:agradar",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "17",
+   "linhas": [
+    "Corte",
+    "e história."
+   ],
+   "destaque": [
+    "história."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "18:incentivo",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "19:conversa",
+     "boca": "aberta",
+     "olhar": "lado"
+    },
+    {
+     "em": "19:confiança",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "20",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "20:página",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "21",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "21:boa",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "22",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "22:ruim",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "23",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Carlos Souza",
+    "hora": "09:20",
+    "toques": {
+     "servico": "24:serviço",
+     "dia": "24:dia",
+     "horario": "24:horário",
+     "nome": "25:vê",
+     "confirmar": "25:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "23:existe",
+     "texto": "Cliente marca antes de sair de casa"
+    },
+    {
+     "em": "25:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "26:conta",
+     "texto": "Sem baixar app e sem criar conta"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "27",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "09:21",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "27:aviso",
+      "tipo": "novo",
+      "nome": "Carlos Souza",
+      "servico": "Barba",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "28",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "29:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "30"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "28:manda",
+   "ate": "29:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "29:monta",
+   "ate": "29:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

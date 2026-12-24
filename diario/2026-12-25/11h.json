@@ -1,0 +1,453 @@
+{
+ "id": "2026-12-25-11h-jheri-curl-o-cacho-do-cinema-e-da-musica",
+ "tipo": "atracao-2d",
+ "tema": "jheri-curl-o-cacho-do-cinema-e-da-musica",
+ "titulo": "Jheri curl: o cacho que foi de Michael Jackson ao cinema",
+ "legenda": "O cacho que dominou os anos 1980 tem nome: jheri curl. 💈\n\nO penteado é creditado ao químico Jheri Redding. Depois, Comer Cottrell fez um kit barato para usar em casa, o Curly Kit. Michael Jackson usou o jheri curl na capa de Thriller, de 1982. O estilo foi popular nos anos 1980 e no começo dos 1990, e pedia spray ativador todo dia, muito gorduroso, que costumava manchar roupa e móveis. No filme Coming to America, de 1988, ele virou piada com o produto fictício SoulGlo.\n\nFonte: verbete \"Jheri curl\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê conheceu alguém que usava jheri curl?",
+ "falas": [
+  {
+   "texto": "Esse cacho brilhante manchava até o sofá."
+  },
+  {
+   "texto": "Ele dominou os anos oitenta e tem nome: jheri curl."
+  },
+  {
+   "texto": "Bora ver de onde veio esse brilho todo."
+  },
+  {
+   "texto": "O penteado é creditado a um químico chamado Jheri Redding."
+  },
+  {
+   "texto": "Depois, Comer Cottrell fez um kit barato pra usar em casa."
+  },
+  {
+   "texto": "Assim, quem ganhava menos também podia copiar o estilo."
+  },
+  {
+   "texto": "E aí veio a capa que todo mundo conhece."
+  },
+  {
+   "texto": "Michael Jackson usou o jheri curl na capa de Thriller."
+  },
+  {
+   "texto": "O estilo seguiu popular até o começo dos anos noventa."
+  },
+  {
+   "texto": "Mas tinha um preço: cuidado todos os dias."
+  },
+  {
+   "texto": "Quem usava passava spray ativador de cachos diariamente."
+  },
+  {
+   "texto": "E o spray era gorduroso demais."
+  },
+  {
+   "texto": "Costumava manchar a roupa e os móveis da casa."
+  },
+  {
+   "texto": "Imagina a cena: cabelo brilhando e a camisa marcada."
+  },
+  {
+   "texto": "Mesmo assim, muita gente queria o cacho."
+  },
+  {
+   "texto": "Era estilo, e estilo às vezes dá trabalho."
+  },
+  {
+   "texto": "Hoje ele é uma marca registrada daquela época."
+  },
+  {
+   "texto": "Tanto que o cinema não perdoou."
+  },
+  {
+   "texto": "Em Coming to America, um personagem é herdeiro de um produto chamado SoulGlo."
+  },
+  {
+   "texto": "É um produto de mentira, criado só pro filme."
+  },
+  {
+   "texto": "Penteado assim pedia cuidado e visita de tempos em tempos."
+  },
+  {
+   "texto": "E cliente que volta sempre também pode esquecer a data."
+  },
+  {
+   "texto": "É aí que entra o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega o aviso dos lembretes de amanhã."
+  },
+  {
+   "texto": "Você abre a lista e a mensagem já vem pronta."
+  },
+  {
+   "texto": "É só apertar enviar no WhatsApp. Um toque por cliente."
+  },
+  {
+   "texto": "E quem já foi avisado fica marcado na lista."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Cliente lembrado, cadeira ocupada.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você conheceu alguém que usava jheri curl? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "cacho",
+  "Redding",
+  "Thriller",
+  "spray",
+  "cinema",
+  "lembrete"
+ ],
+ "ponte": "21",
+ "fio": "23",
+ "cenas": [
+  {
+   "tipo": "sala",
+   "de": "1",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "1:manchava",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Jheri",
+    "curl"
+   ],
+   "destaque": [
+    "curl"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "cidade",
+   "de": "3",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "passos",
+   "de": "4",
+   "titulo": "A história",
+   "passos": [
+    {
+     "em": "4",
+     "texto": "Um químico: Jheri Redding"
+    },
+    {
+     "em": "5:Comer",
+     "texto": "Comer Cottrell e o kit"
+    },
+    {
+     "em": "6:copiar",
+     "texto": "O estilo dentro de casa"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "6",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "6:também",
+     "boca": "sorriso",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "7",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "7:capa",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "8",
+   "marcos": [
+    {
+     "em": "8",
+     "ano": "1982",
+     "texto": "Thriller: o cacho na capa"
+    },
+    {
+     "em": "9:começo",
+     "ano": "Até os 1990",
+     "texto": "O estilo segue popular"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "Cuidado",
+    "todo dia."
+   ],
+   "destaque": [
+    "todo"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "11",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "11:spray",
+     "boca": "sorriso",
+     "olhar": "cima",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "12",
+   "linhas": [
+    "Muito",
+    "gorduroso."
+   ],
+   "destaque": [
+    "gorduroso."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "sala",
+   "de": "13",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "13:manchar",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "14",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "14:camisa",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "15",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "15:queria",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "16",
+   "linhas": [
+    "Estilo dá",
+    "trabalho."
+   ],
+   "destaque": [
+    "trabalho."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "17",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "17:época",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "18:cinema",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "19",
+   "marcos": [
+    {
+     "em": "19",
+     "ano": "1982",
+     "texto": "Thriller: o cacho na capa"
+    },
+    {
+     "em": "19:herdeiro",
+     "ano": "1988",
+     "texto": "O produto fictício SoulGlo no cinema"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "20",
+   "linhas": [
+    "SoulGlo:",
+    "só no filme."
+   ],
+   "destaque": [
+    "filme."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "21",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "21:visita",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "22",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "22:esquecer",
+     "boca": "torta",
+     "olhar": "cima",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "23",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:lembretes",
+      "tipo": "lembretes",
+      "quantidade": 4
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "23:entra",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "24:lembretes",
+     "texto": "Às 18h, a lista de quem lembrar"
+    },
+    {
+     "em": "25:pronta",
+     "texto": "Mensagem pronta, você só envia"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "25",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "25:lista",
+      "enviar": "25:pronta"
+     }
+    ],
+    "todos": "26:toque"
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "28",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "29:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "30"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "28:manda",
+   "ate": "29:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "29:monta",
+   "ate": "29:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

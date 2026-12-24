@@ -1,0 +1,555 @@
+{
+ "id": "2026-12-25-13h-cabelo-limpo-sem-produto-pesado",
+ "tipo": "dica",
+ "tema": "cabelo-limpo-sem-produto-pesado",
+ "titulo": "Chegue com o cabelo limpo, sem produto pesado",
+ "legenda": "Pomada de ontem no cabelo? Leia antes de ir cortar. ✂️\n\n1. Se der, chegue sem pomada, cera ou gel duro: o barbeiro precisa ver o cabelo como ele é.\n2. Produto pesado gruda na máquina e na tesoura e deixa o corte mais demorado.\n3. Usou muito produto? Avise, que dá pra lavar antes de começar.\n4. Não precisa chegar arrumado: bagunçado mostra melhor o redemoinho e o caimento.\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê chega de pomada ou de cabelo limpo?",
+ "falas": [
+  {
+   "texto": "Pomada de ontem no cabelo? Escuta antes."
+  },
+  {
+   "texto": "Muita gente vai cortar com o cabelo duro de produto."
+  },
+  {
+   "texto": "E isso atrapalha mais do que parece."
+  },
+  {
+   "texto": "Se der, chegue sem pomada, cera ou gel duro."
+  },
+  {
+   "texto": "O barbeiro precisa ver o seu cabelo como ele é."
+  },
+  {
+   "texto": "Com tudo grudado, o fio não mostra o jeito dele."
+  },
+  {
+   "texto": "E tem outra: produto pesado gruda na máquina."
+  },
+  {
+   "texto": "Gruda na tesoura também."
+  },
+  {
+   "texto": "Resultado: o corte fica mais demorado."
+  },
+  {
+   "texto": "Usou muito produto? Sem drama. Só avisa o barbeiro."
+  },
+  {
+   "texto": "Ele pode lavar o seu cabelo antes de começar."
+  },
+  {
+   "texto": "E não precisa chegar arrumado, não."
+  },
+  {
+   "texto": "Cabelo bagunçado mostra melhor o redemoinho."
+  },
+  {
+   "texto": "E mostra também o jeito que o cabelo cai."
+  },
+  {
+   "texto": "Vale pra quem usa pomada todo dia e nem repara mais."
+  },
+  {
+   "texto": "No dia do corte, deixa o pote guardado."
+  },
+  {
+   "texto": "Se vier direto do trabalho, tudo bem. É só contar."
+  },
+  {
+   "texto": "O que ajuda o barbeiro é saber o que tem no cabelo."
+  },
+  {
+   "texto": "E enxergar o redemoinho antes de ligar a máquina."
+  },
+  {
+   "texto": "Assim o corte sai pensado pro seu cabelo de verdade."
+  },
+  {
+   "texto": "Então o combinado é simples."
+  },
+  {
+   "texto": "Cabelo limpo, sem peso e do jeito que ele é."
+  },
+  {
+   "texto": "Quem chega sem avisar também atrasa o dia inteiro."
+  },
+  {
+   "texto": "E o barbeiro corre pra recuperar. Com horário marcado, muda."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Você vê o dia inteiro, horário por horário."
+  },
+  {
+   "texto": "No fim da tarde, chega a lista de quem vem amanhã."
+  },
+  {
+   "texto": "A mensagem vem pronta, e você envia do seu próprio WhatsApp."
+  },
+  {
+   "texto": "Um toque por cliente, e quem já foi avisado fica marcado."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. A lista de amanhã, sempre à mão.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você chega de pomada ou de cabelo limpo? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "pomada",
+  "produto",
+  "lavar",
+  "redemoinho",
+  "bagunçado",
+  "lembrete"
+ ],
+ "ponte": "23",
+ "fio": "25",
+ "cenas": [
+  {
+   "tipo": "quarto",
+   "de": "1",
+   "personagem": "matheus",
+   "hora": "08:00",
+   "reacoes": [
+    {
+     "em": "1:cabelo",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2:duro",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Atrapalha",
+    "o corte."
+   ],
+   "destaque": [
+    "Atrapalha"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "passos",
+   "de": "4",
+   "titulo": "Antes de sair",
+   "passos": [
+    {
+     "em": "4:pomada",
+     "texto": "Sem pomada"
+    },
+    {
+     "em": "4:cera",
+     "texto": "Sem cera"
+    },
+    {
+     "em": "4:gel",
+     "texto": "Sem gel duro"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "5",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "5:ver",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "6",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "6:grudado",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "7",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "7:gruda",
+     "boca": "aberta",
+     "olhar": "lado",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "8",
+   "linhas": [
+    "Na máquina",
+    "e na tesoura."
+   ],
+   "destaque": [
+    "tesoura."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "9",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "9:demorado",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "10",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "10:avisa",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "11",
+   "titulo": "Usou muito?",
+   "passos": [
+    {
+     "em": "11",
+     "texto": "Avise o barbeiro"
+    },
+    {
+     "em": "11:lavar",
+     "texto": "Ele lava antes"
+    },
+    {
+     "em": "11:começar",
+     "texto": "Depois começa o corte"
+    }
+   ]
+  },
+  {
+   "tipo": "quarto",
+   "de": "12",
+   "personagem": "davi",
+   "hora": "09:00",
+   "reacoes": [
+    {
+     "em": "12:arrumado",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "13",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "13:redemoinho",
+     "boca": "sorriso",
+     "olhar": "cima",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "14",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "14:cai",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "15",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "15:repara",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "16",
+   "linhas": [
+    "Pote",
+    "guardado."
+   ],
+   "destaque": [
+    "guardado."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "17",
+   "barbeiro": "rafa",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "17:trabalho",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "18",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "18:saber",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "19:redemoinho",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "20",
+   "linhas": [
+    "Pro seu cabelo",
+    "de verdade."
+   ],
+   "destaque": [
+    "verdade."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "texto",
+   "de": "21",
+   "linhas": [
+    "Combinado",
+    "simples."
+   ],
+   "destaque": [
+    "simples."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "compara",
+   "de": "22",
+   "esquerda": {
+    "titulo": "Com produto",
+    "itens": [
+     "Gruda e demora"
+    ]
+   },
+   "direita": {
+    "titulo": "Limpo",
+    "itens": [
+     "Mostra o caimento"
+    ]
+   },
+   "revela": [
+    "22:limpo",
+    "22:jeito"
+   ],
+   "vencedor": "direita"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "23",
+   "barbeiro": "rafa",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "23:atrasa",
+     "boca": "torta",
+     "olhar": "lado",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "24",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "24:corre",
+     "boca": "torta",
+     "olhar": "frente"
+    },
+    {
+     "em": "24:muda",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "25",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "11:00",
+      "nome": "Matheus Lima",
+      "servico": "Barba"
+     },
+     {
+      "hora": "15:00",
+      "nome": "Carlos Souza",
+      "servico": "Corte + barba"
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "25:existe",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "26:dia",
+     "texto": "O dia inteiro num lugar só"
+    },
+    {
+     "em": "27:lista",
+     "texto": "Lembretes de amanhã às 18h"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "27",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "27:lista",
+      "tipo": "lembretes",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "app",
+   "de": "28",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "28:pronta",
+      "enviar": "28:envia"
+     }
+    ],
+    "todos": "29:toque"
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "30",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "31:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "32"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "30:manda",
+   "ate": "31:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "31:monta",
+   "ate": "31:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}
