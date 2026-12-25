@@ -1,0 +1,475 @@
+{
+ "id": "2026-12-26-13h-platinado-ou-luzes",
+ "tipo": "conceito",
+ "tema": "platinado-ou-luzes",
+ "titulo": "Platinado ou luzes: qual a diferença",
+ "legenda": "Platinado ou luzes? Não é a mesma coisa. 💈\n\nPlatinado: o cabelo inteiro é descolorido até ficar bem claro.\nLuzes: só algumas mechas são clareadas, e o resto fica na cor natural.\nOs dois pedem descoloração e levam bem mais tempo que um corte comum. Com o tempo, a raiz cresce na cor natural e é preciso voltar para retocar.\n\nSalva pra pedir certo.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê é do time platinado ou do time luzes?",
+ "falas": [
+  {
+   "texto": "Platinado ou luzes? Não é a mesma coisa."
+  },
+  {
+   "texto": "Muita gente pede um querendo o outro."
+  },
+  {
+   "texto": "Então guarda essa diferença antes de sentar na cadeira."
+  },
+  {
+   "texto": "No platinado, o cabelo inteiro é descolorido."
+  },
+  {
+   "texto": "Da raiz às pontas, até ficar bem claro."
+  },
+  {
+   "texto": "Já nas luzes, a história é outra."
+  },
+  {
+   "texto": "Só algumas mechas são clareadas."
+  },
+  {
+   "texto": "E o resto do cabelo fica na cor natural."
+  },
+  {
+   "texto": "Lado a lado, fica fácil de entender."
+  },
+  {
+   "texto": "Agora, o que os dois têm em comum?"
+  },
+  {
+   "texto": "Os dois pedem descoloração."
+  },
+  {
+   "texto": "E o processo leva bem mais tempo que um corte comum."
+  },
+  {
+   "texto": "Então não vai com pressa, achando que é coisa rapidinha."
+  },
+  {
+   "texto": "E tem mais um detalhe que pega muita gente."
+  },
+  {
+   "texto": "O cabelo cresce, e a raiz aparece na cor natural."
+  },
+  {
+   "texto": "Aí é preciso voltar pra retocar."
+  },
+  {
+   "texto": "Se você fez luzes, são as mechas que ganham raiz natural."
+  },
+  {
+   "texto": "Se foi platinado, a raiz aparece na cabeça toda."
+  },
+  {
+   "texto": "Por isso, antes de decidir, pense se você vai querer voltar."
+  },
+  {
+   "texto": "Ou seja, clarear é um compromisso que continua depois."
+  },
+  {
+   "texto": "Serviço longo ocupa a cadeira por um bom tempo."
+  },
+  {
+   "texto": "Se o cliente esquece, o buraco na agenda é grande."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+  },
+  {
+   "texto": "A mensagem já vem pronta, com o horário do cliente."
+  },
+  {
+   "texto": "Você toca em Lembrar e aperta enviar no WhatsApp. Um toque."
+  },
+  {
+   "texto": "E quem já foi avisado fica marcado, sem confusão."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Serviço longo, cliente lembrado.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você é do time platinado ou do time luzes? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "platinado",
+  "luzes",
+  "mechas",
+  "descoloração",
+  "raiz",
+  "lembrete"
+ ],
+ "ponte": "21",
+ "fio": "23",
+ "cenas": [
+  {
+   "de": "1",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "1",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "2",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "2:outro",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "3",
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "3:diferença",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "4",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "4:inteiro",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "5",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "5:claro",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "6",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "6:luzes",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "7",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "7:mechas",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "8",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "8:natural",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "9",
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "Platinado",
+    "itens": [
+     "Cabelo inteiro",
+     "Bem claro"
+    ]
+   },
+   "direita": {
+    "titulo": "Luzes",
+    "itens": [
+     "Só mechas",
+     "Resto natural"
+    ]
+   },
+   "revela": [
+    "9",
+    "9:lado",
+    "9:fica",
+    "9:fácil"
+   ]
+  },
+  {
+   "de": "10",
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "10:comum",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "11",
+   "tipo": "texto",
+   "linhas": [
+    "Os dois:",
+    "descoloração."
+   ],
+   "destaque": [
+    "descoloração."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "12",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "12:tempo",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "13",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "13:pressa",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "14",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "14:detalhe",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "15",
+   "tipo": "passos",
+   "titulo": "Depois do serviço",
+   "passos": [
+    {
+     "em": "15",
+     "texto": "O cabelo cresce"
+    },
+    {
+     "em": "15:raiz",
+     "texto": "A raiz aparece"
+    },
+    {
+     "em": "16:voltar",
+     "texto": "É hora de retocar"
+    }
+   ]
+  },
+  {
+   "de": "17",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "17:mechas",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "18",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "18:toda",
+     "boca": "aberta",
+     "olhar": "cima",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "de": "19",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "19:voltar",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "20",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "20:compromisso",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "21",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "21:cadeira",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "22",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "22:buraco",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "23",
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:lista",
+      "tipo": "lembretes",
+      "quantidade": 3
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "23:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "24:lista",
+     "texto": "Lembretes de amanhã, às 18h"
+    },
+    {
+     "em": "25:pronta",
+     "texto": "Mensagem pronta, você só envia"
+    }
+   ]
+  },
+  {
+   "de": "26",
+   "tipo": "app",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "26:Lembrar",
+      "enviar": "26:enviar"
+     }
+    ]
+   }
+  },
+  {
+   "de": "28",
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "28",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "30",
+   "tipo": "final"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "28:manda",
+   "ate": "29:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "29:monta",
+   "ate": "29:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

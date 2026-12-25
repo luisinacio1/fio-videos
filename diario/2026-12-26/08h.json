@@ -1,0 +1,442 @@
+{
+ "id": "2026-12-26-08h-barba-mais-longa-langseth",
+ "tipo": "curiosidade",
+ "tema": "barba-mais-longa-langseth",
+ "titulo": "O homem da barba de 5,33 metros",
+ "legenda": "Barba de 5 metros? Existiu. 💈\n\nHans Langseth nasceu na Noruega em 1846 e foi para os Estados Unidos em 1867. Começou a deixar a barba aos 19 anos e nunca mais se barbeou. Quando morreu, ela media 5,33 metros, o recorde de barba mais longa do mundo. Em 1967, a barba foi doada ao Instituto Smithsonian.\n\nFonte: verbete \"Hans Langseth\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê deixaria a barba crescer até onde?",
+ "falas": [
+  {
+   "texto": "Barba de cinco metros? Existiu, e está num museu."
+  },
+  {
+   "texto": "O dono dela se chamava Hans Langseth."
+  },
+  {
+   "texto": "Ele nasceu na Noruega, em julho de mil oitocentos e quarenta e seis."
+  },
+  {
+   "texto": "Mais tarde, se mudou para os Estados Unidos."
+  },
+  {
+   "texto": "Lá em Minnesota, ele trabalhou como fazendeiro."
+  },
+  {
+   "texto": "Aos dezenove anos, resolveu deixar a barba crescer."
+  },
+  {
+   "texto": "E aí vem a parte que ninguém espera."
+  },
+  {
+   "texto": "Ele nunca mais se barbeou. Nunca, até morrer."
+  },
+  {
+   "texto": "Já mais velho, viajou pelo país mostrando a barba."
+  },
+  {
+   "texto": "Ela virou atração num espetáculo de curiosidades."
+  },
+  {
+   "texto": "Quando ele morreu, veio a medida final."
+  },
+  {
+   "texto": "Cinco metros e trinta e três centímetros de barba."
+  },
+  {
+   "texto": "Era o recorde de barba mais longa do mundo."
+  },
+  {
+   "texto": "E a história não acabou aí, não."
+  },
+  {
+   "texto": "Em mil novecentos e sessenta e sete, a barba foi doada."
+  },
+  {
+   "texto": "Foi parar no Instituto Smithsonian, um museu famoso dos Estados Unidos."
+  },
+  {
+   "texto": "Começou aos dezenove anos e só parou com a morte dele."
+  },
+  {
+   "texto": "Imagina o cuidado pra não tropeçar nela."
+  },
+  {
+   "texto": "Ou seja, uma barba que começou na juventude virou peça de museu."
+  },
+  {
+   "texto": "A barba do Hans nunca viu navalha. A do seu cliente vê sempre."
+  },
+  {
+   "texto": "E ele precisa lembrar de voltar, senão a cadeira fica vazia."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+  },
+  {
+   "texto": "A mensagem já vem pronta, sem você digitar nada."
+  },
+  {
+   "texto": "Você toca em Lembrar e aperta enviar no WhatsApp. Um toque."
+  },
+  {
+   "texto": "E quem já foi avisado fica marcado na lista."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. A volta lembrada, em um toque.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você deixaria a barba crescer até onde? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "barba",
+  "Noruega",
+  "fazendeiro",
+  "recorde",
+  "museu",
+  "lembrete"
+ ],
+ "ponte": "20",
+ "fio": "22",
+ "cenas": [
+  {
+   "de": "1",
+   "tipo": "sala",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "1",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "de": "2",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "2:chamava",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "3",
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "3",
+     "ano": "1846",
+     "texto": "Nasce na Noruega"
+    },
+    {
+     "em": "4:Estados",
+     "ano": "1867",
+     "texto": "Vai para os Estados Unidos"
+    }
+   ]
+  },
+  {
+   "de": "5",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "5:fazendeiro",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "ano": "1867",
+   "cliente": "matheus"
+  },
+  {
+   "de": "6",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "6:barba",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "7",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "7:espera",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "8",
+   "tipo": "texto",
+   "linhas": [
+    "Nunca mais",
+    "se barbeou."
+   ],
+   "destaque": [
+    "Nunca"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "9",
+   "tipo": "sala",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "9:barba",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "10",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "10:atração",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "ano": "sempre",
+   "cliente": "ze"
+  },
+  {
+   "de": "11",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "11:medida",
+     "boca": "neutra",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "12",
+   "tipo": "texto",
+   "linhas": [
+    "de barba"
+   ],
+   "destaque": [
+    "barba"
+   ],
+   "fundo": "escuro",
+   "numero": {
+    "de": 0,
+    "ate": 533,
+    "sufixo": " cm",
+    "em": "12"
+   }
+  },
+  {
+   "de": "13",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "13:recorde",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "de": "14",
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "14:história",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "15",
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "Em vida",
+    "itens": [
+     "Atração no palco",
+     "Viajou o país"
+    ]
+   },
+   "direita": {
+    "titulo": "Depois",
+    "itens": [
+     "Doada ao museu",
+     "Smithsonian"
+    ]
+   },
+   "revela": [
+    "15",
+    "15:barba",
+    "16:foi",
+    "16:Smithsonian"
+   ]
+  },
+  {
+   "de": "17",
+   "tipo": "texto",
+   "linhas": [
+    "Dos 19 anos",
+    "até o fim."
+   ],
+   "destaque": [
+    "fim."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "de": "18",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "18:tropeçar",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "de": "19",
+   "tipo": "sala",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "19:museu",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "de": "20",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "20:cliente",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "21",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "21:vazia",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "22",
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agenda"
+   },
+   "frases": [
+    {
+     "em": "22:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "23:lista",
+     "texto": "Lista de quem lembrar, às 18h"
+    },
+    {
+     "em": "24:pronta",
+     "texto": "Mensagem pronta, você só envia"
+    }
+   ]
+  },
+  {
+   "de": "25",
+   "tipo": "app",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "25:Lembrar",
+      "enviar": "25:enviar"
+     }
+    ]
+   }
+  },
+  {
+   "de": "27",
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "27",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "29",
+   "tipo": "final"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "27:manda",
+   "ate": "28:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "28:monta",
+   "ate": "28:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

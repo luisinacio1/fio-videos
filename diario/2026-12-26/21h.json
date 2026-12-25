@@ -1,0 +1,455 @@
+{
+ "id": "2026-12-26-21h-pedir-para-ensinar-a-arrumar",
+ "tipo": "dica",
+ "tema": "pedir-para-ensinar-a-arrumar",
+ "titulo": "Peça ao barbeiro para ensinar a arrumar em casa",
+ "legenda": "Saiu bonito, mas em casa não sai igual? ✂️\n\n1. Antes de sair da cadeira, peça pro barbeiro mostrar como arrumou.\n2. Pergunte quanto produto usar, em que sentido secar e se é pente ou mão.\n3. Repita o gesto no espelho da barbearia, com o barbeiro olhando.\n4. Esqueceu? Pergunte na próxima ida.\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual parte do corte você nunca acerta em casa?",
+ "falas": [
+  {
+   "texto": "Em casa o corte não fica igual?"
+  },
+  {
+   "texto": "Na barbearia, saiu lindo. No outro dia, já era."
+  },
+  {
+   "texto": "Calma, que o segredo está antes de levantar."
+  },
+  {
+   "texto": "Antes de sair da cadeira, peça uma coisa."
+  },
+  {
+   "texto": "Pede pro barbeiro mostrar como ele arrumou."
+  },
+  {
+   "texto": "E aí vêm três perguntas que valem ouro."
+  },
+  {
+   "texto": "Primeira: quanto de produto eu uso?"
+  },
+  {
+   "texto": "Segunda: em que sentido eu devo secar?"
+  },
+  {
+   "texto": "Terceira: uso o pente ou só a mão?"
+  },
+  {
+   "texto": "Com essas respostas, você não precisa adivinhar em casa."
+  },
+  {
+   "texto": "Parece detalhe, mas muda o resultado no espelho."
+  },
+  {
+   "texto": "Depois vem o passo que quase ninguém faz."
+  },
+  {
+   "texto": "Repita o gesto ali mesmo, na frente do espelho."
+  },
+  {
+   "texto": "Com o barbeiro olhando, pra corrigir na hora."
+  },
+  {
+   "texto": "Assim, sua mão já sai de lá treinada."
+  },
+  {
+   "texto": "Se errar, ele mostra de novo, ali na hora."
+  },
+  {
+   "texto": "Em casa, é só repetir o mesmo caminho."
+  },
+  {
+   "texto": "Esqueceu alguma coisa? Pergunta na próxima ida."
+  },
+  {
+   "texto": "Pode perguntar sem vergonha, que barbeiro gosta."
+  },
+  {
+   "texto": "Ninguém nasce sabendo arrumar o próprio cabelo."
+  },
+  {
+   "texto": "Ele fica feliz de ver o cliente se cuidando."
+  },
+  {
+   "texto": "Quem aprende a cuidar do corte volta na hora certa."
+  },
+  {
+   "texto": "Só que, na correria, muita gente esquece de aparecer."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+  },
+  {
+   "texto": "A mensagem já vem pronta, sem você digitar nada."
+  },
+  {
+   "texto": "Você toca em Lembrar e aperta enviar no WhatsApp. Um toque."
+  },
+  {
+   "texto": "E quem já foi avisado fica marcado na lista."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Corte em dia, cliente de volta.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Qual parte do corte você nunca acerta em casa? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "produto",
+  "secar",
+  "pente",
+  "espelho",
+  "repita",
+  "lembrete"
+ ],
+ "ponte": "22",
+ "fio": "24",
+ "cenas": [
+  {
+   "de": "1",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "1",
+     "boca": "torta",
+     "olhar": "celular",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "de": "2",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "2:lindo",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "3",
+   "tipo": "texto",
+   "linhas": [
+    "O segredo",
+    "é pedir."
+   ],
+   "destaque": [
+    "pedir."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "de": "4",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "4:peça",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "5",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "5:mostrar",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "6",
+   "tipo": "texto",
+   "linhas": [
+    "Três",
+    "perguntas."
+   ],
+   "destaque": [
+    "Três"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "7",
+   "tipo": "passos",
+   "titulo": "Pergunte",
+   "passos": [
+    {
+     "em": "7",
+     "texto": "Quanto produto usar"
+    },
+    {
+     "em": "8:secar",
+     "texto": "Em que sentido secar"
+    },
+    {
+     "em": "9:pente",
+     "texto": "Pente ou só a mão"
+    }
+   ]
+  },
+  {
+   "de": "10",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "10:adivinhar",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "11",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "11:detalhe",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "12",
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "12:passo",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "13",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "13:Repita",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "14",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "14:corrigir",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "15",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "15:treinada",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "16",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "16:errar",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "17",
+   "tipo": "texto",
+   "linhas": [
+    "Repete",
+    "em casa."
+   ],
+   "destaque": [
+    "Repete"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "de": "18",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "18:próxima",
+     "boca": "neutra",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "19",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "19:gosta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "20",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "20:nasce",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "21",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "21:cliente",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "22",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "22:volta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "23",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "23:esquece",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "24",
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agenda"
+   },
+   "frases": [
+    {
+     "em": "24:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "25:lista",
+     "texto": "Lista de quem lembrar, às 18h"
+    },
+    {
+     "em": "26:pronta",
+     "texto": "Mensagem pronta, você só envia"
+    }
+   ]
+  },
+  {
+   "de": "27",
+   "tipo": "app",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "27:Lembrar",
+      "enviar": "27:enviar"
+     }
+    ]
+   }
+  },
+  {
+   "de": "29",
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "29",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "31",
+   "tipo": "final"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "29:manda",
+   "ate": "30:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "30:monta",
+   "ate": "30:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

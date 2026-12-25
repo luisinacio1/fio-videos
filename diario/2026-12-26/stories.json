@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Agenda 24h",
+      "quadros": [
+        { "tipo": "dor", "titulo": "23h, você no sofá e o cliente no Zap: tem horário amanhã?", "destaque": "tem horário amanhã?", "personagem": "juninho", "boca": "torta" },
+        { "tipo": "prova", "titulo": "Pelo link, o cliente marca e você recebe o aviso no celular.", "destaque": "recebe o aviso", "tela": { "nome": "aviso", "aviso": { "tipo": "novo", "nome": "Davi Rocha", "servico": "Corte masculino", "quando": "ter 03/11 às 11:00" }, "hora": "23:00", "data": "segunda-feira, 2 de novembro" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Seu descanso é seu. Deixe o link receber a marcação.", "destaque": "o link receber" }
+      ]
+    }
+  ]
+}

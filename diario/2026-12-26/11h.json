@@ -1,0 +1,431 @@
+{
+ "id": "2026-12-26-11h-nihongami-penteados-das-gueixas",
+ "tipo": "atracao-2d",
+ "tema": "nihongami-penteados-das-gueixas",
+ "titulo": "Nihongami: os penteados que contavam quem você era",
+ "legenda": "No Japão antigo, o penteado dizia muito sobre você. 💈\n\nNihongami quer dizer cabelo japonês e é o nome de vários penteados tradicionais. Os estilos variavam com o gênero, a idade, a profissão e a posição social. As maiko usam o próprio cabelo; as gueixas passaram a usar perucas (katsura) depois da Segunda Guerra. Os penteados costumavam ser refeitos toda semana, e alguns exigiam um travesseiro alto, o takamakura.\n\nFonte: verbete \"Nihongami\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual penteado diria quem você é?",
+ "falas": [
+  {
+   "texto": "Esse penteado contava quem você era."
+  },
+  {
+   "texto": "No Japão, ele tem um nome: nihongami."
+  },
+  {
+   "texto": "Quer dizer, simplesmente, cabelo japonês."
+  },
+  {
+   "texto": "E não é um penteado só. São vários, todos tradicionais."
+  },
+  {
+   "texto": "O estilo mudava conforme quem estava usando."
+  },
+  {
+   "texto": "Gênero, idade, profissão e posição social: tudo aparecia na cabeça."
+  },
+  {
+   "texto": "Era como um crachá, só que feito de cabelo."
+  },
+  {
+   "texto": "E sabe quantos estilos ainda se conhecem?"
+  },
+  {
+   "texto": "Até cento e quinze. Isso mesmo."
+  },
+  {
+   "texto": "Agora olha a diferença entre as maiko e as gueixas."
+  },
+  {
+   "texto": "A maiko, a aprendiz, usa o próprio cabelo."
+  },
+  {
+   "texto": "E costuma passar por cerca de cinco penteados no aprendizado."
+  },
+  {
+   "texto": "Já as gueixas usam perucas, chamadas katsura, desde depois da Segunda Guerra."
+  },
+  {
+   "texto": "Mas manter isso dava trabalho."
+  },
+  {
+   "texto": "O penteado costumava ser refeito toda semana."
+  },
+  {
+   "texto": "Alguns ainda pediam um travesseiro alto pra dormir: o takamakura."
+  },
+  {
+   "texto": "Ou seja, o cuidado com o cabelo tinha dia certo pra acontecer."
+  },
+  {
+   "texto": "Cliente de toda semana também precisa de um horário certo."
+  },
+  {
+   "texto": "Só que a pergunta 'tem horário?' chega no meio do corte."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Pelo seu link, o cliente vê só os horários livres."
+  },
+  {
+   "texto": "Ele escolhe, confirma e pronto, sem baixar aplicativo nem criar conta."
+  },
+  {
+   "texto": "Olha como é: escolhe o serviço, o dia e o horário, e confirma."
+  },
+  {
+   "texto": "Depois, o horário dele já aparece na sua agenda."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Cada semana com hora marcada.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Qual penteado diria quem você é? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "Nihongami",
+  "profissão",
+  "maiko",
+  "perucas",
+  "semana",
+  "horário"
+ ],
+ "ponte": "18",
+ "fio": "20",
+ "cenas": [
+  {
+   "de": "1",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "1",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "ano": "sempre",
+   "cliente": "bia"
+  },
+  {
+   "de": "2",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "2:nome",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "ano": "sempre",
+   "cliente": "davi"
+  },
+  {
+   "de": "3",
+   "tipo": "sala",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "3:cabelo",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "4",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "4:vários",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "5",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "5:usando",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "ano": "sempre",
+   "cliente": "bia"
+  },
+  {
+   "de": "6",
+   "tipo": "passos",
+   "titulo": "O cabelo mostrava",
+   "passos": [
+    {
+     "em": "6",
+     "texto": "O gênero"
+    },
+    {
+     "em": "6:idade",
+     "texto": "A idade"
+    },
+    {
+     "em": "6:profissão",
+     "texto": "A profissão"
+    },
+    {
+     "em": "6:posição",
+     "texto": "A posição social"
+    }
+   ]
+  },
+  {
+   "de": "7",
+   "tipo": "texto",
+   "linhas": [
+    "Um crachá",
+    "de cabelo."
+   ],
+   "destaque": [
+    "crachá"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "8",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "8:estilos",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "de": "9",
+   "tipo": "texto",
+   "linhas": [
+    "estilos"
+   ],
+   "destaque": [
+    "estilos"
+   ],
+   "fundo": "escuro",
+   "numero": {
+    "de": 0,
+    "ate": 115,
+    "em": "9"
+   }
+  },
+  {
+   "de": "10",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "10:maiko",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "ano": "sempre",
+   "cliente": "bia"
+  },
+  {
+   "de": "11",
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "Maiko",
+    "itens": [
+     "Aprendiz",
+     "Cabelo próprio"
+    ]
+   },
+   "direita": {
+    "titulo": "Gueixa",
+    "itens": [
+     "Peruca katsura",
+     "Desde o pós-guerra"
+    ]
+   },
+   "revela": [
+    "11",
+    "11:próprio",
+    "13:perucas",
+    "13:Guerra"
+   ]
+  },
+  {
+   "de": "14",
+   "tipo": "sala",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "14:trabalho",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "15",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "15:semana",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ],
+   "ano": "sempre",
+   "cliente": "bia"
+  },
+  {
+   "de": "16",
+   "tipo": "sala",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "16:travesseiro",
+     "boca": "aberta",
+     "olhar": "cima",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "de": "17",
+   "tipo": "texto",
+   "linhas": [
+    "Toda semana,",
+    "de novo."
+   ],
+   "destaque": [
+    "semana,"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "de": "18",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "18:certo",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "19",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "19:horário",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "19:pergunta",
+     "de": "Diego",
+     "texto": "Tem horário essa semana?"
+    }
+   ],
+   "olhaCelular": "19:meio",
+   "cliente": "davi"
+  },
+  {
+   "de": "20",
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agenda"
+   },
+   "frases": [
+    {
+     "em": "20:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "21:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "22:confirma",
+     "texto": "Sem baixar app e sem criar conta"
+    }
+   ]
+  },
+  {
+   "de": "23",
+   "tipo": "app",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "20:10",
+    "toques": {
+     "servico": "23:serviço",
+     "dia": "23:dia",
+     "horario": "23:horário",
+     "nome": "23:confirma",
+     "confirmar": "23:fim"
+    }
+   }
+  },
+  {
+   "de": "25",
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "25",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "27",
+   "tipo": "final"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

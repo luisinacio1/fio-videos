@@ -1,0 +1,435 @@
+{
+ "id": "2026-12-26-16h-mecha-da-crianca-no-egito",
+ "tipo": "curiosidade",
+ "tema": "mecha-da-crianca-no-egito",
+ "titulo": "No Egito antigo, o cabelo dizia quem era criança",
+ "legenda": "No Egito antigo, o penteado mostrava quem era criança. 💈\n\nA mecha lateral identificava a criança, fosse comum, divina ou filha de faraó. Nas imagens, os filhos reais aparecem com a cabeça toda raspada, menos a mecha. Ela era atributo divino pelo menos desde o Reino Antigo, e o jovem Hórus a usava como herdeiro de Osíris.\n\nFonte: verbete \"Sidelock of youth\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQue penteado marcou a sua infância?",
+ "falas": [
+  {
+   "texto": "No Egito antigo, o cabelo mostrava a idade."
+  },
+  {
+   "texto": "Bastava olhar pra um lado da cabeça."
+  },
+  {
+   "texto": "Se tinha uma mecha ali, era uma criança."
+  },
+  {
+   "texto": "Essa mecha lateral era como um sinal da infância."
+  },
+  {
+   "texto": "E não era coisa só de um tipo de gente."
+  },
+  {
+   "texto": "Crianças comuns usavam. Crianças divinas também."
+  },
+  {
+   "texto": "E até os filhos dos faraós entravam nessa."
+  },
+  {
+   "texto": "Nas imagens, os filhos reais aparecem de um jeito curioso."
+  },
+  {
+   "texto": "A cabeça toda raspada, menos a mecha."
+  },
+  {
+   "texto": "Imagina chegar assim na barbearia hoje."
+  },
+  {
+   "texto": "Essa mecha também tinha um lado sagrado."
+  },
+  {
+   "texto": "Ela era um atributo dos deuses há muito tempo."
+  },
+  {
+   "texto": "Pelo menos desde o período chamado de Reino Antigo."
+  },
+  {
+   "texto": "O jovem Hórus, por exemplo, usava a mecha."
+  },
+  {
+   "texto": "Ela mostrava que ele era o herdeiro do pai, Osíris."
+  },
+  {
+   "texto": "Então um pedacinho de cabelo contava uma história inteira."
+  },
+  {
+   "texto": "Um jeito de cortar que dizia: essa pessoa ainda está crescendo."
+  },
+  {
+   "texto": "E olha que o resto da cabeça podia não ter um fio."
+  },
+  {
+   "texto": "Quem olhava já sabia: ali tem uma criança."
+  },
+  {
+   "texto": "Hoje, quem leva o filho ao barbeiro quer outro sinal."
+  },
+  {
+   "texto": "Quer um horário tranquilo, sem esquecer e sem ficar esperando."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Pelo link, os pais escolhem entre os horários livres."
+  },
+  {
+   "texto": "E se ativarem, recebem um aviso algumas horas antes."
+  },
+  {
+   "texto": "Pra você, na véspera, chega a lista de quem lembrar."
+  },
+  {
+   "texto": "É só tocar em Lembrar e apertar enviar no WhatsApp."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Hora marcada, família tranquila.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Que penteado marcou a sua infância? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "Egito",
+  "mecha",
+  "criança",
+  "faraós",
+  "Hórus",
+  "horário"
+ ],
+ "ponte": "20",
+ "fio": "22",
+ "cenas": [
+  {
+   "de": "1",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "1",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "ano": "sempre",
+   "cliente": "davi"
+  },
+  {
+   "de": "2",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "2:lado",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "3",
+   "tipo": "texto",
+   "linhas": [
+    "A mecha",
+    "lateral."
+   ],
+   "destaque": [
+    "mecha"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "de": "4",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "4:sinal",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "ano": "sempre",
+   "cliente": "davi"
+  },
+  {
+   "de": "5",
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "5:gente",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "6",
+   "tipo": "passos",
+   "titulo": "Quem usava a mecha",
+   "passos": [
+    {
+     "em": "6",
+     "texto": "Crianças comuns"
+    },
+    {
+     "em": "6:divinas",
+     "texto": "Crianças divinas"
+    },
+    {
+     "em": "7:faraós",
+     "texto": "Filhos dos faraós"
+    }
+   ]
+  },
+  {
+   "de": "8",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "8:curioso",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "de": "9",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "9:mecha",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "de": "10",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "10:hoje",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "11",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "11:sagrado",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ],
+   "ano": "sempre",
+   "cliente": "ze"
+  },
+  {
+   "de": "12",
+   "tipo": "sala",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "12:deuses",
+     "boca": "neutra",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "13",
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "13",
+     "ano": "Reino Antigo",
+     "texto": "A mecha já era divina"
+    },
+    {
+     "em": "14:Hórus",
+     "ano": "Mito",
+     "texto": "Hórus usa a mecha"
+    }
+   ]
+  },
+  {
+   "de": "15",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "15:herdeiro",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "ano": "sempre",
+   "cliente": "davi"
+  },
+  {
+   "de": "16",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "16:história",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "17",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "17:crescendo",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "18",
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "18:resto",
+     "boca": "aberta",
+     "olhar": "cima",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "de": "19",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "19:criança",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "20",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "20:sinal",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "21",
+   "tipo": "sala",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "21:horário",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "22",
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agenda"
+   },
+   "frases": [
+    {
+     "em": "22:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "23:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "24:aviso",
+     "texto": "Aviso no dia, se o cliente ativar"
+    }
+   ]
+  },
+  {
+   "de": "25",
+   "tipo": "app",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "26:Lembrar",
+      "enviar": "26:enviar"
+     }
+    ]
+   }
+  },
+  {
+   "de": "27",
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "27",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "29",
+   "tipo": "final"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "27:manda",
+   "ate": "28:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "28:monta",
+   "ate": "28:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

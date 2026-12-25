@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-26-carrossel-google-perfil-gratis-qr-code",
+  "tema": "google-perfil-gratis-qr-code",
+  "rotulo": "Google",
+  "legenda": "Tem gente procurando barbearia perto da sua agora, e o cadastro no Google é gratuito.\n\nCrie o perfil, confira endereço e horário, deixe um QR Code de avaliação no espelho e coloque o link da sua agenda.\n\nFonte: blog da Cielo, sobre como atrair clientes para barbearia.\n\nLink na bio pra testar 7 dias grátis.\n\nSua barbearia já aparece na busca do Google?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Seu perfil no Google é de graça", "curiosidade": "Sua barbearia já aparece lá?", "ilustracao": { "personagem": "rafa" } },
+    { "tipo": "texto", "titulo": "O primeiro passo não custa nada", "paragrafos": ["Comece criando o cadastro da empresa no Google Meu Negócio, que é gratuito.", "Ele faz a barbearia aparecer nas buscas por barbearias da região."], "puxada": "E o que isso muda na sua cadeira?", "fonte": "Blog da Cielo" },
+    { "tipo": "texto", "titulo": "Quem procura precisa achar certo", "paragrafos": ["Imagine alguém que viu sua barbearia na busca e resolveu ir até lá.", "Com horário e endereço certos, essa pessoa não encontra a porta fechada."], "puxada": "O que arrumar, então?" },
+    { "tipo": "lista", "titulo": "Seu perfil em 4 passos", "itens": [
+      { "termo": "Perfil", "texto": "crie no Google, é grátis." },
+      { "termo": "Dados", "texto": "confira endereço e horário." },
+      { "termo": "Espelho", "texto": "deixe um QR Code de avaliação." },
+      { "termo": "Agenda", "texto": "coloque o link dela no perfil." }
+    ], "puxada": "Salve pra fazer hoje." },
+    { "tipo": "texto", "titulo": "O truque do QR Code", "paragrafos": ["Peça avaliação aos clientes no seu perfil do Google.", "O QR Code leva direto à página de avaliações. O cliente aponta a câmera e escreve."], "puxada": "E quem achou você, como marca?", "fonte": "Blog da Cielo" },
+    { "tipo": "tela", "tela": { "nome": "link" }, "frase": "Com o link do Fio no perfil, quem te achou escolhe um horário livre." },
+    { "tipo": "fecho", "frase": "Ser achado é o começo. Com o Fio, o cliente já marca sem baixar app." }
+  ]
+}

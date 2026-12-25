@@ -1,0 +1,434 @@
+{
+ "id": "2026-12-26-18h-barbearia-que-quase-sumiu-e-voltou",
+ "tipo": "atracao-2d",
+ "tema": "barbearia-que-quase-sumiu-e-voltou",
+ "titulo": "A barbearia que quase sumiu e voltou",
+ "legenda": "A barbearia quase sumiu. E voltou com força. 💈\n\nAntes da chegada dos europeus, os indígenas brasileiros não precisavam fazer a barba. A profissão de barbeiro foi trazida pelos padres jesuítas e, com o tempo, passou a ser delegada a pessoas negras escravizadas. Na Segunda Guerra, equipamentos facilitaram o cuidado em casa e o público diminuiu. Depois vieram o revivalismo da era de Elvis Presley e, no século 21, novos empreendedores.\n\nFonte: verbete \"Barbearia\" (Wikipédia).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual é a barbearia mais antiga que você conhece?",
+ "falas": [
+  {
+   "texto": "A barbearia quase sumiu. E voltou."
+  },
+  {
+   "texto": "Pra entender, a gente volta pra antes do século dezesseis."
+  },
+  {
+   "texto": "Os indígenas daqui não precisavam fazer a barba."
+  },
+  {
+   "texto": "Entre os tupis, um viajante contou que raspavam o alto da cabeça."
+  },
+  {
+   "texto": "Usavam pedras afiadas. O viajante era Hans Staden."
+  },
+  {
+   "texto": "A profissão de barbeiro chegou depois, com os padres jesuítas."
+  },
+  {
+   "texto": "Com o tempo, o ofício passou para homens negros escravizados."
+  },
+  {
+   "texto": "Eles atendiam os seus senhores e também outros homens."
+  },
+  {
+   "texto": "Muito tempo depois, veio a Segunda Guerra Mundial."
+  },
+  {
+   "texto": "Surgiram aparelhos que facilitaram o cuidado em casa."
+  },
+  {
+   "texto": "E o público das barbearias diminuiu."
+  },
+  {
+   "texto": "Cadeira parada, barbeiro esperando."
+  },
+  {
+   "texto": "Aí veio a era do rock, com Elvis Presley."
+  },
+  {
+   "texto": "O visual dele ajudou a trazer a moda de volta."
+  },
+  {
+   "texto": "Mas a virada forte veio no século vinte e um."
+  },
+  {
+   "texto": "Novos empreendedores apostaram nas barbearias."
+  },
+  {
+   "texto": "E elas voltaram com força. Estão aí até hoje."
+  },
+  {
+   "texto": "A barbearia voltou, e o cliente de hoje chega com uma pergunta."
+  },
+  {
+   "texto": "Tem horário? E ela aparece no meio do corte."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "No seu link, o cliente escolhe o serviço e o dia."
+  },
+  {
+   "texto": "Vê só os horários livres, coloca o nome e confirma."
+  },
+  {
+   "texto": "O aviso chega no seu celular, sem você largar a tesoura."
+  },
+  {
+   "texto": "E o cliente não precisa baixar aplicativo."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Do link direto pra sua agenda.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Qual é a barbearia mais antiga que você conhece? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "jesuítas",
+  "barbeiro",
+  "guerra",
+  "Elvis",
+  "voltaram",
+  "horário"
+ ],
+ "ponte": "18",
+ "fio": "20",
+ "cenas": [
+  {
+   "de": "1",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "1",
+     "boca": "torta",
+     "olhar": "lado",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "de": "2",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "2:antes",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ],
+   "ano": "sempre",
+   "cliente": "ze"
+  },
+  {
+   "de": "3",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "3:barba",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "4",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "4:raspavam",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ],
+   "ano": "sempre",
+   "cliente": "davi"
+  },
+  {
+   "de": "5",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "5:pedras",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "de": "6",
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "6",
+     "ano": "Século 16",
+     "texto": "Chegam os europeus"
+    },
+    {
+     "em": "6:jesuítas",
+     "ano": "Depois",
+     "texto": "Jesuítas trazem o ofício"
+    },
+    {
+     "em": "7:ofício",
+     "ano": "Com o tempo",
+     "texto": "Ofício passa a escravizados"
+    }
+   ]
+  },
+  {
+   "de": "8",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "ze",
+   "reacoes": [
+    {
+     "em": "8:atendiam",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ],
+   "ano": "sempre",
+   "cliente": "carlos"
+  },
+  {
+   "de": "9",
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "9:Guerra",
+     "boca": "aberta",
+     "olhar": "cima",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "de": "10",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "10:casa",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "11",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "11:diminuiu",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "12",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "12:esperando",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "13",
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "Na guerra",
+    "itens": [
+     "Cuidado em casa",
+     "Menos público"
+    ]
+   },
+   "direita": {
+    "titulo": "Com o rock",
+    "itens": [
+     "Elvis Presley",
+     "Moda revive"
+    ]
+   },
+   "revela": [
+    "13",
+    "13:rock",
+    "14",
+    "14:ajudou"
+   ]
+  },
+  {
+   "de": "15",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "15:virada",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "de": "16",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "16:apostaram",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "17",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "17:voltaram",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "18",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "18:pergunta",
+     "boca": "neutra",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "19",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "19:horário",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "19:horário",
+     "de": "Lucas",
+     "texto": "Tem horário hoje?"
+    }
+   ],
+   "olhaCelular": "19:meio",
+   "cliente": "davi"
+  },
+  {
+   "de": "20",
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Lucas Alves",
+    "hora": "15:20",
+    "toques": {
+     "servico": "21:serviço",
+     "dia": "21:dia",
+     "horario": "22:livres",
+     "confirmar": "22:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "20:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "21:link",
+     "texto": "Cliente marca pelo seu link"
+    },
+    {
+     "em": "22:livres",
+     "texto": "Só os horários livres aparecem"
+    }
+   ]
+  },
+  {
+   "de": "23",
+   "tipo": "app",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "15:21",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "23:aviso",
+      "tipo": "novo",
+      "nome": "Lucas Alves",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 15:00"
+     }
+    ]
+   }
+  },
+  {
+   "de": "25",
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "25",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "27",
+   "tipo": "final"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

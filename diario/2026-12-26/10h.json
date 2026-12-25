@@ -1,0 +1,459 @@
+{
+ "id": "2026-12-26-10h-mudou-de-ideia-avise-no-comeco",
+ "tipo": "dica",
+ "tema": "mudou-de-ideia-avise-no-comeco",
+ "titulo": "Mudou de ideia sobre o corte? Avise no começo",
+ "legenda": "Mudou de ideia sobre o corte? Fale antes. ✂️\n\n1. Bateu dúvida? Avise antes de o barbeiro começar: o que ainda não foi cortado se resolve.\n2. Mudar no meio pode obrigar o barbeiro a refazer o que já estava pronto.\n3. Depois de cortado, só dá para encurtar. Para voltar a ser comprido, só com tempo.\n4. Peça uma opinião: o barbeiro vê o seu cabelo e diz se a mudança combina.\n\nSalva pra lembrar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já mudou de ideia no meio de um corte?",
+ "falas": [
+  {
+   "texto": "Mudou de ideia sobre o corte? Fale antes."
+  },
+  {
+   "texto": "Sabe aquela dúvida que bate quando você senta na cadeira?"
+  },
+  {
+   "texto": "Você pediu uma coisa e, de repente, já quer outra."
+  },
+  {
+   "texto": "Acontece com muita gente, e não tem problema nenhum."
+  },
+  {
+   "texto": "O problema é a hora em que você fala."
+  },
+  {
+   "texto": "Se bateu a dúvida, avise antes de o barbeiro começar."
+  },
+  {
+   "texto": "Porque o que ainda não foi cortado se resolve."
+  },
+  {
+   "texto": "Agora, mudar o pedido no meio do corte é outra história."
+  },
+  {
+   "texto": "Pode obrigar o barbeiro a refazer o que já estava pronto."
+  },
+  {
+   "texto": "E tem uma regra que ninguém consegue driblar."
+  },
+  {
+   "texto": "Depois que o cabelo foi cortado, só dá pra encurtar."
+  },
+  {
+   "texto": "Pra ele voltar a ser comprido, só com o tempo."
+  },
+  {
+   "texto": "Por isso, o melhor momento de falar é com o cabelo ainda inteiro."
+  },
+  {
+   "texto": "Aí dá pra conversar com calma e escolher sem pressa."
+  },
+  {
+   "texto": "Então aproveita quem está do seu lado."
+  },
+  {
+   "texto": "Peça uma opinião antes de decidir."
+  },
+  {
+   "texto": "O barbeiro vê o seu cabelo e diz se combina."
+  },
+  {
+   "texto": "Às vezes a ideia nova é ótima. Às vezes, é melhor esperar."
+  },
+  {
+   "texto": "Uma frase no começo evita arrependimento no espelho."
+  },
+  {
+   "texto": "Mudar de ideia atrasa o próximo cliente, se for no meio."
+  },
+  {
+   "texto": "E quando a mudança é desistir de ir? Aí o barbeiro precisa saber."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente cancela pelo link, e você recebe o aviso no celular."
+  },
+  {
+   "texto": "Ele também pode remarcar por ali, sem te ligar no meio do corte."
+  },
+  {
+   "texto": "Na sua agenda, você vê o dia inteiro e quem ainda vem."
+  },
+  {
+   "texto": "E o dia e a semana ficam num lugar só."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Mudou o plano? Você fica sabendo.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você já mudou de ideia no meio de um corte? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "dúvida",
+  "antes",
+  "refazer",
+  "encurtar",
+  "opinião",
+  "aviso"
+ ],
+ "ponte": "20",
+ "fio": "22",
+ "cenas": [
+  {
+   "de": "1",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "1",
+     "boca": "aberta",
+     "olhar": "lado",
+     "sacode": true
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "2",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2:dúvida",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "3",
+   "tipo": "texto",
+   "linhas": [
+    "Pediu uma coisa.",
+    "Quer outra?"
+   ],
+   "destaque": [
+    "outra?"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "de": "4",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "4:problema",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "5",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "5:hora",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "6",
+   "tipo": "passos",
+   "titulo": "Bateu dúvida?",
+   "passos": [
+    {
+     "em": "6",
+     "texto": "Fale antes de começar"
+    },
+    {
+     "em": "7:resolve",
+     "texto": "Ainda dá para resolver"
+    }
+   ]
+  },
+  {
+   "de": "8",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "8:meio",
+     "boca": "torta",
+     "olhar": "lado",
+     "sacode": true
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "9",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "9:refazer",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "10",
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "10:regra",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "11",
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "Antes",
+    "itens": [
+     "Dá pra mudar",
+     "Dá pra conversar"
+    ]
+   },
+   "direita": {
+    "titulo": "Depois",
+    "itens": [
+     "Só encurtar",
+     "Esperar crescer"
+    ]
+   },
+   "revela": [
+    "11",
+    "11:cabelo",
+    "11:encurtar",
+    "12:tempo"
+   ]
+  },
+  {
+   "de": "13",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "13:momento",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "14",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "14:calma",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "15",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "15:lado",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "de": "16",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "16:opinião",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "17",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "17:combina",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "18",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "18:esperar",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "de": "19",
+   "tipo": "texto",
+   "linhas": [
+    "Falou antes,",
+    "resolveu."
+   ],
+   "destaque": [
+    "antes,"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "20",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "20:atrasa",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "21",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "21:desistir",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "22",
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "09:30",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "23:aviso",
+      "tipo": "cancelado",
+      "nome": "Davi Rocha",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "22:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "23:link",
+     "texto": "Cliente cancela ou remarca pelo link"
+    },
+    {
+     "em": "23:aviso",
+     "texto": "O aviso chega no seu celular"
+    }
+   ]
+  },
+  {
+   "de": "25",
+   "tipo": "app",
+   "tela": {
+    "nome": "agenda",
+    "destaque": {
+     "nome": "Lucas Alves",
+     "em": "25:dia"
+    },
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "11:00",
+      "nome": "Lucas Alves",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "14:00",
+      "nome": "Carlos Souza",
+      "servico": "Corte + barba"
+     }
+    ]
+   }
+  },
+  {
+   "de": "27",
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "27",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "29",
+   "tipo": "final"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "27:manda",
+   "ate": "28:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "28:monta",
+   "ate": "28:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}
