@@ -1,0 +1,548 @@
+{
+ "id": "2026-12-27-10h-desbaste",
+ "tipo": "conceito",
+ "tema": "desbaste",
+ "titulo": "O que é desbastar o cabelo",
+ "legenda": "Menos volume, mesmo comprimento: isso é desbastar. ✂️\n\nDesbastar é tirar volume do cabelo sem tirar comprimento. O barbeiro faz isso com a tesoura de desbaste, que tem dentes, ou com a navalha. O cabelo fica mais leve e assenta melhor, mas desbaste demais pode deixar o corte sem forma.\n\nSalva pra pedir certo no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nSeu cabelo é daqueles que armam?",
+ "falas": [
+  {
+   "texto": "Menos volume, mesmo comprimento. Como pode?"
+  },
+  {
+   "texto": "Isso tem nome: desbaste."
+  },
+  {
+   "texto": "E muita gente pede sem saber explicar."
+  },
+  {
+   "texto": "Chega na cadeira e fala: tá muito cheio."
+  },
+  {
+   "texto": "Mas não quer ficar com o cabelo mais curto."
+  },
+  {
+   "texto": "Aí é que entra o desbaste."
+  },
+  {
+   "texto": "Desbastar é tirar volume sem tirar comprimento."
+  },
+  {
+   "texto": "O cabelo continua do mesmo tamanho, só menos cheio."
+  },
+  {
+   "texto": "E com o que o barbeiro faz isso?"
+  },
+  {
+   "texto": "Um jeito é a tesoura de desbaste."
+  },
+  {
+   "texto": "Ela é diferente, porque tem dentes."
+  },
+  {
+   "texto": "O outro jeito é usar a navalha."
+  },
+  {
+   "texto": "O resultado? O cabelo fica mais leve."
+  },
+  {
+   "texto": "E assenta melhor na cabeça."
+  },
+  {
+   "texto": "Só que tem um cuidado."
+  },
+  {
+   "texto": "Desbaste demais pode deixar o corte sem forma."
+  },
+  {
+   "texto": "Ou seja: mais nem sempre é melhor."
+  },
+  {
+   "texto": "Então diga o que incomoda: o volume ou o comprimento."
+  },
+  {
+   "texto": "Assim o barbeiro sabe o que tirar e o que deixar."
+  },
+  {
+   "texto": "Então pensa no seu cabelo agora."
+  },
+  {
+   "texto": "Ele está comprido demais ou só pesado demais?"
+  },
+  {
+   "texto": "Se o problema é o tamanho, o caminho é cortar."
+  },
+  {
+   "texto": "Se o problema é o volume, vale falar em desbaste."
+  },
+  {
+   "texto": "Parece detalhe, mas muda o pedido inteiro."
+  },
+  {
+   "texto": "E desbaste se combina antes de começar o corte."
+  },
+  {
+   "texto": "Na hora de marcar, o cliente já pode escolher o serviço."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Pelo link, ele escolhe serviço, dia e horários livres."
+  },
+  {
+   "texto": "Coloca nome e telefone e confirma o horário."
+  },
+  {
+   "texto": "Tudo isso sem baixar aplicativo e sem criar conta."
+  },
+  {
+   "texto": "E você vê na agenda quem vem e qual o serviço."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Serviço escolhido, horário guardado.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Seu cabelo é daqueles que armam? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "volume",
+  "comprimento",
+  "dentes",
+  "navalha",
+  "leve",
+  "forma"
+ ],
+ "ponte": "25",
+ "fio": "27",
+ "cenas": [
+  {
+   "tipo": "corte",
+   "de": "1",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "1",
+     "estilo": "topete",
+     "rotulo": "Muito volume"
+    },
+    {
+     "em": "1:comprimento",
+     "estilo": "social",
+     "rotulo": "Mesmo comprimento"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "O nome é",
+    "desbaste."
+   ],
+   "destaque": [
+    "desbaste."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "3",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "3:explicar",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "4",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "4:cheio",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "5",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "5:curto",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "6",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "6:desbaste",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "7",
+   "esquerda": {
+    "titulo": "Sai",
+    "itens": [
+     "Volume",
+     "O peso todo"
+    ]
+   },
+   "direita": {
+    "titulo": "Fica",
+    "itens": [
+     "Comprimento",
+     "O jeito do corte"
+    ]
+   },
+   "revela": [
+    "7:volume",
+    "8:cabelo",
+    "7:comprimento",
+    "8:continua"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "9",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "9:barbeiro",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "10",
+   "titulo": "Com o que se faz",
+   "passos": [
+    {
+     "em": "10",
+     "texto": "Tesoura de desbaste",
+     "objeto": "tesoura"
+    },
+    {
+     "em": "11:dentes",
+     "texto": "Ela tem dentes"
+    },
+    {
+     "em": "12:navalha",
+     "texto": "Ou a navalha",
+     "objeto": "navalha"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "13",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "13:leve",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "corte",
+   "de": "14",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "14",
+     "estilo": "social",
+     "rotulo": "Assenta melhor"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "Só que",
+    "tem um cuidado."
+   ],
+   "destaque": [
+    "cuidado."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "sala",
+   "de": "16",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "16:forma",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ],
+   "cabeloBagunca": "16:sem"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "17",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "17:melhor",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "18",
+   "titulo": "Na hora de pedir",
+   "passos": [
+    {
+     "em": "18",
+     "texto": "Diga o que incomoda"
+    },
+    {
+     "em": "18:volume",
+     "texto": "É o volume?"
+    },
+    {
+     "em": "18:comprimento",
+     "texto": "Ou o comprimento?"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "19:deixar",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "20",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "20:cabelo",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "corte",
+   "de": "21",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "21",
+     "estilo": "topete",
+     "rotulo": "Comprido ou pesado?"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "22",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "22:cortar",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "23",
+   "linhas": [
+    "Volume?",
+    "Fale em desbaste."
+   ],
+   "destaque": [
+    "desbaste."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "24",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "24:pedido",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "25",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "25:antes",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "26:escolher",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "27",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "20:10",
+    "toques": {
+     "servico": "28:serviço",
+     "dia": "28:dia",
+     "horario": "28:livres",
+     "confirmar": "29:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "27:agenda",
+     "texto": "Cliente marca sozinho pelo link"
+    },
+    {
+     "em": "28:serviço",
+     "texto": "Ele já escolhe o serviço"
+    },
+    {
+     "em": "30:baixar",
+     "texto": "Sem aplicativo e sem conta"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "31",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "31:quem"
+    }
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "32",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "32:caderno",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "33",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "33:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "34"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "32:manda",
+   "ate": "33:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "33:monta",
+   "ate": "33:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

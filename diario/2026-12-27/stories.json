@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Caderno",
+      "quadros": [
+        { "tipo": "dor", "titulo": "14h, caderno aberto e dois nomes no mesmo horário.", "destaque": "mesmo horário", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "Na agenda, cada cliente aparece no seu horário, com o serviço.", "destaque": "no seu horário", "tela": { "nome": "agenda" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Tire a agenda do papel. O link mostra só o que está livre.", "destaque": "só o que está livre" }
+      ]
+    }
+  ]
+}

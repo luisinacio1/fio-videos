@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-27-carrossel",
+  "tema": "faturou-nao-e-lucrou",
+  "rotulo": "Lucro",
+  "legenda": "Faturar não é o mesmo que lucrar.\n\nNum exemplo do Sebrae Paraná, um salão fechou o mês com R$ 27.860,00 de receita bruta, e o lucro ficou em 23,17% disso, depois dos custos variáveis e fixos.\n\nPra saber o seu, anote cada atendimento e a forma de pagamento. Link na bio pra testar 7 dias grátis.\n\nVocê sabe quanto sobrou no mês passado?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Faturou muito. E sobrou quanto?", "curiosidade": "O caixa cheio pode enganar.", "ilustracao": { "personagem": "rafa" } },
+    { "tipo": "texto", "titulo": "R$ 27.860,00 entraram no mês", "paragrafos": ["Num exemplo do Sebrae Paraná, essa foi a receita bruta de um salão.", "Depois dos custos variáveis e fixos, o lucro ficou em 23,17% da receita."], "puxada": "E o resto, foi pra onde?", "fonte": "Sebrae Paraná, exemplo de um salão" },
+    { "tipo": "texto", "titulo": "Na sua barbearia, vale a mesma conta", "paragrafos": ["No exemplo, 59,48% da receita foi para fornecedores, cartão, mão de obra terceirizada e governo.", "O dinheiro que entra na semana não é todo seu."], "puxada": "O que fazer, então?", "fonte": "Sebrae Paraná" },
+    { "tipo": "lista", "titulo": "4 passos pra saber o que sobrou", "itens": [
+      { "termo": "Anote", "texto": "cada atendimento do mês." },
+      { "termo": "Separe", "texto": "a taxa do cartão e o imposto." },
+      { "termo": "Some", "texto": "o seu custo fixo." },
+      { "termo": "Confira", "texto": "o que sobra: esse é o lucro." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "texto", "titulo": "Memória não fecha conta", "paragrafos": ["Olhar só o dinheiro da semana não mostra o lucro.", "Anote cada atendimento e a forma de pagamento, na hora."], "puxada": "Dá pra fazer isso sem caderno." },
+    { "tipo": "tela", "tela": { "nome": "agenda" }, "frase": "No Fio, você marca o atendimento e a receita entra no financeiro." },
+    { "tipo": "fecho", "frase": "Faturar é o que entra. Lucro é o que sobra. O Fio ajuda a anotar." }
+  ]
+}

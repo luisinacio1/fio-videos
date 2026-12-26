@@ -1,0 +1,504 @@
+{
+ "id": "2026-12-27-18h-mundan-o-primeiro-corte-hindu",
+ "tipo": "atracao-2d",
+ "tema": "mundan-o-primeiro-corte-hindu",
+ "titulo": "Mundan: o primeiro corte de cabelo no hinduísmo",
+ "legenda": "Em alguns lugares, o primeiro corte é um ritual. 💈\n\nNo hinduísmo, a raspagem da cabeça, chamada de tonsura no verbete, faz parte de ritos de passagem, luto, penitência e iniciação, e simboliza purificação e transformação espiritual. A chudakarana é a primeira raspagem da cabeça do bebê, um dos dezesseis principais ritos hindus. Costuma acontecer entre 1 e 7 anos, tradicionalmente num rio sagrado, como o Ganges. Tirupati e Varanasi estão entre os locais de peregrinação conhecidos pela tonsura.\n\nFonte: verbete \"Mundan\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nComo foi o seu primeiro corte de cabelo?",
+ "falas": [
+  {
+   "texto": "Em alguns lugares, o primeiro corte é ritual."
+  },
+  {
+   "texto": "Não é só aparar a franja do bebê."
+  },
+  {
+   "texto": "É raspar a cabeça, com um significado."
+  },
+  {
+   "texto": "Bora conhecer o Mundan, do hinduísmo."
+  },
+  {
+   "texto": "No hinduísmo, raspar a cabeça aparece em vários momentos."
+  },
+  {
+   "texto": "Faz parte de ritos de passagem, de luto e de penitência."
+  },
+  {
+   "texto": "E também de iniciação religiosa."
+  },
+  {
+   "texto": "O ato simboliza purificação."
+  },
+  {
+   "texto": "E uma transformação espiritual."
+  },
+  {
+   "texto": "Agora, o primeiro corte do bebê tem nome próprio."
+  },
+  {
+   "texto": "Chama chudakarana: a primeira raspagem da cabeça."
+  },
+  {
+   "texto": "E não é um rito qualquer."
+  },
+  {
+   "texto": "É um dos dezesseis principais ritos hindus."
+  },
+  {
+   "texto": "Costuma acontecer entre um e sete anos de idade."
+  },
+  {
+   "texto": "Tradicionalmente, é feito num rio sagrado."
+  },
+  {
+   "texto": "Como o Ganges."
+  },
+  {
+   "texto": "E tem lugares de peregrinação conhecidos por isso."
+  },
+  {
+   "texto": "Tirupati e Varanasi estão entre eles."
+  },
+  {
+   "texto": "Ou seja: um corte pode carregar muita história."
+  },
+  {
+   "texto": "Repare: ali, raspar a cabeça não é só questão de estilo."
+  },
+  {
+   "texto": "Pode marcar uma passagem, um luto ou um começo."
+  },
+  {
+   "texto": "E, no caso do bebê, é a primeira de todas."
+  },
+  {
+   "texto": "Por isso se fala em rito, e não num corte comum."
+  },
+  {
+   "texto": "Um corte desses é combinado com a família, com dia e hora."
+  },
+  {
+   "texto": "Na barbearia, quem leva o filho também quer escolher o horário."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Pelo link, a mãe escolhe serviço, dia e horários livres."
+  },
+  {
+   "texto": "Coloca nome e telefone, confirma, e está marcado."
+  },
+  {
+   "texto": "Sem baixar aplicativo e sem criar conta."
+  },
+  {
+   "texto": "Se precisar, ela remarca pelo link, e você é avisado."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Primeiro corte com hora marcada.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Como foi o seu primeiro corte de cabelo? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "ritual",
+  "purificação",
+  "chudakarana",
+  "Ganges",
+  "dezesseis",
+  "família"
+ ],
+ "ponte": "24",
+ "fio": "26",
+ "cenas": [
+  {
+   "tipo": "sala",
+   "de": "1",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "1:ritual",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "2",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "2:franja",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Raspar a cabeça",
+    "com significado."
+   ],
+   "destaque": [
+    "significado."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Mundan"
+   ],
+   "destaque": [
+    "Mundan"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "passos",
+   "de": "5",
+   "titulo": "Quando se raspa",
+   "passos": [
+    {
+     "em": "5",
+     "texto": "Vários momentos"
+    },
+    {
+     "em": "6:passagem",
+     "texto": "Ritos de passagem"
+    },
+    {
+     "em": "6:luto",
+     "texto": "Luto e penitência"
+    },
+    {
+     "em": "7:iniciação",
+     "texto": "Iniciação religiosa"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "8",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "8:purificação",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "9",
+   "linhas": [
+    "Purificação e",
+    "transformação."
+   ],
+   "destaque": [
+    "transformação."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "sala",
+   "de": "10",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "10:nome",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "11",
+   "linhas": [
+    "Chudakarana:",
+    "a primeira",
+    "raspagem."
+   ],
+   "destaque": [
+    "Chudakarana:"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "12",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "12:rito",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "13",
+   "linhas": [
+    "Um dos",
+    "principais ritos."
+   ],
+   "destaque": [
+    "principais"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "passos",
+   "de": "14",
+   "titulo": "A idade",
+   "passos": [
+    {
+     "em": "14",
+     "texto": "Costuma acontecer"
+    },
+    {
+     "em": "14:um",
+     "texto": "Entre 1 e 7 anos"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "15",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "15:sagrado",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "17",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "17:lugares",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "18",
+   "titulo": "Peregrinação",
+   "passos": [
+    {
+     "em": "18",
+     "texto": "Tirupati"
+    },
+    {
+     "em": "18:Varanasi",
+     "texto": "Varanasi"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "19:história",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "20",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "20:estilo",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "21",
+   "linhas": [
+    "Passagem,",
+    "luto ou",
+    "começo."
+   ],
+   "destaque": [
+    "começo."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "22",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "22:primeira",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "23",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "23:rito",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "24",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "24:família",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "25",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "25:filho",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "26",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Bia Rocha",
+    "hora": "19:05",
+    "toques": {
+     "servico": "27:serviço",
+     "dia": "27:dia",
+     "horario": "27:livres",
+     "confirmar": "28:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "26:agenda",
+     "texto": "A família marca pelo link"
+    },
+    {
+     "em": "27:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "29:baixar",
+     "texto": "Sem aplicativo e sem conta"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "30",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "08:40",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "30:remarca",
+      "tipo": "cancelado",
+      "nome": "Bia Rocha",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "31",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "31:caderno",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "32",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "32:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "33"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "31:manda",
+   "ate": "32:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "32:monta",
+   "ate": "32:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

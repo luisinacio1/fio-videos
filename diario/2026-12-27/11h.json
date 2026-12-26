@@ -1,0 +1,466 @@
+{
+ "id": "2026-12-27-11h-irene-castle-e-o-corte-bob",
+ "tipo": "atracao-2d",
+ "tema": "irene-castle-e-o-corte-bob",
+ "titulo": "Irene Castle: a dançarina que levou o corte curto às americanas",
+ "legenda": "Esse corte curto chegou com uma dançarina. 💈\n\nIrene Castle formava com o marido uma dupla de dança de salão, e os dois davam aulas. Ela é creditada por apresentar o corte bob às mulheres americanas em 1913 ou 1914. O bob, curto e de ar masculino, foi o preferido das melindrosas nos anos 1920. Era a marca registrada dela, e num filme de 1939 Ginger Rogers se recusou a usá-lo.\n\nFonte: verbete \"Irene Castle\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê teria coragem de mudar o cabelo desse jeito?",
+ "falas": [
+  {
+   "texto": "Esse corte curto chegou com uma dançarina."
+  },
+  {
+   "texto": "E ele virou assunto entre as mulheres americanas."
+  },
+  {
+   "texto": "O nome da dançarina? Irene Castle."
+  },
+  {
+   "texto": "Irene e o marido formavam uma dupla."
+  },
+  {
+   "texto": "Uma dupla de dança de salão."
+  },
+  {
+   "texto": "E os dois também davam aulas de dança."
+  },
+  {
+   "texto": "Ou seja: muita gente de olho neles."
+  },
+  {
+   "texto": "Foi aí que veio a tesourada."
+  },
+  {
+   "texto": "Irene é creditada por apresentar o corte bob."
+  },
+  {
+   "texto": "Isso às mulheres americanas, em 1913 ou 1914."
+  },
+  {
+   "texto": "E o que é o bob?"
+  },
+  {
+   "texto": "Nos anos 1920, ele continuava em alta."
+  },
+  {
+   "texto": "É um corte curto, com um ar masculino."
+  },
+  {
+   "texto": "E era o preferido das melindrosas."
+  },
+  {
+   "texto": "Esse cabelo curto era a marca registrada da Irene."
+  },
+  {
+   "texto": "Tanto que, num filme de 1939, teve polêmica."
+  },
+  {
+   "texto": "A atriz Ginger Rogers se recusou a usar o corte."
+  },
+  {
+   "texto": "O mesmo corte que fez tanta moda."
+  },
+  {
+   "texto": "Tudo isso começou com quem vivia dançando."
+  },
+  {
+   "texto": "E mostra como um corte pode ganhar fama."
+  },
+  {
+   "texto": "E quando um corte vira moda, a cadeira lota."
+  },
+  {
+   "texto": "Aí o celular não para, e todo mundo quer saber: tem horário?"
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Pelo link, o cliente escolhe serviço, dia e horários livres."
+  },
+  {
+   "texto": "Coloca nome e telefone, confirma, e está marcado."
+  },
+  {
+   "texto": "Você não precisa largar a tesoura pra responder."
+  },
+  {
+   "texto": "E no seu celular chega o aviso de novo agendamento."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Moda nova, horário marcado.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você teria coragem de mudar o cabelo desse jeito? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "dançarina",
+  "bob",
+  "melindrosas",
+  "marca",
+  "recusou",
+  "horário"
+ ],
+ "ponte": "21",
+ "fio": "23",
+ "cenas": [
+  {
+   "tipo": "corte",
+   "de": "1",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "1",
+     "estilo": "topete",
+     "rotulo": "Antes"
+    },
+    {
+     "em": "1:curto",
+     "estilo": "social",
+     "rotulo": "Curto"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "2:assunto",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "O nome dela:",
+    "Irene Castle."
+   ],
+   "destaque": [
+    "Irene"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "passos",
+   "de": "4",
+   "titulo": "A dupla Castle",
+   "passos": [
+    {
+     "em": "4",
+     "texto": "Irene e o marido"
+    },
+    {
+     "em": "5:dança",
+     "texto": "Dança de salão"
+    },
+    {
+     "em": "6:aulas",
+     "texto": "E aulas de dança"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "7",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "7:olho",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "8",
+   "barbeiro": "rafa",
+   "cliente": "bia",
+   "reacoes": [
+    {
+     "em": "8:tesourada",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "9",
+   "linhas": [
+    "Irene Castle",
+    "e o corte",
+    "bob."
+   ],
+   "destaque": [
+    "bob."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "10",
+   "marcos": [
+    {
+     "em": "10",
+     "ano": "1913/14",
+     "texto": "Irene apresenta o bob"
+    },
+    {
+     "em": "12:anos",
+     "ano": "Anos 1920",
+     "texto": "As melindrosas adotam"
+    }
+   ]
+  },
+  {
+   "tipo": "corte",
+   "de": "13",
+   "personagem": "juninho",
+   "estilos": [
+    {
+     "em": "13",
+     "estilo": "social",
+     "rotulo": "Curto"
+    },
+    {
+     "em": "13:masculino",
+     "estilo": "social",
+     "rotulo": "Ar masculino"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "14",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "14:melindrosas",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "A marca",
+    "registrada",
+    "dela."
+   ],
+   "destaque": [
+    "marca"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "16",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "16:polêmica",
+     "boca": "aberta"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "17",
+   "linhas": [
+    "Ginger Rogers",
+    "disse não."
+   ],
+   "destaque": [
+    "não."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "juninho",
+   "cliente": "bia",
+   "reacoes": [
+    {
+     "em": "18:moda",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "19",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "19:dançando",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "20",
+   "barbeiro": "rafa",
+   "cliente": "bia",
+   "reacoes": [
+    {
+     "em": "20:fama",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "21",
+   "barbeiro": "juninho",
+   "cliente": "bia",
+   "reacoes": [
+    {
+     "em": "21:lota",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "22",
+   "barbeiro": "juninho",
+   "cliente": "bia",
+   "reacoes": [
+    {
+     "em": "22:horário",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "22:todo",
+     "de": "Ana",
+     "texto": "Tem horário hoje?"
+    },
+    {
+     "em": "22:horário",
+     "de": "Paula",
+     "texto": "E amanhã?"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "23",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Ana Souza",
+    "hora": "11:15",
+    "toques": {
+     "servico": "24:serviço",
+     "dia": "24:dia",
+     "horario": "24:livres",
+     "confirmar": "25:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "23:agenda",
+     "texto": "O link responde se tem horário"
+    },
+    {
+     "em": "24:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "26:largar",
+     "texto": "Sem largar a tesoura"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "27",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "11:16",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "27:aviso",
+      "tipo": "novo",
+      "nome": "Ana Souza",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "28",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "28:caderno",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "29",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "29:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "30"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "28:manda",
+   "ate": "29:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "29:monta",
+   "ate": "29:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

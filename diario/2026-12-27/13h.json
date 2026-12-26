@@ -1,0 +1,498 @@
+{
+ "id": "2026-12-27-13h-rabo-de-cavalo-militar",
+ "tipo": "curiosidade",
+ "tema": "rabo-de-cavalo-militar",
+ "titulo": "Quando soldado usava rabo de cavalo",
+ "legenda": "Já teve soldado obrigado a usar rabo de cavalo. 💈\n\nNo século 18, soldados e marinheiros britânicos usavam o cabelo preso num rabo. Na Prússia, o rabo de soldado era obrigatório no reinado de Frederico Guilherme I. No exército dos Estados Unidos, foi usado desde a Revolução Americana até 1801. Na Marinha Real, os oficiais usaram até 1805, e as demais patentes até cerca de 1820.\n\nFonte: verbete \"Queue (hairstyle)\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê encararia um rabo de cavalo?",
+ "falas": [
+  {
+   "texto": "Já teve soldado obrigado a usar rabo de cavalo."
+  },
+  {
+   "texto": "Isso mesmo: não era estilo de fim de semana."
+  },
+  {
+   "texto": "Em um lugar, era regra pra quem vestia farda."
+  },
+  {
+   "texto": "Bora voltar pro século dezoito."
+  },
+  {
+   "texto": "Lá, soldados e marinheiros britânicos prendiam o cabelo."
+  },
+  {
+   "texto": "Era tudo preso num rabo, atrás da cabeça."
+  },
+  {
+   "texto": "Já pensou um navio inteiro desse jeito?"
+  },
+  {
+   "texto": "Agora vamos pra Prússia."
+  },
+  {
+   "texto": "Lá, o negócio era mais sério."
+  },
+  {
+   "texto": "O rabo de soldado era obrigatório."
+  },
+  {
+   "texto": "Isso no reinado de Frederico Guilherme Primeiro."
+  },
+  {
+   "texto": "Do outro lado do oceano também teve."
+  },
+  {
+   "texto": "No exército dos Estados Unidos, o rabo começou na Revolução Americana."
+  },
+  {
+   "texto": "E foi usado até o ano de 1801."
+  },
+  {
+   "texto": "Na Marinha Real britânica, a história durou mais."
+  },
+  {
+   "texto": "Os oficiais usaram o rabo até 1805."
+  },
+  {
+   "texto": "E as demais patentes, até cerca de 1820."
+  },
+  {
+   "texto": "Hoje, o rabo é escolha de quem quer."
+  },
+  {
+   "texto": "Repara: fardas de países diferentes, com o mesmo penteado."
+  },
+  {
+   "texto": "Britânicos, prussianos e americanos, todos de rabo."
+  },
+  {
+   "texto": "E cada um largou o rabo no seu tempo."
+  },
+  {
+   "texto": "E hoje quem escolhe a hora do corte é o cliente."
+  },
+  {
+   "texto": "Ele quer marcar quando lembrar, sem esperar resposta."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Ele abre o link e escolhe serviço, dia e horários livres."
+  },
+  {
+   "texto": "Coloca nome e telefone e confirma."
+  },
+  {
+   "texto": "E o que você fechou na agenda não aparece."
+  },
+  {
+   "texto": "Na sua agenda, o dia fica organizado num lugar só."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Quem escolhe a hora é o cliente.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você encararia um rabo de cavalo? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "soldado",
+  "obrigatório",
+  "Prússia",
+  "Marinha",
+  "rabo",
+  "escolhe"
+ ],
+ "ponte": "22",
+ "fio": "24",
+ "cenas": [
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "1:obrigado",
+     "boca": "aberta"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2:estilo",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Rabo de cavalo:",
+    "regra de farda."
+   ],
+   "destaque": [
+    "regra"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "4",
+   "marcos": [
+    {
+     "em": "4",
+     "ano": "Século 18",
+     "texto": "Britânicos de rabo preso"
+    },
+    {
+     "em": "5:marinheiros",
+     "ano": "Na farda",
+     "texto": "Soldados e marinheiros"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "6",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "6:rabo",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "7",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "7:navio",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "8",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "8",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "9",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "9:sério",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "10",
+   "titulo": "Na Prússia",
+   "passos": [
+    {
+     "em": "10",
+     "texto": "Rabo de soldado"
+    },
+    {
+     "em": "10:obrigatório",
+     "texto": "Era obrigatório"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "11",
+   "barbeiro": "juninho",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "11:reinado",
+     "boca": "neutra"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "12",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "12:também",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "13",
+   "marcos": [
+    {
+     "em": "13",
+     "ano": "Revolução",
+     "texto": "Começa no exército dos EUA"
+    },
+    {
+     "em": "14:1801",
+     "ano": "1801",
+     "texto": "Até aqui no exército"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "15",
+   "barbeiro": "rafa",
+   "cliente": "carlos",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "15:durou",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "16",
+   "esquerda": {
+    "titulo": "Oficiais",
+    "itens": [
+     "Rabo até 1805"
+    ]
+   },
+   "direita": {
+    "titulo": "Demais",
+    "itens": [
+     "Até cerca de 1820"
+    ]
+   },
+   "revela": [
+    "16:oficiais",
+    "17:patentes"
+   ]
+  },
+  {
+   "tipo": "corte",
+   "de": "18",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "18",
+     "estilo": "topete",
+     "rotulo": "Escolha sua"
+    },
+    {
+     "em": "18:quer",
+     "estilo": "social",
+     "rotulo": "Ou corta curto"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "19",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "19:penteado",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "20",
+   "linhas": [
+    "Britânicos,",
+    "prussianos,",
+    "americanos."
+   ],
+   "destaque": [
+    "prussianos,"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "21",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "21:tempo",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "22",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "22:cliente",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "23",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "23:resposta",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "mensagem": {
+    "em": "23:marcar",
+    "para": "Barbeiro",
+    "texto": "Tem horário amanhã?"
+   }
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "24",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "22:30",
+    "toques": {
+     "servico": "25:serviço",
+     "dia": "25:dia",
+     "horario": "25:livres",
+     "confirmar": "26:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "24:agenda",
+     "texto": "Cliente marca sozinho pelo link"
+    },
+    {
+     "em": "25:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "27:fechou",
+     "texto": "O que está fechado não aparece"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "28",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "28:dia"
+    }
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "29",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "29:caderno",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "30",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "30:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "31"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "29:manda",
+   "ate": "30:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "30:monta",
+   "ate": "30:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

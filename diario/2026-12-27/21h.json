@@ -1,0 +1,522 @@
+{
+ "id": "2026-12-27-21h-barbeiro-ou-cabeleireiro",
+ "tipo": "conceito",
+ "tema": "barbeiro-ou-cabeleireiro",
+ "titulo": "Barbeiro e cabeleireiro: qual a diferença",
+ "legenda": "Barbeiro e cabeleireiro são a mesma coisa? 💈\n\nA Lei 12.592, de 2012, cita cabeleireiro e barbeiro como atividades profissionais separadas. No glossário do Sebrae, o barbeiro faz as mesmas atividades do cabeleireiro e ainda corta e acerta barba e bigode dos homens. Na prática, o barbeiro é especialista em cabelo curto masculino, com máquina e navalha.\n\nFontes: Lei 12.592/2012 (Planalto) e ideia de negócio \"Barbearia\" (Sebrae).\n\nSalva pra lembrar.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê corta com barbeiro ou com cabeleireiro?",
+ "falas": [
+  {
+   "texto": "Barbeiro e cabeleireiro são a mesma coisa?"
+  },
+  {
+   "texto": "Muita gente usa um nome pelo outro."
+  },
+  {
+   "texto": "Os dois cuidam de cabelo, é verdade."
+  },
+  {
+   "texto": "Mas não são exatamente iguais."
+  },
+  {
+   "texto": "Primeiro, o que diz a lei."
+  },
+  {
+   "texto": "Uma lei de 2012 cita os dois."
+  },
+  {
+   "texto": "Cabeleireiro e barbeiro aparecem como atividades profissionais separadas."
+  },
+  {
+   "texto": "Ou seja: no papel, são duas profissões."
+  },
+  {
+   "texto": "E na hora do serviço, o que muda?"
+  },
+  {
+   "texto": "O glossário do Sebrae explica."
+  },
+  {
+   "texto": "Barbeiro faz as mesmas atividades do cabeleireiro."
+  },
+  {
+   "texto": "E ainda corta e acerta barba e bigode dos homens."
+  },
+  {
+   "texto": "É um a mais que faz diferença."
+  },
+  {
+   "texto": "Na prática, o barbeiro vira especialista em outra coisa."
+  },
+  {
+   "texto": "Cabelo curto masculino."
+  },
+  {
+   "texto": "Com a máquina na mão."
+  },
+  {
+   "texto": "E com a navalha."
+  },
+  {
+   "texto": "Então, pra barba e degradê, pense no barbeiro."
+  },
+  {
+   "texto": "E agora você já sabe explicar a diferença."
+  },
+  {
+   "texto": "Então a confusão é fácil de entender."
+  },
+  {
+   "texto": "Só que cada um tem o seu nome e o seu jeito."
+  },
+  {
+   "texto": "Barba e bigode entram na conta do barbeiro."
+  },
+  {
+   "texto": "Sabendo disso, fica mais fácil escolher onde ir."
+  },
+  {
+   "texto": "Barbeiro ou cabeleireiro, o problema é o mesmo."
+  },
+  {
+   "texto": "O cliente marca, esquece, e a cadeira fica vazia."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+  },
+  {
+   "texto": "A mensagem já vem pronta, com o horário de cada um."
+  },
+  {
+   "texto": "Você toca em Lembrar e aperta enviar no WhatsApp. Um toque."
+  },
+  {
+   "texto": "E quem já foi avisado fica marcado, sem confusão."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Menos esquecimento na sua cadeira.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você corta com barbeiro ou com cabeleireiro? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "lei",
+  "Sebrae",
+  "barba",
+  "bigode",
+  "máquina",
+  "navalha"
+ ],
+ "ponte": "24",
+ "fio": "26",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "1:mesma",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2:nome",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "3",
+   "barbeiro": "juninho",
+   "cliente": "bia",
+   "reacoes": [
+    {
+     "em": "3:cabelo",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Parecidos,",
+    "mas não iguais."
+   ],
+   "destaque": [
+    "não"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "5",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "5:lei",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "6",
+   "linhas": [
+    "Lei 12.592,",
+    "de 2012."
+   ],
+   "destaque": [
+    "12.592,"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "compara",
+   "de": "7",
+   "esquerda": {
+    "titulo": "Cabeleireiro",
+    "itens": [
+     "Atividade própria"
+    ]
+   },
+   "direita": {
+    "titulo": "Barbeiro",
+    "itens": [
+     "Atividade própria"
+    ]
+   },
+   "revela": [
+    "7:Cabeleireiro",
+    "7:barbeiro"
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "8",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "8:duas",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "9",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "9:muda",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "O que diz",
+    "o Sebrae."
+   ],
+   "destaque": [
+    "Sebrae."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "passos",
+   "de": "11",
+   "titulo": "O barbeiro, pelo Sebrae",
+   "passos": [
+    {
+     "em": "11",
+     "texto": "O que faz o cabeleireiro"
+    },
+    {
+     "em": "12:barba",
+     "texto": "E ainda a barba"
+    },
+    {
+     "em": "12:bigode",
+     "texto": "E o bigode"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "13",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "13:diferença",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "14",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "14:especialista",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "corte",
+   "de": "15",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "15",
+     "estilo": "social",
+     "rotulo": "Curto masculino"
+    },
+    {
+     "em": "16:máquina",
+     "estilo": "degrade-medio",
+     "rotulo": "Máquina"
+    },
+    {
+     "em": "17:navalha",
+     "estilo": "navalhado",
+     "rotulo": "Navalha"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "18:barbeiro",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "19",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "19:diferença",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "20",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "20:confusão",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "21",
+   "barbeiro": "juninho",
+   "cliente": "bia",
+   "reacoes": [
+    {
+     "em": "21:nome",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "22",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "22:bigode",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "23",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "23:escolher",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "24",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "24:problema",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "25",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "25:esquece",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "26",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "27:lista",
+      "tipo": "lembretes",
+      "quantidade": 4
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "26:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "27:lista",
+     "texto": "Lembretes de amanhã, às 18h"
+    },
+    {
+     "em": "28:pronta",
+     "texto": "Mensagem pronta, você só envia"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "29",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "29:Lembrar",
+      "enviar": "29:enviar"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "30",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "30:marcado",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "31",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "31:caderno",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "32",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "32:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "33"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "31:manda",
+   "ate": "32:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "32:monta",
+   "ate": "32:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

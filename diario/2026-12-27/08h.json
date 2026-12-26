@@ -1,0 +1,529 @@
+{
+ "id": "2026-12-27-08h-o-que-olhar-na-cadeira-higiene",
+ "tipo": "dica",
+ "tema": "o-que-olhar-na-cadeira-higiene",
+ "titulo": "O que olhar na barbearia antes de sentar na cadeira",
+ "legenda": "Antes de sentar na cadeira, olhe quatro coisas. 💈\n\n1. O lugar está regularizado na Vigilância Sanitária do município.\n2. Alicates, tesouras, navalhas e lâminas são esterilizados.\n3. As toalhas estão limpas e são lavadas após cada uso.\n4. O profissional limpa as mãos e os materiais com frequência.\n\nFonte: Secretaria de Saúde do Rio de Janeiro, \"O que observar no salão de beleza\".\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nO que você repara primeiro numa barbearia?",
+ "falas": [
+  {
+   "texto": "Antes de sentar na cadeira, olhe quatro coisas."
+  },
+  {
+   "texto": "Não é frescura. É cuidado com você."
+  },
+  {
+   "texto": "Quem orienta é a Secretaria de Saúde do Rio de Janeiro."
+  },
+  {
+   "texto": "E leva menos tempo do que escolher o corte."
+  },
+  {
+   "texto": "Primeira coisa: o lugar está regularizado?"
+  },
+  {
+   "texto": "Quem cuida disso é a Vigilância Sanitária do município."
+  },
+  {
+   "texto": "Segundo o texto, esse é o primeiro passo."
+  },
+  {
+   "texto": "Segunda: os materiais são esterilizados?"
+  },
+  {
+   "texto": "Vale pra alicate, tesoura, navalha e lâmina."
+  },
+  {
+   "texto": "Tudo que encosta na sua pele merece atenção."
+  },
+  {
+   "texto": "Terceira: olhe a toalha."
+  },
+  {
+   "texto": "Ela tem que estar limpa, e lavada depois de cada uso."
+  },
+  {
+   "texto": "Toalha que já passou em outro pescoço não serve."
+  },
+  {
+   "texto": "Quarta: repare nas mãos do profissional."
+  },
+  {
+   "texto": "Ele limpa as mãos e os materiais com frequência?"
+  },
+  {
+   "texto": "E do jeito certo, não só de passagem."
+  },
+  {
+   "texto": "Recapitulando: lugar regularizado e material esterilizado."
+  },
+  {
+   "texto": "Toalha limpa e mãos higienizadas."
+  },
+  {
+   "texto": "Barbeiro que cuida disso ganha a confiança de quem senta."
+  },
+  {
+   "texto": "Ficou na dúvida? Pergunte antes de sentar."
+  },
+  {
+   "texto": "Quem cuida bem responde numa boa."
+  },
+  {
+   "texto": "O cliente repara na toalha limpa e na lâmina nova."
+  },
+  {
+   "texto": "E repara quando o corte para por causa de um \"tem horário?\"."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente abre o link e escolhe serviço, dia e horários livres."
+  },
+  {
+   "texto": "Coloca nome e telefone, confirma, e pronto."
+  },
+  {
+   "texto": "Você segue cortando, sem parar pra responder."
+  },
+  {
+   "texto": "O novo horário entra direto na sua agenda do dia."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Você corta, o link marca.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "O que você repara primeiro numa barbearia? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "Vigilância",
+  "navalhas",
+  "toalhas",
+  "mãos",
+  "horários",
+  "monta"
+ ],
+ "ponte": "22",
+ "fio": "24",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "1:quatro",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "2:cuidado",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Orientação da",
+    "Secretaria de Saúde",
+    "do Rio."
+   ],
+   "destaque": [
+    "Saúde"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "corte",
+   "de": "4",
+   "personagem": "matheus",
+   "estilos": [
+    {
+     "em": "4",
+     "estilo": "topete",
+     "rotulo": "Escolhendo o corte"
+    },
+    {
+     "em": "4:corte",
+     "estilo": "degrade-medio",
+     "rotulo": "E olhando o lugar"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "5",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "5:regularizado",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "6",
+   "linhas": [
+    "Vigilância",
+    "Sanitária",
+    "do município."
+   ],
+   "destaque": [
+    "Vigilância"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "passos",
+   "de": "7",
+   "titulo": "Antes de sentar",
+   "passos": [
+    {
+     "em": "7",
+     "texto": "Lugar regularizado"
+    },
+    {
+     "em": "7:primeiro",
+     "texto": "É o primeiro passo"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "8",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "8:materiais",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "9",
+   "titulo": "Esterilizados?",
+   "passos": [
+    {
+     "em": "9",
+     "texto": "Alicates"
+    },
+    {
+     "em": "9:tesoura",
+     "texto": "Tesouras"
+    },
+    {
+     "em": "9:navalha",
+     "texto": "Navalhas"
+    },
+    {
+     "em": "9:lâmina",
+     "texto": "Lâminas"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "10",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "10:pele",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "11",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "11:toalha",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "12",
+   "linhas": [
+    "Toalha limpa,",
+    "lavada a cada uso."
+   ],
+   "destaque": [
+    "limpa,"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "13",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "13:pescoço",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "14",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "14:mãos",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "15",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "15:frequência",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "16",
+   "linhas": [
+    "Do jeito certo,",
+    "não de passagem."
+   ],
+   "destaque": [
+    "certo,"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "passos",
+   "de": "17",
+   "titulo": "Quatro coisas",
+   "passos": [
+    {
+     "em": "17:lugar",
+     "texto": "Lugar regularizado"
+    },
+    {
+     "em": "17:material",
+     "texto": "Material esterilizado"
+    },
+    {
+     "em": "18:toalha",
+     "texto": "Toalha limpa"
+    },
+    {
+     "em": "18:mãos",
+     "texto": "Mãos e materiais limpos"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "19:confiança",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "20",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "20:dúvida",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "21",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "21:responde",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "22",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "22:repara",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "23",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "23:corte",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "23:horário",
+     "de": "Lucas",
+     "texto": "Tem horário hoje?"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "24",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Lucas Rocha",
+    "hora": "14:20",
+    "toques": {
+     "servico": "25:serviço",
+     "dia": "25:dia",
+     "horario": "25:livres",
+     "confirmar": "26:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "24:agenda",
+     "texto": "Cliente marca sozinho pelo link"
+    },
+    {
+     "em": "25:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "27:parar",
+     "texto": "Você não precisa parar o corte"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "28",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Lucas Rocha",
+      "servico": "Corte + barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Lucas Rocha",
+     "em": "28:entra"
+    }
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "29",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "29:caderno",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "30",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "30:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "31"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "29:manda",
+   "ate": "30:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "30:monta",
+   "ate": "30:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

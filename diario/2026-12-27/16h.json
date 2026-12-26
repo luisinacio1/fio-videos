@@ -1,0 +1,516 @@
+{
+ "id": "2026-12-27-16h-ficha-de-preferencias-do-cliente",
+ "tipo": "dica",
+ "tema": "ficha-de-preferencias-do-cliente",
+ "titulo": "Anote o que cada cliente gosta, e não só o nome",
+ "legenda": "Barbeiro, você lembra o pente de cada cliente? ✂️\n\nAnote logo depois do corte:\n1. O tipo de corte.\n2. O lado da risca.\n3. O pente que ele gosta.\n4. O que ele não gosta, como máquina perto da orelha ou conversa demais.\n\nUma linha curta por cliente já basta. O importante é achar na hora certa.\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nO que o seu barbeiro nunca esquece sobre você?",
+ "falas": [
+  {
+   "texto": "Barbeiro, você lembra o pente de cada cliente?"
+  },
+  {
+   "texto": "E o lado da risca? E o corte da última vez?"
+  },
+  {
+   "texto": "O cliente volta mais satisfeito quando o barbeiro lembra."
+  },
+  {
+   "texto": "Ele senta e nem precisa explicar tudo de novo."
+  },
+  {
+   "texto": "Então anota três coisas sobre o corte."
+  },
+  {
+   "texto": "A primeira é o tipo de corte."
+  },
+  {
+   "texto": "A segunda é o lado da risca."
+  },
+  {
+   "texto": "A terceira é o pente que ele gosta."
+  },
+  {
+   "texto": "E tem uma quarta, que quase todo mundo esquece."
+  },
+  {
+   "texto": "Anote também o que o cliente não gosta."
+  },
+  {
+   "texto": "Por exemplo, máquina perto da orelha."
+  },
+  {
+   "texto": "Ou conversa demais na cadeira."
+  },
+  {
+   "texto": "E quando anotar? Logo depois do corte."
+  },
+  {
+   "texto": "É mais seguro do que confiar na memória."
+  },
+  {
+   "texto": "Ainda mais numa semana cheia, um cliente atrás do outro."
+  },
+  {
+   "texto": "Não precisa escrever um livro."
+  },
+  {
+   "texto": "Uma linha curta por cliente já basta."
+  },
+  {
+   "texto": "O importante é achar a anotação na hora certa."
+  },
+  {
+   "texto": "Imagina sentar e ouvir: o de sempre?"
+  },
+  {
+   "texto": "E o barbeiro sabe mesmo qual é o de sempre."
+  },
+  {
+   "texto": "Isso faz o cliente se sentir conhecido."
+  },
+  {
+   "texto": "Pode ser no papel ou no celular."
+  },
+  {
+   "texto": "O que não vale é deixar pra depois."
+  },
+  {
+   "texto": "E na pressa, caderno com tudo misturado atrapalha."
+  },
+  {
+   "texto": "Some nome, some horário, e a cadeira fica esperando."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Você vê o dia e a semana, com nome e serviço."
+  },
+  {
+   "texto": "O cliente marca sozinho, pelo seu link."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+  },
+  {
+   "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+  },
+  {
+   "texto": "Seus clientes estão no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Menos caderno, mais certeza.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "O que o seu barbeiro nunca esquece sobre você? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "pente",
+  "risca",
+  "orelha",
+  "memória",
+  "linha",
+  "monta"
+ ],
+ "ponte": "24",
+ "fio": "26",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "1:pente",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "corte",
+   "de": "2",
+   "personagem": "matheus",
+   "estilos": [
+    {
+     "em": "2",
+     "estilo": "risco",
+     "rotulo": "Que lado?"
+    },
+    {
+     "em": "2:corte",
+     "estilo": "degrade-medio",
+     "rotulo": "Que corte?"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "3",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "3:satisfeito",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "4",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "4:explicar",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "5",
+   "titulo": "Anote o que ele gosta",
+   "passos": [
+    {
+     "em": "5",
+     "texto": "Três coisas do corte"
+    },
+    {
+     "em": "6:tipo",
+     "texto": "O tipo de corte"
+    },
+    {
+     "em": "7:lado",
+     "texto": "O lado da risca"
+    },
+    {
+     "em": "8:pente",
+     "texto": "O pente que ele gosta"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "9",
+   "linhas": [
+    "E o que ele",
+    "não gosta?"
+   ],
+   "destaque": [
+    "não"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "10",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "10:não",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "11",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "11:orelha",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "12",
+   "barbeiro": "juninho",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "12:conversa",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "13",
+   "linhas": [
+    "Quando anotar?",
+    "Logo depois."
+   ],
+   "destaque": [
+    "depois."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "14",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "14:memória",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "15",
+   "barbeiro": "rafa",
+   "cliente": "juninho",
+   "reacoes": [
+    {
+     "em": "15:semana",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "16",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "16:livro",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "17",
+   "titulo": "Uma linha basta",
+   "passos": [
+    {
+     "em": "17",
+     "texto": "Uma linha por cliente"
+    },
+    {
+     "em": "18:achar",
+     "texto": "Fácil de achar"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "19:sempre",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "20",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "20:sabe",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "21",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "21:conhecido",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "22",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "22:celular",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "23",
+   "linhas": [
+    "Não deixe",
+    "pra depois."
+   ],
+   "destaque": [
+    "depois."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "24",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "24:caderno",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "25",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "25:cadeira",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "26",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "26:agenda",
+     "texto": "Seus clientes num lugar só"
+    },
+    {
+     "em": "27:dia",
+     "texto": "O dia e a semana na tela"
+    },
+    {
+     "em": "28:link",
+     "texto": "Cliente marca sozinho pelo link"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "29",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "29:lista",
+      "tipo": "lembretes",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "app",
+   "de": "30",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "30:pronta",
+      "enviar": "30:enviar"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "31",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "31:lista",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "32",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "32:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "33"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "31:manda",
+   "ate": "32:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "32:monta",
+   "ate": "32:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}
