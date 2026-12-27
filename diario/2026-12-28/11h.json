@@ -1,0 +1,555 @@
+{
+ "id": "2026-12-28-11h-mr-t-do-porteiro-ao-moicano",
+ "tipo": "atracao-2d",
+ "tema": "mr-t-do-porteiro-ao-moicano",
+ "titulo": "Mr. T: do porteiro de boate ao moicano que virou marca",
+ "legenda": "O moicano do Mr. T veio de uma revista. 💈\n\nEle trabalhou como segurança de porta na boate Dingbats Discotheque, na Rush Street, e começou a usar correntes de ouro porque clientes perdiam objetos no local. Em 1970, mudou legalmente o sobrenome para T. O corte que o deixou famoso ele viu numa revista National Geographic, num guerreiro mandinga, e adotou como uma declaração sobre a sua origem africana.\n\nFonte: verbete \"Mr. T\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQue corte é a sua marca registrada?",
+ "falas": [
+  {
+   "texto": "O moicano do Mr. T veio de revista."
+  },
+  {
+   "texto": "Mas antes da fama, ele tinha outro trabalho."
+  },
+  {
+   "texto": "Ele era segurança de porta."
+  },
+  {
+   "texto": "Trabalhava numa boate, na Rush Street."
+  },
+  {
+   "texto": "A casa se chamava Dingbats."
+  },
+  {
+   "texto": "E foi ali que começou outra marca dele."
+  },
+  {
+   "texto": "As correntes de ouro."
+  },
+  {
+   "texto": "Sabe por que ele começou a usar?"
+  },
+  {
+   "texto": "Porque os clientes perdiam objetos naquele lugar."
+  },
+  {
+   "texto": "Depois veio uma mudança no nome."
+  },
+  {
+   "texto": "Em mil novecentos e setenta, o sobrenome virou só T."
+  },
+  {
+   "texto": "Mudou legalmente, no papel."
+  },
+  {
+   "texto": "E o cabelo? Aí entra a revista."
+  },
+  {
+   "texto": "Era uma National Geographic."
+  },
+  {
+   "texto": "Nela, ele viu um guerreiro mandinga."
+  },
+  {
+   "texto": "E viu o corte que ia deixar ele famoso."
+  },
+  {
+   "texto": "Ele decidiu adotar o estilo."
+  },
+  {
+   "texto": "Era uma declaração poderosa sobre a sua origem africana."
+  },
+  {
+   "texto": "Uma foto numa revista, e a ideia estava ali."
+  },
+  {
+   "texto": "Repara na história: a boate deu as correntes."
+  },
+  {
+   "texto": "E a revista deu o moicano."
+  },
+  {
+   "texto": "Então não era só um penteado diferente."
+  },
+  {
+   "texto": "Era um recado, usado na própria cabeça."
+  },
+  {
+   "texto": "Um corte marcante virou a assinatura dele."
+  },
+  {
+   "texto": "Quem gosta do seu corte só precisa achar um horário livre."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Pelo link, o cliente escolhe serviço, dia e horários livres."
+  },
+  {
+   "texto": "Coloca nome e telefone, confirma, e está marcado."
+  },
+  {
+   "texto": "E no seu celular chega o aviso de novo agendamento."
+  },
+  {
+   "texto": "Você continua cortando, sem largar a máquina pra responder."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Gostou do corte? Marca no link.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Que corte é a sua marca registrada? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "moicano",
+  "porta",
+  "correntes",
+  "revista",
+  "guerreiro",
+  "origem"
+ ],
+ "ponte": "24",
+ "fio": "26",
+ "cenas": [
+  {
+   "de": "1",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "1",
+     "boca": "aberta",
+     "olhar": "frente"
+    },
+    {
+     "em": "1:revista",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "de": "2",
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "2",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "3",
+   "tipo": "texto",
+   "linhas": [
+    "Antes da fama:",
+    "segurança",
+    "de porta."
+   ],
+   "destaque": [
+    "porta."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "4",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "4",
+     "boca": "neutra",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "de": "5",
+   "tipo": "texto",
+   "linhas": [
+    "Boate",
+    "Dingbats,",
+    "na Rush Street."
+   ],
+   "destaque": [
+    "Dingbats,"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "de": "6",
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "6",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "8",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "8",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "9",
+   "tipo": "sala",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "9",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "10",
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "10",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "11",
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "11",
+     "ano": "1970",
+     "texto": "Muda o sobrenome"
+    },
+    {
+     "em": "11:T",
+     "ano": "Depois",
+     "texto": "Passa a ser T"
+    }
+   ]
+  },
+  {
+   "de": "12",
+   "tipo": "texto",
+   "linhas": [
+    "Sobrenome",
+    "oficial:",
+    "T."
+   ],
+   "destaque": [
+    "T."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "de": "13",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "13",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "14",
+   "tipo": "texto",
+   "linhas": [
+    "A revista:",
+    "National",
+    "Geographic."
+   ],
+   "destaque": [
+    "Geographic."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "15",
+   "tipo": "sala",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "15",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "16",
+   "tipo": "texto",
+   "linhas": [
+    "Numa revista,",
+    "o corte que ia",
+    "virar fama."
+   ],
+   "destaque": [
+    "fama."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "17",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "17",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "18",
+   "tipo": "texto",
+   "linhas": [
+    "Uma declaração",
+    "sobre a origem",
+    "africana."
+   ],
+   "destaque": [
+    "origem"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "de": "19",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "19",
+     "boca": "aberta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "20",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "20",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "de": "21",
+   "tipo": "passos",
+   "titulo": "As duas marcas",
+   "passos": [
+    {
+     "em": "21",
+     "texto": "Correntes: da boate"
+    },
+    {
+     "em": "21:moicano",
+     "texto": "Moicano: da revista"
+    }
+   ]
+  },
+  {
+   "de": "22",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "22",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "23",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "23",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "24",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "24",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "25",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "25",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "cliente": "davi",
+   "mensagens": [
+    {
+     "em": "25:gosta",
+     "de": "Diego",
+     "texto": "Quero igual!"
+    },
+    {
+     "em": "25:horário",
+     "de": "Diego",
+     "texto": "Tem horário?"
+    }
+   ]
+  },
+  {
+   "de": "26",
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "19:30",
+    "toques": {
+     "servico": "27:escolhe",
+     "dia": "27:dia",
+     "horario": "27:livres",
+     "confirmar": "28:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "26:agenda",
+     "texto": "Cliente marca sozinho pelo link"
+    },
+    {
+     "em": "27:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "28:marcado",
+     "texto": "Sem baixar app, sem criar conta"
+    }
+   ]
+  },
+  {
+   "de": "29",
+   "tipo": "app",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "19:31",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "29:aviso",
+      "tipo": "novo",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino",
+      "quando": "qua 04/11 às 15:00"
+     }
+    ]
+   }
+  },
+  {
+   "de": "30",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "30",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "de": "31",
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "31",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "32",
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "32",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "33",
+   "tipo": "final"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "31:manda",
+   "ate": "32:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "32:monta",
+   "ate": "32:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

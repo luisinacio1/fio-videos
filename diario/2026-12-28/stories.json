@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Faltas",
+      "quadros": [
+        { "tipo": "dor", "titulo": "10h, cadeira pronta e o cliente não aparece.", "destaque": "não aparece", "personagem": "juninho", "boca": "torta" },
+        { "tipo": "prova", "titulo": "Na lista de amanhã, a mensagem vem pronta. Você aperta enviar.", "destaque": "aperta enviar", "tela": { "nome": "lembretes" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Lembre o cliente na véspera, em um toque.", "destaque": "em um toque" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,524 @@
+{
+ "id": "2026-12-28-08h-soul-patch",
+ "tipo": "conceito",
+ "tema": "soul-patch",
+ "titulo": "O que é soul patch",
+ "legenda": "Soul patch: o tufinho abaixo do lábio. 💈\n\nSoul patch é um pequeno tufo de pelos entre o lábio inferior e o queixo, também chamado de mouche. Um quadro de Frans Hals, de cerca de 1625, já mostra esse estilo, que esteve na moda na Europa em várias épocas. Nos anos 1950 e 1960 foi comum entre homens negros americanos, principalmente músicos de jazz, e voltou à moda no começo dos anos 1990.\n\nFonte: verbete \"Soul patch\" (Wikipédia em inglês).\n\nSalva pra pedir pelo nome.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nE você, usaria um soul patch?",
+ "falas": [
+  {
+   "texto": "Aquele tufinho abaixo do lábio tem nome."
+  },
+  {
+   "texto": "Você já viu, com certeza."
+  },
+  {
+   "texto": "Talvez até já tenha usado."
+  },
+  {
+   "texto": "Ele se chama soul patch."
+  },
+  {
+   "texto": "É um pequeno tufo de pelos."
+  },
+  {
+   "texto": "Fica entre o lábio de baixo e o queixo."
+  },
+  {
+   "texto": "Só ali, pequenininho."
+  },
+  {
+   "texto": "E tem outro nome: mouche."
+  },
+  {
+   "texto": "Mas pensa que isso é coisa nova?"
+  },
+  {
+   "texto": "Um quadro pintado por Frans Hals já mostra esse estilo."
+  },
+  {
+   "texto": "Isso por volta de mil seiscentos e vinte e cinco."
+  },
+  {
+   "texto": "E na Europa ele foi moda em várias épocas."
+  },
+  {
+   "texto": "Aí veio a música."
+  },
+  {
+   "texto": "Nas décadas de cinquenta e sessenta, o estilo ficou comum."
+  },
+  {
+   "texto": "Principalmente entre homens negros americanos."
+  },
+  {
+   "texto": "E muito entre os músicos de jazz."
+  },
+  {
+   "texto": "Depois, no começo dos anos noventa, voltou à moda."
+  },
+  {
+   "texto": "Ou seja: um detalhe pequeno com muita história."
+  },
+  {
+   "texto": "Do quadro antigo aos palcos de jazz, ele foi e voltou."
+  },
+  {
+   "texto": "Um tufinho abaixo do lábio, com nome e sobrenome."
+  },
+  {
+   "texto": "Então guarda: soul patch, ou mouche, entre o lábio e o queixo."
+  },
+  {
+   "texto": "Agora você já pode pedir pelo nome."
+  },
+  {
+   "texto": "Detalhe pequeno pede calma no acabamento."
+  },
+  {
+   "texto": "E ninguém capricha com outro cliente marcado em cima."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Pelo link, o cliente escolhe serviço, dia e horários livres."
+  },
+  {
+   "texto": "Coloca nome e telefone, confirma, e está marcado."
+  },
+  {
+   "texto": "E o horário que você bloqueia não aparece pra ninguém."
+  },
+  {
+   "texto": "Na sua agenda, o dia inteiro fica num lugar só."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Cada acabamento no seu horário.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "E você, usaria um soul patch? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "lábio",
+  "queixo",
+  "mouche",
+  "quadro",
+  "jazz",
+  "moda"
+ ],
+ "ponte": "23",
+ "fio": "25",
+ "cenas": [
+  {
+   "de": "1",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "1",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "2",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "3",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "3",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "4",
+   "tipo": "texto",
+   "linhas": [
+    "O nome dele:",
+    "soul patch."
+   ],
+   "destaque": [
+    "soul"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "5",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "5",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "6",
+   "tipo": "passos",
+   "titulo": "Onde fica",
+   "passos": [
+    {
+     "em": "6:lábio",
+     "texto": "Abaixo do lábio"
+    },
+    {
+     "em": "6:queixo",
+     "texto": "Acima do queixo"
+    }
+   ]
+  },
+  {
+   "de": "7",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "7",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "8",
+   "tipo": "texto",
+   "linhas": [
+    "Também",
+    "conhecido como",
+    "mouche."
+   ],
+   "destaque": [
+    "mouche."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "de": "9",
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "9",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "10",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "10",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "de": "11",
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "11",
+     "ano": "c. 1625",
+     "texto": "Já aparece num quadro"
+    },
+    {
+     "em": "12:Europa",
+     "ano": "Depois",
+     "texto": "Moda na Europa"
+    }
+   ]
+  },
+  {
+   "de": "14",
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "14",
+     "ano": "Anos 1950",
+     "texto": "Estilo comum"
+    },
+    {
+     "em": "14:sessenta",
+     "ano": "Anos 1960",
+     "texto": "Entre músicos de jazz"
+    }
+   ]
+  },
+  {
+   "de": "15",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "15",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "16",
+   "tipo": "texto",
+   "linhas": [
+    "O tufinho",
+    "dos músicos",
+    "de jazz."
+   ],
+   "destaque": [
+    "jazz."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "de": "17",
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "17",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "18",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "18",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "19",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "19",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "de": "20",
+   "tipo": "texto",
+   "linhas": [
+    "Soul patch,",
+    "ou mouche."
+   ],
+   "destaque": [
+    "mouche."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "21",
+   "tipo": "passos",
+   "titulo": "Guarda aí",
+   "passos": [
+    {
+     "em": "21:soul",
+     "texto": "Soul patch"
+    },
+    {
+     "em": "21:mouche",
+     "texto": "Ou mouche"
+    },
+    {
+     "em": "21:queixo",
+     "texto": "Entre o lábio e o queixo"
+    }
+   ]
+  },
+  {
+   "de": "22",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "22",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "23",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "23",
+     "boca": "neutra",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "24",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "24",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "cliente": "matheus",
+   "mensagens": [
+    {
+     "em": "24:cliente",
+     "de": "Lucas",
+     "texto": "Tô chegando aí!"
+    }
+   ]
+  },
+  {
+   "de": "25",
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "10:05",
+    "toques": {
+     "servico": "26:escolhe",
+     "dia": "26:dia",
+     "horario": "26:livres",
+     "confirmar": "27:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "25:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "26:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "28:bloqueia",
+     "texto": "O que você bloqueia some do link"
+    }
+   ]
+  },
+  {
+   "de": "29",
+   "tipo": "app",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "29:dia"
+    }
+   }
+  },
+  {
+   "de": "30",
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "30",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "31",
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "31",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "32",
+   "tipo": "final"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "30:manda",
+   "ate": "31:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "31:monta",
+   "ate": "31:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

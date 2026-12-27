@@ -1,0 +1,545 @@
+{
+ "id": "2026-12-28-16h-a-favor-ou-contra-o-pelo",
+ "tipo": "conceito",
+ "tema": "a-favor-ou-contra-o-pelo",
+ "titulo": "Barbear a favor ou contra o pelo: qual a diferença",
+ "legenda": "Barba: lâmina a favor ou contra o pelo? 💈\n\nA favor do pelo é passar a lâmina no mesmo sentido em que ele cresce. Contra o pelo é passar no sentido oposto, o que deixa o rosto mais liso. O barbeiro costuma começar a favor e só depois passa contra, quando a pele permite. E a direção do pelo muda em cada parte do rosto, por isso ele lê isso antes de começar.\n\nSalva pra lembrar.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê barbeia a favor ou contra o pelo?",
+ "falas": [
+  {
+   "texto": "Lâmina na barba: a favor ou contra?"
+  },
+  {
+   "texto": "Parece detalhe, mas muda o resultado."
+  },
+  {
+   "texto": "E muita gente faz sem pensar."
+  },
+  {
+   "texto": "Vamos entender os dois jeitos."
+  },
+  {
+   "texto": "Primeiro, a favor do pelo."
+  },
+  {
+   "texto": "É passar a lâmina no mesmo sentido em que o pelo cresce."
+  },
+  {
+   "texto": "Ou seja: a lâmina acompanha o pelo."
+  },
+  {
+   "texto": "Agora, contra o pelo."
+  },
+  {
+   "texto": "É passar no sentido oposto."
+  },
+  {
+   "texto": "E isso deixa o rosto mais liso."
+  },
+  {
+   "texto": "Lado a lado: um acompanha, o outro vai no oposto."
+  },
+  {
+   "texto": "Então é só ir direto no contra? Calma."
+  },
+  {
+   "texto": "O barbeiro costuma começar a favor do pelo."
+  },
+  {
+   "texto": "Só depois ele passa contra."
+  },
+  {
+   "texto": "E isso só quando a pele permite."
+  },
+  {
+   "texto": "Tem mais um detalhe."
+  },
+  {
+   "texto": "A direção do pelo muda em cada parte do rosto."
+  },
+  {
+   "texto": "Por isso o barbeiro lê o pelo antes de começar."
+  },
+  {
+   "texto": "Numa parte vai pra um lado, na outra pode mudar."
+  },
+  {
+   "texto": "Então o primeiro passo é olhar o rosto com calma."
+  },
+  {
+   "texto": "Depois vem a lâmina, a favor. E o contra, só se a pele deixar."
+  },
+  {
+   "texto": "Então não é só passar a lâmina: é saber pra onde."
+  },
+  {
+   "texto": "Esse cuidado leva tempo e pede atenção."
+  },
+  {
+   "texto": "Ninguém quer parar com a lâmina no rosto pra responder mensagem."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Pelo link, o cliente escolhe a barba, o dia e um horário livre."
+  },
+  {
+   "texto": "Coloca nome e telefone, confirma, e está marcado."
+  },
+  {
+   "texto": "Chega o aviso de novo agendamento no seu celular."
+  },
+  {
+   "texto": "Nenhuma mensagem pra responder com a navalha na mão."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Sua barba sem interrupção.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você barbeia a favor ou contra o pelo? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "favor",
+  "contra",
+  "liso",
+  "pele",
+  "direção",
+  "barbeiro"
+ ],
+ "ponte": "23",
+ "fio": "25",
+ "cenas": [
+  {
+   "de": "1",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "1",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "de": "2",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "3",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "3",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "4",
+   "tipo": "texto",
+   "linhas": [
+    "A favor",
+    "ou contra",
+    "o pelo?"
+   ],
+   "destaque": [
+    "contra"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "5",
+   "tipo": "texto",
+   "linhas": [
+    "Primeiro:",
+    "a favor",
+    "do pelo."
+   ],
+   "destaque": [
+    "favor"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "de": "6",
+   "tipo": "passos",
+   "titulo": "A favor do pelo",
+   "passos": [
+    {
+     "em": "6:lâmina",
+     "texto": "A lâmina acompanha"
+    },
+    {
+     "em": "6:cresce",
+     "texto": "No sentido do pelo"
+    }
+   ]
+  },
+  {
+   "de": "7",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "7",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "8",
+   "tipo": "texto",
+   "linhas": [
+    "Agora:",
+    "contra",
+    "o pelo."
+   ],
+   "destaque": [
+    "contra"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "9",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "9",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "10",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "10",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "11",
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "A favor",
+    "itens": [
+     "Mesmo sentido",
+     "Primeira passada"
+    ]
+   },
+   "direita": {
+    "titulo": "Contra",
+    "itens": [
+     "Sentido oposto",
+     "Rosto mais liso"
+    ]
+   },
+   "revela": [
+    "11:acompanha",
+    "11:acompanha",
+    "11:oposto",
+    "11:oposto"
+   ]
+  },
+  {
+   "de": "12",
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "12",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "13",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "13",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "carlos"
+  },
+  {
+   "de": "14",
+   "tipo": "passos",
+   "titulo": "A ordem",
+   "passos": [
+    {
+     "em": "14:depois",
+     "texto": "Primeiro a favor"
+    },
+    {
+     "em": "14:contra",
+     "texto": "Depois contra"
+    },
+    {
+     "em": "15:pele",
+     "texto": "Se a pele permitir"
+    }
+   ]
+  },
+  {
+   "de": "17",
+   "tipo": "texto",
+   "linhas": [
+    "Cada parte",
+    "do rosto tem",
+    "sua direção."
+   ],
+   "destaque": [
+    "direção."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "de": "18",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "18",
+     "boca": "neutra",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "de": "19",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "19",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "20",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "20",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "21",
+   "tipo": "passos",
+   "titulo": "Na cadeira",
+   "passos": [
+    {
+     "em": "21",
+     "texto": "Olhar a direção"
+    },
+    {
+     "em": "21:favor",
+     "texto": "Passar a favor"
+    },
+    {
+     "em": "21:contra",
+     "texto": "Contra, se der"
+    }
+   ]
+  },
+  {
+   "de": "22",
+   "tipo": "sala",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "22",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "23",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "23",
+     "boca": "neutra",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "de": "24",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "24",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "cliente": "ze",
+   "mensagens": [
+    {
+     "em": "24:parar",
+     "de": "Lucas",
+     "texto": "Tem horário hoje?"
+    },
+    {
+     "em": "24:mensagem",
+     "de": "Diego",
+     "texto": "E às cinco?"
+    }
+   ]
+  },
+  {
+   "de": "25",
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "José Prado",
+    "hora": "14:20",
+    "toques": {
+     "servico": "26:escolhe",
+     "dia": "26:dia",
+     "horario": "26:livre",
+     "confirmar": "27:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "25:agenda",
+     "texto": "Cliente marca sozinho pelo link"
+    },
+    {
+     "em": "26:livre",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "29:mensagem",
+     "texto": "Sem parar pra responder mensagem"
+    }
+   ]
+  },
+  {
+   "de": "28",
+   "tipo": "app",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "14:21",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "28:aviso",
+      "tipo": "novo",
+      "nome": "José Prado",
+      "servico": "Barba",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "de": "29",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "29",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "de": "30",
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "30",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "31",
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "31",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "32",
+   "tipo": "final"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "30:manda",
+   "ate": "31:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "31:monta",
+   "ate": "31:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

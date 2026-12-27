@@ -1,0 +1,519 @@
+{
+ "id": "2026-12-28-13h-pelinhos-no-pescoco-depois-do-corte",
+ "tipo": "dica",
+ "tema": "pelinhos-no-pescoco-depois-do-corte",
+ "titulo": "Pelinhos no pescoço depois do corte: o que fazer",
+ "legenda": "Saiu da barbearia e o pescoço coça? ✂️\n\nPelinhos soltos grudam no pescoço e na gola, principalmente com suor ou calor.\n\n• Antes de levantar, peça o pincel ou o soprador no pescoço e na nuca.\n• Evite gola alta ou tecido áspero; se der, leve uma camiseta limpa.\n• Em casa, um banho ou pano úmido tira o resto, sem esfregar a pele.\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual o seu truque contra os pelinhos?",
+ "falas": [
+  {
+   "texto": "Saiu do corte e o pescoço coça?"
+  },
+  {
+   "texto": "Quem nunca passou por isso?"
+  },
+  {
+   "texto": "O corte ficou ótimo, mas a coceira não deixa aproveitar."
+  },
+  {
+   "texto": "Calma, tem jeito. E é simples."
+  },
+  {
+   "texto": "A culpa é dos pelinhos soltos."
+  },
+  {
+   "texto": "Eles grudam no pescoço e na gola."
+  },
+  {
+   "texto": "Com suor ou calor, grudam mais ainda."
+  },
+  {
+   "texto": "Primeiro passo: resolva antes de levantar da cadeira."
+  },
+  {
+   "texto": "Peça pro barbeiro passar o pincel."
+  },
+  {
+   "texto": "Ou o soprador, no pescoço e na nuca."
+  },
+  {
+   "texto": "Não precisa ter vergonha de pedir."
+  },
+  {
+   "texto": "Segundo: olhe a roupa que você vai usar."
+  },
+  {
+   "texto": "Gola alta ou tecido áspero deixam a coceira pior."
+  },
+  {
+   "texto": "Se der, leve uma camiseta limpa pra trocar."
+  },
+  {
+   "texto": "Terceiro: em casa, tire o que sobrou."
+  },
+  {
+   "texto": "Um banho ou um pano úmido no pescoço resolve."
+  },
+  {
+   "texto": "Só não precisa esfregar a pele."
+  },
+  {
+   "texto": "Anota: pincel na saída, roupa leve e água em casa."
+  },
+  {
+   "texto": "São três cuidados bem simples, e nenhum custa nada."
+  },
+  {
+   "texto": "Na próxima vez, já peça antes de tirarem a capa."
+  },
+  {
+   "texto": "E manda pra quem vive se coçando depois do corte."
+  },
+  {
+   "texto": "A coceira passa rapidinho com um bom banho."
+  },
+  {
+   "texto": "Mas esquecer a próxima ida ao barbeiro não passa."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+  },
+  {
+   "texto": "A mensagem já vem pronta, com o horário de cada um."
+  },
+  {
+   "texto": "Você toca em Lembrar e aperta enviar no WhatsApp. Um toque."
+  },
+  {
+   "texto": "E quem já foi avisado fica marcado, pra ninguém ficar de fora."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. A próxima ida não fica esquecida.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Qual o seu truque contra os pelinhos? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "coça",
+  "gola",
+  "pincel",
+  "soprador",
+  "camiseta",
+  "banho"
+ ],
+ "ponte": "22",
+ "fio": "24",
+ "cenas": [
+  {
+   "de": "1",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "1",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "2",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "2",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "3",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "3",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "4",
+   "tipo": "texto",
+   "linhas": [
+    "Coceira",
+    "depois do corte?",
+    "Tem jeito."
+   ],
+   "destaque": [
+    "jeito."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "5",
+   "tipo": "corte",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "5",
+     "estilo": "social",
+     "rotulo": "Corte feito"
+    },
+    {
+     "em": "5:pelinhos",
+     "estilo": "pezinho",
+     "rotulo": "Pelinhos soltos"
+    }
+   ]
+  },
+  {
+   "de": "6",
+   "tipo": "passos",
+   "titulo": "Onde eles grudam",
+   "passos": [
+    {
+     "em": "6:pescoço",
+     "texto": "No pescoço"
+    },
+    {
+     "em": "6:gola",
+     "texto": "Na gola"
+    }
+   ]
+  },
+  {
+   "de": "7",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "7",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "8",
+   "tipo": "texto",
+   "linhas": [
+    "Primeiro:",
+    "antes de",
+    "levantar."
+   ],
+   "destaque": [
+    "antes"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "de": "9",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "9",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "10",
+   "tipo": "corte",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "10:soprador",
+     "estilo": "pezinho",
+     "rotulo": "Pincel ou soprador"
+    },
+    {
+     "em": "10:nuca",
+     "estilo": "pezinho",
+     "rotulo": "Pescoço e nuca"
+    }
+   ]
+  },
+  {
+   "de": "11",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "11",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "carlos"
+  },
+  {
+   "de": "12",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "12",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "13",
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "Piora",
+    "itens": [
+     "Gola alta",
+     "Tecido áspero"
+    ]
+   },
+   "direita": {
+    "titulo": "Ajuda",
+    "itens": [
+     "Camiseta limpa",
+     "Pele sem atrito"
+    ]
+   },
+   "revela": [
+    "13:Gola",
+    "13:áspero",
+    "14:camiseta",
+    "14:camiseta"
+   ],
+   "vencedor": "direita"
+  },
+  {
+   "de": "15",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "15",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "16",
+   "tipo": "passos",
+   "titulo": "Em casa",
+   "passos": [
+    {
+     "em": "16:banho",
+     "texto": "Um banho"
+    },
+    {
+     "em": "16:pano",
+     "texto": "Ou um pano úmido"
+    },
+    {
+     "em": "17:esfregar",
+     "texto": "Sem esfregar a pele"
+    }
+   ]
+  },
+  {
+   "de": "18",
+   "tipo": "passos",
+   "titulo": "Recapitulando",
+   "passos": [
+    {
+     "em": "18:pincel",
+     "texto": "Pincel ou soprador"
+    },
+    {
+     "em": "18:roupa",
+     "texto": "Camiseta limpa"
+    },
+    {
+     "em": "18:água",
+     "texto": "Banho ou pano úmido"
+    }
+   ]
+  },
+  {
+   "de": "19",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "19",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "20",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "20",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "de": "21",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "21",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "22",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "22",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "23",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "23",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "24",
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "25:lista",
+      "tipo": "lembretes",
+      "quantidade": 4
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "24:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "25:lista",
+     "texto": "Lembretes de amanhã, às 18h"
+    },
+    {
+     "em": "26:pronta",
+     "texto": "Mensagem pronta, você só envia"
+    }
+   ]
+  },
+  {
+   "de": "27",
+   "tipo": "app",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "27:Lembrar",
+      "enviar": "27:enviar"
+     }
+    ]
+   }
+  },
+  {
+   "de": "28",
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "28",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "29",
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "29",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "30",
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "30",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "31",
+   "tipo": "final"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "29:manda",
+   "ate": "30:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "30:monta",
+   "ate": "30:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

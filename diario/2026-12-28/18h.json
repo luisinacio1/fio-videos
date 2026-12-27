@@ -1,0 +1,496 @@
+{
+ "id": "2026-12-28-18h-beau-brummell-o-dandi-do-banho-diario",
+ "tipo": "atracao-2d",
+ "tema": "beau-brummell-o-dandi-do-banho-diario",
+ "titulo": "Beau Brummell: o dândi que fez da barba feita uma moda",
+ "legenda": "Ele dizia gastar cinco horas pra se vestir. 💈\n\nBeau Brummell nasceu em Londres em 1778. Cuidava com muito rigor de limpar os dentes, fazer a barba e tomar banho todos os dias, e a alta sociedade copiava. Preferia roupas sóbrias e sob medida às enfeitadas. O Príncipe Regente ficava horas vendo sua rotina no quarto de vestir. Morreu em Caen, na França, em 1840, e seu nome virou sinônimo de dandismo.\n\nFonte: verbete \"Beau Brummell\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQuanto tempo você leva pra se arrumar?",
+ "falas": [
+  {
+   "texto": "Cinco horas por dia só pra se vestir."
+  },
+  {
+   "texto": "Era o que Beau Brummell dizia gastar."
+  },
+  {
+   "texto": "Quem era essa figura?"
+  },
+  {
+   "texto": "Ele nasceu em Londres, em mil setecentos e setenta e oito."
+  },
+  {
+   "texto": "E levava a própria aparência muito a sério."
+  },
+  {
+   "texto": "Limpava os dentes, fazia a barba e tomava banho."
+  },
+  {
+   "texto": "E não era só de vez em quando: era todo dia."
+  },
+  {
+   "texto": "Com muito rigor, viu?"
+  },
+  {
+   "texto": "A alta sociedade olhava e copiava."
+  },
+  {
+   "texto": "Na roupa, ele também tinha opinião."
+  },
+  {
+   "texto": "Nada de enfeite demais."
+  },
+  {
+   "texto": "Ele preferia roupa sóbria e feita sob medida."
+  },
+  {
+   "texto": "E a fama chegou bem alto."
+  },
+  {
+   "texto": "O Príncipe Regente ficava horas vendo a rotina dele."
+  },
+  {
+   "texto": "Isso no quarto de vestir."
+  },
+  {
+   "texto": "Imagina um príncipe assistindo você se arrumar."
+  },
+  {
+   "texto": "Brummell morreu na França, em mil oitocentos e quarenta."
+  },
+  {
+   "texto": "Dente limpo, barba feita e banho: ele não abria mão."
+  },
+  {
+   "texto": "E a roupa, sempre sóbria e na medida dele."
+  },
+  {
+   "texto": "Mas o nome dele ficou."
+  },
+  {
+   "texto": "Virou sinônimo de dandismo, o culto à elegância no detalhe."
+  },
+  {
+   "texto": "Brummell fazia da aparência uma rotina diária."
+  },
+  {
+   "texto": "A do seu cliente é voltar, e é aí que ele esquece."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+  },
+  {
+   "texto": "A mensagem já vem pronta, com o horário de cada um."
+  },
+  {
+   "texto": "Você toca em Lembrar e aperta enviar no WhatsApp. Um toque."
+  },
+  {
+   "texto": "E quem já foi avisado fica marcado, pra ninguém ficar de fora."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Aparência em dia, sem esquecer.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Quanto tempo você leva pra se arrumar? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "horas",
+  "banho",
+  "barba",
+  "copiava",
+  "Príncipe",
+  "dandismo"
+ ],
+ "ponte": "22",
+ "fio": "24",
+ "cenas": [
+  {
+   "de": "1",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "1",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "2",
+   "tipo": "texto",
+   "linhas": [
+    "Cinco horas",
+    "por dia",
+    "se vestindo."
+   ],
+   "destaque": [
+    "horas"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "4",
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "4",
+     "ano": "1778",
+     "texto": "Nasce em Londres"
+    },
+    {
+     "em": "5:aparência",
+     "ano": "Depois",
+     "texto": "Vira referência"
+    }
+   ]
+  },
+  {
+   "de": "6",
+   "tipo": "passos",
+   "titulo": "Todo dia",
+   "passos": [
+    {
+     "em": "6:dentes",
+     "texto": "Limpar os dentes"
+    },
+    {
+     "em": "6:barba",
+     "texto": "Fazer a barba"
+    },
+    {
+     "em": "6:banho",
+     "texto": "Tomar banho"
+    }
+   ]
+  },
+  {
+   "de": "8",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "8",
+     "boca": "neutra"
+    }
+   ]
+  },
+  {
+   "de": "9",
+   "tipo": "sala",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "9",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "10",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "10",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "11",
+   "tipo": "texto",
+   "linhas": [
+    "Nada de",
+    "enfeite",
+    "demais."
+   ],
+   "destaque": [
+    "enfeite"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "de": "12",
+   "tipo": "compara",
+   "esquerda": {
+    "titulo": "Enfeitada",
+    "itens": [
+     "Cheia de enfeite"
+    ]
+   },
+   "direita": {
+    "titulo": "Sóbria",
+    "itens": [
+     "Sob medida"
+    ]
+   },
+   "revela": [
+    "12:roupa",
+    "12:sob"
+   ],
+   "vencedor": "direita"
+  },
+  {
+   "de": "13",
+   "tipo": "sala",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "13",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "14",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "cliente": "carlos",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "14",
+     "boca": "aberta"
+    }
+   ]
+  },
+  {
+   "de": "15",
+   "tipo": "texto",
+   "linhas": [
+    "O príncipe",
+    "assistia à",
+    "rotina dele."
+   ],
+   "destaque": [
+    "príncipe"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "de": "16",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "16",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "17",
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "17",
+     "ano": "1778",
+     "texto": "Londres"
+    },
+    {
+     "em": "17:França",
+     "ano": "1840",
+     "texto": "Morre em Caen, na França"
+    }
+   ]
+  },
+  {
+   "de": "18",
+   "tipo": "corte",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "18",
+     "estilo": "social",
+     "rotulo": "Alinhado"
+    },
+    {
+     "em": "18:barba",
+     "estilo": "social",
+     "rotulo": "Barba feita"
+    }
+   ]
+  },
+  {
+   "de": "19",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "19",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "de": "20",
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "20",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "21",
+   "tipo": "texto",
+   "linhas": [
+    "Sinônimo de",
+    "dandismo."
+   ],
+   "destaque": [
+    "dandismo."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "22",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "22",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "23",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "23",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "24",
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "25:lista",
+      "tipo": "lembretes",
+      "quantidade": 4
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "24:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "25:lista",
+     "texto": "Lembretes de amanhã, às 18h"
+    },
+    {
+     "em": "26:pronta",
+     "texto": "Mensagem pronta, você só envia"
+    }
+   ]
+  },
+  {
+   "de": "27",
+   "tipo": "app",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "27:Lembrar",
+      "enviar": "27:enviar"
+     }
+    ]
+   }
+  },
+  {
+   "de": "28",
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "28",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "29",
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "29",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "30",
+   "tipo": "sala",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "30",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "31",
+   "tipo": "final"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "29:manda",
+   "ate": "30:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "30:monta",
+   "ate": "30:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

@@ -1,0 +1,564 @@
+{
+ "id": "2026-12-28-21h-henna-tinta-de-planta-de-milhares-de-anos",
+ "tipo": "curiosidade",
+ "tema": "henna-tinta-de-planta-de-milhares-de-anos",
+ "titulo": "Henna: a tinta de planta que já tingiu até múmia",
+ "legenda": "Essa tinta de planta já tingiu até múmias. 💈\n\nA henna é feita das folhas secas e em pó da planta Lawsonia inermis, com origem no norte da África e no Oriente Médio. Era usada para tingir pele, cabelo e unhas no Egito antigo, no antigo Oriente Próximo e no subcontinente indiano. No Egito antigo, algumas múmias tiveram cabelo, pele, unhas ou faixas do funeral tingidos com ela.\n\nFonte: verbete \"Henna\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já pintou o cabelo com henna?",
+ "falas": [
+  {
+   "texto": "Essa tinta de planta já tingiu múmias."
+  },
+  {
+   "texto": "Estou falando da henna."
+  },
+  {
+   "texto": "Muita gente conhece o nome."
+  },
+  {
+   "texto": "Mas pouca gente sabe de onde ela vem."
+  },
+  {
+   "texto": "A henna vem de uma planta."
+  },
+  {
+   "texto": "O nome dela é Lawsonia inermis."
+  },
+  {
+   "texto": "As folhas são secas e viram pó."
+  },
+  {
+   "texto": "Esse pó é a tinta."
+  },
+  {
+   "texto": "A origem da planta é o norte da África e o Oriente Médio."
+  },
+  {
+   "texto": "E não servia só pro cabelo."
+  },
+  {
+   "texto": "Ela tingia pele, cabelo e unhas."
+  },
+  {
+   "texto": "No Egito antigo, já se usava."
+  },
+  {
+   "texto": "No antigo Oriente Próximo, também."
+  },
+  {
+   "texto": "E no subcontinente indiano."
+  },
+  {
+   "texto": "Agora, a parte das múmias."
+  },
+  {
+   "texto": "No Egito antigo, algumas foram tingidas com henna."
+  },
+  {
+   "texto": "Podia ser o cabelo, a pele ou as unhas."
+  },
+  {
+   "texto": "Ou até as faixas do funeral."
+  },
+  {
+   "texto": "Pensa bem: a mesma cor podia enfeitar em vida e no funeral."
+  },
+  {
+   "texto": "Folha seca, moída, virando tinta."
+  },
+  {
+   "texto": "Do norte da África e do Oriente Médio pra muito mais longe."
+  },
+  {
+   "texto": "Uma planta só, e tanta história pra contar."
+  },
+  {
+   "texto": "E o cabelo sempre ali no meio."
+  },
+  {
+   "texto": "Hoje, tinta, descoloração e luzes pedem um horário longo."
+  },
+  {
+   "texto": "E o barbeiro precisa saber onde esse serviço cabe."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Na tela, você vê o dia inteiro e a semana também."
+  },
+  {
+   "texto": "Cada cliente aparece no horário, com nome e serviço."
+  },
+  {
+   "texto": "Precisa de tempo livre? Bloqueia, e o horário fechado some do link."
+  },
+  {
+   "texto": "Pelo link, o cliente escolhe o serviço, o dia e um horário livre."
+  },
+  {
+   "texto": "Ele coloca nome e telefone e confirma onde você tem espaço."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Serviço longo pede agenda clara.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você já pintou o cabelo com henna? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "planta",
+  "folhas",
+  "cabelo",
+  "unhas",
+  "Egito",
+  "múmias"
+ ],
+ "ponte": "24",
+ "fio": "26",
+ "cenas": [
+  {
+   "de": "1",
+   "tipo": "texto",
+   "linhas": [
+    "Uma tinta",
+    "de planta",
+    "em múmias?"
+   ],
+   "destaque": [
+    "múmias?"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "de": "2",
+   "tipo": "sala",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "2",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "3",
+   "tipo": "sala",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "3",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "4",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "4",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "5",
+   "tipo": "texto",
+   "linhas": [
+    "Henna:",
+    "vem de uma",
+    "planta."
+   ],
+   "destaque": [
+    "planta."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "6",
+   "tipo": "texto",
+   "linhas": [
+    "Lawsonia",
+    "inermis"
+   ],
+   "destaque": [
+    "Lawsonia"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "de": "7",
+   "tipo": "passos",
+   "titulo": "Como se faz",
+   "passos": [
+    {
+     "em": "7:folhas",
+     "texto": "Folhas da planta"
+    },
+    {
+     "em": "7:secas",
+     "texto": "Secas"
+    },
+    {
+     "em": "7:pó",
+     "texto": "Em pó"
+    }
+   ]
+  },
+  {
+   "de": "9",
+   "tipo": "passos",
+   "titulo": "De onde vem",
+   "passos": [
+    {
+     "em": "9:norte",
+     "texto": "Norte da África"
+    },
+    {
+     "em": "9:Oriente",
+     "texto": "Oriente Médio"
+    }
+   ]
+  },
+  {
+   "de": "10",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "10",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "bia"
+  },
+  {
+   "de": "11",
+   "tipo": "passos",
+   "titulo": "Tingia",
+   "passos": [
+    {
+     "em": "11:pele",
+     "texto": "A pele"
+    },
+    {
+     "em": "11:cabelo",
+     "texto": "O cabelo"
+    },
+    {
+     "em": "11:unhas",
+     "texto": "As unhas"
+    }
+   ]
+  },
+  {
+   "de": "12",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "12",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "de": "13",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "13",
+     "boca": "neutra"
+    }
+   ]
+  },
+  {
+   "de": "14",
+   "tipo": "texto",
+   "linhas": [
+    "Egito,",
+    "Oriente Próximo",
+    "e Índia."
+   ],
+   "destaque": [
+    "Índia."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "15",
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "15",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "16",
+   "tipo": "texto",
+   "linhas": [
+    "Múmias",
+    "tingidas",
+    "com henna."
+   ],
+   "destaque": [
+    "henna."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "de": "17",
+   "tipo": "sala",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "17",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "18",
+   "tipo": "texto",
+   "linhas": [
+    "Até as",
+    "faixas do",
+    "funeral."
+   ],
+   "destaque": [
+    "faixas"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "de": "19",
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "19",
+     "boca": "neutra",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "20",
+   "tipo": "passos",
+   "titulo": "Da planta à tinta",
+   "passos": [
+    {
+     "em": "20:Folha",
+     "texto": "Folha"
+    },
+    {
+     "em": "20:seca",
+     "texto": "Seca"
+    },
+    {
+     "em": "20:tinta",
+     "texto": "Vira tinta"
+    }
+   ]
+  },
+  {
+   "de": "21",
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "21",
+     "ano": "Origem",
+     "texto": "Norte da África"
+    },
+    {
+     "em": "21:longe",
+     "ano": "Uso",
+     "texto": "Egito, Oriente e Índia"
+    }
+   ]
+  },
+  {
+   "de": "22",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "22",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "bia"
+  },
+  {
+   "de": "23",
+   "tipo": "sala",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "23",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "24",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "24",
+     "boca": "neutra",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "bia"
+  },
+  {
+   "de": "25",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "25",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "25:saber",
+     "de": "Bia",
+     "texto": "Cabe uma tinta hoje?"
+    }
+   ]
+  },
+  {
+   "de": "26",
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "27:dia"
+    }
+   },
+   "frases": [
+    {
+     "em": "26:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "27:dia",
+     "texto": "O dia inteiro na tela"
+    },
+    {
+     "em": "29:fechado",
+     "texto": "O que está fechado some do link"
+    }
+   ]
+  },
+  {
+   "de": "30",
+   "tipo": "app",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "16:40",
+    "toques": {
+     "servico": "30:escolhe",
+     "dia": "30:dia",
+     "horario": "30:livre",
+     "confirmar": "31:confirma"
+    }
+   }
+  },
+  {
+   "de": "32",
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "32",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "33",
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "33",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "34",
+   "tipo": "final"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "32:manda",
+   "ate": "33:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "33:monta",
+   "ate": "33:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "id": "2026-12-28-10h-festa-do-corte-na-grecia",
+ "tipo": "curiosidade",
+ "tema": "festa-do-corte-na-grecia",
+ "titulo": "Na Grécia antiga, cortar o cabelo era dia de festa",
+ "legenda": "Na Grécia antiga, o corte de cabelo tinha festa. 💈\n\nO Apaturia, um festival grego, durava três dias, seguidos de um quarto dia. No terceiro, os jovens cortavam o cabelo e o ofereciam aos deuses. Nesse dia, pais ou responsáveis apresentavam as crianças nascidas desde o último festival, e os meninos que ainda estudavam declamavam poesia e ganhavam prêmios.\n\nFonte: verbete \"Apaturia\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nSe cortar o cabelo desse festa, você ia?",
+ "falas": [
+  {
+   "texto": "Na Grécia antiga, cortar cabelo dava festa."
+  },
+  {
+   "texto": "E não era festinha de um dia só."
+  },
+  {
+   "texto": "Era um festival inteiro, com nome e tudo."
+  },
+  {
+   "texto": "O nome era Apaturia."
+  },
+  {
+   "texto": "Ele durava três dias."
+  },
+  {
+   "texto": "E ainda vinha um quarto dia depois."
+  },
+  {
+   "texto": "Mas o dia que interessa pra gente é o terceiro."
+  },
+  {
+   "texto": "Nele, os jovens cortavam o cabelo."
+  },
+  {
+   "texto": "E não jogavam no lixo, não."
+  },
+  {
+   "texto": "Eles ofereciam o cabelo aos deuses."
+  },
+  {
+   "texto": "Imagina entregar seu corte de presente."
+  },
+  {
+   "texto": "No mesmo dia, tinha outro momento importante."
+  },
+  {
+   "texto": "Os pais ou responsáveis apresentavam as crianças."
+  },
+  {
+   "texto": "Eram as nascidas desde o festival anterior."
+  },
+  {
+   "texto": "E quem ainda estudava também aparecia."
+  },
+  {
+   "texto": "Os meninos declamavam trechos de poesia."
+  },
+  {
+   "texto": "E ganhavam prêmios por isso."
+  },
+  {
+   "texto": "Repara só: cortar o cabelo ali era coisa séria."
+  },
+  {
+   "texto": "Não era um corte qualquer, num dia qualquer."
+  },
+  {
+   "texto": "Era o terceiro dia de um festival, com os deuses no meio."
+  },
+  {
+   "texto": "Corte, família, poesia e prêmio, tudo na mesma festa."
+  },
+  {
+   "texto": "E o corte ali no meio, com toda a importância."
+  },
+  {
+   "texto": "Lá, o dia do corte já estava no calendário."
+  },
+  {
+   "texto": "Hoje cada um escolhe o seu, e quer saber: tem horário?"
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Pelo link, o cliente escolhe serviço, dia e horários livres."
+  },
+  {
+   "texto": "Coloca nome e telefone, confirma, e está marcado."
+  },
+  {
+   "texto": "No seu celular chega o aviso de novo agendamento."
+  },
+  {
+   "texto": "E na agenda você vê o dia inteiro, sem procurar conversa."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Dia de corte, já marcado.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Se cortar o cabelo desse festa, você ia? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "festa",
+  "festival",
+  "deuses",
+  "crianças",
+  "poesia",
+  "prêmios"
+ ],
+ "ponte": "23",
+ "fio": "25",
+ "cenas": [
+  {
+   "de": "1",
+   "tipo": "corte",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "1",
+     "estilo": "topete",
+     "rotulo": "Antes da festa"
+    },
+    {
+     "em": "1:festa",
+     "estilo": "social",
+     "rotulo": "Depois"
+    }
+   ]
+  },
+  {
+   "de": "2",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "2",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "3",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "3",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "de": "5",
+   "tipo": "passos",
+   "titulo": "O festival",
+   "passos": [
+    {
+     "em": "5:três",
+     "texto": "Três dias de festa"
+    },
+    {
+     "em": "6:quarto",
+     "texto": "E um quarto dia"
+    }
+   ]
+  },
+  {
+   "de": "7",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "7",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "8",
+   "tipo": "corte",
+   "personagem": "matheus",
+   "estilos": [
+    {
+     "em": "8",
+     "estilo": "topete",
+     "rotulo": "Cabelo comprido"
+    },
+    {
+     "em": "8:cortavam",
+     "estilo": "social",
+     "rotulo": "Cortado"
+    }
+   ]
+  },
+  {
+   "de": "9",
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "9",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "10",
+   "tipo": "texto",
+   "linhas": [
+    "O cabelo era",
+    "uma oferta",
+    "aos deuses."
+   ],
+   "destaque": [
+    "deuses."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "de": "11",
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "11",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "12",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "juninho",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "12",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "de": "13",
+   "tipo": "sala",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "13",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "14",
+   "tipo": "texto",
+   "linhas": [
+    "As crianças",
+    "nascidas desde",
+    "o último festival."
+   ],
+   "destaque": [
+    "crianças"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "de": "15",
+   "tipo": "sala",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "15",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "de": "16",
+   "tipo": "barbeariaAntiga",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "16",
+     "boca": "aberta"
+    }
+   ]
+  },
+  {
+   "de": "17",
+   "tipo": "texto",
+   "linhas": [
+    "Poesia",
+    "valia",
+    "prêmio."
+   ],
+   "destaque": [
+    "prêmio."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "de": "18",
+   "tipo": "sala",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "18",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "19",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "19",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "20",
+   "tipo": "linhaDoTempo",
+   "marcos": [
+    {
+     "em": "20",
+     "ano": "3 dias",
+     "texto": "O festival Apaturia"
+    },
+    {
+     "em": "20:deuses",
+     "ano": "3º dia",
+     "texto": "Cabelo para os deuses"
+    }
+   ]
+  },
+  {
+   "de": "21",
+   "tipo": "passos",
+   "titulo": "No terceiro dia",
+   "passos": [
+    {
+     "em": "21",
+     "texto": "Corte para os deuses"
+    },
+    {
+     "em": "21:família",
+     "texto": "Crianças apresentadas"
+    },
+    {
+     "em": "21:poesia",
+     "texto": "Poesia e prêmios"
+    }
+   ]
+  },
+  {
+   "de": "22",
+   "tipo": "barbearia",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "22",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "de": "23",
+   "tipo": "sala",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "23",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "de": "24",
+   "tipo": "barbearia",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "24",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "cliente": "matheus",
+   "mensagens": [
+    {
+     "em": "24:escolhe",
+     "de": "Diego",
+     "texto": "Tem horário hoje?"
+    },
+    {
+     "em": "24:horário",
+     "de": "Lucas",
+     "texto": "E amanhã?"
+    }
+   ]
+  },
+  {
+   "de": "25",
+   "tipo": "apresentaFio",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "21:10",
+    "toques": {
+     "servico": "26:escolhe",
+     "dia": "26:dia",
+     "horario": "26:livres",
+     "confirmar": "27:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "25:agenda",
+     "texto": "Cliente marca sozinho pelo link"
+    },
+    {
+     "em": "26:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "27:marcado",
+     "texto": "Sem baixar aplicativo"
+    }
+   ]
+  },
+  {
+   "de": "28",
+   "tipo": "app",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "21:11",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "28:aviso",
+      "tipo": "novo",
+      "nome": "Matheus Lima",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "de": "29",
+   "tipo": "app",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "29:dia"
+    }
+   }
+  },
+  {
+   "de": "30",
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "30",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "de": "31",
+   "tipo": "sala",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "31",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "de": "32",
+   "tipo": "final"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "30:manda",
+   "ate": "31:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "31:monta",
+   "ate": "31:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

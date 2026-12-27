@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-28-carrossel",
+  "tema": "atendimento-errou-assuma",
+  "rotulo": "Atendimento",
+  "legenda": "O corte não agradou? O jeito de responder conta muito.\n\nAssuma e peça desculpas, entenda o motivo e repita o que você entendeu pra combinar o que fazer.\n\nSegundo o Sebrae Paraná, citando Philip Kotler, conquistar um novo cliente custa de 5 a 7 vezes mais que manter um atual.\n\nLink na bio pra testar 7 dias grátis. Como você resolve quando o cliente não gosta?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Errou no corte? Faça isso primeiro", "curiosidade": "O que fazer antes de se defender.", "ilustracao": { "personagem": "carlos" } },
+    { "tipo": "texto", "titulo": "Cliente novo custa mais caro", "paragrafos": ["Conquistar um novo cliente custa de 5 a 7 vezes mais que manter um atual.", "Por isso vale cuidar de quem saiu chateado."], "puxada": "E na prática?", "fonte": "Sebrae Paraná, citando Philip Kotler" },
+    { "tipo": "texto", "titulo": "Na sua cadeira", "paragrafos": ["O cliente que reclama está te dando a chance de resolver.", "A maioria dos problemas é previsível e dá pra evitar."], "puxada": "O que fazer na hora?", "fonte": "Sebrae Paraná" },
+    { "tipo": "lista", "titulo": "Quando o corte não agrada", "itens": [
+      { "termo": "Assuma o erro", "texto": "e peça desculpas." },
+      { "termo": "Pergunte", "texto": "qual foi o incômodo." },
+      { "termo": "Repita", "texto": "o que você entendeu." },
+      { "termo": "Combine", "texto": "como resolver." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "texto", "titulo": "Às vezes o erro é de horário", "paragrafos": ["Muita reclamação vem de mal-entendido: o cliente entendeu um horário e você marcou outro.", "Combinar por escrito ajuda os dois a lembrar o mesmo."], "puxada": "Esse dá pra evitar antes." },
+    { "tipo": "tela", "tela": { "nome": "confirmado" }, "frase": "No Fio, o cliente escolhe o horário e vê a confirmação na tela." },
+    { "tipo": "fecho", "frase": "Erro assumido vira conversa. E horário confirmado evita confusão." }
+  ]
+}
