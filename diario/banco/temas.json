@@ -8355,5 +8355,1552 @@
       "barbearia",
       "texto"
     ]
+  },
+  {
+    "id": "shave-and-a-haircut",
+    "tipo": "curiosidade",
+    "titulo": "A batidinha na porta que se chama barba e cabelo",
+    "gancho": "Essa batida na porta fala de barbearia.",
+    "fatos": [
+      {
+        "texto": "\"Shave and a Haircut\", em inglês \"barba e cabelo\", é um trecho musical de sete notas, em forma de pergunta e resposta, usado para encerrar uma apresentação com graça.",
+        "fonte": "https://en.wikipedia.org/wiki/Shave_and_a_Haircut"
+      },
+      {
+        "texto": "O ritmo também é usado como batida na porta.",
+        "fonte": "https://en.wikipedia.org/wiki/Shave_and_a_Haircut"
+      },
+      {
+        "texto": "Um registro antigo da melodia está na introdução de uma canção de 1899, \"At a Darktown Cake Walk\", de Charles Hale.",
+        "fonte": "https://en.wikipedia.org/wiki/Shave_and_a_Haircut"
+      },
+      {
+        "texto": "Em 1939, Dan Shapiro, Lester Lee e Milton Berle lançaram a música \"Shave and a Haircut – Shampoo\", que usa a melodia no fim.",
+        "fonte": "https://en.wikipedia.org/wiki/Shave_and_a_Haircut"
+      },
+      {
+        "texto": "No filme Uma Cilada para Roger Rabbit, o vilão bate o ritmo para atrair o coelho, que não resiste a completar a melodia.",
+        "fonte": "https://en.wikipedia.org/wiki/Shave_and_a_Haircut"
+      }
+    ],
+    "ponte": "Essa batidinha pede resposta. O cliente que pergunta se tem horário também, e no link do Fio ele vê os horários livres.",
+    "tela": "agenda",
+    "pecas": [
+      "sala",
+      "texto",
+      "linhaDoTempo"
+    ]
+  },
+  {
+    "id": "barbicide-o-liquido-azul",
+    "tipo": "curiosidade",
+    "titulo": "Barbicide: o líquido azul onde o pente mergulha",
+    "gancho": "Você já viu um pote azul no barbeiro?",
+    "fatos": [
+      {
+        "texto": "Barbicide é um desinfetante que barbeiros e cabeleireiros usam para desinfetar pentes e tesouras.",
+        "fonte": "https://en.wikipedia.org/wiki/Barbicide"
+      },
+      {
+        "texto": "Ele foi inventado em 1947 por Maurice King, e o irmão dele, James, fez a divulgação pelos Estados Unidos.",
+        "fonte": "https://en.wikipedia.org/wiki/Barbicide"
+      },
+      {
+        "texto": "O líquido leva um corante azul na fórmula.",
+        "fonte": "https://en.wikipedia.org/wiki/Barbicide"
+      },
+      {
+        "texto": "Um pote de Barbicide está exposto no Museu Nacional de História Americana, do Instituto Smithsonian.",
+        "fonte": "https://en.wikipedia.org/wiki/Barbicide"
+      }
+    ],
+    "ponte": "Cuidado com o pente é coisa que o cliente repara. Marcar horário sem complicação também: no link do Fio ele escolhe o dele.",
+    "tela": "agendamento",
+    "pecas": [
+      "barbearia",
+      "linhaDoTempo",
+      "compara"
+    ]
+  },
+  {
+    "id": "bay-rum-a-locao-do-barbeiro",
+    "tipo": "curiosidade",
+    "titulo": "Bay rum: a loção de barbeiro que leva rum",
+    "gancho": "Já teve loção de barbear feita com rum.",
+    "fatos": [
+      {
+        "texto": "Bay rum é um tipo de colônia e loção pós-barba.",
+        "fonte": "https://en.wikipedia.org/wiki/Bay_rum"
+      },
+      {
+        "texto": "Ele era produzido originalmente na ilha de Saint Thomas, por volta de 1840, com rum e folhas ou frutos de uma árvore caribenha chamada bay.",
+        "fonte": "https://en.wikipedia.org/wiki/Bay_rum"
+      },
+      {
+        "texto": "A produção do bay rum original de Saint Thomas pela empresa de A. H. Riise começou em 1883.",
+        "fonte": "https://en.wikipedia.org/wiki/Bay_rum"
+      },
+      {
+        "texto": "Há quem também use o bay rum como fragrância em sabão de barbear e creme de cabelo.",
+        "fonte": "https://en.wikipedia.org/wiki/Bay_rum"
+      }
+    ],
+    "ponte": "Loção clássica tem cheiro de barbearia de antigamente. O caderno de horários também é de antigamente: no Fio, a agenda do dia fica no celular.",
+    "tela": "agenda",
+    "pecas": [
+      "barbeariaAntiga",
+      "linhaDoTempo",
+      "passos"
+    ]
+  },
+  {
+    "id": "campeonato-mundial-de-barba",
+    "tipo": "curiosidade",
+    "titulo": "Existe um campeonato mundial de barba e bigode",
+    "gancho": "Tem gente que compete com a barba.",
+    "fatos": [
+      {
+        "texto": "O Campeonato Mundial de Barba e Bigode é uma competição em que os participantes exibem barbas e bigodes compridos e muito estilizados.",
+        "fonte": "https://en.wikipedia.org/wiki/World_Beard_and_Moustache_Championships"
+      },
+      {
+        "texto": "O primeiro campeonato aconteceu em Höfen an der Enz, na Alemanha, em 1990.",
+        "fonte": "https://en.wikipedia.org/wiki/World_Beard_and_Moustache_Championships"
+      },
+      {
+        "texto": "Desde 2007 ele acontece de dois em dois anos, nos anos ímpares.",
+        "fonte": "https://en.wikipedia.org/wiki/World_Beard_and_Moustache_Championships"
+      },
+      {
+        "texto": "Entre as categorias há o bigode estilo Dalí, o cavanhaque e a barba cheia de estilo livre.",
+        "fonte": "https://en.wikipedia.org/wiki/World_Beard_and_Moustache_Championships"
+      }
+    ],
+    "ponte": "Barba de campeonato pede cuidado com data marcada. Na barbearia, o lembrete da véspera sai do Fio com a mensagem pronta, e o barbeiro envia num toque.",
+    "tela": "lembretes",
+    "pecas": [
+      "cidade",
+      "linhaDoTempo",
+      "compara"
+    ]
+  },
+  {
+    "id": "pedra-hume-para-o-cortinho",
+    "tipo": "curiosidade",
+    "titulo": "A pedra que o barbeiro passa no cortinho",
+    "gancho": "Sabe aquela pedra branca do barbeiro?",
+    "fatos": [
+      {
+        "texto": "Alúmen é o nome de um tipo de composto químico; sozinho, o nome costuma indicar o alúmen de potássio.",
+        "fonte": "https://en.wikipedia.org/wiki/Alum"
+      },
+      {
+        "texto": "O alúmen é adstringente e usado para estancar pequenos sangramentos.",
+        "fonte": "https://en.wikipedia.org/wiki/Alum"
+      },
+      {
+        "texto": "Blocos de alúmen são usados para conter o sangue de cortinhos feitos no barbear.",
+        "fonte": "https://en.wikipedia.org/wiki/Alum"
+      },
+      {
+        "texto": "Ele também é a base dos chamados lápis hemostáticos.",
+        "fonte": "https://en.wikipedia.org/wiki/Alum"
+      }
+    ],
+    "ponte": "Barbeiro bom resolve o cortinho na hora. Já o horário esquecido se resolve antes: no link do Fio o cliente marca e pode ativar o aviso do dia.",
+    "tela": "agendamento",
+    "pecas": [
+      "barbearia",
+      "passos",
+      "texto"
+    ]
+  },
+  {
+    "id": "sombra-das-cinco-horas",
+    "tipo": "curiosidade",
+    "titulo": "Sombra das cinco horas: o apelido da barba que aparece",
+    "gancho": "A barba tem até apelido com hora.",
+    "fatos": [
+      {
+        "texto": "A barba que começa a aparecer no rosto ganhou em inglês o apelido de \"five o'clock shadow\", a sombra das cinco horas.",
+        "fonte": "https://en.wikipedia.org/wiki/Beard"
+      },
+      {
+        "texto": "A expressão foi criada por volta de 1942, na propaganda das lâminas Gem, da American Safety Razor Company, e caiu na boca do povo.",
+        "fonte": "https://en.wikipedia.org/wiki/Beard"
+      },
+      {
+        "texto": "Na propaganda, o apelido era depreciativo: a barba por fazer era mostrada como algo ruim.",
+        "fonte": "https://en.wikipedia.org/wiki/Beard"
+      },
+      {
+        "texto": "Já a barba por fazer de propósito, com cerca de três dias, ficou popular no fim do século 20 com George Michael e Don Johnson.",
+        "fonte": "https://en.wikipedia.org/wiki/Designer_stubble"
+      }
+    ],
+    "ponte": "A barba volta todo dia, mas o cliente nem sempre lembra de voltar. No Fio, o lembrete de amanhã vem pronto para o barbeiro enviar.",
+    "tela": "lembretes",
+    "pecas": [
+      "sala",
+      "texto",
+      "compara"
+    ]
+  },
+  {
+    "id": "quantos-fios-por-cor",
+    "tipo": "curiosidade",
+    "titulo": "Quantos fios de cabelo você tem depende da cor",
+    "gancho": "Loiro, moreno e ruivo têm fios diferentes.",
+    "fatos": [
+      {
+        "texto": "Antes de o cabelo branquear, a quantidade de fios varia com a cor.",
+        "fonte": "https://en.wikipedia.org/wiki/Human_hair_growth"
+      },
+      {
+        "texto": "Uma pessoa loira tem em média 150 mil fios de cabelo.",
+        "fonte": "https://en.wikipedia.org/wiki/Human_hair_growth"
+      },
+      {
+        "texto": "Quem tem cabelo castanho tem em média 110 mil fios, e quem tem cabelo preto, 100 mil.",
+        "fonte": "https://en.wikipedia.org/wiki/Human_hair_growth"
+      },
+      {
+        "texto": "Uma pessoa ruiva tem em média 90 mil fios.",
+        "fonte": "https://en.wikipedia.org/wiki/Human_hair_growth"
+      }
+    ],
+    "ponte": "Cada cabeça é diferente, e cada atendimento pede seu tempo. No Fio, o cliente escolhe o serviço e só vê os horários livres.",
+    "tela": "agenda",
+    "pecas": [
+      "corte",
+      "compara",
+      "texto"
+    ]
+  },
+  {
+    "id": "pogonofobia-medo-de-barba",
+    "tipo": "curiosidade",
+    "titulo": "Pogonofobia: o medo de barba tem nome",
+    "gancho": "Existe gente com medo de barba.",
+    "fatos": [
+      {
+        "texto": "Pogonofobia é o nome do medo de barba.",
+        "fonte": "https://en.wikipedia.org/wiki/Pogonophobia"
+      },
+      {
+        "texto": "A palavra vem do grego \"pogon\", que quer dizer barba, e \"phobos\", que quer dizer medo.",
+        "fonte": "https://en.wikipedia.org/wiki/Pogonophobia"
+      },
+      {
+        "texto": "Em 1851, uma publicação de David Smith já usava a palavra em inglês.",
+        "fonte": "https://en.wikipedia.org/wiki/Pogonophobia"
+      },
+      {
+        "texto": "Em 2013, o apresentador Jeremy Paxman acusou a BBC de ter pogonofobia, depois de ser criticado por apresentar um jornal de barba.",
+        "fonte": "https://en.wikipedia.org/wiki/Pogonophobia"
+      }
+    ],
+    "ponte": "Medo de barba é raro. Comum é o cliente querer aparar a dele e não saber se tem horário; no link do Fio ele vê os livres.",
+    "tela": "agendamento",
+    "pecas": [
+      "cidade",
+      "texto",
+      "linhaDoTempo"
+    ]
+  },
+  {
+    "id": "bigode-mais-comprido-do-mundo",
+    "tipo": "curiosidade",
+    "titulo": "O bigode mais comprido do mundo passa de 4 metros",
+    "gancho": "Esse bigode passa de quatro metros.",
+    "fatos": [
+      {
+        "texto": "O bigode mais comprido registrado mede 4,29 metros.",
+        "fonte": "https://en.wikipedia.org/wiki/Moustache"
+      },
+      {
+        "texto": "Ele pertence a Ram Singh Chauhan, da Índia.",
+        "fonte": "https://en.wikipedia.org/wiki/Moustache"
+      },
+      {
+        "texto": "A medição foi feita em 4 de março de 2010, em Roma, num programa de TV italiano de recordes.",
+        "fonte": "https://en.wikipedia.org/wiki/Moustache"
+      },
+      {
+        "texto": "A palavra \"moustache\", bigode em inglês e francês, vem do italiano e tem origem numa palavra grega para o lábio de cima ou os pelos do rosto.",
+        "fonte": "https://en.wikipedia.org/wiki/Moustache"
+      }
+    ],
+    "ponte": "Um bigode desses leva anos. Já a agenda do barbeiro muda de um dia para o outro, e no Fio ele vê o dia e a semana no celular.",
+    "tela": "agenda",
+    "pecas": [
+      "texto",
+      "compara",
+      "cidade"
+    ]
+  },
+  {
+    "id": "lambida-de-vaca-cowlick",
+    "tipo": "curiosidade",
+    "titulo": "Cowlick: o tufo que em inglês é lambida de vaca",
+    "gancho": "Em inglês, esse tufo é lambida de vaca.",
+    "fatos": [
+      {
+        "texto": "Cowlick é o nome em inglês de uma mecha que fica em pé ou deitada no sentido contrário ao resto do penteado.",
+        "fonte": "https://en.wikipedia.org/wiki/Cowlick"
+      },
+      {
+        "texto": "O lugar mais comum é o alto da cabeça, mas ela pode aparecer na frente e atrás também.",
+        "fonte": "https://en.wikipedia.org/wiki/Cowlick"
+      },
+      {
+        "texto": "A palavra é do fim do século 16: o médico Richard Haydock a usou numa tradução, falando de mechas chamadas \"lambidas de vaca\" que viram para cima.",
+        "fonte": "https://en.wikipedia.org/wiki/Cowlick"
+      },
+      {
+        "texto": "Dá para disfarçar ajustando o comprimento, mudando o lado do pente ou usando um produto de pentear.",
+        "fonte": "https://en.wikipedia.org/wiki/Cowlick"
+      }
+    ],
+    "ponte": "Tufo teimoso é assunto para o barbeiro de sempre. Para voltar nele, o cliente abre o link do Fio e escolhe o horário.",
+    "tela": "agendamento",
+    "pecas": [
+      "corte",
+      "texto",
+      "passos"
+    ]
+  },
+  {
+    "id": "sabao-de-barbear",
+    "tipo": "curiosidade",
+    "titulo": "Sabão de barbear: a espuma que sai de uma pedra",
+    "gancho": "Antes do spray, a espuma saía do sabão.",
+    "fatos": [
+      {
+        "texto": "Sabão de barbear é um sabão duro usado com pincel para fazer a espuma do barbear.",
+        "fonte": "https://en.wikipedia.org/wiki/Shaving_soap"
+      },
+      {
+        "texto": "A espuma cobre o rosto e amacia os pelos, preparando para a lâmina.",
+        "fonte": "https://en.wikipedia.org/wiki/Shaving_soap"
+      },
+      {
+        "texto": "Sabões duros de barbear na forma moderna existem desde pelo menos o começo do século 19.",
+        "fonte": "https://en.wikipedia.org/wiki/Shaving_soap"
+      },
+      {
+        "texto": "O bastão de barbear, um sabão em forma de cilindro, existe desde pelo menos o meio do século 19.",
+        "fonte": "https://en.wikipedia.org/wiki/Shaving_soap"
+      }
+    ],
+    "ponte": "Fazer espuma no pincel leva um tempinho, e é bom que ele esteja reservado. No link do Fio o cliente escolhe o serviço e o horário livre.",
+    "tela": "agendamento",
+    "pecas": [
+      "barbeariaAntiga",
+      "passos",
+      "compara"
+    ]
+  },
+  {
+    "id": "navalha-de-occam",
+    "tipo": "curiosidade",
+    "titulo": "Navalha de Occam: a navalha que não corta barba",
+    "gancho": "Essa navalha nunca cortou uma barba.",
+    "fatos": [
+      {
+        "texto": "A navalha de Occam é um princípio que recomenda procurar a explicação feita com o menor número de elementos.",
+        "fonte": "https://en.wikipedia.org/wiki/Occam's_razor"
+      },
+      {
+        "texto": "Ela é atribuída a Guilherme de Ockham, filósofo e teólogo inglês do século 14.",
+        "fonte": "https://en.wikipedia.org/wiki/Occam's_razor"
+      },
+      {
+        "texto": "O nome navalha vem da ideia de raspar fora as suposições desnecessárias.",
+        "fonte": "https://en.wikipedia.org/wiki/Occam's_razor"
+      },
+      {
+        "texto": "Ockham morreu em 1347, e a expressão \"navalha de Occam\" só apareceu séculos depois.",
+        "fonte": "https://en.wikipedia.org/wiki/Occam's_razor"
+      }
+    ],
+    "ponte": "A navalha de Occam manda cortar o que sobra. Na agenda é parecido: horário de folga se fecha no Fio e some do link.",
+    "tela": "bloqueio",
+    "pecas": [
+      "texto",
+      "passos",
+      "compara"
+    ]
+  },
+  {
+    "id": "perry-como-o-barbeiro-cantor",
+    "tipo": "atracao-2d",
+    "titulo": "Perry Como: o barbeiro que virou cantor famoso",
+    "gancho": "Ele cortava cabelo e cantava pro cliente.",
+    "fatos": [
+      {
+        "texto": "Perry Como começou a ajudar a família aos 10 anos, trabalhando numa barbearia antes e depois da escola.",
+        "fonte": "https://en.wikipedia.org/wiki/Perry_Como"
+      },
+      {
+        "texto": "Aos 13 anos ele já tinha a própria cadeira e subia num caixote para atender os clientes.",
+        "fonte": "https://en.wikipedia.org/wiki/Perry_Como"
+      },
+      {
+        "texto": "Ele cantava músicas românticas enquanto arrumava noivos e ficou popular como barbeiro de casamento.",
+        "fonte": "https://en.wikipedia.org/wiki/Perry_Como"
+      },
+      {
+        "texto": "Em 1933 entrou para a orquestra de Freddy Carlone, mesmo ganhando bem menos do que na barbearia.",
+        "fonte": "https://en.wikipedia.org/wiki/Perry_Como"
+      },
+      {
+        "texto": "Depois virou astro do disco e da TV e ganhou cinco prêmios Emmy, de 1955 a 1959.",
+        "fonte": "https://en.wikipedia.org/wiki/Perry_Como"
+      }
+    ],
+    "ponte": "Enquanto Como cantava, o cliente esperava ali mesmo. Hoje ele quer saber antes se tem horário, e no link do Fio vê os livres.",
+    "tela": "agendamento",
+    "pecas": [
+      "barbeariaAntiga",
+      "linhaDoTempo",
+      "barbearia"
+    ]
+  },
+  {
+    "id": "arkwright-barbeiro-da-fabrica",
+    "tipo": "atracao-2d",
+    "titulo": "Richard Arkwright: de barbeiro a dono de fábrica",
+    "gancho": "Um barbeiro ajudou a criar a fábrica moderna.",
+    "fatos": [
+      {
+        "texto": "O inglês Richard Arkwright foi aprendiz de barbeiro e começou a vida como barbeiro e peruqueiro, com loja em Bolton no começo dos anos 1760.",
+        "fonte": "https://en.wikipedia.org/wiki/Richard_Arkwright"
+      },
+      {
+        "texto": "Ali ele inventou uma tinta à prova d'água para perucas, e o dinheiro pagou depois as suas máquinas de algodão.",
+        "fonte": "https://en.wikipedia.org/wiki/Richard_Arkwright"
+      },
+      {
+        "texto": "Ele é visto como o principal nome por trás da máquina de fiar movida a água.",
+        "fonte": "https://en.wikipedia.org/wiki/Richard_Arkwright"
+      },
+      {
+        "texto": "Em 1771, ele e os sócios construíram em Cromford a primeira fábrica de fiação movida a água do mundo, com 200 empregados.",
+        "fonte": "https://en.wikipedia.org/wiki/Richard_Arkwright"
+      }
+    ],
+    "ponte": "Arkwright organizou a fábrica em volta da máquina. O barbeiro organiza o dia em volta da agenda, e no Fio ela fica no celular.",
+    "tela": "agenda",
+    "pecas": [
+      "barbeariaAntiga",
+      "linhaDoTempo",
+      "cidade"
+    ]
+  },
+  {
+    "id": "turner-filho-de-barbeiro",
+    "tipo": "atracao-2d",
+    "titulo": "Turner: o pintor que expunha na vitrine do pai barbeiro",
+    "gancho": "A primeira galeria dele foi uma barbearia.",
+    "fatos": [
+      {
+        "texto": "J. M. W. Turner, nascido em 1775, é visto como um dos maiores pintores britânicos.",
+        "fonte": "https://en.wikipedia.org/wiki/J._M._W._Turner"
+      },
+      {
+        "texto": "O pai dele tinha uma barbearia com loja de perucas.",
+        "fonte": "https://en.wikipedia.org/wiki/J._M._W._Turner"
+      },
+      {
+        "texto": "Quando o menino tinha cerca de dez anos, o pai exibia os desenhos dele na vitrine e deixava os clientes verem de perto por um xelim.",
+        "fonte": "https://en.wikipedia.org/wiki/J._M._W._Turner"
+      },
+      {
+        "texto": "Aos 14 anos Turner foi aceito como aluno da Academia Real de Artes.",
+        "fonte": "https://en.wikipedia.org/wiki/J._M._W._Turner"
+      },
+      {
+        "texto": "Mais tarde o pai largou a barbearia para ajudar o filho no ateliê e na galeria.",
+        "fonte": "https://en.wikipedia.org/wiki/J._M._W._Turner"
+      }
+    ],
+    "ponte": "A barbearia do pai mostrou o filho para os clientes. Hoje o barbeiro mostra o trabalho e manda o link do Fio para quem quiser marcar.",
+    "tela": "agendamento",
+    "pecas": [
+      "barbearia",
+      "linhaDoTempo",
+      "final"
+    ]
+  },
+  {
+    "id": "martha-harper-a-cadeira-reclinavel",
+    "tipo": "atracao-2d",
+    "titulo": "Martha Harper: a mulher da cadeira que reclina no lavatório",
+    "gancho": "A cadeira de lavar cabelo tem dona.",
+    "fatos": [
+      {
+        "texto": "Martha Matilda Harper nasceu no Canadá e, aos sete anos, foi mandada pelo pai para trabalhar como empregada doméstica.",
+        "fonte": "https://en.wikipedia.org/wiki/Martha_Matilda_Harper"
+      },
+      {
+        "texto": "Em 1888 ela abriu um salão em Rochester, nos Estados Unidos, com as economias de 360 dólares.",
+        "fonte": "https://en.wikipedia.org/wiki/Martha_Matilda_Harper"
+      },
+      {
+        "texto": "Em 1891 começou a franquear o salão, e cada unidade era de uma mulher; as primeiras cem foram só para mulheres pobres.",
+        "fonte": "https://en.wikipedia.org/wiki/Martha_Matilda_Harper"
+      },
+      {
+        "texto": "Ela inventou a cadeira reclinável para lavar o cabelo, que virou comum em salões do mundo todo.",
+        "fonte": "https://en.wikipedia.org/wiki/Martha_Matilda_Harper"
+      },
+      {
+        "texto": "No auge, a empresa dela teve 500 franquias.",
+        "fonte": "https://en.wikipedia.org/wiki/Martha_Matilda_Harper"
+      }
+    ],
+    "ponte": "Harper cresceu cuidando do atendimento em cada salão. Quem tem equipe na barbearia vê no plano Equipe do Fio a comissão do mês de cada barbeiro.",
+    "tela": "equipe",
+    "pecas": [
+      "linhaDoTempo",
+      "passos",
+      "sala"
+    ]
+  },
+  {
+    "id": "rainey-do-salao-ao-congresso",
+    "tipo": "atracao-2d",
+    "titulo": "Joseph Rainey: o barbeiro que chegou ao Congresso",
+    "gancho": "Um barbeiro abriu caminho no Congresso americano.",
+    "fatos": [
+      {
+        "texto": "Joseph Rainey, nascido em 1832 na Carolina do Sul, seguiu o pai e virou barbeiro.",
+        "fonte": "https://en.wikipedia.org/wiki/Joseph_Rainey"
+      },
+      {
+        "texto": "Em 1862, ele e a família fugiram para as Bermudas, onde ele trabalhou como barbeiro.",
+        "fonte": "https://en.wikipedia.org/wiki/Joseph_Rainey"
+      },
+      {
+        "texto": "De volta aos Estados Unidos, em 1870 foi eleito senador estadual na Carolina do Sul.",
+        "fonte": "https://en.wikipedia.org/wiki/Joseph_Rainey"
+      },
+      {
+        "texto": "Ele foi a primeira pessoa negra a servir na Câmara dos Representantes dos Estados Unidos, com quatro mandatos.",
+        "fonte": "https://en.wikipedia.org/wiki/Joseph_Rainey"
+      },
+      {
+        "texto": "Em 1874, foi o primeiro afro-americano a presidir uma sessão da Câmara.",
+        "fonte": "https://en.wikipedia.org/wiki/Joseph_Rainey"
+      }
+    ],
+    "ponte": "Rainey fez nome atendendo bem na cadeira. Nome bom traz movimento, e no Fio o barbeiro vê o dia e a semana sem se perder.",
+    "tela": "agenda",
+    "pecas": [
+      "barbeariaAntiga",
+      "linhaDoTempo",
+      "cidade"
+    ]
+  },
+  {
+    "id": "pierre-toussaint-o-cabeleireiro-generoso",
+    "tipo": "atracao-2d",
+    "titulo": "Pierre Toussaint: o cabeleireiro que ajudava órfãos",
+    "gancho": "Ele nasceu escravizado e virou benfeitor.",
+    "fatos": [
+      {
+        "texto": "Pierre Toussaint nasceu escravizado em 1766, na colônia francesa onde hoje é o Haiti, e foi levado para Nova York em 1787.",
+        "fonte": "https://en.wikipedia.org/wiki/Pierre_Toussaint"
+      },
+      {
+        "texto": "Lá ele aprendeu o ofício de cabeleireiro e fez sucesso entre famílias ricas da cidade.",
+        "fonte": "https://en.wikipedia.org/wiki/Pierre_Toussaint"
+      },
+      {
+        "texto": "Ele foi libertado em 1807 e usou o que ganhava em obras de caridade, como ajuda a órfãos.",
+        "fonte": "https://en.wikipedia.org/wiki/Pierre_Toussaint"
+      },
+      {
+        "texto": "Em 1996 a Igreja Católica o declarou venerável.",
+        "fonte": "https://en.wikipedia.org/wiki/Pierre_Toussaint"
+      },
+      {
+        "texto": "Ele é o único leigo enterrado na cripta da Catedral de São Patrício, em Nova York.",
+        "fonte": "https://en.wikipedia.org/wiki/Pierre_Toussaint"
+      }
+    ],
+    "ponte": "Toussaint era procurado porque as pessoas confiavam nele. Para o cliente voltar no barbeiro de confiança, o link do Fio mostra os horários livres.",
+    "tela": "agendamento",
+    "pecas": [
+      "linhaDoTempo",
+      "sala",
+      "texto"
+    ]
+  },
+  {
+    "id": "upali-o-barbeiro-discipulo-de-buda",
+    "tipo": "atracao-2d",
+    "titulo": "Upali: o barbeiro que virou mestre entre os monges",
+    "gancho": "Um barbeiro virou mestre entre os monges.",
+    "fatos": [
+      {
+        "texto": "Segundo os textos budistas antigos, Upali era barbeiro, uma profissão desprezada na Índia antiga.",
+        "fonte": "https://en.wikipedia.org/wiki/Up%C4%81li"
+      },
+      {
+        "texto": "Ele se tornou monge e um dos dez principais discípulos de Buda.",
+        "fonte": "https://en.wikipedia.org/wiki/Up%C4%81li"
+      },
+      {
+        "texto": "Conta a tradição que ele foi ordenado antes dos príncipes, que depois tiveram de se curvar ao antigo barbeiro deles.",
+        "fonte": "https://en.wikipedia.org/wiki/Up%C4%81li"
+      },
+      {
+        "texto": "No Primeiro Concílio Budista, coube a Upali recitar as regras de disciplina dos monges.",
+        "fonte": "https://en.wikipedia.org/wiki/Up%C4%81li"
+      }
+    ],
+    "ponte": "Upali ficou conhecido por lembrar cada regra. O barbeiro não precisa lembrar tudo de cabeça: no Fio, às 18h vem o aviso dos lembretes de amanhã.",
+    "tela": "lembretes",
+    "pecas": [
+      "linhaDoTempo",
+      "passos",
+      "texto"
+    ]
+  },
+  {
+    "id": "belzoni-barbeiro-das-piramides",
+    "tipo": "atracao-2d",
+    "titulo": "Belzoni: o barbeiro que virou explorador no Egito",
+    "gancho": "Do barbeiro saiu um explorador do Egito.",
+    "fatos": [
+      {
+        "texto": "Giovanni Belzoni, nascido em 1778, era filho de um barbeiro e, em 1800, na Holanda, ganhava a vida como barbeiro.",
+        "fonte": "https://en.wikipedia.org/wiki/Giovanni_Battista_Belzoni"
+      },
+      {
+        "texto": "Ele media cerca de 2 metros e chegou a se apresentar como homem forte em feiras e nas ruas de Londres.",
+        "fonte": "https://en.wikipedia.org/wiki/Giovanni_Battista_Belzoni"
+      },
+      {
+        "texto": "Em 1817 conseguiu tirar a areia da entrada do grande templo de Abu Simbel, no Egito.",
+        "fonte": "https://en.wikipedia.org/wiki/Giovanni_Battista_Belzoni"
+      },
+      {
+        "texto": "No mesmo ano descobriu o túmulo do faraó Seti I.",
+        "fonte": "https://en.wikipedia.org/wiki/Giovanni_Battista_Belzoni"
+      }
+    ],
+    "ponte": "Belzoni largou a cadeira para viajar. Quem vai tirar uns dias bloqueia a agenda no Fio, e o que está fechado some do link.",
+    "tela": "bloqueio",
+    "pecas": [
+      "linhaDoTempo",
+      "cidade",
+      "compara"
+    ]
+  },
+  {
+    "id": "jasmin-o-cabeleireiro-poeta",
+    "tipo": "atracao-2d",
+    "titulo": "Jasmin: o cabeleireiro que virou poeta premiado",
+    "gancho": "Ele fazia cabelo e escrevia poesia.",
+    "fatos": [
+      {
+        "texto": "O francês Jacques Jasmin, nascido em 1798, começou aos 16 anos num salão de cabeleireiro e depois abriu o próprio em Agen.",
+        "fonte": "https://en.wikipedia.org/wiki/Jacques_Jasmin"
+      },
+      {
+        "texto": "Em 1825 publicou o primeiro livro, chamado Papillotos, palavra ligada aos papelotes de enrolar cabelo.",
+        "fonte": "https://en.wikipedia.org/wiki/Jacques_Jasmin"
+      },
+      {
+        "texto": "Ele escrevia na língua occitana do povo da sua região.",
+        "fonte": "https://en.wikipedia.org/wiki/Jacques_Jasmin"
+      },
+      {
+        "texto": "Muitos dos seus recitais eram beneficentes, e o dinheiro ia para boas obras.",
+        "fonte": "https://en.wikipedia.org/wiki/Jacques_Jasmin"
+      },
+      {
+        "texto": "Em 1852 a Academia Francesa premiou a sua obra.",
+        "fonte": "https://en.wikipedia.org/wiki/Jacques_Jasmin"
+      }
+    ],
+    "ponte": "Jasmin juntava o salão e a poesia. O barbeiro também tem outras coisas para fazer, e com o link do Fio o cliente marca sem precisar chamar.",
+    "tela": "agendamento",
+    "pecas": [
+      "barbeariaAntiga",
+      "linhaDoTempo",
+      "texto"
+    ]
+  },
+  {
+    "id": "max-factor-do-peruqueiro-a-hollywood",
+    "tipo": "atracao-2d",
+    "titulo": "Max Factor: do aprendiz de peruqueiro a Hollywood",
+    "gancho": "A maquiagem famosa começou com perucas.",
+    "fatos": [
+      {
+        "texto": "Max Factor, nascido Maksymilian Faktorowicz, foi aprendiz de um peruqueiro e cosmetólogo em Łódź aos nove anos.",
+        "fonte": "https://en.wikipedia.org/wiki/Max_Factor"
+      },
+      {
+        "texto": "Em 1904 ele se mudou com a família para os Estados Unidos.",
+        "fonte": "https://en.wikipedia.org/wiki/Max_Factor"
+      },
+      {
+        "texto": "Em Los Angeles, passou a fornecer perucas sob medida e maquiagem para a indústria do cinema que crescia.",
+        "fonte": "https://en.wikipedia.org/wiki/Max_Factor"
+      },
+      {
+        "texto": "Em 1935 abriu o Max Factor Salon, frequentado por grandes estrelas de Hollywood.",
+        "fonte": "https://en.wikipedia.org/wiki/Max_Factor"
+      }
+    ],
+    "ponte": "Max Factor virou um negócio de família. Na barbearia que cresce, o plano Equipe do Fio mostra a comissão do mês de cada barbeiro.",
+    "tela": "equipe",
+    "pecas": [
+      "linhaDoTempo",
+      "cidade",
+      "passos"
+    ]
+  },
+  {
+    "id": "willie-morrow-e-o-pente-afro",
+    "tipo": "atracao-2d",
+    "titulo": "Willie Morrow: o barbeiro que ensinou militares",
+    "gancho": "Um barbeiro levou o corte crespo ao exército.",
+    "fatos": [
+      {
+        "texto": "Willie Morrow nasceu em 1939 no Alabama e se formou barbeiro em San Diego, na Califórnia, em 1959.",
+        "fonte": "https://en.wikipedia.org/wiki/Willie_Morrow"
+      },
+      {
+        "texto": "Ele é conhecido por inventar o pente afro, chamado afro pick.",
+        "fonte": "https://en.wikipedia.org/wiki/Willie_Morrow"
+      },
+      {
+        "texto": "Depois de escrever um manual sobre corte de cabelo crespo, foi contratado pelo Departamento de Defesa dos Estados Unidos para ensinar as técnicas a barbeiros militares.",
+        "fonte": "https://en.wikipedia.org/wiki/Willie_Morrow"
+      },
+      {
+        "texto": "Ele também criou uma rádio e um jornal em San Diego.",
+        "fonte": "https://en.wikipedia.org/wiki/Willie_Morrow"
+      }
+    ],
+    "ponte": "Morrow sabia que cada cabelo pede um jeito. No link do Fio o cliente escolhe o serviço e o horário livre.",
+    "tela": "agendamento",
+    "pecas": [
+      "barbearia",
+      "linhaDoTempo",
+      "corte"
+    ]
+  },
+  {
+    "id": "christina-jenkins-e-o-hair-weave",
+    "tipo": "atracao-2d",
+    "titulo": "Christina Jenkins: a cientista que criou o hair weave",
+    "gancho": "O alongamento de cabelo tem uma cientista.",
+    "fatos": [
+      {
+        "texto": "Christina Jenkins, nascida em 1920 na Louisiana, se formou em ciências em 1943.",
+        "fonte": "https://en.wikipedia.org/wiki/Christina_Jenkins"
+      },
+      {
+        "texto": "Trabalhando com perucas, ela desenvolveu um jeito de prendê-las melhor, e daí veio a ideia do alongamento.",
+        "fonte": "https://en.wikipedia.org/wiki/Christina_Jenkins"
+      },
+      {
+        "texto": "Em 1951 ela patenteou o processo, que chamou de Hair-Weev.",
+        "fonte": "https://en.wikipedia.org/wiki/Christina_Jenkins"
+      },
+      {
+        "texto": "Ela abriu uma escola em Ohio para ensinar a técnica.",
+        "fonte": "https://en.wikipedia.org/wiki/Christina_Jenkins"
+      }
+    ],
+    "ponte": "Alongamento toma tempo na cadeira. No Fio, o barbeiro vê o dia na agenda e sabe o que está livre.",
+    "tela": "agenda",
+    "pecas": [
+      "linhaDoTempo",
+      "passos",
+      "sala"
+    ]
+  },
+  {
+    "id": "lyda-newman-e-a-escova",
+    "tipo": "atracao-2d",
+    "titulo": "Lyda Newman: a cabeleireira da escova que se limpa",
+    "gancho": "Essa escova foi ideia de uma cabeleireira.",
+    "fatos": [
+      {
+        "texto": "Lyda Newman foi uma cabeleireira e inventora americana que também lutou pelo voto das mulheres.",
+        "fonte": "https://en.wikipedia.org/wiki/Lyda_D._Newman"
+      },
+      {
+        "texto": "Em 1898 ela conseguiu a patente de uma escova de cabelo.",
+        "fonte": "https://en.wikipedia.org/wiki/Lyda_D._Newman"
+      },
+      {
+        "texto": "A escova tinha fileiras de cerdas com aberturas que levavam a sujeira para um compartimento atrás.",
+        "fonte": "https://en.wikipedia.org/wiki/Lyda_D._Newman"
+      },
+      {
+        "texto": "Um botão soltava a parte das cerdas para facilitar a limpeza.",
+        "fonte": "https://en.wikipedia.org/wiki/Lyda_D._Newman"
+      }
+    ],
+    "ponte": "Newman pensou num detalhe que poupava trabalho. O lembrete da véspera também: no Fio a mensagem vem pronta e o barbeiro envia num toque.",
+    "tela": "lembretes",
+    "pecas": [
+      "linhaDoTempo",
+      "passos",
+      "compara"
+    ]
+  },
+  {
+    "id": "teasy-weasy-o-cabeleireiro-da-tv",
+    "tipo": "atracao-2d",
+    "titulo": "Teasy-Weasy: o cabeleireiro que ensinou Sassoon e foi à TV",
+    "gancho": "O mestre de Sassoon era um showman.",
+    "fatos": [
+      {
+        "texto": "Raymond Bessone, conhecido como Mr. Teasy-Weasy, foi um cabeleireiro britânico nascido em Londres em 1911.",
+        "fonte": "https://en.wikipedia.org/wiki/Raymond_Bessone"
+      },
+      {
+        "texto": "Ele abriu um salão em Mayfair, onde treinou Vidal Sassoon.",
+        "fonte": "https://en.wikipedia.org/wiki/Raymond_Bessone"
+      },
+      {
+        "texto": "Ele foi o primeiro cabeleireiro a aparecer na televisão e teve um programa próprio.",
+        "fonte": "https://en.wikipedia.org/wiki/Raymond_Bessone"
+      },
+      {
+        "texto": "Em 1982 recebeu a condecoração OBE pelos serviços à profissão.",
+        "fonte": "https://en.wikipedia.org/wiki/Raymond_Bessone"
+      }
+    ],
+    "ponte": "Teasy-Weasy formou gente boa na própria cadeira. Com equipe, o plano Equipe do Fio mostra a comissão do mês de cada um.",
+    "tela": "equipe",
+    "pecas": [
+      "linhaDoTempo",
+      "barbearia",
+      "texto"
+    ]
+  },
+  {
+    "id": "tire-o-bone-antes-do-corte",
+    "tipo": "dica",
+    "titulo": "Vai cortar? Chegue sem o boné amassando o cabelo",
+    "gancho": "Boné antes do corte atrapalha o barbeiro.",
+    "fatos": [
+      {
+        "texto": "O boné marca e amassa o cabelo, e o barbeiro demora a ver como ele cai.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Quem pode tira o boné um tempo antes de sair de casa.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se não der, avise o barbeiro para ele molhar e pentear antes de cortar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Com o cabelo no jeito natural, fica mais fácil acertar o que você usa no dia a dia.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Chegar com o cabelo solto ajuda. Chegar com hora marcada também: no link do Fio o cliente escolhe um horário livre.",
+    "tela": "agendamento",
+    "pecas": [
+      "sala",
+      "compara",
+      "passos"
+    ]
+  },
+  {
+    "id": "oculos-avise-o-barbeiro",
+    "tipo": "dica",
+    "titulo": "Usa óculos? Mostre antes de acertar as laterais",
+    "gancho": "Quem usa óculos precisa falar disso.",
+    "fatos": [
+      {
+        "texto": "A haste dos óculos passa bem onde ficam a costeleta e o contorno da orelha.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Antes de tirar os óculos, mostre ao barbeiro por onde a haste passa.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "No fim, coloque os óculos e olhe no espelho antes de levantar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Quem usa aparelho auditivo, brinco ou piercing na orelha também deve avisar.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Um detalhe dito na cadeira evita ajuste depois. Já o horário, o barbeiro lembra o cliente na véspera com a mensagem pronta do Fio, num toque.",
+    "tela": "lembretes",
+    "pecas": [
+      "barbearia",
+      "passos",
+      "texto"
+    ]
+  },
+  {
+    "id": "cortar-curto-aos-poucos",
+    "tipo": "dica",
+    "titulo": "Primeira vez no curto? Vá aos poucos",
+    "gancho": "Vai cortar curto pela primeira vez?",
+    "fatos": [
+      {
+        "texto": "Cabelo cortado não volta na hora, então comece um pouco mais comprido do que imagina.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Peça ao barbeiro um pente maior primeiro e olhe o resultado.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se quiser mais curto, dá para descer um número na mesma hora.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Na próxima ida, diga o que achou para o barbeiro ajustar.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Cortar aos poucos pede voltar mais vezes. No link do Fio o cliente marca a próxima ida no horário que couber.",
+    "tela": "agendamento",
+    "pecas": [
+      "corte",
+      "passos",
+      "compara"
+    ]
+  },
+  {
+    "id": "feriado-avise-se-vai-abrir",
+    "tipo": "dica",
+    "titulo": "Barbeiro, avise antes se vai abrir no feriado",
+    "gancho": "No feriado, o cliente fica na dúvida.",
+    "fatos": [
+      {
+        "texto": "Decida com antecedência se vai abrir, fechar ou atender só meio período.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Avise no perfil e para quem costuma cortar nesse dia.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Bloqueie na agenda o que não vai atender, para ninguém marcar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Quem já estava marcado merece uma mensagem direta.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Feriado sem aviso vira mensagem perguntando. No Fio, o dia fechado some do link, e o cliente só vê o que está livre.",
+    "tela": "bloqueio",
+    "pecas": [
+      "barbearia",
+      "passos",
+      "texto"
+    ]
+  },
+  {
+    "id": "corte-antes-da-viagem",
+    "tipo": "dica",
+    "titulo": "Vai viajar? Corte antes e já deixe a volta marcada",
+    "gancho": "Vai viajar? Passa no barbeiro antes.",
+    "fatos": [
+      {
+        "texto": "Marque o corte para alguns dias antes, e não em cima da hora da saída.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Diga ao barbeiro quanto tempo vai ficar fora, para ele pensar no comprimento.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se usa barba, pergunte como manter o desenho enquanto estiver longe.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Deixe a próxima ida marcada para quando voltar.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Na correria da mala, ninguém quer ficar trocando mensagem. No link do Fio dá para escolher o horário antes da viagem.",
+    "tela": "agendamento",
+    "pecas": [
+      "sala",
+      "linhaDoTempo",
+      "passos"
+    ]
+  },
+  {
+    "id": "agradeca-quem-avisa-que-nao-vai",
+    "tipo": "dica",
+    "titulo": "Barbeiro, agradeça o cliente que desmarcou a tempo",
+    "gancho": "Desmarcou a tempo? Agradeça o cliente.",
+    "fatos": [
+      {
+        "texto": "Cliente que avisa dá a chance de outra pessoa usar o horário.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Responda agradecendo, sem cobrança e sem cara feia.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Ofereça na mesma hora outro dia para ele voltar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Bronca em quem avisa ensina o cliente a simplesmente sumir.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Quem é bem tratado avisa de novo. Pelo link do Fio o cliente cancela ou remarca, e o barbeiro recebe o aviso no celular.",
+    "tela": "bloqueio",
+    "pecas": [
+      "barbearia",
+      "compara",
+      "texto"
+    ]
+  },
+  {
+    "id": "salve-o-link-do-barbeiro",
+    "tipo": "dica",
+    "titulo": "Deixe o caminho do barbeiro sempre à mão",
+    "gancho": "Não cace o contato do barbeiro de novo.",
+    "fatos": [
+      {
+        "texto": "Salve o contato da barbearia com um nome fácil de achar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se a barbearia tem link para marcar, guarde nos favoritos do celular.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Passe o mesmo caminho para quem pedir indicação.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Assim você marca quando lembrar, e não só quando o cabelo já passou do ponto.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Com o link do Fio guardado, o cliente abre, vê os horários livres e marca sem baixar aplicativo.",
+    "tela": "agendamento",
+    "pecas": [
+      "sala",
+      "passos",
+      "app"
+    ]
+  },
+  {
+    "id": "pergunte-quanto-tempo-leva",
+    "tipo": "dica",
+    "titulo": "Antes de marcar, saiba quanto tempo o serviço leva",
+    "gancho": "Quanto tempo você vai ficar na cadeira?",
+    "fatos": [
+      {
+        "texto": "Corte, barba, sobrancelha e química tomam tempos diferentes.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Pergunte antes, principalmente se tiver compromisso depois.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Pedir um serviço extra já na cadeira pode apertar quem vem em seguida.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Diga tudo o que quer na hora de marcar.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Com o tempo de cada serviço definido, o link do Fio mostra ao cliente só os horários em que ele cabe.",
+    "tela": "agenda",
+    "pecas": [
+      "barbearia",
+      "linhaDoTempo",
+      "compara"
+    ]
+  },
+  {
+    "id": "confira-nome-e-telefone",
+    "tipo": "dica",
+    "titulo": "Marcou? Confira se o telefone foi certo",
+    "gancho": "Um número errado some com o aviso.",
+    "fatos": [
+      {
+        "texto": "Um número trocado faz o lembrete ir para a pessoa errada.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Leia o telefone de novo antes de confirmar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Use um nome que o barbeiro reconheça.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Trocou de número? Avise a barbearia.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "No Fio o cliente põe nome e telefone ao marcar, e é nesse número que o barbeiro manda o lembrete pelo WhatsApp.",
+    "tela": "lembretes",
+    "pecas": [
+      "sala",
+      "passos",
+      "compara"
+    ]
+  },
+  {
+    "id": "barbeiro-mudou-o-horario-de-funcionamento",
+    "tipo": "dica",
+    "titulo": "Mudou o horário de abrir? Atualize em todo lugar",
+    "gancho": "Placa diz uma coisa, perfil diz outra.",
+    "fatos": [
+      {
+        "texto": "Cliente que encontra a porta fechada pode não voltar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Troque o horário na porta, no perfil e no mapa no mesmo dia.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Avise quem costuma cortar no horário que deixou de existir.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se a mudança é só numa semana, diga até quando vale.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "No Fio, o barbeiro define os horários de funcionamento, e o link só mostra o que está aberto.",
+    "tela": "agenda",
+    "pecas": [
+      "cidade",
+      "passos",
+      "compara"
+    ]
+  },
+  {
+    "id": "chuva-ou-imprevisto-avise-o-atraso",
+    "tipo": "dica",
+    "titulo": "Choveu, o trânsito parou? Avise antes do horário",
+    "gancho": "Vai atrasar? Avise ainda no caminho.",
+    "fatos": [
+      {
+        "texto": "Mande a mensagem assim que perceber o atraso, e não quando chegar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Diga quantos minutos acha que faltam.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Pergunte se ainda dá para atender ou se é melhor remarcar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Se o barbeiro pedir para remarcar, é respeito com quem vem depois.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Aviso a tempo salva o dia. E o cliente que ativou o aviso no Fio recebe algumas horas antes a lembrança do horário.",
+    "tela": "lembretes",
+    "pecas": [
+      "cidade",
+      "passos",
+      "texto"
+    ]
+  },
+  {
+    "id": "french-crop",
+    "tipo": "conceito",
+    "titulo": "O que é french crop",
+    "gancho": "French crop: já pediu esse corte?",
+    "fatos": [
+      {
+        "texto": "É um corte curto, com a franja curta trazida para a frente.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "As laterais costumam ir mais curtas que o topo, muitas vezes em degradê.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "O topo fica com um pouco de textura, sem precisar de muito penteado.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Na cadeira, vale mostrar uma foto para acertar o tamanho da franja.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Corte com nome pede barbeiro que entende. Achou o seu? No link do Fio dá para marcar com ele no horário livre.",
+    "tela": "agendamento",
+    "pecas": [
+      "corte",
+      "texto",
+      "passos"
+    ]
+  },
+  {
+    "id": "slick-back",
+    "tipo": "conceito",
+    "titulo": "O que é slick back",
+    "gancho": "Cabelo todo para trás tem nome.",
+    "fatos": [
+      {
+        "texto": "Slick back é o cabelo penteado todo para trás.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "O topo precisa de algum comprimento para ficar assentado.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Costuma levar pomada, gel ou outro produto de fixação.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "As laterais podem ser mais curtas ou acompanhar o comprimento de cima.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Para o penteado assentar, o comprimento precisa estar em dia. No link do Fio o cliente marca o retoque num horário livre.",
+    "tela": "agendamento",
+    "pecas": [
+      "corte",
+      "compara",
+      "passos"
+    ]
+  },
+  {
+    "id": "texturizacao",
+    "tipo": "conceito",
+    "titulo": "O que é texturizar o cabelo",
+    "gancho": "Texturizar não é cortar tudo curto.",
+    "fatos": [
+      {
+        "texto": "Texturizar é cortar pontas em alturas diferentes para dar movimento ao cabelo.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Pode ser feito com a ponta da tesoura, com tesoura dentada ou com navalha.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Ajuda o penteado a não ficar com cara de bloco.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "O jeito certo depende do tipo de fio, por isso o barbeiro olha antes.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Detalhe de acabamento leva tempo. No Fio, o barbeiro vê a agenda do dia e sabe quanto espaço tem.",
+    "tela": "agenda",
+    "pecas": [
+      "barbearia",
+      "compara",
+      "corte"
+    ]
+  },
+  {
+    "id": "disfarce-no-corte",
+    "tipo": "conceito",
+    "titulo": "O que é o disfarce no corte",
+    "gancho": "Disfarce é o segredo entre os tamanhos.",
+    "fatos": [
+      {
+        "texto": "Disfarce é a passagem suave entre uma parte mais curta e outra mais comprida.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "É o que se vê no degradê, quando não aparece uma linha marcada.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "O barbeiro faz isso trocando o pente da máquina ou usando pente e tesoura.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Quando o cabelo cresce, a passagem perde a suavidade.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Disfarce bem feito pede retoque de tempos em tempos. No link do Fio o cliente escolhe quando voltar.",
+    "tela": "agendamento",
+    "pecas": [
+      "corte",
+      "passos",
+      "texto"
+    ]
+  },
+  {
+    "id": "pente-e-tesoura",
+    "tipo": "conceito",
+    "titulo": "O que é cortar no pente e tesoura",
+    "gancho": "O pente vira guia da tesoura.",
+    "fatos": [
+      {
+        "texto": "O barbeiro levanta o cabelo com o pente e corta o que passa dos dentes.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "A altura do pente decide quanto cabelo fica.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Serve para laterais e nuca quando se quer um acabamento mais natural que o da máquina.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Também ajuda a ajeitar o disfarce entre a lateral e o topo.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Técnica feita com calma precisa de horário com folga. No Fio, o barbeiro vê o dia inteiro na agenda.",
+    "tela": "agenda",
+    "pecas": [
+      "barbearia",
+      "passos",
+      "compara"
+    ]
+  },
+  {
+    "id": "shaver-na-barbearia",
+    "tipo": "conceito",
+    "titulo": "O que é o shaver",
+    "gancho": "Essa maquininha deixa a pele lisinha.",
+    "fatos": [
+      {
+        "texto": "Shaver é um aparelho elétrico com uma tela fina de metal por cima das lâminas.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Ele é usado para deixar um acabamento bem rente, depois da máquina.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "É comum na nuca e nas laterais do degradê que termina na pele.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Quem tem pele sensível deve avisar o barbeiro antes.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Acabamento rente dura pouco. No Fio, o barbeiro vê a lista de amanhã e lembra cada cliente num toque.",
+    "tela": "lembretes",
+    "pecas": [
+      "barbearia",
+      "compara",
+      "texto"
+    ]
+  },
+  {
+    "id": "balm-ou-oleo-de-barba",
+    "tipo": "conceito",
+    "titulo": "Balm ou óleo de barba: qual a diferença",
+    "gancho": "Óleo ou balm? Não é a mesma coisa.",
+    "fatos": [
+      {
+        "texto": "O óleo de barba é líquido e costuma ser usado para dar brilho e maciez aos fios.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "O balm é mais cremoso e ajuda a assentar os pelos.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Barba curta costuma se dar bem com pouco produto.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "O barbeiro pode indicar qual combina com a sua barba.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Produto ajuda em casa, mas o desenho é na cadeira. No link do Fio o cliente marca a barba no horário livre.",
+    "tela": "agendamento",
+    "pecas": [
+      "sala",
+      "compara",
+      "texto"
+    ]
+  },
+  {
+    "id": "franja-cortina",
+    "tipo": "conceito",
+    "titulo": "O que é franja cortina no corte masculino",
+    "gancho": "A franja que abre como cortina.",
+    "fatos": [
+      {
+        "texto": "É a franja repartida que cai para os dois lados do rosto.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Precisa de comprimento na frente para abrir.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "A divisão pode ser no meio ou um pouco para o lado.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Enquanto o cabelo está crescendo, o barbeiro acerta as laterais para não perder a forma.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Corte com comprimento pede conversa antes. Para marcar sem chamar, o link do Fio mostra os horários livres.",
+    "tela": "agendamento",
+    "pecas": [
+      "corte",
+      "texto",
+      "compara"
+    ]
+  },
+  {
+    "id": "acabamento-no-corte",
+    "tipo": "conceito",
+    "titulo": "O que é o acabamento do corte",
+    "gancho": "O corte acaba nos detalhes.",
+    "fatos": [
+      {
+        "texto": "Acabamento é o que se faz depois que o formato do corte já está pronto.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Entram o contorno da testa e das orelhas, a nuca e as costeletas.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Muitos barbeiros usam uma máquina menor de acabamento ou a navalha.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "É no acabamento que se vê se os dois lados ficaram iguais.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Acabamento pede minutos a mais. Com a agenda do Fio, o barbeiro vê o próximo horário e trabalha sabendo o tempo que tem.",
+    "tela": "agenda",
+    "pecas": [
+      "barbearia",
+      "passos",
+      "corte"
+    ]
+  },
+  {
+    "id": "barba-lenhador",
+    "tipo": "conceito",
+    "titulo": "O que é barba lenhador",
+    "gancho": "Barba cheia tem apelido de lenhador.",
+    "fatos": [
+      {
+        "texto": "É o apelido da barba cheia, mais comprida, que cobre bochechas, queixo e bigode.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Para chegar lá é preciso deixar crescer por um bom tempo.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Cheia não quer dizer largada: o barbeiro apara o volume e desenha o contorno.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Pentear ajuda a ver onde os fios estão desiguais.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "Barba cheia também precisa de poda. No link do Fio o cliente escolhe a barba e o horário livre.",
+    "tela": "agendamento",
+    "pecas": [
+      "sala",
+      "corte",
+      "texto"
+    ]
+  },
+  {
+    "id": "cliente-fixo-ou-avulso",
+    "tipo": "conceito",
+    "titulo": "Cliente fixo e cliente avulso: qual a diferença",
+    "gancho": "Nem todo cliente volta. Entenda os dois.",
+    "fatos": [
+      {
+        "texto": "Cliente fixo é o que volta com frequência e já tem seu jeito conhecido.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Cliente avulso aparece de vez em quando ou veio uma vez só.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "O fixo ajuda o barbeiro a prever a semana.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Todo fixo um dia foi a primeira visita de alguém.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "O avulso pode virar fixo se voltar for fácil: no link do Fio ele marca sem criar conta.",
+    "tela": "agendamento",
+    "pecas": [
+      "barbearia",
+      "compara",
+      "app"
+    ]
+  },
+  {
+    "id": "link-de-agendamento",
+    "tipo": "conceito",
+    "titulo": "O que é link de agendamento",
+    "gancho": "Marcar horário sem mandar mensagem, como?",
+    "fatos": [
+      {
+        "texto": "É um endereço que o cliente abre no celular para marcar um horário.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Ele escolhe o serviço, o dia e a hora entre o que está livre.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Funciona mesmo quando o barbeiro está cortando ou a barbearia está fechada.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "O barbeiro pode deixar o link na bio do perfil.",
+        "fonte": "oficio"
+      }
+    ],
+    "ponte": "No link do Fio o cliente escolhe serviço, dia e horário, põe nome e telefone e confirma, sem baixar aplicativo.",
+    "tela": "agendamento",
+    "pecas": [
+      "app",
+      "passos",
+      "sala"
+    ]
   }
 ]

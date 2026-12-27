@@ -1608,5 +1608,229 @@
     ],
     "tela": "agenda",
     "ponte": "No Fio, ao marcar o atendimento como realizado você escolhe a forma de pagamento e a receita entra no financeiro. O Fio não recebe o pagamento por você."
+  },
+  {
+    "id": "parceria-com-contrato-escrito",
+    "titulo": "Parceria na barbearia se faz no papel",
+    "capa": "Parceiro só de boca? Cuidado",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "No Brasil, a Lei 13.352, de 2016, permite contrato de parceria, por escrito, entre o salão e profissionais como o barbeiro.",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13352.htm"
+      },
+      {
+        "texto": "O contrato precisa dizer o percentual que o salão retém de cada serviço e as condições e a periodicidade do pagamento.",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13352.htm"
+      },
+      {
+        "texto": "A lei exige aviso prévio de, no mínimo, 30 dias para encerrar o contrato quando um dos lados não quer continuar.",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13352.htm"
+      },
+      {
+        "texto": "Sem contrato de parceria formalizado como a lei manda, fica configurado vínculo de emprego.",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13352.htm"
+      }
+    ],
+    "quadro": [
+      "Contrato por escrito, antes de começar",
+      "Percentual retido em cada serviço",
+      "Quando e como o parceiro recebe",
+      "Aviso de pelo menos 30 dias para sair"
+    ],
+    "tela": "equipe",
+    "ponte": "No plano Equipe do Fio, cada atendimento realizado já entra com a comissão, e o dono vê a do mês de cada barbeiro."
+  },
+  {
+    "id": "pro-labore-separe-o-seu-salario",
+    "titulo": "Pró-labore: o salário do dono",
+    "capa": "Você tira salário ou pega do caixa?",
+    "formato": "compara",
+    "fatos": [
+      {
+        "texto": "Pró-labore é a remuneração pelo trabalho realizado por sócio, gerente ou profissional.",
+        "fonte": "https://pt.wikipedia.org/wiki/Pro-labore"
+      },
+      {
+        "texto": "Há duas formas de remunerar os sócios de uma empresa: o pró-labore e a distribuição de lucros.",
+        "fonte": "https://pt.wikipedia.org/wiki/Pro-labore"
+      },
+      {
+        "texto": "Tirar do caixa sem anotar esconde quanto a barbearia de fato dá.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Um valor fixo, em data certa, deixa mais fácil planejar as contas de casa e as da barbearia.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Pegar do caixa: ninguém sabe quanto saiu",
+      "Valor fixo: o salário do dono é conhecido",
+      "Data certa para retirar",
+      "Conta da casa separada da barbearia"
+    ],
+    "tela": "agenda",
+    "ponte": "No Fio, ao marcar o atendimento como realizado, a receita entra no financeiro e você vê o que entrou."
+  },
+  {
+    "id": "ponto-de-equilibrio-da-cadeira",
+    "titulo": "Quantos cortes pagam as contas do mês",
+    "capa": "Sabe quantos cortes pagam o aluguel?",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "Ponto de equilíbrio é aquele em que o custo total e a receita total são iguais: não há lucro nem prejuízo.",
+        "fonte": "https://pt.wikipedia.org/wiki/Ponto_de_equil%C3%ADbrio"
+      },
+      {
+        "texto": "Ele considera os custos fixos e os variáveis da empresa.",
+        "fonte": "https://pt.wikipedia.org/wiki/Ponto_de_equil%C3%ADbrio"
+      },
+      {
+        "texto": "Saber quantos atendimentos cobrem as contas ajuda a enxergar quando o mês começa a dar lucro.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Horário vazio não paga conta, por isso vale acompanhar a agenda ao longo do mês.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Some o que você paga todo mês",
+      "Veja quanto sobra de cada serviço",
+      "Descubra quantos atendimentos cobrem a soma",
+      "Acompanhe a agenda até passar desse ponto"
+    ],
+    "tela": "horarios",
+    "ponte": "No link do Fio o cliente vê só os horários livres e marca, inclusive quando você está cortando."
+  },
+  {
+    "id": "custo-fixo-vs-variavel",
+    "titulo": "Custo fixo ou custo variável?",
+    "capa": "Aluguel e lâmina pesam igual?",
+    "formato": "compara",
+    "fatos": [
+      {
+        "texto": "Custos fixos são despesas que não dependem da quantidade de serviços ou produtos, como um aluguel pago por mês.",
+        "fonte": "https://pt.wikipedia.org/wiki/Custo_fixo"
+      },
+      {
+        "texto": "Os custos variáveis mudam conforme o volume: quanto mais se produz, mais se paga.",
+        "fonte": "https://pt.wikipedia.org/wiki/Custo_fixo"
+      },
+      {
+        "texto": "Os custos fixos não são fixos para sempre: eles podem mudar com o tempo.",
+        "fonte": "https://pt.wikipedia.org/wiki/Custo_fixo"
+      },
+      {
+        "texto": "Na barbearia, o aluguel chega mesmo em semana fraca, e a lâmina gasta conforme o movimento.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Fixo: chega mesmo com a cadeira vazia",
+      "Variável: cresce com o movimento",
+      "Anote os dois em listas separadas",
+      "Revise os fixos de tempos em tempos"
+    ],
+    "tela": "agenda",
+    "ponte": "No Fio você vê a agenda da semana e o que já entrou dos atendimentos realizados."
+  },
+  {
+    "id": "fluxo-de-caixa-simples",
+    "titulo": "Fluxo de caixa: o que entra e o que sai",
+    "capa": "O dinheiro entrou. Pra onde foi?",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "Fluxo de caixa é o movimento do dinheiro que a empresa recolhe e gasta durante um período.",
+        "fonte": "https://pt.wikipedia.org/wiki/Fluxo_de_caixa"
+      },
+      {
+        "texto": "Ele pode projetar para frente as entradas e saídas, mostrando como vai ficar o saldo.",
+        "fonte": "https://pt.wikipedia.org/wiki/Fluxo_de_caixa"
+      },
+      {
+        "texto": "Uma conta que vence com o caixa desfalcado é um dos problemas de um fluxo de caixa mal feito.",
+        "fonte": "https://pt.wikipedia.org/wiki/Fluxo_de_caixa"
+      },
+      {
+        "texto": "Anotar no mesmo dia evita depender da memória no fim do mês.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Anote toda entrada do dia",
+      "Anote toda saída, até a pequena",
+      "Liste as contas que ainda vão vencer",
+      "Olhe o saldo uma vez por semana"
+    ],
+    "tela": "agenda",
+    "ponte": "No Fio, cada atendimento realizado entra no financeiro com a forma de pagamento. As saídas você anota à parte."
+  },
+  {
+    "id": "sumiu-vs-avisou",
+    "titulo": "Quem avisa e quem some",
+    "capa": "Desmarcou ou sumiu? Muda tudo",
+    "formato": "compara",
+    "fatos": [
+      {
+        "texto": "Quando o cliente avisa que não vai, o horário pode ser oferecido a outra pessoa.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Quando ele some, o barbeiro só descobre depois que o horário começou.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Um jeito fácil de cancelar ajuda o cliente a avisar em vez de sumir.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Lembrar o cliente na véspera dá a ele a chance de desmarcar a tempo.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Sumiu: cadeira parada sem aviso",
+      "Avisou: dá tempo de encaixar outro",
+      "Facilite o cancelamento",
+      "Lembre na véspera"
+    ],
+    "tela": "aviso",
+    "ponte": "Pelo link do Fio o cliente cancela ou remarca, e você recebe o aviso do cancelamento no celular."
+  },
+  {
+    "id": "feriado-e-folga-avisados",
+    "titulo": "Feriado e folga sem cliente na porta",
+    "capa": "Vai folgar? Seu cliente sabe?",
+    "formato": "lista",
+    "fatos": [
+      {
+        "texto": "Cliente que encontra a porta fechada sem aviso perde a viagem.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Planejar as folgas com antecedência dá tempo de remarcar quem já tinha horário.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Bloquear o dia na agenda evita que alguém marque quando você não vai estar.",
+        "fonte": "oficio"
+      },
+      {
+        "texto": "Um recado no perfil reduz a pergunta repetida sobre abrir ou não.",
+        "fonte": "oficio"
+      }
+    ],
+    "quadro": [
+      "Decida as folgas do mês antes",
+      "Bloqueie os dias na agenda",
+      "Avise quem já estava marcado",
+      "Ponha o recado no perfil"
+    ],
+    "tela": "horarios",
+    "ponte": "No Fio, folgas e bloqueios fecham o horário, e o que está fechado some do link."
   }
 ]
