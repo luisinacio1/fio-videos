@@ -1,0 +1,484 @@
+{
+ "id": "2026-12-29-08h-barbicide-o-liquido-azul",
+ "tipo": "curiosidade",
+ "tema": "barbicide-o-liquido-azul",
+ "titulo": "Barbicide: o líquido azul onde o pente mergulha",
+ "legenda": "Sabe aquele pote azul no barbeiro? 💈\n\nÉ Barbicide, um desinfetante que barbeiros e cabeleireiros usam para desinfetar pentes e tesouras. Foi inventado em 1947 por Maurice King, e o irmão dele, James, fez a divulgação pelos Estados Unidos. O azul vem de um corante na fórmula. E um pote está exposto no Museu Nacional de História Americana, do Instituto Smithsonian.\n\nFonte: verbete \"Barbicide\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já tinha reparado no pote azul?",
+ "falas": [
+  {
+   "texto": "Sabe aquele pote azul no barbeiro?"
+  },
+  {
+   "texto": "Aquele com um pente mergulhado dentro."
+  },
+  {
+   "texto": "Tem gente que acha que é só enfeite."
+  },
+  {
+   "texto": "Tem gente que nunca teve coragem de perguntar."
+  },
+  {
+   "texto": "Então hoje a curiosidade é essa."
+  },
+  {
+   "texto": "O nome dele é Barbicide."
+  },
+  {
+   "texto": "E ele tem um trabalho bem sério."
+  },
+  {
+   "texto": "É um desinfetante."
+  },
+  {
+   "texto": "Barbeiros e cabeleireiros usam pra desinfetar pentes e tesouras."
+  },
+  {
+   "texto": "Ou seja: o pote está ali trabalhando."
+  },
+  {
+   "texto": "E essa história tem data."
+  },
+  {
+   "texto": "O Barbicide foi inventado em 1947."
+  },
+  {
+   "texto": "Quem inventou foi Maurice King."
+  },
+  {
+   "texto": "E o irmão dele, James, fez a divulgação."
+  },
+  {
+   "texto": "Ele levou a novidade pelos Estados Unidos."
+  },
+  {
+   "texto": "Um irmão inventa, o outro espalha."
+  },
+  {
+   "texto": "E aquele azul tão chamativo?"
+  },
+  {
+   "texto": "O líquido leva um corante azul na fórmula."
+  },
+  {
+   "texto": "É por isso que dá pra ver de longe."
+  },
+  {
+   "texto": "E o pote foi parar num museu."
+  },
+  {
+   "texto": "Está exposto no Museu Nacional de História Americana."
+  },
+  {
+   "texto": "É um museu do Instituto Smithsonian."
+  },
+  {
+   "texto": "Nada mal pra um potinho de bancada."
+  },
+  {
+   "texto": "Cuidado com o pente é coisa que o cliente repara."
+  },
+  {
+   "texto": "Marcar horário sem complicação, ele também repara."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Pelo link, o cliente escolhe o serviço, o dia e um horário livre."
+  },
+  {
+   "texto": "Coloca nome e telefone, confirma, e pronto."
+  },
+  {
+   "texto": "Não precisa baixar aplicativo nem criar conta."
+  },
+  {
+   "texto": "E o barbeiro pode receber o aviso de novo agendamento no celular."
+  },
+  {
+   "texto": "Sem parar o corte pra responder mensagem."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Cliente marca, você segue cortando.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você já tinha reparado no pote azul? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "azul",
+  "Barbicide",
+  "desinfetante",
+  "pentes",
+  "corante",
+  "museu"
+ ],
+ "ponte": "24",
+ "fio": "26",
+ "cenas": [
+  {
+   "tipo": "texto",
+   "de": "1",
+   "linhas": [
+    "Que pote",
+    "azul é",
+    "esse?"
+   ],
+   "destaque": [
+    "azul"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "2",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "2",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "sala",
+   "de": "3",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "3",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "4",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "4",
+     "boca": "neutra",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "5",
+   "linhas": [
+    "A curiosidade",
+    "de hoje"
+   ],
+   "destaque": [
+    "hoje"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "6",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "6",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "passos",
+   "de": "8",
+   "titulo": "Barbicide",
+   "passos": [
+    {
+     "em": "8",
+     "texto": "Desinfetante"
+    },
+    {
+     "em": "9:pentes",
+     "texto": "Para pentes"
+    },
+    {
+     "em": "9:tesouras",
+     "texto": "Para tesouras"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "10",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "10",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "11",
+   "marcos": [
+    {
+     "em": "11",
+     "ano": "Data",
+     "texto": "Uma invenção com história"
+    },
+    {
+     "em": "12:inventado",
+     "ano": "1947",
+     "texto": "Nasce o Barbicide"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "13",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "13",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "14",
+   "titulo": "Os irmãos King",
+   "passos": [
+    {
+     "em": "14",
+     "texto": "Maurice inventou"
+    },
+    {
+     "em": "14:James",
+     "texto": "James divulgou"
+    },
+    {
+     "em": "15:Estados",
+     "texto": "Pelos Estados Unidos"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "16",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "16",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "carlos"
+  },
+  {
+   "tipo": "texto",
+   "de": "17",
+   "linhas": [
+    "E por que",
+    "azul?"
+   ],
+   "destaque": [
+    "azul?"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "sala",
+   "de": "18",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "18",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "19",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "bia"
+  },
+  {
+   "tipo": "texto",
+   "de": "20",
+   "linhas": [
+    "Foi parar",
+    "num museu"
+   ],
+   "destaque": [
+    "museu"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "21",
+   "marcos": [
+    {
+     "em": "21",
+     "ano": "Museu",
+     "texto": "História Americana"
+    },
+    {
+     "em": "22:Smithsonian",
+     "ano": "Acervo",
+     "texto": "Instituto Smithsonian"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "23",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "23",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "24",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "24",
+     "boca": "neutra",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "25",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "26",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "16:40",
+    "toques": {
+     "servico": "27:escolhe",
+     "dia": "27:dia",
+     "horario": "27:livre",
+     "confirmar": "28:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "26:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "27:livre",
+     "texto": "Só aparecem os horários livres"
+    },
+    {
+     "em": "29:baixar",
+     "texto": "Sem baixar nada e sem criar conta"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "30",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "14:10",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "30:aviso",
+      "tipo": "novo",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino",
+      "quando": "seg 02/11 às 16:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "32",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "32",
+     "boca": "torta",
+     "olhar": "celular"
+    },
+    {
+     "em": "33:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "34"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "32:manda",
+   "ate": "33:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "33:monta",
+   "ate": "33:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

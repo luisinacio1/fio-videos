@@ -1,0 +1,526 @@
+{
+ "id": "2026-12-29-13h-french-crop",
+ "tipo": "conceito",
+ "tema": "french-crop",
+ "titulo": "O que é french crop",
+ "legenda": "French crop: já pediu esse corte? ✂️\n\nÉ um corte curto, com a franja curta trazida para a frente. As laterais costumam ir mais curtas que o topo, muitas vezes em degradê. O topo fica com um pouco de textura, sem precisar de muito penteado. Na cadeira, vale mostrar uma foto para acertar o tamanho da franja.\n\nSalva pra mostrar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já usou french crop ou quer testar?",
+ "falas": [
+  {
+   "texto": "French crop: já pediu esse corte?"
+  },
+  {
+   "texto": "O nome é chique, mas a ideia é simples."
+  },
+  {
+   "texto": "Muita gente usa e nem sabe o nome."
+  },
+  {
+   "texto": "Bora entender de uma vez."
+  },
+  {
+   "texto": "French crop é um corte curto."
+  },
+  {
+   "texto": "A marca dele é a franja."
+  },
+  {
+   "texto": "Uma franja curta, trazida pra frente."
+  },
+  {
+   "texto": "Ela fica ali, por cima da testa."
+  },
+  {
+   "texto": "E do lado, como fica?"
+  },
+  {
+   "texto": "As laterais costumam ir mais curtas que o topo."
+  },
+  {
+   "texto": "Muitas vezes, em degradê."
+  },
+  {
+   "texto": "Degradê é o cabelo mudando de tamanho aos poucos."
+  },
+  {
+   "texto": "Curtinho embaixo e mais cheio conforme sobe."
+  },
+  {
+   "texto": "Já o topo tem um pouco de textura."
+  },
+  {
+   "texto": "Ele não fica lisinho e certinho demais."
+  },
+  {
+   "texto": "E não precisa de muito penteado."
+  },
+  {
+   "texto": "Acordou, passou a mão, e está quase pronto."
+  },
+  {
+   "texto": "Na hora de pedir, vem a dica."
+  },
+  {
+   "texto": "Mostre uma foto pro barbeiro."
+  },
+  {
+   "texto": "Assim vocês acertam o tamanho da franja."
+  },
+  {
+   "texto": "Porque franja curta pra você pode ser média pra outro."
+  },
+  {
+   "texto": "Resumindo: curto, franja pra frente e laterais mais baixas."
+  },
+  {
+   "texto": "Corte com nome pede barbeiro que entende."
+  },
+  {
+   "texto": "Achou o seu? Então garanta um horário livre com ele."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "No link, você escolhe o serviço, o dia e o horário."
+  },
+  {
+   "texto": "Só aparece o que está livre. Coloca o nome e confirma."
+  },
+  {
+   "texto": "Pro barbeiro, o dia fica inteiro na tela."
+  },
+  {
+   "texto": "Ele vê cada cliente, com nome e serviço."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+  },
+  {
+   "texto": "A mensagem vem pronta, e ele envia num toque."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Seu horário marcado, sem enrolação.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você já usou french crop ou quer testar? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "French",
+  "franja",
+  "laterais",
+  "degradê",
+  "textura",
+  "foto"
+ ],
+ "ponte": "23",
+ "fio": "25",
+ "cenas": [
+  {
+   "tipo": "corte",
+   "de": "1",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "1",
+     "estilo": "degrade-medio",
+     "rotulo": "French crop?"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "3",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "3",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "French",
+    "crop"
+   ],
+   "destaque": [
+    "crop"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "5",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "5",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "passos",
+   "de": "6",
+   "titulo": "A franja",
+   "passos": [
+    {
+     "em": "6",
+     "texto": "É a marca do corte"
+    },
+    {
+     "em": "7:curta",
+     "texto": "Curta"
+    },
+    {
+     "em": "7:frente",
+     "texto": "Para a frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "8",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "8",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "9",
+   "linhas": [
+    "E do",
+    "lado?"
+   ],
+   "destaque": [
+    "lado?"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "corte",
+   "de": "10",
+   "personagem": "matheus",
+   "estilos": [
+    {
+     "em": "10",
+     "estilo": "degrade-medio",
+     "rotulo": "Laterais mais curtas"
+    },
+    {
+     "em": "11:degradê",
+     "estilo": "degrade-alto",
+     "rotulo": "Muitas vezes em degradê"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "12",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "12",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "corte",
+   "de": "13",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "13",
+     "estilo": "degrade-baixo",
+     "rotulo": "Mais cheio conforme sobe"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "14",
+   "linhas": [
+    "Topo com",
+    "textura"
+   ],
+   "destaque": [
+    "textura"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "15",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "15",
+     "boca": "neutra",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "16",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "16",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "sala",
+   "de": "17",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "17",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "18",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "juninho"
+  },
+  {
+   "tipo": "passos",
+   "de": "19",
+   "titulo": "Na cadeira",
+   "passos": [
+    {
+     "em": "19",
+     "texto": "Mostre uma foto"
+    },
+    {
+     "em": "20:tamanho",
+     "texto": "Acerte a franja"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "21",
+   "esquerda": {
+    "titulo": "Para você",
+    "itens": [
+     "Franja curta"
+    ]
+   },
+   "direita": {
+    "titulo": "Para outro",
+    "itens": [
+     "Pode ser média"
+    ]
+   },
+   "revela": [
+    "21:curta",
+    "21:média"
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "22",
+   "titulo": "French crop",
+   "passos": [
+    {
+     "em": "22:curto",
+     "texto": "Curto"
+    },
+    {
+     "em": "22:franja",
+     "texto": "Franja para a frente"
+    },
+    {
+     "em": "22:laterais",
+     "texto": "Laterais mais baixas"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "23",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "23",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "sala",
+   "de": "24",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "24",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "25",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "18:20",
+    "toques": {
+     "servico": "26:serviço",
+     "dia": "26:dia",
+     "horario": "26:horário",
+     "confirmar": "27:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "25:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "26:link",
+     "texto": "Cliente marca pelo link"
+    },
+    {
+     "em": "27:livre",
+     "texto": "Só aparece o que está livre"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "28",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Davi Rocha",
+     "em": "29:cliente"
+    }
+   }
+  },
+  {
+   "tipo": "app",
+   "de": "30",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "31:pronta",
+      "enviar": "31:envia"
+     }
+    ]
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "sala",
+   "de": "32",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "32",
+     "boca": "torta",
+     "olhar": "celular"
+    },
+    {
+     "em": "33:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "34"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "32:manda",
+   "ate": "33:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "33:monta",
+   "ate": "33:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

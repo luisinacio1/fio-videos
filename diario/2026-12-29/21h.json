@@ -1,0 +1,543 @@
+{
+ "id": "2026-12-29-21h-feriado-avise-se-vai-abrir",
+ "tipo": "dica",
+ "tema": "feriado-avise-se-vai-abrir",
+ "titulo": "Barbeiro, avise antes se vai abrir no feriado",
+ "legenda": "No feriado, o cliente fica na dúvida. 💈\n\nBarbeiro, faça assim:\n1. Decida com antecedência se vai abrir, fechar ou atender só meio período.\n2. Avise no perfil e para quem costuma cortar nesse dia.\n3. Bloqueie na agenda o que não vai atender, para ninguém marcar.\n4. Quem já estava marcado merece uma mensagem direta.\n\nSalva pra usar no próximo feriado.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê abre no feriado ou fecha as portas?",
+ "falas": [
+  {
+   "texto": "Feriado chegando: a barbearia abre ou não?"
+  },
+  {
+   "texto": "Se você não avisa, o cliente fica na dúvida."
+  },
+  {
+   "texto": "E a dúvida vira mensagem, uma atrás da outra."
+  },
+  {
+   "texto": "Barbeiro, dá pra resolver em quatro passos."
+  },
+  {
+   "texto": "Primeiro: decida com antecedência."
+  },
+  {
+   "texto": "Vai abrir, vai fechar ou só meio período?"
+  },
+  {
+   "texto": "Escolha antes, e não na véspera à noite."
+  },
+  {
+   "texto": "Quem decide cedo avisa com calma."
+  },
+  {
+   "texto": "Segundo: avise no seu perfil."
+  },
+  {
+   "texto": "Um recado claro, com o dia e o horário."
+  },
+  {
+   "texto": "Avise também quem costuma cortar nesse dia."
+  },
+  {
+   "texto": "Esse cliente já conta com você."
+  },
+  {
+   "texto": "Terceiro: bloqueie na agenda o que não vai atender."
+  },
+  {
+   "texto": "Assim ninguém marca num horário fechado."
+  },
+  {
+   "texto": "Meio período? Bloqueia só a outra metade."
+  },
+  {
+   "texto": "Quarto: olhe quem já estava marcado."
+  },
+  {
+   "texto": "Essa pessoa merece uma mensagem direta."
+  },
+  {
+   "texto": "Não deixe ela descobrir na porta fechada."
+  },
+  {
+   "texto": "Resumindo: decida, avise, bloqueie e fale com quem marcou."
+  },
+  {
+   "texto": "Feriado sem aviso vira pergunta no meio do corte."
+  },
+  {
+   "texto": "Dá pra deixar a agenda responder por você."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Você bloqueia o dia ou só algumas horas."
+  },
+  {
+   "texto": "E o que está fechado some do link."
+  },
+  {
+   "texto": "O cliente abre o link e vê só o que está livre."
+  },
+  {
+   "texto": "Escolhe o serviço, o horário e confirma. Sem baixar nada."
+  },
+  {
+   "texto": "Se você ativar as notificações, chega o aviso de novo agendamento."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Fechou o dia, o link já sabe.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você abre no feriado ou fecha as portas? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "feriado",
+  "antecedência",
+  "perfil",
+  "bloqueie",
+  "marcado",
+  "mensagem"
+ ],
+ "ponte": "20",
+ "fio": "22",
+ "cenas": [
+  {
+   "tipo": "sala",
+   "de": "1",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "1",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "3",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "3",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "3",
+     "de": "Diego",
+     "texto": "Abre no feriado?"
+    },
+    {
+     "em": "3:outra",
+     "de": "Lucas",
+     "texto": "Vai atender amanhã?"
+    }
+   ],
+   "olhaCelular": "3:mensagem"
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Resolva em",
+    "quatro passos"
+   ],
+   "destaque": [
+    "quatro"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "5",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "5",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "passos",
+   "de": "6",
+   "titulo": "No feriado",
+   "passos": [
+    {
+     "em": "6",
+     "texto": "Abrir"
+    },
+    {
+     "em": "6:fechar",
+     "texto": "Fechar"
+    },
+    {
+     "em": "6:meio",
+     "texto": "Meio período"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "7",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "7",
+     "boca": "neutra",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "8",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "8",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "sala",
+   "de": "9",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "9",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "Dia e",
+    "horário,",
+    "bem claros"
+   ],
+   "destaque": [
+    "claros"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "11",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "11",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "carlos"
+  },
+  {
+   "tipo": "sala",
+   "de": "12",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "12",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "13",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "José Prado",
+     "em": "13:bloqueie"
+    }
+   }
+  },
+  {
+   "tipo": "barbearia",
+   "de": "14",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "14",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "15",
+   "esquerda": {
+    "titulo": "Manhã",
+    "itens": [
+     "Atende"
+    ]
+   },
+   "direita": {
+    "titulo": "Tarde",
+    "itens": [
+     "Bloqueada"
+    ]
+   },
+   "revela": [
+    "15:período",
+    "15:Bloqueia"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "16",
+   "linhas": [
+    "Quem já",
+    "marcou?"
+   ],
+   "destaque": [
+    "marcou?"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "17",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "17",
+     "boca": "neutra",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "18",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "18",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "19",
+   "titulo": "Feriado sem susto",
+   "passos": [
+    {
+     "em": "19:decida",
+     "texto": "Decida"
+    },
+    {
+     "em": "19:avise",
+     "texto": "Avise"
+    },
+    {
+     "em": "19:bloqueie",
+     "texto": "Bloqueie"
+    },
+    {
+     "em": "19:fale",
+     "texto": "Fale com quem marcou"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "20",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "20",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "sala",
+   "de": "21",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "21",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "22",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Davi Rocha",
+     "em": "23:bloqueia"
+    }
+   },
+   "frases": [
+    {
+     "em": "22:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "23:bloqueia",
+     "texto": "Bloqueie o dia ou só algumas horas"
+    },
+    {
+     "em": "24:fechado",
+     "texto": "O que está fechado some do link"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "25",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "10:15",
+    "toques": {
+     "servico": "26:serviço",
+     "dia": "26:horário",
+     "horario": "26:confirma",
+     "confirmar": "26:fim"
+    }
+   }
+  },
+  {
+   "tipo": "app",
+   "de": "27",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "11:20",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "27:ativar",
+      "tipo": "novo",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "sala",
+   "de": "28",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "28",
+     "boca": "torta",
+     "olhar": "celular"
+    },
+    {
+     "em": "29:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "30"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "28:manda",
+   "ate": "29:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "29:monta",
+   "ate": "29:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

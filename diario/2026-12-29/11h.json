@@ -1,0 +1,560 @@
+{
+ "id": "2026-12-29-11h-belzoni-barbeiro-das-piramides",
+ "tipo": "atracao-2d",
+ "tema": "belzoni-barbeiro-das-piramides",
+ "titulo": "Belzoni: o barbeiro que virou explorador no Egito",
+ "legenda": "Um barbeiro virou explorador no Egito. 💈\n\nGiovanni Belzoni, nascido em 1778, era filho de um barbeiro e, em 1800, na Holanda, ganhava a vida como barbeiro. Media cerca de 2 metros e chegou a se apresentar como homem forte em feiras e nas ruas de Londres. Em 1817, conseguiu tirar a areia da entrada do grande templo de Abu Simbel. No mesmo ano, descobriu o túmulo do faraó Seti I.\n\nFonte: verbete \"Giovanni Battista Belzoni\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nSe largasse a cadeira um mês, iria pra onde?",
+ "falas": [
+  {
+   "texto": "Um barbeiro foi parar nas areias do Egito."
+  },
+  {
+   "texto": "E não foi a passeio."
+  },
+  {
+   "texto": "O nome dele era Giovanni Belzoni."
+  },
+  {
+   "texto": "Ele nasceu em 1778."
+  },
+  {
+   "texto": "O pai dele era barbeiro."
+  },
+  {
+   "texto": "E o filho também pegou o ofício."
+  },
+  {
+   "texto": "Em 1800, na Holanda, ele ganhava a vida assim."
+  },
+  {
+   "texto": "Cortando cabelo e fazendo barba."
+  },
+  {
+   "texto": "Só que Belzoni não era um barbeiro comum."
+  },
+  {
+   "texto": "Ele media cerca de dois metros."
+  },
+  {
+   "texto": "Imagina esse tamanho todo atrás da cadeira."
+  },
+  {
+   "texto": "Pois ele usou o tamanho a favor."
+  },
+  {
+   "texto": "Chegou a se apresentar como homem forte."
+  },
+  {
+   "texto": "Em feiras e nas ruas de Londres."
+  },
+  {
+   "texto": "De barbeiro a atração de rua."
+  },
+  {
+   "texto": "Mas a história não parou aí."
+  },
+  {
+   "texto": "O destino seguinte foi o Egito."
+  },
+  {
+   "texto": "Lá está o grande templo de Abu Simbel."
+  },
+  {
+   "texto": "A entrada dele estava tomada pela areia."
+  },
+  {
+   "texto": "Em 1817, Belzoni conseguiu tirar essa areia."
+  },
+  {
+   "texto": "Só isso já dava uma história."
+  },
+  {
+   "texto": "Mas no mesmo ano veio outra."
+  },
+  {
+   "texto": "Ele descobriu o túmulo do faraó Seti primeiro."
+  },
+  {
+   "texto": "Nada mal pra quem começou com tesoura na mão."
+  },
+  {
+   "texto": "Belzoni saiu da barbearia e foi longe."
+  },
+  {
+   "texto": "E quem vai tirar uns dias pra viajar precisa avisar a agenda."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Vai viajar? Você bloqueia esses dias na agenda."
+  },
+  {
+   "texto": "O que está fechado some do link."
+  },
+  {
+   "texto": "Então o cliente só marca quando você está."
+  },
+  {
+   "texto": "Ele escolhe o serviço, o dia e um horário livre."
+  },
+  {
+   "texto": "Se ele cancelar pelo link, o aviso chega no seu celular."
+  },
+  {
+   "texto": "E na véspera a mensagem de lembrete vem pronta. Você envia."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Folga combinada, cliente avisado.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Se largasse a cadeira um mês, iria pra onde? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "barbeiro",
+  "Holanda",
+  "metros",
+  "Londres",
+  "templo",
+  "túmulo"
+ ],
+ "ponte": "25",
+ "fio": "27",
+ "cenas": [
+  {
+   "tipo": "linhaDoTempo",
+   "de": "1",
+   "marcos": [
+    {
+     "em": "1",
+     "ano": "Barbeiro",
+     "texto": "O começo"
+    },
+    {
+     "em": "1:Egito",
+     "ano": "Egito",
+     "texto": "O destino"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "3",
+   "barbeiro": "juninho",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "3",
+     "boca": "aberta"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "4",
+   "marcos": [
+    {
+     "em": "4",
+     "ano": "1778",
+     "texto": "Nasce Giovanni Belzoni"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "5",
+   "barbeiro": "rafa",
+   "cliente": "carlos",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "5",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "6",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "6",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "7",
+   "marcos": [
+    {
+     "em": "7",
+     "ano": "1800",
+     "texto": "Barbeiro na Holanda"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "8",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "8",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "9",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "9",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "Um barbeiro",
+    "de dois metros"
+   ],
+   "destaque": [
+    "dois"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "11",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "11",
+     "boca": "aberta"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "12",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "12",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "13",
+   "titulo": "Outro trabalho",
+   "passos": [
+    {
+     "em": "13",
+     "texto": "Homem forte"
+    },
+    {
+     "em": "14:feiras",
+     "texto": "Em feiras"
+    },
+    {
+     "em": "14:Londres",
+     "texto": "Nas ruas de Londres"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "15",
+   "esquerda": {
+    "titulo": "Antes",
+    "itens": [
+     "Barbeiro",
+     "Tesoura na mão"
+    ]
+   },
+   "direita": {
+    "titulo": "Depois",
+    "itens": [
+     "Homem forte",
+     "Show na rua"
+    ]
+   },
+   "revela": [
+    "15:barbeiro",
+    "15:barbeiro",
+    "15:atração",
+    "15:rua"
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "16",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "16",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "cidade",
+   "de": "17",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "texto",
+   "de": "18",
+   "linhas": [
+    "Abu",
+    "Simbel"
+   ],
+   "destaque": [
+    "Simbel"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "19",
+   "marcos": [
+    {
+     "em": "19",
+     "ano": "Antes",
+     "texto": "Entrada coberta de areia"
+    },
+    {
+     "em": "20:Belzoni",
+     "ano": "1817",
+     "texto": "Ele tira a areia"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "21",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "21",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "22",
+   "linhas": [
+    "E no",
+    "mesmo ano..."
+   ],
+   "destaque": [
+    "mesmo"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "23",
+   "marcos": [
+    {
+     "em": "23",
+     "ano": "1817",
+     "texto": "O túmulo de Seti I"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "24",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "24",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "25",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "25",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "26",
+     "boca": "neutra",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "27",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "28:bloqueia"
+    }
+   },
+   "frases": [
+    {
+     "em": "27:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "28:bloqueia",
+     "texto": "Bloqueie os dias de folga"
+    },
+    {
+     "em": "29:link",
+     "texto": "O que está fechado some do link"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "30",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "12:30",
+    "toques": {
+     "servico": "31:serviço",
+     "dia": "31:dia",
+     "horario": "31:livre",
+     "confirmar": "31:fim"
+    }
+   }
+  },
+  {
+   "tipo": "app",
+   "de": "32",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "09:40",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "32:cancelar",
+      "tipo": "cancelado",
+      "nome": "Matheus Lima",
+      "quando": "seg 02/11 às 15:00"
+     }
+    ]
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "app",
+   "de": "33",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "33:mensagem",
+      "enviar": "33:envia"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "34",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "34",
+     "boca": "torta",
+     "olhar": "celular"
+    },
+    {
+     "em": "35:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "36"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "34:manda",
+   "ate": "35:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "35:monta",
+   "ate": "35:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

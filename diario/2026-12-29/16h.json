@@ -1,0 +1,505 @@
+{
+ "id": "2026-12-29-16h-campeonato-mundial-de-barba",
+ "tipo": "curiosidade",
+ "tema": "campeonato-mundial-de-barba",
+ "titulo": "Existe um campeonato mundial de barba e bigode",
+ "legenda": "Tem gente que compete com a barba. 💈\n\nO Campeonato Mundial de Barba e Bigode é uma competição em que os participantes exibem barbas e bigodes compridos e muito estilizados. O primeiro aconteceu em Höfen an der Enz, na Alemanha, em 1990. Desde 2007 acontece de dois em dois anos, nos anos ímpares. Entre as categorias há o bigode estilo Dalí, o cavanhaque e a barba cheia de estilo livre.\n\nFonte: verbete \"World Beard and Moustache Championships\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nSua barba entraria em qual categoria?",
+ "falas": [
+  {
+   "texto": "Tem gente que compete com a barba."
+  },
+  {
+   "texto": "E não é brincadeira de bar."
+  },
+  {
+   "texto": "Existe um campeonato mundial de verdade."
+  },
+  {
+   "texto": "O Campeonato Mundial de Barba e Bigode."
+  },
+  {
+   "texto": "Os participantes exibem barbas e bigodes compridos."
+  },
+  {
+   "texto": "E muito, mas muito estilizados."
+  },
+  {
+   "texto": "É barba com forma, curva e capricho."
+  },
+  {
+   "texto": "Aqui deixar crescer é só o começo."
+  },
+  {
+   "texto": "Mas onde isso começou?"
+  },
+  {
+   "texto": "O primeiro campeonato foi na Alemanha."
+  },
+  {
+   "texto": "Numa cidade chamada Höfen an der Enz."
+  },
+  {
+   "texto": "Isso foi em 1990."
+  },
+  {
+   "texto": "E o negócio continuou."
+  },
+  {
+   "texto": "Desde 2007 ele acontece de dois em dois anos."
+  },
+  {
+   "texto": "Sempre nos anos ímpares."
+  },
+  {
+   "texto": "E não é todo mundo contra todo mundo."
+  },
+  {
+   "texto": "A disputa tem categorias."
+  },
+  {
+   "texto": "Tem a do bigode estilo Dalí."
+  },
+  {
+   "texto": "Aquele fininho, com as pontas pra cima."
+  },
+  {
+   "texto": "Tem a do cavanhaque."
+  },
+  {
+   "texto": "E tem a barba cheia de estilo livre."
+  },
+  {
+   "texto": "Ali a criatividade manda."
+  },
+  {
+   "texto": "Ou seja: tem palco até pra bigode."
+  },
+  {
+   "texto": "Barba de campeonato pede cuidado com data marcada."
+  },
+  {
+   "texto": "Na barbearia, data marcada também precisa de lembrete."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega o aviso dos lembretes."
+  },
+  {
+   "texto": "Ele diz quantos clientes lembrar pra amanhã."
+  },
+  {
+   "texto": "Na lista, o barbeiro toca em lembrar no WhatsApp."
+  },
+  {
+   "texto": "A mensagem vem pronta. Ele aperta enviar. Um toque."
+  },
+  {
+   "texto": "E quem já foi avisado fica marcado."
+  },
+  {
+   "texto": "O cliente também pode marcar sozinho, pelo link da barbearia."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Data marcada e cliente lembrado.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Sua barba entraria em qual categoria? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "campeonato",
+  "barbas",
+  "Alemanha",
+  "ímpares",
+  "Dalí",
+  "cavanhaque"
+ ],
+ "ponte": "24",
+ "fio": "26",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "1",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Campeonato",
+    "mundial",
+    "de barba"
+   ],
+   "destaque": [
+    "mundial"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "4",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "4",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "carlos"
+  },
+  {
+   "tipo": "passos",
+   "de": "5",
+   "titulo": "No palco",
+   "passos": [
+    {
+     "em": "5",
+     "texto": "Barbas compridas"
+    },
+    {
+     "em": "5:bigodes",
+     "texto": "Bigodes compridos"
+    },
+    {
+     "em": "6:estilizados",
+     "texto": "Muito estilizados"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "7",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "7",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "8",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "8",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "cidade",
+   "de": "9",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "10",
+   "marcos": [
+    {
+     "em": "10",
+     "ano": "Onde",
+     "texto": "Alemanha"
+    },
+    {
+     "em": "11:Höfen",
+     "ano": "Cidade",
+     "texto": "Höfen an der Enz"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "12",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "12",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "13",
+   "linhas": [
+    "E não",
+    "parou."
+   ],
+   "destaque": [
+    "parou."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "14",
+   "marcos": [
+    {
+     "em": "14",
+     "ano": "2007",
+     "texto": "De dois em dois anos"
+    },
+    {
+     "em": "15:ímpares",
+     "ano": "Ímpares",
+     "texto": "Sempre nesses anos"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "16",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "16",
+     "boca": "neutra",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "17",
+   "linhas": [
+    "Cada barba",
+    "na sua",
+    "categoria"
+   ],
+   "destaque": [
+    "categoria"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "sala",
+   "de": "18",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "18",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "19",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "passos",
+   "de": "20",
+   "titulo": "Categorias",
+   "passos": [
+    {
+     "em": "20",
+     "texto": "Bigode Dalí"
+    },
+    {
+     "em": "20:cavanhaque",
+     "texto": "Cavanhaque"
+    },
+    {
+     "em": "21:livre",
+     "texto": "Barba estilo livre"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "22",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "22",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "texto",
+   "de": "23",
+   "linhas": [
+    "Até bigode",
+    "tem palco"
+   ],
+   "destaque": [
+    "palco"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "24",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "24",
+     "boca": "neutra",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "25",
+     "boca": "neutra",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "26",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "27:aviso",
+      "tipo": "lembretes",
+      "quantidade": 4
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "26:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "27:aviso",
+     "texto": "Aviso dos lembretes às 18h"
+    },
+    {
+     "em": "28:quantos",
+     "texto": "Quantos clientes lembrar"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "29",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "29:lembrar",
+      "enviar": "30:enviar"
+     }
+    ],
+    "todos": "31:marcado"
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "app",
+   "de": "32",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "19:30",
+    "toques": {
+     "servico": "32:marcar",
+     "dia": "32:sozinho",
+     "horario": "32:link",
+     "confirmar": "32:fim"
+    }
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "33",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "33",
+     "boca": "torta",
+     "olhar": "celular"
+    },
+    {
+     "em": "34:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "35"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "33:manda",
+   "ate": "34:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "34:monta",
+   "ate": "34:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

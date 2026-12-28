@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Feriado",
+      "quadros": [
+        { "tipo": "dor", "titulo": "22h, o Zap apita: vai abrir no feriado?", "destaque": "no feriado", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "No link, o cliente vê só os horários livres. O que está fechado some.", "destaque": "só os horários livres", "tela": { "nome": "horarios" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Bloqueie o feriado e deixe o link responder.", "destaque": "o link responder" }
+      ]
+    }
+  ]
+}

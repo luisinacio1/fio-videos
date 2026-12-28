@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-29-carrossel",
+  "tema": "sumiu-vs-avisou",
+  "rotulo": "Faltas",
+  "legenda": "Desmarcar e sumir são coisas bem diferentes pra quem vive de horário marcado.\n\nQuando o cliente avisa, o horário pode ir pra outra pessoa. Quando some, você só descobre depois que o horário começou.\n\nFacilite o cancelamento e lembre na véspera.\n\nLink na bio pra testar 7 dias grátis. Aí na sua cadeira, o cliente costuma avisar ou sumir?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Desmarcou ou sumiu? Muda tudo", "curiosidade": "Um deles ainda deixa você agir.", "ilustracao": { "personagem": "juninho" } },
+    { "tipo": "compara", "titulo": "Quando você fica sabendo", "a": { "rotulo": "Sumiu", "linhas": ["Não dá aviso", "Você descobre com o horário já começado"] }, "b": { "rotulo": "Avisou", "linhas": ["Diz que não vai", "Você sabe que o horário vagou"] }, "puxada": "E a cadeira?" },
+    { "tipo": "compara", "titulo": "O que acontece na cadeira", "a": { "rotulo": "Sumiu", "linhas": ["Cadeira parada", "Sem aviso pra ninguém"] }, "b": { "rotulo": "Avisou", "linhas": ["Horário pode ser oferecido", "Dá tempo de encaixar outro"] }, "puxada": "Como puxar pro lado bom?" },
+    { "tipo": "compara", "titulo": "Na hora de cancelar", "a": { "rotulo": "Difícil", "linhas": ["Cliente deixa pra lá", "E acaba sumindo"] }, "b": { "rotulo": "Fácil", "linhas": ["Cliente cancela rápido", "Avisa em vez de sumir"] }, "puxada": "E tem a véspera." },
+    { "tipo": "compara", "titulo": "Na véspera", "a": { "rotulo": "Sem lembrete", "linhas": ["Cliente pode esquecer", "Você fica esperando"] }, "b": { "rotulo": "Com lembrete", "linhas": ["Cliente lembra do horário", "Pode desmarcar a tempo"] }, "puxada": "Salve pra lembrar." },
+    { "tipo": "tela", "tela": { "nome": "aviso", "aviso": { "tipo": "cancelado", "nome": "Matheus Lima", "quando": "seg 02/11 às 15:00" }, "data": "segunda-feira, 2 de novembro" }, "frase": "No Fio, o cliente cancela pelo link e você recebe o aviso no celular." },
+    { "tipo": "fecho", "frase": "Facilite o aviso e lembre na véspera. O Fio ajuda nos dois." }
+  ]
+}

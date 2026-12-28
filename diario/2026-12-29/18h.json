@@ -1,0 +1,516 @@
+{
+ "id": "2026-12-29-18h-max-factor-do-peruqueiro-a-hollywood",
+ "tipo": "atracao-2d",
+ "tema": "max-factor-do-peruqueiro-a-hollywood",
+ "titulo": "Max Factor: do aprendiz de peruqueiro a Hollywood",
+ "legenda": "A maquiagem famosa começou com perucas. 💈\n\nMax Factor, nascido Maksymilian Faktorowicz, foi aprendiz de um peruqueiro e cosmetólogo em Łódź aos nove anos. Em 1904 se mudou com a família para os Estados Unidos. Em Los Angeles, passou a fornecer perucas sob medida e maquiagem para a indústria do cinema que crescia. Em 1935 abriu o Max Factor Salon, frequentado por grandes estrelas de Hollywood.\n\nFonte: verbete \"Max Factor\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nNa sua barbearia, quem faz a conta da comissão?",
+ "falas": [
+  {
+   "texto": "A maquiagem famosa começou com perucas."
+  },
+  {
+   "texto": "Parece estranho, né?"
+  },
+  {
+   "texto": "Mas acompanha essa história."
+  },
+  {
+   "texto": "Você talvez conheça o nome Max Factor."
+  },
+  {
+   "texto": "Só que ele nasceu com outro."
+  },
+  {
+   "texto": "Maksymilian Faktorowicz."
+  },
+  {
+   "texto": "E começou a trabalhar muito cedo."
+  },
+  {
+   "texto": "Aos nove anos, já era aprendiz."
+  },
+  {
+   "texto": "O mestre era um peruqueiro e cosmetólogo."
+  },
+  {
+   "texto": "Isso foi na cidade de Łódź."
+  },
+  {
+   "texto": "Ali era cabelo e beleza de perto."
+  },
+  {
+   "texto": "Depois veio a grande mudança."
+  },
+  {
+   "texto": "Em 1904, ele se mudou com a família."
+  },
+  {
+   "texto": "O destino: Estados Unidos."
+  },
+  {
+   "texto": "E lá foi parar em Los Angeles."
+  },
+  {
+   "texto": "Uma cidade onde o cinema estava crescendo."
+  },
+  {
+   "texto": "E ator em cena precisa de cabelo certo."
+  },
+  {
+   "texto": "Max passou a fornecer perucas sob medida."
+  },
+  {
+   "texto": "Ou seja: feitas pra cabeça de cada um."
+  },
+  {
+   "texto": "E fornecia maquiagem também."
+  },
+  {
+   "texto": "A indústria do cinema crescia, e ele junto."
+  },
+  {
+   "texto": "Em 1935 abriu o Max Factor Salon."
+  },
+  {
+   "texto": "Grandes estrelas de Hollywood frequentavam o lugar."
+  },
+  {
+   "texto": "De aprendiz a nome conhecido no cinema."
+  },
+  {
+   "texto": "Um aprendiz virou dono de salão."
+  },
+  {
+   "texto": "Já na barbearia que cresce, a conta de cada um importa muito."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "No plano Equipe, cada barbeiro tem a sua comissão."
+  },
+  {
+   "texto": "Cada atendimento realizado já entra com ela."
+  },
+  {
+   "texto": "E o dono vê a comissão do mês de cada um."
+  },
+  {
+   "texto": "O cliente marca pelo link, só nos horários livres."
+  },
+  {
+   "texto": "E a agenda mostra o dia e a semana."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Cada cadeira com a sua conta.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Na sua barbearia, quem faz a conta da comissão? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "perucas",
+  "aprendiz",
+  "cinema",
+  "maquiagem",
+  "estrelas",
+  "Hollywood"
+ ],
+ "ponte": "25",
+ "fio": "27",
+ "cenas": [
+  {
+   "tipo": "sala",
+   "de": "1",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "1",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "2",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "2",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "bia"
+  },
+  {
+   "tipo": "cidade",
+   "de": "3",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Max",
+    "Factor"
+   ],
+   "destaque": [
+    "Factor"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "5",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "5",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "6",
+   "linhas": [
+    "Maksymilian",
+    "Faktorowicz"
+   ],
+   "destaque": [
+    "Faktorowicz"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "sala",
+   "de": "7",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "7",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "8",
+   "marcos": [
+    {
+     "em": "8",
+     "ano": "Aos nove",
+     "texto": "Aprendiz"
+    },
+    {
+     "em": "9:peruqueiro",
+     "ano": "Mestre",
+     "texto": "Peruqueiro e cosmetólogo"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "10",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "10",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "11",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "11",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "bia"
+  },
+  {
+   "tipo": "cidade",
+   "de": "12",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "13",
+   "marcos": [
+    {
+     "em": "13",
+     "ano": "1904",
+     "texto": "Mudança com a família"
+    },
+    {
+     "em": "14:Estados",
+     "ano": "Destino",
+     "texto": "Estados Unidos"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "Los",
+    "Angeles"
+   ],
+   "destaque": [
+    "Angeles"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "16",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "16",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "17",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "17",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "passos",
+   "de": "18",
+   "titulo": "O que fornecia",
+   "passos": [
+    {
+     "em": "18",
+     "texto": "Perucas sob medida"
+    },
+    {
+     "em": "19:cada",
+     "texto": "Para cada cabeça"
+    },
+    {
+     "em": "20:maquiagem",
+     "texto": "Maquiagem"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "21",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "21",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "22",
+   "marcos": [
+    {
+     "em": "22",
+     "ano": "1935",
+     "texto": "Abre o Max Factor Salon"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "23",
+   "linhas": [
+    "Estrelas de",
+    "Hollywood"
+   ],
+   "destaque": [
+    "Hollywood"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "compara",
+   "de": "24",
+   "esquerda": {
+    "titulo": "Começo",
+    "itens": [
+     "Aprendiz",
+     "Perucas"
+    ]
+   },
+   "direita": {
+    "titulo": "Depois",
+    "itens": [
+     "Nome no cinema",
+     "Salão próprio"
+    ]
+   },
+   "revela": [
+    "24:aprendiz",
+    "24:aprendiz",
+    "24:nome",
+    "24:cinema"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "25",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "25",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "juninho"
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "26",
+     "boca": "neutra",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "27",
+   "tela": {
+    "nome": "equipe",
+    "contar": "30:comissão"
+   },
+   "frases": [
+    {
+     "em": "27:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "28:comissão",
+     "texto": "Comissão no plano Equipe"
+    },
+    {
+     "em": "30:mês",
+     "texto": "A comissão do mês de cada barbeiro"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "31",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "17:05",
+    "toques": {
+     "servico": "31:cliente",
+     "dia": "31:marca",
+     "horario": "31:horários",
+     "confirmar": "31:fim"
+    }
+   }
+  },
+  {
+   "tipo": "app",
+   "de": "32",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "José Prado",
+     "em": "32:semana"
+    }
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "33",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "33",
+     "boca": "torta",
+     "olhar": "celular"
+    },
+    {
+     "em": "34:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "35"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "33:manda",
+   "ate": "34:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "34:monta",
+   "ate": "34:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}
