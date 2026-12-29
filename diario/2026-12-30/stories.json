@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Agenda 24h",
+      "quadros": [
+        { "tipo": "dor", "titulo": "23h, você deitado e o cliente pedindo horário.", "destaque": "pedindo horário", "personagem": "juninho", "boca": "torta" },
+        { "tipo": "prova", "titulo": "No link, ele escolhe o serviço e um horário livre, sem te chamar.", "destaque": "sem te chamar", "tela": { "nome": "link" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Deixe o link marcando enquanto você descansa.", "destaque": "você descansa" }
+      ]
+    }
+  ]
+}

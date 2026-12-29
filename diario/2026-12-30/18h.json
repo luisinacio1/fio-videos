@@ -1,0 +1,411 @@
+{
+ "id": "2026-12-30-18h-lyda-newman-e-a-escova",
+ "tipo": "atracao-2d",
+ "tema": "lyda-newman-e-a-escova",
+ "titulo": "Lyda Newman: a cabeleireira da escova que se limpa",
+ "legenda": "Essa escova foi ideia de uma cabeleireira. 💈\n\nLyda Newman foi uma cabeleireira e inventora americana que também lutou pelo voto das mulheres. Em 1898 ela conseguiu a patente de uma escova de cabelo: as fileiras de cerdas tinham aberturas que levavam a sujeira pra um compartimento atrás, e um botão soltava a parte das cerdas pra facilitar a limpeza.\n\nFonte: verbete \"Lyda D. Newman\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nComo você limpa a sua escova?",
+ "falas": [
+  {
+   "texto": "Essa escova foi ideia de uma cabeleireira."
+  },
+  {
+   "texto": "E ela resolvia um problema que todo mundo conhece."
+  },
+  {
+   "texto": "Escova suja, cheia de coisa presa entre as cerdas."
+  },
+  {
+   "texto": "Limpar aquilo dá um trabalho danado."
+  },
+  {
+   "texto": "Quem pensou numa saída foi Lyda Newman."
+  },
+  {
+   "texto": "Ela era cabeleireira e inventora, nos Estados Unidos."
+  },
+  {
+   "texto": "E não parou por aí."
+  },
+  {
+   "texto": "Também lutou pelo voto das mulheres."
+  },
+  {
+   "texto": "Em 1898, veio a conquista."
+  },
+  {
+   "texto": "Ela conseguiu a patente de uma escova de cabelo."
+  },
+  {
+   "texto": "E como essa escova funcionava?"
+  },
+  {
+   "texto": "As cerdas ficavam em fileiras, com aberturas entre elas."
+  },
+  {
+   "texto": "Por essas aberturas, a sujeira passava."
+  },
+  {
+   "texto": "E ia parar num compartimento na parte de trás."
+  },
+  {
+   "texto": "Ou seja: a sujeira tinha um lugar próprio."
+  },
+  {
+   "texto": "E na hora de limpar? Aí vem o melhor."
+  },
+  {
+   "texto": "Um botão soltava a parte das cerdas."
+  },
+  {
+   "texto": "Com ela solta, ficava bem mais fácil limpar."
+  },
+  {
+   "texto": "Uma cabeleireira olhou pro próprio dia a dia e inventou um jeito melhor."
+  },
+  {
+   "texto": "Newman pensou num detalhe que poupava trabalho."
+  },
+  {
+   "texto": "Na barbearia, lembrar cliente por cliente também dá trabalho."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Às seis da tarde, chega o aviso dos lembretes de amanhã."
+  },
+  {
+   "texto": "Você abre a lista e toca em lembrar no WhatsApp."
+  },
+  {
+   "texto": "A mensagem vem pronta. Você só aperta enviar."
+  },
+  {
+   "texto": "Quem já foi avisado fica marcado, e você não repete."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. O lembrete já vem escrito.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Como você limpa a sua escova? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "escova",
+  "cabeleireira",
+  "patente",
+  "sujeira",
+  "botão",
+  "lembretes"
+ ],
+ "ponte": "20",
+ "fio": "22",
+ "cenas": [
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "1",
+   "barbeiro": "juninho",
+   "cliente": "bia",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "1:ideia",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Um problema",
+    "que todo mundo",
+    "conhece."
+   ],
+   "destaque": [
+    "problema"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "3",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "3:suja",
+     "boca": "torta",
+     "olhar": "frente"
+    },
+    {
+     "em": "4:trabalho",
+     "boca": "torta",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "5",
+   "barbeiro": "juninho",
+   "cliente": "bia",
+   "reacoes": [
+    {
+     "em": "5:saída",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "5:Lyda",
+     "boca": "aberta"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "6",
+   "titulo": "Quem foi ela",
+   "passos": [
+    {
+     "em": "6",
+     "texto": "Cabeleireira"
+    },
+    {
+     "em": "6:inventora",
+     "texto": "Inventora",
+     "objeto": "pente"
+    },
+    {
+     "em": "8:voto",
+     "texto": "Lutou pelo voto feminino"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "9",
+   "marcos": [
+    {
+     "em": "9",
+     "ano": "1898",
+     "texto": "A patente da escova",
+     "objeto": "pente"
+    },
+    {
+     "em": "10:escova",
+     "ano": "Ideia",
+     "texto": "Uma escova de cabelo",
+     "objeto": "pente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "11",
+   "linhas": [
+    "Como ela",
+    "funcionava?"
+   ],
+   "destaque": [
+    "funcionava?"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "passos",
+   "de": "12",
+   "titulo": "A escova",
+   "passos": [
+    {
+     "em": "12",
+     "texto": "Cerdas em fileiras",
+     "objeto": "pente"
+    },
+    {
+     "em": "12:aberturas",
+     "texto": "Aberturas entre elas"
+    },
+    {
+     "em": "13:sujeira",
+     "texto": "A sujeira passa"
+    },
+    {
+     "em": "14:compartimento",
+     "texto": "Compartimento atrás"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "A sujeira tinha",
+    "um lugar próprio."
+   ],
+   "destaque": [
+    "lugar"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "sala",
+   "de": "16",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "16:melhor",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "17",
+   "linhas": [
+    "Um botão",
+    "soltava as cerdas."
+   ],
+   "destaque": [
+    "botão"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "compara",
+   "de": "18",
+   "esquerda": {
+    "titulo": "Presa",
+    "itens": [
+     "Limpar dá trabalho"
+    ]
+   },
+   "direita": {
+    "titulo": "Solta",
+    "itens": [
+     "Limpar é mais fácil"
+    ]
+   },
+   "revela": [
+    "18",
+    "18:ela"
+   ],
+   "vencedor": "direita"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "cliente": "bia",
+   "reacoes": [
+    {
+     "em": "19:inventou",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "20",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "20:poupava",
+     "boca": "sorriso"
+    },
+    {
+     "em": "21:trabalho",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "22",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "24:toca",
+      "enviar": "24:WhatsApp"
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "23:aviso",
+     "texto": "Lembretes de amanhã, às 18h"
+    },
+    {
+     "em": "24:lista",
+     "texto": "A lista de quem lembrar"
+    },
+    {
+     "em": "25:pronta",
+     "texto": "Mensagem pronta, você envia"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "25",
+   "entrada": "subir",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "25:pronta",
+      "enviar": "25:enviar"
+     }
+    ],
+    "todos": "26:marcado"
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "27",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "28:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "29"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "27:manda",
+   "ate": "28:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "28:monta",
+   "ate": "28:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

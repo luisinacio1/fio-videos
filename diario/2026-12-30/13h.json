@@ -1,0 +1,424 @@
+{
+ "id": "2026-12-30-13h-shave-and-a-haircut",
+ "tipo": "curiosidade",
+ "tema": "shave-and-a-haircut",
+ "titulo": "A batidinha na porta que se chama barba e cabelo",
+ "legenda": "Aquela batidinha famosa fala de barbearia. 💈\n\n\"Shave and a Haircut\", em inglês \"barba e cabelo\", é um trecho de sete notas, em forma de pergunta e resposta, usado pra encerrar uma apresentação com graça. O ritmo também vira batida na porta. Um registro antigo está numa canção de 1899, de Charles Hale. Em 1939, saiu a música \"Shave and a Haircut – Shampoo\". E no filme Uma Cilada para Roger Rabbit, o vilão usa o ritmo pra atrair o coelho.\n\nFonte: verbete \"Shave and a Haircut\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê consegue ouvir a batidinha sem completar?",
+ "falas": [
+  {
+   "texto": "Essa batida na porta fala de barbearia."
+  },
+  {
+   "texto": "Sabe aquele toc, toc, toc, que pede resposta?"
+  },
+  {
+   "texto": "Ela tem nome, e o nome é em inglês."
+  },
+  {
+   "texto": "Shave and a Haircut. Quer dizer: barba e cabelo."
+  },
+  {
+   "texto": "É um trecho musical de sete notas."
+  },
+  {
+   "texto": "Ele funciona como pergunta e resposta."
+  },
+  {
+   "texto": "Uma parte pergunta, e a outra responde."
+  },
+  {
+   "texto": "Muito músico usa pra encerrar a apresentação com graça."
+  },
+  {
+   "texto": "E o mesmo ritmo vira batida na porta."
+  },
+  {
+   "texto": "Mas de quando será que vem essa melodia?"
+  },
+  {
+   "texto": "Um registro antigo da melodia é de 1899."
+  },
+  {
+   "texto": "Está na introdução de uma canção de Charles Hale."
+  },
+  {
+   "texto": "Em 1939, saiu uma música com o nome da batidinha."
+  },
+  {
+   "texto": "Chamava Shave and a Haircut, Shampoo, e usa a melodia no fim."
+  },
+  {
+   "texto": "E essa batidinha foi parar até no cinema."
+  },
+  {
+   "texto": "No filme Uma Cilada para Roger Rabbit, o vilão bate esse ritmo."
+  },
+  {
+   "texto": "É pra atrair o coelho, que está escondido."
+  },
+  {
+   "texto": "E o coelho não resiste: precisa completar a melodia."
+  },
+  {
+   "texto": "Essa batidinha pede resposta na hora."
+  },
+  {
+   "texto": "O cliente que pergunta se tem horário também."
+  },
+  {
+   "texto": "Pra isso existe o Fio, com o link da barbearia."
+  },
+  {
+   "texto": "O cliente abre, vê só os horários livres e escolhe o dele."
+  },
+  {
+   "texto": "Coloca nome e telefone, confirma, e pronto."
+  },
+  {
+   "texto": "Na sua agenda, o dia inteiro fica num lugar só."
+  },
+  {
+   "texto": "Cada um no seu horário, e você segue cortando."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. A resposta do horário está no link.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você consegue ouvir a batidinha sem completar? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "batida",
+  "barba e cabelo",
+  "sete notas",
+  "ritmo",
+  "coelho",
+  "horário"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "sala",
+   "de": "1",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "1:batida",
+     "boca": "aberta",
+     "olhar": "lado",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Toc, toc,",
+    "toc..."
+   ],
+   "destaque": [
+    "toc..."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "3",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "3:inglês",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Shave and",
+    "a Haircut:",
+    "barba e cabelo."
+   ],
+   "destaque": [
+    "barba",
+    "cabelo."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "texto",
+   "de": "5",
+   "linhas": [
+    "Um trecho",
+    "musical."
+   ],
+   "destaque": [
+    "musical."
+   ],
+   "fundo": "claro",
+   "numero": {
+    "de": 0,
+    "ate": 7,
+    "sufixo": " notas",
+    "em": "5:sete"
+   }
+  },
+  {
+   "tipo": "compara",
+   "de": "6",
+   "esquerda": {
+    "titulo": "Pergunta",
+    "itens": [
+     "Uma parte chama"
+    ]
+   },
+   "direita": {
+    "titulo": "Resposta",
+    "itens": [
+     "A outra completa"
+    ]
+   },
+   "revela": [
+    "7",
+    "7:outra"
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "8",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "8:graça",
+     "boca": "sorriso",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "9",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "9:porta",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "De quando",
+    "vem isso?"
+   ],
+   "destaque": [
+    "quando"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "11",
+   "marcos": [
+    {
+     "em": "11",
+     "ano": "1899",
+     "texto": "Canção de Charles Hale",
+     "objeto": "pente"
+    },
+    {
+     "em": "13",
+     "ano": "1939",
+     "texto": "Música com o nome dela",
+     "objeto": "tesoura"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "14",
+   "linhas": [
+    "Shave and a Haircut,",
+    "Shampoo."
+   ],
+   "destaque": [
+    "Shampoo."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "Foi parar",
+    "no cinema."
+   ],
+   "destaque": [
+    "cinema."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "passos",
+   "de": "16",
+   "titulo": "No filme",
+   "passos": [
+    {
+     "em": "16",
+     "texto": "O vilão bate o ritmo"
+    },
+    {
+     "em": "17:atrair",
+     "texto": "Quer atrair o coelho"
+    },
+    {
+     "em": "18",
+     "texto": "O coelho completa"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "18:precisa",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "18:completar",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "19:resposta",
+     "boca": "sorriso"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "20:horário",
+     "de": "Diego",
+     "texto": "Tem horário hoje?"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "13:05",
+    "toques": {
+     "servico": "22:abre",
+     "dia": "22:vê",
+     "horario": "22:escolhe",
+     "nome": "23:nome",
+     "confirmar": "23:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "21:link",
+     "texto": "A resposta está no link"
+    },
+    {
+     "em": "22:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "23:confirma",
+     "texto": "Nome, telefone e pronto"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "entrada": "subir",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Davi Rocha",
+     "em": "25:horário"
+    }
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

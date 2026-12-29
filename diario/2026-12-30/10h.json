@@ -1,0 +1,421 @@
+{
+ "id": "2026-12-30-10h-slick-back",
+ "tipo": "conceito",
+ "tema": "slick-back",
+ "titulo": "O que é slick back",
+ "legenda": "Cabelo todo pra trás tem nome: slick back. ✂️\n\nÉ o cabelo penteado todo para trás. Pra ficar assentado, o topo precisa de algum comprimento. Costuma levar pomada, gel ou outro produto de fixação. E as laterais podem ser mais curtas ou acompanhar o comprimento de cima.\n\nSalva pra pedir no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê usaria o slick back ou já usa?",
+ "falas": [
+  {
+   "texto": "Cabelo todo pra trás tem nome."
+  },
+  {
+   "texto": "Você já deve ter visto em filme, em festa e também na rua."
+  },
+  {
+   "texto": "O nome é slick back."
+  },
+  {
+   "texto": "E o que é? É o cabelo penteado todo para trás."
+  },
+  {
+   "texto": "Vai da testa em direção à nuca, sem franja caindo na frente do rosto."
+  },
+  {
+   "texto": "Mas não é só passar o pente e pronto."
+  },
+  {
+   "texto": "Tem três coisas que fazem o penteado funcionar."
+  },
+  {
+   "texto": "A primeira é o comprimento no topo."
+  },
+  {
+   "texto": "Ele precisa ter algum tamanho pra ficar assentado."
+  },
+  {
+   "texto": "Curtinho demais em cima, o cabelo não deita."
+  },
+  {
+   "texto": "A segunda é o produto que segura o penteado."
+  },
+  {
+   "texto": "Costuma levar pomada, gel ou outra coisa que segura."
+  },
+  {
+   "texto": "É a fixação que mantém tudo no lugar."
+  },
+  {
+   "texto": "A terceira é a lateral, e aqui você escolhe."
+  },
+  {
+   "texto": "Pode ser mais curta que o topo, com bastante contraste."
+  },
+  {
+   "texto": "Ou pode acompanhar o comprimento de cima, tudo mais igual."
+  },
+  {
+   "texto": "Então, na cadeira, peça o slick back e diga como você quer a lateral."
+  },
+  {
+   "texto": "Assim o barbeiro já sabe o desenho que você quer."
+  },
+  {
+   "texto": "Só que, pro penteado assentar, o comprimento precisa estar em dia."
+  },
+  {
+   "texto": "E marcar o retoque não devia dar trabalho."
+  },
+  {
+   "texto": "Pra isso existe o Fio, com o link da barbearia."
+  },
+  {
+   "texto": "Você abre, escolhe o serviço e o dia."
+  },
+  {
+   "texto": "Aparecem só os horários livres. Coloca o nome e confirma."
+  },
+  {
+   "texto": "No celular do barbeiro, chega o aviso de novo agendamento."
+  },
+  {
+   "texto": "Tudo sem baixar aplicativo e sem criar conta."
+  },
+  {
+   "texto": "Barbeiro, ainda anota no caderno? Manda sua lista no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. O retoque marcado num horário livre.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você usaria o slick back ou já usa? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "slick back",
+  "trás",
+  "comprimento",
+  "pomada",
+  "laterais",
+  "retoque"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "corte",
+   "de": "1",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "1",
+     "estilo": "topete",
+     "rotulo": "Todo pra trás?"
+    },
+    {
+     "em": "1:nome",
+     "estilo": "social",
+     "rotulo": "Tem nome"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "2",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "2:filme",
+     "boca": "sorriso",
+     "olhar": "lado"
+    },
+    {
+     "em": "2:rua",
+     "boca": "aberta"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "O nome é",
+    "slick back."
+   ],
+   "destaque": [
+    "slick",
+    "back."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "4",
+   "personagem": "matheus",
+   "pensamento": {
+    "em": "4:penteado",
+    "rotulo": "Slick back",
+    "titulo": "Pra trás",
+    "texto": "todo o cabelo"
+   }
+  },
+  {
+   "tipo": "barbearia",
+   "de": "6",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "6:pente",
+     "boca": "sorriso"
+    },
+    {
+     "em": "6:pronto",
+     "boca": "torta",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "7",
+   "titulo": "O que faz funcionar",
+   "passos": [
+    {
+     "em": "7",
+     "texto": "Comprimento no topo",
+     "objeto": "tesoura"
+    },
+    {
+     "em": "7:coisas",
+     "texto": "Produto que fixa",
+     "objeto": "pente"
+    },
+    {
+     "em": "7:funcionar",
+     "texto": "Lateral do seu jeito",
+     "objeto": "maquina"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "8",
+   "linhas": [
+    "1. Comprimento",
+    "no topo."
+   ],
+   "destaque": [
+    "topo."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "corte",
+   "de": "9",
+   "personagem": "matheus",
+   "estilos": [
+    {
+     "em": "9",
+     "estilo": "topete",
+     "rotulo": "Com tamanho, assenta"
+    },
+    {
+     "em": "10:Curtinho",
+     "estilo": "social",
+     "rotulo": "Curto demais não deita"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "11",
+   "linhas": [
+    "2. Produto",
+    "de fixação."
+   ],
+   "destaque": [
+    "fixação."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "passos",
+   "de": "12",
+   "titulo": "Pra segurar",
+   "passos": [
+    {
+     "em": "12:pomada",
+     "texto": "Pomada"
+    },
+    {
+     "em": "12:gel",
+     "texto": "Gel"
+    },
+    {
+     "em": "12:outra",
+     "texto": "Outro fixador"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "14",
+   "linhas": [
+    "3. A lateral:",
+    "você escolhe."
+   ],
+   "destaque": [
+    "escolhe."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "compara",
+   "de": "15",
+   "esquerda": {
+    "titulo": "Curta",
+    "itens": [
+     "Mais curta que o topo",
+     "Mais contraste"
+    ]
+   },
+   "direita": {
+    "titulo": "Acompanhando",
+    "itens": [
+     "Segue o de cima",
+     "Tudo mais igual"
+    ]
+   },
+   "revela": [
+    "15:curta",
+    "15:contraste",
+    "16:acompanhar",
+    "16:igual"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "17",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "17:peça",
+     "boca": "aberta",
+     "olhar": "frente"
+    },
+    {
+     "em": "17:lateral",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "19:comprimento",
+     "boca": "torta",
+     "olhar": "lado"
+    },
+    {
+     "em": "20:trabalho",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "11:30",
+    "toques": {
+     "servico": "22:serviço",
+     "dia": "22:dia",
+     "horario": "23:livres",
+     "nome": "23:nome",
+     "confirmar": "23:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "21:link",
+     "texto": "O cliente marca pelo link"
+    },
+    {
+     "em": "22:serviço",
+     "texto": "Escolhe serviço e dia"
+    },
+    {
+     "em": "23:livres",
+     "texto": "Só os horários livres aparecem"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "entrada": "subir",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "11:31",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:aviso",
+      "tipo": "novo",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

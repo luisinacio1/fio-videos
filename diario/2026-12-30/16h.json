@@ -1,0 +1,418 @@
+{
+ "id": "2026-12-30-16h-repita-o-pedido-antes-de-ligar-a-maquina",
+ "tipo": "dica",
+ "tema": "repita-o-pedido-antes-de-ligar-a-maquina",
+ "titulo": "Barbeiro, repita o pedido antes de ligar a máquina",
+ "legenda": "Barbeiro, antes de ligar a máquina, repita o pedido. ✂️\n\nMuito corte dá errado porque um entendeu uma coisa e o outro pediu outra. Faça assim:\n\n1. Repita com as suas palavras: \"baixo dos lados, tesoura em cima\".\n2. Mostre com a mão onde vai ficar o degradê e espere o cliente confirmar.\n3. Se ele hesitar, comece mais longo: tirar é fácil, recolocar não existe.\n\nSalva pra usar no próximo cliente.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nJá aconteceu de entender um corte e o cliente querer outro?",
+ "falas": [
+  {
+   "texto": "Barbeiro, repita o pedido antes da máquina."
+  },
+  {
+   "texto": "Leva poucos segundos e pode salvar o corte."
+  },
+  {
+   "texto": "Sabe por que muito corte dá errado?"
+  },
+  {
+   "texto": "O barbeiro entendeu uma coisa. O cliente pediu outra."
+  },
+  {
+   "texto": "Cada um imagina um desenho diferente na cabeça."
+  },
+  {
+   "texto": "Pra evitar, faça três coisas antes do primeiro passe."
+  },
+  {
+   "texto": "Primeira: repita o pedido com as suas palavras."
+  },
+  {
+   "texto": "Por exemplo: baixo dos lados, tesoura em cima. É isso?"
+  },
+  {
+   "texto": "Quando o cliente diz sim, a conversa está fechada."
+  },
+  {
+   "texto": "Segunda: mostre com a mão onde vai ficar o degradê."
+  },
+  {
+   "texto": "Encosta o dedo na lateral: vai até aqui."
+  },
+  {
+   "texto": "E espera o cliente confirmar, olhando no espelho."
+  },
+  {
+   "texto": "Palavra engana. O lugar mostrado engana bem menos."
+  },
+  {
+   "texto": "Terceira: se o cliente hesitar, comece mais longo."
+  },
+  {
+   "texto": "Porque tirar é fácil."
+  },
+  {
+   "texto": "E recolocar não existe."
+  },
+  {
+   "texto": "Dá pra subir depois, com calma, até ficar do jeito certo."
+  },
+  {
+   "texto": "Pedido repetido, lugar mostrado e começo com folga."
+  },
+  {
+   "texto": "Pedido bem entendido salva o corte."
+  },
+  {
+   "texto": "Mas horário marcado em cima de compromisso bagunça o seu dia."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Vai sair mais cedo ou tirar folga? Bloqueia o horário."
+  },
+  {
+   "texto": "O que está fechado some do link do cliente."
+  },
+  {
+   "texto": "Ele vê só os horários livres e escolhe um."
+  },
+  {
+   "texto": "E quando alguém marca, chega o aviso no seu celular."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. O que está fechado ninguém marca.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Já aconteceu de entender um corte e o cliente querer outro? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "repita",
+  "pedido",
+  "degradê",
+  "mão",
+  "longo",
+  "folga"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "1:pedido",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Poucos segundos",
+    "salvam o corte."
+   ],
+   "destaque": [
+    "salvam"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "3",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "3:errado",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "4",
+   "esquerda": {
+    "titulo": "Barbeiro",
+    "itens": [
+     "Entendeu uma coisa"
+    ]
+   },
+   "direita": {
+    "titulo": "Cliente",
+    "itens": [
+     "Pediu outra"
+    ]
+   },
+   "revela": [
+    "4",
+    "4:cliente"
+   ]
+  },
+  {
+   "tipo": "corte",
+   "de": "5",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "5",
+     "estilo": "degrade-baixo",
+     "rotulo": "Um imagina isso"
+    },
+    {
+     "em": "5:diferente",
+     "estilo": "degrade-alto",
+     "rotulo": "O outro, isso"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "6",
+   "linhas": [
+    "Antes do",
+    "primeiro passe."
+   ],
+   "destaque": [
+    "Antes"
+   ],
+   "fundo": "escuro",
+   "numero": {
+    "de": 0,
+    "ate": 3,
+    "sufixo": " coisas",
+    "em": "6:três"
+   }
+  },
+  {
+   "tipo": "barbearia",
+   "de": "7",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "8:baixo",
+     "boca": "aberta",
+     "olhar": "frente"
+    },
+    {
+     "em": "9:sim",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "corte",
+   "de": "10",
+   "personagem": "matheus",
+   "estilos": [
+    {
+     "em": "10",
+     "estilo": "degrade-medio",
+     "rotulo": "Mostre com a mão"
+    },
+    {
+     "em": "11:aqui",
+     "estilo": "degrade-medio",
+     "rotulo": "Vai até aqui"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "12",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "12:confirmar",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "13",
+   "linhas": [
+    "Palavra engana.",
+    "Mostrar, menos."
+   ],
+   "destaque": [
+    "Mostrar,"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "corte",
+   "de": "14",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "14",
+     "estilo": "social",
+     "rotulo": "Na dúvida, mais longo"
+    },
+    {
+     "em": "15:fácil",
+     "estilo": "degrade-baixo",
+     "rotulo": "Tirar é fácil"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "16",
+   "linhas": [
+    "Recolocar",
+    "não existe."
+   ],
+   "destaque": [
+    "não"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "17",
+   "barbeiro": "juninho",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "17:calma",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "18",
+   "titulo": "Antes da máquina",
+   "passos": [
+    {
+     "em": "18",
+     "texto": "Repita o pedido"
+    },
+    {
+     "em": "18:lugar",
+     "texto": "Mostre o lugar"
+    },
+    {
+     "em": "18:folga",
+     "texto": "Comece com folga",
+     "objeto": "tesoura"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "19",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "20:bagunça",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "18:00",
+    "toques": {
+     "servico": "23:some",
+     "dia": "24:vê",
+     "horario": "24:escolhe"
+    }
+   },
+   "frases": [
+    {
+     "em": "22:Bloqueia",
+     "texto": "Bloqueie folga e compromisso"
+    },
+    {
+     "em": "23:some",
+     "texto": "O fechado some do link"
+    },
+    {
+     "em": "24:livres",
+     "texto": "Cliente vê só o que está livre"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "25",
+   "entrada": "subir",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "09:12",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "25:alguém",
+      "tipo": "novo",
+      "nome": "Davi Rocha",
+      "servico": "Corte + barba",
+      "quando": "qua 04/11 às 15:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

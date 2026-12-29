@@ -1,0 +1,368 @@
+{
+ "id": "2026-12-30-21h-politica-de-cancelamento",
+ "tipo": "conceito",
+ "tema": "politica-de-cancelamento",
+ "titulo": "O que é política de cancelamento",
+ "legenda": "Política de cancelamento é o combinado de quem desiste. ✂️\n\nÉ o que acontece quando o cliente desmarca ou falta. Uma regra comum é pedir que ele avise com alguma antecedência. E quando a regra é clara e dita na hora de marcar, ninguém fica chateado depois.\n\nBarbeiro, um exemplo pra copiar: \"Não vai poder vir? Desmarca pelo link, se der um dia antes.\"\n\nSalva pra montar o seu combinado.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual é a regra de cancelamento na sua barbearia?",
+ "falas": [
+  {
+   "texto": "Cliente desistiu do horário. E agora?"
+  },
+  {
+   "texto": "Pra isso serve a política de cancelamento."
+  },
+  {
+   "texto": "O nome parece complicado, mas a ideia é bem simples."
+  },
+  {
+   "texto": "É o combinado sobre o que acontece quando o cliente desmarca."
+  },
+  {
+   "texto": "E também quando ele falta sem falar nada."
+  },
+  {
+   "texto": "Repara que são duas situações bem diferentes."
+  },
+  {
+   "texto": "Quem desmarca avisa que não vem."
+  },
+  {
+   "texto": "Quem falta não avisa e só deixa a cadeira vazia."
+  },
+  {
+   "texto": "Uma regra comum é pedir o aviso com alguma antecedência."
+  },
+  {
+   "texto": "Antecedência é avisar antes, e não em cima da hora."
+  },
+  {
+   "texto": "Por exemplo: se não der, avisa um dia antes."
+  },
+  {
+   "texto": "Com o aviso, o barbeiro ainda pode oferecer aquele horário."
+  },
+  {
+   "texto": "Mas tem um segredo pra regra funcionar."
+  },
+  {
+   "texto": "Ela precisa ser clara."
+  },
+  {
+   "texto": "E precisa ser dita na hora de marcar, não depois."
+  },
+  {
+   "texto": "Assim o cliente já sabe o que esperar."
+  },
+  {
+   "texto": "E quando todo mundo sabe, ninguém fica chateado depois."
+  },
+  {
+   "texto": "Regra curta, clara e dita logo no começo."
+  },
+  {
+   "texto": "Só que avisar precisa ser fácil."
+  },
+  {
+   "texto": "Senão o cliente deixa pra lá e simplesmente não aparece."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Pelo link, o cliente mesmo cancela ou remarca o horário."
+  },
+  {
+   "texto": "E você recebe o aviso de agendamento cancelado."
+  },
+  {
+   "texto": "Na véspera, chega a lista de quem lembrar."
+  },
+  {
+   "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Desmarcar fácil é melhor que sumir.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Qual é a regra de cancelamento na sua barbearia? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "cancelamento",
+  "combinado",
+  "desmarca",
+  "antecedência",
+  "clara",
+  "aviso"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "1:agora",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Política de",
+    "cancelamento."
+   ],
+   "destaque": [
+    "cancelamento."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "3",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "3:simples",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "4",
+   "titulo": "O combinado vale",
+   "passos": [
+    {
+     "em": "4",
+     "texto": "Quando o cliente desmarca"
+    },
+    {
+     "em": "5",
+     "texto": "Quando ele falta"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "6",
+   "esquerda": {
+    "titulo": "Desmarcou",
+    "itens": [
+     "Avisa que não vem"
+    ]
+   },
+   "direita": {
+    "titulo": "Faltou",
+    "itens": [
+     "Cadeira vazia"
+    ]
+   },
+   "revela": [
+    "7",
+    "8"
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "9",
+   "personagem": "matheus",
+   "mensagem": {
+    "em": "9:aviso",
+    "para": "Barbearia",
+    "texto": "Não vou conseguir ir, tudo bem?"
+   }
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "Antecedência:",
+    "avisar antes."
+   ],
+   "destaque": [
+    "antes."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "11",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "11:avisa",
+     "boca": "aberta",
+     "olhar": "frente"
+    },
+    {
+     "em": "12:oferecer",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "13",
+   "linhas": [
+    "O segredo",
+    "da regra."
+   ],
+   "destaque": [
+    "segredo"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "passos",
+   "de": "14",
+   "titulo": "Pra funcionar",
+   "passos": [
+    {
+     "em": "14",
+     "texto": "Regra clara"
+    },
+    {
+     "em": "15:dita",
+     "texto": "Dita na hora de marcar"
+    },
+    {
+     "em": "16",
+     "texto": "Cliente sabe o que esperar"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "17",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "17:ninguém",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "18",
+   "linhas": [
+    "Curta, clara",
+    "e no começo."
+   ],
+   "destaque": [
+    "clara"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "20:aparece",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "09:12",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "23:aviso",
+      "tipo": "cancelado",
+      "nome": "Matheus Lima",
+      "quando": "seg 02/11 às 15:00"
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "22:cancela",
+     "texto": "O cliente cancela pelo link"
+    },
+    {
+     "em": "22:remarca",
+     "texto": "Ou remarca sozinho"
+    },
+    {
+     "em": "23:aviso",
+     "texto": "Você recebe o aviso"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "entrada": "subir",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "25:pronta",
+      "enviar": "25:enviar"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-30-carrossel",
+  "tema": "whats-business-tres-recursos",
+  "rotulo": "WhatsApp",
+  "legenda": "O WhatsApp Business tem recursos que poupam tempo de quem atende e corta ao mesmo tempo: mensagem automática, resposta rápida e etiqueta. O catálogo ainda mostra seus serviços com foto, descrição e preço.\n\nFonte: Agência Sebrae, \"Cinco dicas para pequenas empresas utilizarem o WhatsApp Business\".\n\nLink na bio pra testar 7 dias grátis.\n\nQual desses você já usa na sua barbearia?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Três recursos do Zap que poupam seu tempo", "curiosidade": "Pra responder menos no meio do corte.", "ilustracao": { "personagem": "rafa" } },
+    { "tipo": "texto", "titulo": "O cliente está no WhatsApp", "paragrafos": ["72% das micro e pequenas empresas se comunicam com os clientes pelo WhatsApp.", "O dado é de uma pesquisa do Sebrae de 2018."], "puxada": "Então vale usar direito.", "fonte": "Agência Sebrae, pesquisa de 2018" },
+    { "tipo": "texto", "titulo": "Na sua barbearia", "paragrafos": ["O celular apita no meio do corte, e a pergunta quase sempre se repete.", "Responder tudo na mão toma o seu tempo de cadeira."], "puxada": "Três recursos ajudam nisso." },
+    { "tipo": "lista", "titulo": "Configure no WhatsApp Business", "itens": [
+      { "termo": "Mensagem automática", "texto": "no primeiro contato e fora do expediente." },
+      { "termo": "Resposta rápida", "texto": "para o endereço e o preço." },
+      { "termo": "Etiqueta", "texto": "em quem ficou pendente." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "texto", "titulo": "E ainda tem o catálogo", "paragrafos": ["Ele pode listar seus serviços com foto, descrição e preço.", "O cliente olha antes de perguntar."], "puxada": "E o horário?" },
+    { "tipo": "tela", "tela": { "nome": "horarios" }, "frase": "No link do Fio, o cliente vê só os horários livres e confirma sozinho." },
+    { "tipo": "fecho", "frase": "Menos pergunta repetida, mais atenção na cadeira. O Fio marca pelo link." }
+  ]
+}

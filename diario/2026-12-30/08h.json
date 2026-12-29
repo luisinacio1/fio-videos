@@ -1,0 +1,358 @@
+{
+ "id": "2026-12-30-08h-oculos-avise-o-barbeiro",
+ "tipo": "dica",
+ "tema": "oculos-avise-o-barbeiro",
+ "titulo": "Usa óculos? Mostre antes de acertar as laterais",
+ "legenda": "Usa óculos? Fala isso pro barbeiro antes da máquina chegar na orelha. 👓\n\nA haste passa bem onde ficam a costeleta e o contorno da orelha. Então: antes de tirar os óculos, mostre por onde ela passa. No fim, coloque os óculos e olhe no espelho antes de levantar. Quem usa aparelho auditivo, brinco ou piercing na orelha também deve avisar.\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já saiu com a costeleta diferente do que queria?",
+ "falas": [
+  {
+   "texto": "Usa óculos? Fale isso antes do corte."
+  },
+  {
+   "texto": "Parece detalhe bobo, mas muda o acabamento do lado."
+  },
+  {
+   "texto": "A haste dos óculos passa num lugar muito importante."
+  },
+  {
+   "texto": "Bem onde ficam a costeleta e o contorno da orelha."
+  },
+  {
+   "texto": "Só que, na cadeira, a primeira coisa que você faz é tirar os óculos."
+  },
+  {
+   "texto": "E aí o barbeiro não vê por onde a haste passa."
+  },
+  {
+   "texto": "Então vale um truque simples, de três passos."
+  },
+  {
+   "texto": "Primeiro: antes de tirar, mostre ao barbeiro onde a haste encosta."
+  },
+  {
+   "texto": "Aponta com o dedo: passa aqui, em cima da orelha."
+  },
+  {
+   "texto": "Segundo: aí sim tira os óculos e deixa o corte acontecer."
+  },
+  {
+   "texto": "Terceiro: no fim, coloque os óculos de novo."
+  },
+  {
+   "texto": "E olhe no espelho antes de levantar da cadeira."
+  },
+  {
+   "texto": "Se o lado ficou estranho com a armação, fala na hora."
+  },
+  {
+   "texto": "E não é só quem usa óculos, não."
+  },
+  {
+   "texto": "Quem usa aparelho auditivo também deve avisar."
+  },
+  {
+   "texto": "Brinco ou piercing na orelha? Avisa também."
+  },
+  {
+   "texto": "Um aviso de poucos segundos deixa todo mundo mais tranquilo."
+  },
+  {
+   "texto": "Um detalhe dito na cadeira evita ajuste depois."
+  },
+  {
+   "texto": "Já o horário marcado, o difícil é o cliente lembrar dele."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega o aviso dos lembretes de amanhã."
+  },
+  {
+   "texto": "Na lista, cada cliente já tem o botão de lembrar no WhatsApp."
+  },
+  {
+   "texto": "A mensagem vem pronta, do seu próprio número."
+  },
+  {
+   "texto": "Você aperta enviar. Um toque, e quem foi avisado fica marcado."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Lembrar o cliente leva um toque.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você já saiu com a costeleta diferente do que queria? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "óculos",
+  "haste",
+  "costeleta",
+  "espelho",
+  "véspera",
+  "monta"
+ ],
+ "ponte": "18",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "1:óculos",
+     "boca": "aberta",
+     "olhar": "frente"
+    },
+    {
+     "em": "1:antes",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Detalhe bobo?",
+    "Muda o lado."
+   ],
+   "destaque": [
+    "Muda"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "3",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "4:orelha",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "5",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "5:tirar",
+     "boca": "torta",
+     "olhar": "frente"
+    },
+    {
+     "em": "6:vê",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "7",
+   "linhas": [
+    "Um truque",
+    "de três passos."
+   ],
+   "destaque": [
+    "três"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "passos",
+   "de": "8",
+   "titulo": "Com óculos",
+   "passos": [
+    {
+     "em": "8",
+     "texto": "Mostre onde a haste passa"
+    },
+    {
+     "em": "10",
+     "texto": "Tire e deixe cortar",
+     "objeto": "maquina"
+    },
+    {
+     "em": "11",
+     "texto": "Coloque os óculos de novo"
+    },
+    {
+     "em": "12:espelho",
+     "texto": "Olhe no espelho antes de sair"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "13",
+   "barbeiro": "rafa",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "13:estranho",
+     "boca": "torta",
+     "olhar": "frente"
+    },
+    {
+     "em": "13:hora",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "14",
+   "linhas": [
+    "E não é só",
+    "quem usa óculos."
+   ],
+   "destaque": [
+    "óculos."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "passos",
+   "de": "15",
+   "titulo": "Avise também",
+   "passos": [
+    {
+     "em": "15",
+     "texto": "Aparelho auditivo"
+    },
+    {
+     "em": "16:Brinco",
+     "texto": "Brinco na orelha"
+    },
+    {
+     "em": "16:piercing",
+     "texto": "Piercing na orelha"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "17",
+   "barbeiro": "juninho",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "17:tranquilo",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "18:detalhe",
+     "boca": "sorriso"
+    },
+    {
+     "em": "19:lembrar",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "20",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "22:botão",
+      "enviar": "22:WhatsApp"
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "20:Fio",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "21:véspera",
+     "texto": "Aviso dos lembretes às 18h"
+    },
+    {
+     "em": "22:botão",
+     "texto": "Um botão para cada cliente"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "23",
+   "entrada": "subir",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "23:pronta",
+      "enviar": "24:enviar"
+     }
+    ],
+    "todos": "24:marcado"
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

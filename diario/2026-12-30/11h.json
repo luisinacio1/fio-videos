@@ -1,0 +1,463 @@
+{
+ "id": "2026-12-30-11h-perry-como-o-barbeiro-cantor",
+ "tipo": "atracao-2d",
+ "tema": "perry-como-o-barbeiro-cantor",
+ "titulo": "Perry Como: o barbeiro que virou cantor famoso",
+ "legenda": "Ele cortava cabelo e cantava pro cliente. 💈\n\nPerry Como começou a trabalhar numa barbearia aos 10 anos, pra ajudar a família. Aos 13 já tinha a própria cadeira. Cantava músicas românticas enquanto arrumava noivos e ficou popular como barbeiro de casamento. Em 1933 entrou pra orquestra de Freddy Carlone, ganhando bem menos. Depois virou astro do disco e da TV, com cinco Emmys de 1955 a 1959.\n\nFonte: verbete \"Perry Como\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nSeu barbeiro canta enquanto corta?",
+ "falas": [
+  {
+   "texto": "Ele cortava cabelo e cantava pro cliente."
+  },
+  {
+   "texto": "E um dia o mundo inteiro quis ouvir."
+  },
+  {
+   "texto": "O nome dele é Perry Como."
+  },
+  {
+   "texto": "A história começa cedo, muito cedo."
+  },
+  {
+   "texto": "Aos 10 anos, ele começou a ajudar a família."
+  },
+  {
+   "texto": "Trabalhava numa barbearia, antes e depois da escola."
+  },
+  {
+   "texto": "Aos 13, já tinha a própria cadeira."
+  },
+  {
+   "texto": "E subia num caixote pra atender os clientes."
+  },
+  {
+   "texto": "Imagina: um garoto em cima do caixote, de tesoura na mão."
+  },
+  {
+   "texto": "E ele tinha um talento a mais: a voz."
+  },
+  {
+   "texto": "Enquanto arrumava os noivos, cantava músicas românticas."
+  },
+  {
+   "texto": "Resultado: ficou popular como barbeiro de casamento."
+  },
+  {
+   "texto": "Até que veio o ano de 1933."
+  },
+  {
+   "texto": "Ele entrou pra orquestra de Freddy Carlone."
+  },
+  {
+   "texto": "Detalhe: ganhando bem menos do que na barbearia."
+  },
+  {
+   "texto": "Foi uma aposta e tanto."
+  },
+  {
+   "texto": "Depois, virou astro do disco e da televisão."
+  },
+  {
+   "texto": "E ganhou cinco prêmios Emmy, de 1955 a 1959."
+  },
+  {
+   "texto": "Da cadeira de barbeiro para o palco."
+  },
+  {
+   "texto": "Enquanto ele cantava, o cliente esperava ali mesmo."
+  },
+  {
+   "texto": "Hoje o cliente quer saber antes se tem horário."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente abre o seu link e escolhe o serviço."
+  },
+  {
+   "texto": "Vê só os horários livres, coloca o nome e confirma."
+  },
+  {
+   "texto": "E na sua agenda do dia, o horário já aparece."
+  },
+  {
+   "texto": "Sem mensagem no meio do corte. Dá até pra cantar em paz."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Seu link mostra quando tem horário.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Seu barbeiro canta enquanto corta? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "cantava",
+  "caixote",
+  "noivos",
+  "orquestra",
+  "Emmy",
+  "horário"
+ ],
+ "ponte": "20",
+ "fio": "22",
+ "cenas": [
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "1:cantava",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "O mundo",
+    "quis ouvir."
+   ],
+   "destaque": [
+    "ouvir."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Perry",
+    "Como."
+   ],
+   "destaque": [
+    "Como."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "sala",
+   "de": "4",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "4:cedo",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "5",
+   "marcos": [
+    {
+     "em": "5",
+     "ano": "10 anos",
+     "texto": "Começa na barbearia",
+     "objeto": "tesoura"
+    },
+    {
+     "em": "7",
+     "ano": "13 anos",
+     "texto": "Já tem a própria cadeira",
+     "objeto": "cadeiraAntiga"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "8",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "8:caixote",
+     "boca": "sorriso"
+    },
+    {
+     "em": "9:garoto",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "Um talento",
+    "a mais: a voz."
+   ],
+   "destaque": [
+    "voz."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "11",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "11:noivos",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "11:românticas",
+     "boca": "aberta",
+     "olhar": "lado",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "12",
+   "titulo": "O barbeiro cantor",
+   "passos": [
+    {
+     "em": "12",
+     "texto": "Cantava para os noivos"
+    },
+    {
+     "em": "12:popular",
+     "texto": "Ficou popular"
+    },
+    {
+     "em": "12:casamento",
+     "texto": "Barbeiro de casamento",
+     "objeto": "tesoura"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "13",
+   "marcos": [
+    {
+     "em": "13",
+     "ano": "1933",
+     "texto": "Entra para a orquestra",
+     "objeto": "cadeiraAntiga"
+    },
+    {
+     "em": "14",
+     "ano": "Carlone",
+     "texto": "Canta com Freddy Carlone",
+     "objeto": "pente"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "15",
+   "esquerda": {
+    "titulo": "Barbearia",
+    "itens": [
+     "Ganhava mais"
+    ]
+   },
+   "direita": {
+    "titulo": "Orquestra",
+    "itens": [
+     "Ganhava bem menos"
+    ]
+   },
+   "revela": [
+    "15:ganhando",
+    "15:menos"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "16",
+   "linhas": [
+    "Uma aposta",
+    "e tanto."
+   ],
+   "destaque": [
+    "aposta"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "sala",
+   "de": "17",
+   "personagem": "ze",
+   "pensamento": {
+    "em": "17:astro",
+    "rotulo": "Astro",
+    "titulo": "Disco e TV",
+    "texto": "Perry Como"
+   }
+  },
+  {
+   "tipo": "texto",
+   "de": "18",
+   "linhas": [
+    "Prêmios",
+    "Emmy."
+   ],
+   "destaque": [
+    "Emmy."
+   ],
+   "fundo": "acento",
+   "numero": {
+    "de": 0,
+    "ate": 5,
+    "em": "18:cinco"
+   }
+  },
+  {
+   "tipo": "compara",
+   "de": "19",
+   "esquerda": {
+    "titulo": "Antes",
+    "itens": [
+     "Cadeira de barbeiro"
+    ]
+   },
+   "direita": {
+    "titulo": "Depois",
+    "itens": [
+     "Palco"
+    ]
+   },
+   "revela": [
+    "19",
+    "19:para"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "20",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "20:esperava",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "21:horário",
+     "de": "Lucas",
+     "texto": "Tem horário hoje?"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "22",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "14:10",
+    "toques": {
+     "servico": "23:serviço",
+     "dia": "24:Vê",
+     "horario": "24:livres",
+     "nome": "24:nome",
+     "confirmar": "24:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "23:link",
+     "texto": "O cliente marca pelo seu link"
+    },
+    {
+     "em": "24:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "24:confirma",
+     "texto": "Confirmou, está marcado"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "25",
+   "entrada": "subir",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "25:horário"
+    }
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "27",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "28:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "29"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "27:manda",
+   "ate": "28:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "28:monta",
+   "ate": "28:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}
