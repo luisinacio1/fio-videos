@@ -1,0 +1,462 @@
+{
+ "id": "2026-12-31-16h-hidratacao-ou-pomada",
+ "tipo": "conceito",
+ "tema": "hidratacao-ou-pomada",
+ "titulo": "Hidratação ou pomada: qual a diferença",
+ "legenda": "Hidratação e pomada: uma cuida, a outra modela. 💈\n\nPomada é um produto de modelar: dá forma, fixação e acabamento ao penteado. Hidratação é um tratamento feito no cabelo e não serve para fixar. A pomada sai com a lavagem; a hidratação é um serviço à parte, feito na cadeira. Dá para pedir os dois, em horários diferentes, e cada um tem seu tempo.\n\nSalva pra não confundir.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê usa pomada todo dia?",
+ "falas": [
+  {
+   "texto": "Pomada não hidrata. Sabia disso?"
+  },
+  {
+   "texto": "Muita gente mistura as duas coisas na hora de pedir."
+  },
+  {
+   "texto": "Mas uma modela e a outra cuida do cabelo."
+  },
+  {
+   "texto": "Começa pela pomada."
+  },
+  {
+   "texto": "Ela é um produto de modelar o cabelo."
+  },
+  {
+   "texto": "É ela que dá forma ao penteado."
+  },
+  {
+   "texto": "Também dá fixação, pra ele ficar no lugar."
+  },
+  {
+   "texto": "E dá aquele acabamento de quem saiu arrumado."
+  },
+  {
+   "texto": "Já a hidratação é outra história."
+  },
+  {
+   "texto": "É um tratamento feito no cabelo."
+  },
+  {
+   "texto": "Ela não serve pra segurar o penteado, não."
+  },
+  {
+   "texto": "Outra diferença fácil de lembrar está na hora do banho."
+  },
+  {
+   "texto": "A pomada sai na lavagem."
+  },
+  {
+   "texto": "A hidratação é um serviço à parte, feito na cadeira."
+  },
+  {
+   "texto": "Dá pra querer os dois? Dá, sim."
+  },
+  {
+   "texto": "Você pode pedir os dois, em horários diferentes."
+  },
+  {
+   "texto": "Porque cada um tem o seu tempo na cadeira."
+  },
+  {
+   "texto": "Quer o penteado no lugar? O assunto é pomada."
+  },
+  {
+   "texto": "Quer um tratamento pro cabelo? Aí é hidratação."
+  },
+  {
+   "texto": "Uma não substitui a outra, porque fazem coisas diferentes."
+  },
+  {
+   "texto": "Na dúvida, pergunta pro barbeiro antes de sentar."
+  },
+  {
+   "texto": "Então, na próxima, pede pelo nome certo."
+  },
+  {
+   "texto": "Serviço diferente leva um tempo diferente na cadeira."
+  },
+  {
+   "texto": "E o horário precisa caber certinho no tamanho dele."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "No seu link, o cliente escolhe o serviço que quer."
+  },
+  {
+   "texto": "Aí só aparecem os horários livres em que ele cabe."
+  },
+  {
+   "texto": "Ele coloca o nome, confirma, e pronto."
+  },
+  {
+   "texto": "Na sua agenda, o dia aparece organizado, um cliente por vez."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Cada serviço no horário que cabe.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você usa pomada todo dia? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "pomada",
+  "hidratação",
+  "fixação",
+  "lavagem",
+  "cadeira",
+  "horários"
+ ],
+ "ponte": "23",
+ "fio": "25",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "1:hidrata",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "2:mistura",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "3",
+   "esquerda": {
+    "titulo": "Pomada",
+    "itens": [
+     "Modela"
+    ]
+   },
+   "direita": {
+    "titulo": "Hidratação",
+    "itens": [
+     "Cuida"
+    ]
+   },
+   "revela": [
+    "3:modela",
+    "3:cuida"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Primeiro:",
+    "a pomada."
+   ],
+   "destaque": [
+    "pomada."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "corte",
+   "de": "5",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "5",
+     "estilo": "social",
+     "rotulo": "Sem pomada: solto"
+    },
+    {
+     "em": "6:forma",
+     "estilo": "topete",
+     "rotulo": "Com pomada: com forma"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "7",
+   "titulo": "A pomada dá",
+   "passos": [
+    {
+     "em": "7:fixação",
+     "texto": "Fixação"
+    },
+    {
+     "em": "7:lugar",
+     "texto": "Cada fio no lugar"
+    },
+    {
+     "em": "8:acabamento",
+     "texto": "Acabamento"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "9",
+   "linhas": [
+    "Já a",
+    "hidratação..."
+   ],
+   "destaque": [
+    "hidratação..."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "10",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "10:tratamento",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "12",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "12:banho",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "13",
+   "esquerda": {
+    "titulo": "Pomada",
+    "itens": [
+     "Sai na lavagem"
+    ]
+   },
+   "direita": {
+    "titulo": "Hidratação",
+    "itens": [
+     "Serviço à parte"
+    ]
+   },
+   "revela": [
+    "13:sai",
+    "14:parte"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "Dá pra pedir",
+    "os dois?"
+   ],
+   "destaque": [
+    "dois?"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "16",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "16:dois",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "18",
+   "linhas": [
+    "Penteado:",
+    "pomada."
+   ],
+   "destaque": [
+    "pomada."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "texto",
+   "de": "19",
+   "linhas": [
+    "Tratamento:",
+    "hidratação."
+   ],
+   "destaque": [
+    "hidratação."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "20",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "20:diferentes",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "21",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "21:pergunta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "23",
+   "barbeiro": "juninho",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "23:tempo",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "24:horário",
+     "de": "Lucas",
+     "texto": "Cabe hidratação hoje?"
+    }
+   ],
+   "olhaCelular": "24:horário"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "25",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "15:30",
+    "toques": {
+     "servico": "26:serviço",
+     "dia": "27:aparecem",
+     "horario": "27:livres",
+     "nome": "28:nome",
+     "confirmar": "28:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "25:Fio",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "26:serviço",
+     "texto": "O cliente escolhe o serviço"
+    },
+    {
+     "em": "27:livres",
+     "texto": "Só os horários que cabem"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "29",
+   "entrada": "subir",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Davi Rocha",
+     "em": "29:agenda"
+    }
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "30",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "31:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "32"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "30:manda",
+   "ate": "31:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "31:monta",
+   "ate": "31:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

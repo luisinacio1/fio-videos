@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-31-carrossel",
+  "tema": "ponto-de-equilibrio-da-cadeira",
+  "rotulo": "Contas",
+  "legenda": "Ponto de equilíbrio é quando o custo total e a receita total ficam iguais: sem lucro e sem prejuízo. Saber quantos atendimentos cobrem as contas ajuda a enxergar quando o mês começa a dar lucro.\n\nFonte: verbete \"Ponto de equilíbrio\" (Wikipédia).\n\nLink na bio pra testar 7 dias grátis.\n\nVocê sabe quantos cortes pagam o seu mês?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Sabe quantos cortes pagam o aluguel?", "curiosidade": "A conta que mostra onde começa o lucro.", "ilustracao": { "personagem": "rafa" } },
+    { "tipo": "texto", "titulo": "O ponto de equilíbrio", "paragrafos": ["É quando o custo total e a receita total ficam iguais.", "Não há lucro nem prejuízo."], "puxada": "E na sua cadeira?", "fonte": "Wikipédia, Ponto de equilíbrio" },
+    { "tipo": "texto", "titulo": "Na sua barbearia", "paragrafos": ["A conta leva os custos fixos e os variáveis.", "Até chegar nesse ponto, o mês ainda está se pagando."], "puxada": "Como achar o seu?" },
+    { "tipo": "lista", "titulo": "Ache o seu número", "itens": [
+      { "termo": "Some", "texto": "o que você paga todo mês." },
+      { "termo": "Veja", "texto": "quanto sobra de cada serviço." },
+      { "termo": "Descubra", "texto": "quantos atendimentos cobrem a soma." },
+      { "termo": "Acompanhe", "texto": "a agenda até passar desse ponto." }
+    ], "puxada": "Salve pra lembrar." },
+    { "tipo": "texto", "titulo": "Horário vazio não paga conta", "paragrafos": ["Por isso vale olhar a agenda ao longo do mês.", "Assim você vê cedo quando falta atendimento."], "puxada": "E o cliente, como marca?" },
+    { "tipo": "tela", "tela": { "nome": "horarios" }, "frase": "No link do Fio, o cliente vê só os horários livres e marca sozinho." },
+    { "tipo": "fecho", "frase": "Conta na mão e agenda à vista. O Fio marca pelo link enquanto você corta." }
+  ]
+}

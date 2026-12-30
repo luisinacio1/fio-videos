@@ -1,0 +1,415 @@
+{
+ "id": "2026-12-31-08h-franja-cortina",
+ "tipo": "conceito",
+ "tema": "franja-cortina",
+ "titulo": "O que é franja cortina no corte masculino",
+ "legenda": "A franja que abre como cortina tem nome. 💈\n\nFranja cortina é a franja repartida que cai para os dois lados do rosto. Para abrir, precisa de comprimento na frente. A divisão pode ser no meio ou um pouco para o lado. Enquanto o cabelo cresce, o barbeiro acerta as laterais para não perder a forma.\n\nSalva pra mostrar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê usaria franja cortina?",
+ "falas": [
+  {
+   "texto": "Franja que abre igual cortina tem nome."
+  },
+  {
+   "texto": "Você já viu esse cabelo por aí, com certeza."
+  },
+  {
+   "texto": "O nome é franja cortina. E é fácil de entender."
+  },
+  {
+   "texto": "É uma franja repartida, que cai pros dois lados do rosto."
+  },
+  {
+   "texto": "Igual uma cortina aberta na janela. Daí o apelido."
+  },
+  {
+   "texto": "Mas não é qualquer cabelo curtinho que faz isso, não."
+  },
+  {
+   "texto": "Pra abrir, precisa de comprimento na frente."
+  },
+  {
+   "texto": "Sem comprimento, ela fica só uma franjinha na testa."
+  },
+  {
+   "texto": "E a divisão? Aqui você escolhe o seu jeito."
+  },
+  {
+   "texto": "Pode ser bem no meio da cabeça."
+  },
+  {
+   "texto": "Ou um pouco puxada pro lado, se você preferir."
+  },
+  {
+   "texto": "Agora vem a parte que muita gente pula: a fase de crescer."
+  },
+  {
+   "texto": "Enquanto o cabelo cresce, as laterais crescem junto."
+  },
+  {
+   "texto": "Aí o corte vai perdendo o desenho, sem você notar."
+  },
+  {
+   "texto": "Por isso o barbeiro acerta as laterais nesse meio do caminho."
+  },
+  {
+   "texto": "Assim você ganha comprimento sem perder a forma."
+  },
+  {
+   "texto": "Leva uma foto e combina tudo com calma na cadeira."
+  },
+  {
+   "texto": "Corte com comprimento pede conversa e um horário certo."
+  },
+  {
+   "texto": "E ninguém quer ficar no vai e vem perguntando se tem horário."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente abre o seu link e escolhe o serviço."
+  },
+  {
+   "texto": "Vê só os horários livres, coloca o nome e confirma."
+  },
+  {
+   "texto": "No seu celular chega o aviso de novo agendamento."
+  },
+  {
+   "texto": "E você nem precisou parar o corte pra responder."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Marcar o corte sem precisar chamar.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você usaria franja cortina? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "cortina",
+  "repartida",
+  "comprimento",
+  "divisão",
+  "laterais",
+  "horários"
+ ],
+ "ponte": "18",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "1:cortina",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2:certeza",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Franja",
+    "cortina."
+   ],
+   "destaque": [
+    "cortina."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "passos",
+   "de": "4",
+   "titulo": "Como ela é",
+   "passos": [
+    {
+     "em": "4",
+     "texto": "Franja repartida"
+    },
+    {
+     "em": "4:cai",
+     "texto": "Cai para os lados"
+    },
+    {
+     "em": "4:rosto",
+     "texto": "Emoldura os dois lados do rosto"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "5",
+   "linhas": [
+    "Igual uma",
+    "cortina aberta."
+   ],
+   "destaque": [
+    "cortina"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "6",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "6:curtinho",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "7",
+   "esquerda": {
+    "titulo": "Frente curta",
+    "itens": [
+     "Não abre"
+    ]
+   },
+   "direita": {
+    "titulo": "Frente longa",
+    "itens": [
+     "Abre em cortina"
+    ]
+   },
+   "revela": [
+    "7",
+    "7:comprimento"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "8",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "8:franjinha",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "9",
+   "linhas": [
+    "E a",
+    "divisão?"
+   ],
+   "destaque": [
+    "divisão?"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "compara",
+   "de": "10",
+   "esquerda": {
+    "titulo": "No meio",
+    "itens": [
+     "Lados parecidos"
+    ]
+   },
+   "direita": {
+    "titulo": "De lado",
+    "itens": [
+     "Um lado maior"
+    ]
+   },
+   "revela": [
+    "10:meio",
+    "11:lado"
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "12",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "12:crescer",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "13",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "13:laterais",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "15",
+   "titulo": "Enquanto cresce",
+   "passos": [
+    {
+     "em": "15",
+     "texto": "Deixe a frente crescer"
+    },
+    {
+     "em": "15:acerta",
+     "texto": "Acerte as laterais",
+     "objeto": "tesoura"
+    },
+    {
+     "em": "16:forma",
+     "texto": "Mantenha a forma"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "17",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "17:foto",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "18:horário",
+     "boca": "sorriso"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "19:horário",
+     "de": "Lucas",
+     "texto": "Tem horário hoje?"
+    }
+   ],
+   "olhaCelular": "19:horário"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "20",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "10:05",
+    "toques": {
+     "servico": "21:serviço",
+     "dia": "22:Vê",
+     "horario": "22:livres",
+     "nome": "22:nome",
+     "confirmar": "22:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "20:Fio",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "22:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "22:confirma",
+     "texto": "O cliente confirma sozinho"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "23",
+   "entrada": "subir",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "10:06",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "23:aviso",
+      "tipo": "novo",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Lembretes",
+      "quadros": [
+        { "tipo": "dor", "titulo": "18h, fim do dia, e ninguém lembrou os clientes de amanhã.", "destaque": "ninguém lembrou", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "Na lista de amanhã, a mensagem vem pronta. Você aperta enviar.", "destaque": "mensagem vem pronta", "tela": { "nome": "lembretes" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Comece o ano lembrando cada cliente em um toque.", "destaque": "um toque" }
+      ]
+    }
+  ]
+}

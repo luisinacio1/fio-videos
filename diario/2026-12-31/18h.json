@@ -1,0 +1,427 @@
+{
+ "id": "2026-12-31-18h-barba-ruiva-barbarossa",
+ "tipo": "atracao-2d",
+ "tema": "barba-ruiva-barbarossa",
+ "titulo": "Barbarossa: o imperador que ficou conhecido como Barba Ruiva",
+ "legenda": "Um imperador ficou conhecido pela cor da barba. 💈\n\nBarbarossa é um apelido italiano e quer dizer Barba Ruiva. Em alemão, ele era chamado de Kaiser Rotbart, o Imperador Barba Ruiva. Os florentinos só usaram o apelido em 1298, para diferenciar o imperador do neto, Frederico II. E o apelido nunca foi usado na Alemanha medieval.\n\nFonte: verbete \"Frederick Barbarossa\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual seria o apelido da sua barba?",
+ "falas": [
+  {
+   "texto": "Esse imperador virou famoso pela cor da barba."
+  },
+  {
+   "texto": "Você talvez já tenha ouvido o nome: Barbarossa."
+  },
+  {
+   "texto": "Parece nome de pirata, mas é um apelido."
+  },
+  {
+   "texto": "Um apelido italiano, pra ser mais exato."
+  },
+  {
+   "texto": "E quer dizer uma coisa bem simples: Barba Ruiva."
+  },
+  {
+   "texto": "Em alemão também tem a versão dele."
+  },
+  {
+   "texto": "Lá ele era chamado de Kaiser Rotbart."
+  },
+  {
+   "texto": "Ou seja, o Imperador Barba Ruiva."
+  },
+  {
+   "texto": "Mas olha a parte curiosa dessa história."
+  },
+  {
+   "texto": "Os florentinos só usaram o apelido em 1298."
+  },
+  {
+   "texto": "E foi por um motivo prático: diferenciar duas pessoas."
+  },
+  {
+   "texto": "O imperador e o neto dele, Frederico segundo."
+  },
+  {
+   "texto": "Com o apelido, o avô virou o Barba Ruiva."
+  },
+  {
+   "texto": "Ninguém mais precisava perguntar de qual dos dois falavam."
+  },
+  {
+   "texto": "E tem mais uma surpresa no final."
+  },
+  {
+   "texto": "Esse apelido nunca foi usado na Alemanha medieval."
+  },
+  {
+   "texto": "Uma barba pode render um nome que atravessa os séculos."
+  },
+  {
+   "texto": "Já pensou ficar conhecido pela sua?"
+  },
+  {
+   "texto": "Foi preciso um apelido pra não confundir dois Fredericos."
+  },
+  {
+   "texto": "Na agenda, dois Joões no mesmo horário também dão confusão."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente marca pelo seu link e vê só os horários livres."
+  },
+  {
+   "texto": "Na agenda, cada um tem nome, serviço e hora certa."
+  },
+  {
+   "texto": "E quando alguém marca, o aviso chega no seu celular."
+  },
+  {
+   "texto": "Você corta tranquilo e olha a agenda quando der."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Cada cliente com nome e hora.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Qual seria o apelido da sua barba? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "apelido",
+  "italiano",
+  "Ruiva",
+  "neto",
+  "Alemanha",
+  "horário"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "1:barba",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Já ouviu",
+    "esse nome?"
+   ],
+   "destaque": [
+    "nome?"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "3",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "3:pirata",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "cidade",
+   "de": "4",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "texto",
+   "de": "5",
+   "linhas": [
+    "Barbarossa =",
+    "Barba Ruiva."
+   ],
+   "destaque": [
+    "Ruiva."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "cidade",
+   "de": "6",
+   "sentido": "volta"
+  },
+  {
+   "tipo": "compara",
+   "de": "7",
+   "esquerda": {
+    "titulo": "Italiano",
+    "itens": [
+     "Barbarossa"
+    ]
+   },
+   "direita": {
+    "titulo": "Alemão",
+    "itens": [
+     "Kaiser Rotbart"
+    ]
+   },
+   "revela": [
+    "7:Kaiser#1",
+    "7:Rotbart"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "9",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "9:curiosa",
+     "boca": "sorriso",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "10",
+   "marcos": [
+    {
+     "em": "10",
+     "ano": "1298",
+     "texto": "Florentinos usam o apelido"
+    },
+    {
+     "em": "11:diferenciar",
+     "ano": "Por quê?",
+     "texto": "Para não confundir"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "12",
+   "esquerda": {
+    "titulo": "O avô",
+    "itens": [
+     "O imperador",
+     "Barba Ruiva"
+    ]
+   },
+   "direita": {
+    "titulo": "O neto",
+    "itens": [
+     "Frederico II"
+    ]
+   },
+   "revela": [
+    "12:imperador",
+    "13:Ruiva",
+    "12:neto"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "14",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "14:perguntar",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "E tem mais",
+    "uma surpresa."
+   ],
+   "destaque": [
+    "surpresa."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "texto",
+   "de": "16",
+   "linhas": [
+    "Nunca na",
+    "Alemanha medieval."
+   ],
+   "destaque": [
+    "Nunca"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "17",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "17:barba",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "18:pensou",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "19",
+   "linhas": [
+    "Um apelido",
+    "para separar."
+   ],
+   "destaque": [
+    "separar."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "20",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "20:confusão",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "João Alves",
+      "servico": "Barba"
+     },
+     {
+      "hora": "10:00",
+      "nome": "João Prado",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "11:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte + barba"
+     }
+    ],
+    "destaque": {
+     "nome": "João Prado",
+     "em": "23:hora"
+    }
+   },
+   "frases": [
+    {
+     "em": "21:Fio",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "22:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "23:nome",
+     "texto": "Nome, serviço e hora de cada um"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "entrada": "subir",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "12:10",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:aviso",
+      "tipo": "novo",
+      "nome": "João Alves",
+      "servico": "Barba",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

@@ -1,0 +1,442 @@
+{
+ "id": "2026-12-31-21h-barbeiro-tem-dia",
+ "tipo": "curiosidade",
+ "tema": "barbeiro-tem-dia",
+ "titulo": "O barbeiro tem um dia nacional criado por lei",
+ "legenda": "O barbeiro tem um dia nacional, criado por lei. 💈\n\nA Lei 12.592, de 18 de janeiro de 2012, reconheceu em todo o Brasil o exercício da profissão de barbeiro. A mesma lei criou o Dia Nacional do Cabeleireiro, Barbeiro, Esteticista, Manicure, Pedicure, Depilador e Maquiador, comemorado em 18 de janeiro.\n\nFonte: Lei 12.592 (site do Planalto).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê sabia que seu barbeiro tem um dia?",
+ "falas": [
+  {
+   "texto": "Seu barbeiro tem um dia só dele. Sabia?"
+  },
+  {
+   "texto": "Não é invenção de rede social, não."
+  },
+  {
+   "texto": "Está escrito em lei, preto no branco."
+  },
+  {
+   "texto": "É a Lei número 12.592."
+  },
+  {
+   "texto": "Ela é de 18 de janeiro de 2012."
+  },
+  {
+   "texto": "E ela reconheceu a profissão de barbeiro no Brasil inteiro."
+  },
+  {
+   "texto": "Do Norte ao Sul, barbeiro é profissão reconhecida."
+  },
+  {
+   "texto": "Mas a lei não parou por aí."
+  },
+  {
+   "texto": "A mesma lei criou um dia nacional pra comemorar."
+  },
+  {
+   "texto": "E não é um dia só do barbeiro, não. A turma é grande."
+  },
+  {
+   "texto": "Entra o cabeleireiro e o barbeiro."
+  },
+  {
+   "texto": "Entra o esteticista."
+  },
+  {
+   "texto": "Entra quem é manicure e pedicure."
+  },
+  {
+   "texto": "E entram também o depilador e o maquiador."
+  },
+  {
+   "texto": "E qual é a data? A da própria lei."
+  },
+  {
+   "texto": "Dezoito de janeiro."
+  },
+  {
+   "texto": "Então já anota aí pra dar os parabéns."
+  },
+  {
+   "texto": "Pode ser o seu barbeiro, a sua manicure, quem cuida de você."
+  },
+  {
+   "texto": "Gente que passa o ano deixando os outros arrumados."
+  },
+  {
+   "texto": "E agora você sabe: esse reconhecimento está na lei."
+  },
+  {
+   "texto": "Um parabéns na cadeira não custa nada, e alegra o dia."
+  },
+  {
+   "texto": "E se o seu barbeiro não sabia, agora você conta pra ele."
+  },
+  {
+   "texto": "O dia do barbeiro chega só uma vez em cada ano."
+  },
+  {
+   "texto": "Já cliente que esquece o horário aparece toda semana."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega o aviso dos lembretes."
+  },
+  {
+   "texto": "Na lista, cada cliente tem o botão de lembrar no WhatsApp."
+  },
+  {
+   "texto": "A mensagem vem pronta. Você aperta enviar. Um toque."
+  },
+  {
+   "texto": "E quem já foi avisado fica marcado na lista."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Lembrar o cliente leva um toque.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você sabia que seu barbeiro tem um dia? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "lei",
+  "profissão",
+  "Brasil",
+  "janeiro",
+  "Barbeiro",
+  "lembretes"
+ ],
+ "ponte": "23",
+ "fio": "25",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "1:dia",
+     "boca": "sorriso",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2:rede",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Está",
+    "na lei."
+   ],
+   "destaque": [
+    "lei."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Lei",
+    "12.592."
+   ],
+   "destaque": [
+    "12.592."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "5",
+   "marcos": [
+    {
+     "em": "5",
+     "ano": "2012",
+     "texto": "Sai a lei"
+    },
+    {
+     "em": "6:reconheceu",
+     "ano": "Brasil",
+     "texto": "Profissão reconhecida"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "7",
+   "barbeiro": "juninho",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "7:profissão",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "8",
+   "linhas": [
+    "E não parou",
+    "por aí."
+   ],
+   "destaque": [
+    "aí."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "cidade",
+   "de": "9",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "10",
+   "barbeiro": "rafa",
+   "cliente": "bia",
+   "reacoes": [
+    {
+     "em": "10:grande",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "11",
+   "titulo": "A turma do dia",
+   "passos": [
+    {
+     "em": "11:cabeleireiro",
+     "texto": "Cabeleireiro e barbeiro"
+    },
+    {
+     "em": "12:esteticista",
+     "texto": "Esteticista"
+    },
+    {
+     "em": "13:manicure",
+     "texto": "Manicure e pedicure"
+    },
+    {
+     "em": "14:depilador",
+     "texto": "Depilador e maquiador"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "15",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "15:data",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "17",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "17:parabéns",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "18",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "18:cuida",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "19:arrumados",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "20",
+   "linhas": [
+    "Reconhecido",
+    "por lei."
+   ],
+   "destaque": [
+    "lei."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "21",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "21:parabéns",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "22",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "22:conta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "23",
+   "linhas": [
+    "O dia do",
+    "barbeiro."
+   ],
+   "destaque": [
+    "barbeiro."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "24",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "24:esquece",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "25",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "27:botão",
+      "enviar": "27:WhatsApp"
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "25:Fio",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "26:véspera",
+     "texto": "Aviso dos lembretes às 18h"
+    },
+    {
+     "em": "27:botão",
+     "texto": "Um botão para cada cliente"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "28",
+   "entrada": "subir",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "28:pronta",
+      "enviar": "28:enviar"
+     }
+    ],
+    "todos": "28:toque"
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "30",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "31:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "32"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "30:manda",
+   "ate": "31:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "31:monta",
+   "ate": "31:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

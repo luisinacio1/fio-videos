@@ -1,0 +1,358 @@
+{
+ "id": "2026-12-31-11h-martha-harper-a-cadeira-reclinavel",
+ "tipo": "atracao-2d",
+ "tema": "martha-harper-a-cadeira-reclinavel",
+ "titulo": "Martha Harper: a mulher da cadeira que reclina no lavatório",
+ "legenda": "A cadeira de lavar cabelo tem dona. 💈\n\nMartha Matilda Harper nasceu no Canadá e, aos sete anos, foi mandada pelo pai para trabalhar como empregada doméstica. Em 1888 abriu um salão em Rochester, nos Estados Unidos, com 360 dólares de economias. Em 1891 começou a franquear, e cada unidade era de uma mulher; as primeiras cem foram só para mulheres pobres. Ela inventou a cadeira reclinável para lavar o cabelo. No auge, a empresa teve 500 franquias.\n\nFonte: verbete \"Martha Matilda Harper\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já cochilou na cadeira do lavatório?",
+ "falas": [
+  {
+   "texto": "A cadeira de lavar cabelo tem dona."
+  },
+  {
+   "texto": "Sabe quando você deita a cabeça no lavatório e relaxa?"
+  },
+  {
+   "texto": "Quem pensou nisso foi Martha Matilda Harper."
+  },
+  {
+   "texto": "E a história dela começa bem difícil."
+  },
+  {
+   "texto": "Ela nasceu no Canadá."
+  },
+  {
+   "texto": "Aos sete anos, o pai mandou ela trabalhar como empregada doméstica."
+  },
+  {
+   "texto": "Pensa bem: uma criança, limpando a casa dos outros."
+  },
+  {
+   "texto": "Mas a vida dela deu uma virada e tanto."
+  },
+  {
+   "texto": "Em 1888, ela abriu um salão em Rochester, nos Estados Unidos."
+  },
+  {
+   "texto": "Com o quê? Com as próprias economias."
+  },
+  {
+   "texto": "Eram 360 dólares guardados."
+  },
+  {
+   "texto": "Em 1891, ela começou a franquear o salão."
+  },
+  {
+   "texto": "E cada unidade era de uma mulher."
+  },
+  {
+   "texto": "As primeiras cem foram só pra mulheres pobres."
+  },
+  {
+   "texto": "Foi um jeito de abrir porta pra quem quase não tinha."
+  },
+  {
+   "texto": "E teve mais: ela inventou a cadeira reclinável pra lavar o cabelo."
+  },
+  {
+   "texto": "Essa cadeira virou comum em salões do mundo todo."
+  },
+  {
+   "texto": "No auge, a empresa dela teve 500 franquias."
+  },
+  {
+   "texto": "Harper cuidava do atendimento em cada salão."
+  },
+  {
+   "texto": "Quem tem equipe na barbearia precisa enxergar o que cada um fez."
+  },
+  {
+   "texto": "Pra isso existe o Fio, com o plano Equipe."
+  },
+  {
+   "texto": "Você vê a comissão do mês de cada barbeiro, num lugar só."
+  },
+  {
+   "texto": "Cada atendimento realizado já entra com a comissão."
+  },
+  {
+   "texto": "E a agenda do dia mostra quem atende quem, e a que horas."
+  },
+  {
+   "texto": "Menos conta no papel, menos conversa torta no fim do mês."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. A comissão de cada barbeiro à vista.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você já cochilou na cadeira do lavatório? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "cadeira",
+  "Canadá",
+  "economias",
+  "franquear",
+  "reclinável",
+  "comissão"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "bia",
+   "reacoes": [
+    {
+     "em": "1:dona",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "2:relaxa",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Martha",
+    "Harper."
+   ],
+   "destaque": [
+    "Harper."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Um começo",
+    "difícil."
+   ],
+   "destaque": [
+    "difícil."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "5",
+   "marcos": [
+    {
+     "em": "5",
+     "ano": "Canadá",
+     "texto": "Onde ela nasceu"
+    },
+    {
+     "em": "6:sete",
+     "ano": "7 anos",
+     "texto": "Vai trabalhar como doméstica"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "7",
+   "linhas": [
+    "Só uma",
+    "criança."
+   ],
+   "destaque": [
+    "criança."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "cidade",
+   "de": "8",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "9",
+   "marcos": [
+    {
+     "em": "9",
+     "ano": "1888",
+     "texto": "Abre o salão em Rochester",
+     "objeto": "tesoura"
+    },
+    {
+     "em": "12:franquear",
+     "ano": "1891",
+     "texto": "Começa a franquear",
+     "objeto": "cadeiraAntiga"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "13",
+   "titulo": "As franquias",
+   "passos": [
+    {
+     "em": "13",
+     "texto": "Cada uma de uma mulher"
+    },
+    {
+     "em": "14:cem",
+     "texto": "As cem primeiras: mulheres pobres"
+    },
+    {
+     "em": "18:auge",
+     "texto": "No auge: quinhentas"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "16",
+   "barbeiro": "juninho",
+   "cliente": "bia",
+   "reacoes": [
+    {
+     "em": "16:inventou",
+     "boca": "aberta",
+     "olhar": "cima",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "18",
+   "linhas": [
+    "Franquias",
+    "no auge."
+   ],
+   "destaque": [
+    "auge."
+   ],
+   "fundo": "acento",
+   "numero": {
+    "de": 0,
+    "ate": 500,
+    "em": "18:teve"
+   }
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "19:atendimento",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "equipe",
+    "contar": "22:comissão"
+   },
+   "frases": [
+    {
+     "em": "21:Fio",
+     "texto": "Plano Equipe, para quem tem time"
+    },
+    {
+     "em": "22:comissão",
+     "texto": "Comissão do mês de cada barbeiro"
+    },
+    {
+     "em": "23:atendimento",
+     "texto": "Cada atendimento já entra na conta"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "entrada": "subir",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "realizar": {
+     "nome": "Davi Rocha",
+     "em": "24:agenda"
+    }
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

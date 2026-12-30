@@ -1,0 +1,327 @@
+{
+ "id": "2026-12-31-13h-chuva-ou-imprevisto-avise-o-atraso",
+ "tipo": "dica",
+ "tema": "chuva-ou-imprevisto-avise-o-atraso",
+ "titulo": "Choveu, o trânsito parou? Avise antes do horário",
+ "legenda": "Vai atrasar? Avise ainda no caminho. ✂️\n\nMande a mensagem assim que perceber o atraso, e não quando chegar. Diga quantos minutos acha que faltam. Pergunte se ainda dá para atender ou se é melhor remarcar. Se o barbeiro pedir para remarcar, é respeito com quem vem depois.\n\nSalva pra usar no próximo imprevisto.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê avisa quando vai atrasar?",
+ "falas": [
+  {
+   "texto": "Vai atrasar? Avisa ainda no caminho."
+  },
+  {
+   "texto": "Choveu forte, o trânsito parou, o ônibus não passou."
+  },
+  {
+   "texto": "Acontece com todo mundo, e não é o fim do mundo."
+  },
+  {
+   "texto": "O problema é o barbeiro olhando pra porta sem saber de nada."
+  },
+  {
+   "texto": "Então anota o jeito certo de avisar."
+  },
+  {
+   "texto": "Primeiro: manda a mensagem assim que perceber o atraso."
+  },
+  {
+   "texto": "Não é quando você já estiver chegando na porta."
+  },
+  {
+   "texto": "Segundo: diz quantos minutos você acha que faltam."
+  },
+  {
+   "texto": "Falar que tá chegando não ajuda muito. Um número ajuda."
+  },
+  {
+   "texto": "Terceiro: pergunta se ainda dá pra atender."
+  },
+  {
+   "texto": "Ou se é melhor deixar pra outro horário."
+  },
+  {
+   "texto": "Com essa informação, o barbeiro consegue organizar a fila."
+  },
+  {
+   "texto": "E se ele pedir pra remarcar? Não leva pro lado pessoal."
+  },
+  {
+   "texto": "Ele tem outra pessoa marcada logo depois de você."
+  },
+  {
+   "texto": "Remarcar, nesse caso, é respeito com quem vem depois."
+  },
+  {
+   "texto": "Uma mensagem de poucos segundos salva o dia dos dois."
+  },
+  {
+   "texto": "E na próxima, se der, sai um pouquinho mais cedo."
+  },
+  {
+   "texto": "Só que antes do atraso, tem outro problema: esquecer o horário."
+  },
+  {
+   "texto": "E isso também dá pra cuidar, sem ficar de olho no relógio."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+  },
+  {
+   "texto": "Cada cliente tem o botão de lembrar no WhatsApp."
+  },
+  {
+   "texto": "A mensagem vem pronta, e você aperta enviar. Um toque."
+  },
+  {
+   "texto": "Quem ativou o aviso ainda é lembrado algumas horas antes."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Aviso antes, cadeira em ordem.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você avisa quando vai atrasar? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "atraso",
+  "mensagem",
+  "minutos",
+  "remarcar",
+  "respeito",
+  "lembrete"
+ ],
+ "ponte": "18",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "sala",
+   "de": "1",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "1:atrasar",
+     "boca": "aberta",
+     "olhar": "celular",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "cidade",
+   "de": "2",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "3",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "3:mundo",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "4",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "4:porta",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "5",
+   "linhas": [
+    "O jeito certo",
+    "de avisar."
+   ],
+   "destaque": [
+    "certo"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "passos",
+   "de": "6",
+   "titulo": "Vai atrasar?",
+   "passos": [
+    {
+     "em": "6",
+     "texto": "Avise assim que perceber"
+    },
+    {
+     "em": "8",
+     "texto": "Diga quantos minutos faltam"
+    },
+    {
+     "em": "10",
+     "texto": "Pergunte se ainda dá"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "12",
+   "barbeiro": "juninho",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "12:organizar",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "13",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "13:remarcar",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "14",
+   "esquerda": {
+    "titulo": "Sem aviso",
+    "itens": [
+     "Fila atrasa"
+    ]
+   },
+   "direita": {
+    "titulo": "Com aviso",
+    "itens": [
+     "Dá pra ajustar"
+    ]
+   },
+   "revela": [
+    "14",
+    "15:respeito"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "16",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "16:salva",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "18",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "18:esquecer",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "20",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "22:botão",
+      "enviar": "22:WhatsApp"
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "20:Fio",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "21:véspera",
+     "texto": "Aviso dos lembretes às 18h"
+    },
+    {
+     "em": "22:botão",
+     "texto": "Um botão para cada cliente"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "23",
+   "entrada": "subir",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "23:pronta",
+      "enviar": "23:enviar"
+     }
+    ],
+    "todos": "23:toque"
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}
