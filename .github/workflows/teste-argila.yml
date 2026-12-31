@@ -1,0 +1,98 @@
+# Teste do motor C++ (estilo argila) no GitHub: mede quanto tempo cada quadro leva aqui e monta o vídeo.
+# Só roda quando alguém aperta "Run workflow". Não publica nada e não mexe na rotina dos vídeos do dia.
+# O vídeo é dividido em pedaços que rodam ao mesmo tempo; o último passo junta tudo num MP4 (artefato).
+name: Teste do motor C++ (argila)
+
+on:
+  workflow_dispatch:
+    inputs:
+      pedacos:
+        description: "Em quantos pedaços dividir os quadros"
+        default: "8"
+      dur:
+        description: "Duração do vídeo em segundos"
+        default: "8"
+
+jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs:
+      lista: ${{ steps.p.outputs.lista }}
+    steps:
+      - id: p
+        run: echo "lista=$(seq 0 $(( ${{ inputs.pedacos }} - 1 )) | jq -cs .)" >> "$GITHUB_OUTPUT"
+
+  quadros:
+    needs: plano
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        pedaco: ${{ fromJSON(needs.plano.outputs.lista) }}
+    defaults:
+      run:
+        working-directory: motor-cpp
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            motor-cpp
+            public/motor/sfx
+      - name: Ferramentas e fontes
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core
+          mkdir -p fontes saida/argila-video
+          ib=$(find /usr/share/fonts -iname 'Inter-Bold.*' | head -1); ir=$(find /usr/share/fonts -iname 'Inter-Regular.*' | head -1)
+          [ -n "$ib" ] || ib=$(find /usr/share/fonts -iname 'DejaVuSans-Bold.ttf' | head -1)
+          [ -n "$ir" ] || ir=$(find /usr/share/fonts -iname 'DejaVuSans.ttf' | head -1)
+          cp "$ib" fontes/inter-bold.ttf; cp "$ir" fontes/inter-regular.ttf
+          cp "$(find /usr/share/fonts -iname 'DejaVuSerif-Bold.ttf' | head -1)" fontes/georgia-bold.ttf
+          ffmpeg -version | head -1; echo "núcleos: $(nproc)"
+      - name: Compila o motor
+        run: g++ -O3 -march=native -fopenmp -std=c++17 main.cpp -o saida/fio.exe
+      - name: Desenha os quadros deste pedaço
+        run: |
+          N=$(awk "BEGIN{print int(${{ inputs.dur }}*30+0.5)}"); K=${{ inputs.pedacos }}; i=${{ matrix.pedaco }}
+          de=$(( i * N / K )); ate=$(( (i + 1) * N / K ))
+          ini=$(date +%s)
+          ./saida/fio.exe argila-video --pasta=saida/argila-video --dur=${{ inputs.dur }} --fps=30 --de=$de --ate=$ate
+          seg=$(( $(date +%s) - ini ))
+          echo "Pedaço $i: quadros $de a $((ate - 1)) em ${seg} s ($(awk "BEGIN{printf \"%.1f\", $seg/($ate-$de)}") s por quadro, $(nproc) núcleos)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Escreve os textos
+        run: ls saida/argila-video/q_*.ppm | sed 's/\.ppm$//' | xargs -P 4 -I{} bash textos.sh {} {}.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quadros-${{ matrix.pedaco }}
+          path: motor-cpp/saida/argila-video/q_*.png
+          retention-days: 2
+
+  video:
+    needs: quadros
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: motor-cpp
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            motor-cpp
+            public/motor/sfx
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: quadros-*
+          merge-multiple: true
+          path: motor-cpp/saida/argila-video
+      - name: Junta os quadros com o som
+        run: |
+          ls saida/argila-video | wc -l
+          SO_MONTAR=1 DUR=${{ inputs.dur }} bash video-argila.sh
+          ls -la modelos
+      - uses: actions/upload-artifact@v4
+        with:
+          name: argila-teste
+          path: motor-cpp/modelos/argila-teste.mp4
+          retention-days: 7
