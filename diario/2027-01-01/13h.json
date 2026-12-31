@@ -1,0 +1,458 @@
+{
+ "id": "2027-01-01-13h-quantos-fios-por-cor",
+ "tipo": "curiosidade",
+ "tema": "quantos-fios-por-cor",
+ "titulo": "Quantos fios de cabelo você tem depende da cor",
+ "legenda": "Loiro, castanho, preto ou ruivo: a quantidade de fios não é a mesma. 💈\n\nAntes de o cabelo branquear, a média varia com a cor: loiros têm uns 150 mil fios; castanhos, 110 mil; cabelo preto, 100 mil; e ruivos, 90 mil.\n\nFonte: verbete \"Human hair growth\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual é a cor do seu cabelo?",
+ "falas": [
+  {
+   "texto": "Quem tem mais fios: loiro ou ruivo?"
+  },
+  {
+   "texto": "Chuta antes de eu contar. Vale palpite."
+  },
+  {
+   "texto": "A resposta tem a ver com a cor do cabelo."
+  },
+  {
+   "texto": "Antes de o cabelo branquear, a quantidade de fios muda conforme a cor."
+  },
+  {
+   "texto": "Vamos contar do maior pro menor."
+  },
+  {
+   "texto": "Em primeiro lugar, disparado: os loiros."
+  },
+  {
+   "texto": "Uma pessoa loira tem em média 150 mil fios na cabeça."
+  },
+  {
+   "texto": "Isso mesmo: cento e cinquenta mil."
+  },
+  {
+   "texto": "Depois vem quem tem cabelo castanho."
+  },
+  {
+   "texto": "A média do castanho é de 110 mil fios."
+  },
+  {
+   "texto": "Logo atrás, o cabelo preto, com 100 mil."
+  },
+  {
+   "texto": "E no fim da fila, os ruivos."
+  },
+  {
+   "texto": "Uma pessoa ruiva tem em média 90 mil fios."
+  },
+  {
+   "texto": "Ou seja: o loiro tem 60 mil fios a mais que o ruivo, na média."
+  },
+  {
+   "texto": "Mas atenção: média não é regra pra cada pessoa."
+  },
+  {
+   "texto": "Então, aquele amigo ruivo de cabeleira cheia continua valendo."
+  },
+  {
+   "texto": "E se o seu cabelo já branqueou, essa conta era de antes."
+  },
+  {
+   "texto": "No fim, cada cabeça é diferente, e cada atendimento pede um tempo."
+  },
+  {
+   "texto": "E tempo é o que o barbeiro precisa organizar na agenda."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente abre o link, escolhe o serviço e vê só os horários livres."
+  },
+  {
+   "texto": "Confirmou, o horário já cai na sua agenda."
+  },
+  {
+   "texto": "E você olha o dia inteiro num lugar só, com nome e serviço."
+  },
+  {
+   "texto": "Atendeu? Marca como realizado e escolhe a forma de pagamento."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "pausa": 0.3,
+   "texto": "Fio. Cada cliente no seu horário."
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Qual é a cor do seu cabelo? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "cor",
+  "loiros",
+  "castanho",
+  "ruivos",
+  "média",
+  "agenda"
+ ],
+ "ponte": "18",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "compara",
+   "de": "1",
+   "esquerda": {
+    "titulo": "Loiro",
+    "itens": [
+     "Muitos fios?"
+    ]
+   },
+   "direita": {
+    "titulo": "Ruivo",
+    "itens": [
+     "Ou mais ainda?"
+    ]
+   },
+   "revela": [
+    "1",
+    "1:mais"
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2:Chuta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "2:palpite",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Tem a ver",
+    "com a cor."
+   ],
+   "destaque": [
+    "cor."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "4",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "4:branquear",
+     "boca": "neutra",
+     "olhar": "frente"
+    },
+    {
+     "em": "4:cor",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "5",
+   "linhas": [
+    "Do maior",
+    "pro menor."
+   ],
+   "destaque": [
+    "maior"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "texto",
+   "de": "6",
+   "linhas": [
+    "1º lugar:",
+    "os loiros."
+   ],
+   "destaque": [
+    "loiros."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "texto",
+   "de": "7",
+   "linhas": [
+    "Loiro",
+    "fios em média"
+   ],
+   "destaque": [
+    "Loiro"
+   ],
+   "fundo": "acento",
+   "numero": {
+    "de": 0,
+    "ate": 150,
+    "sufixo": " mil",
+    "em": "7:pessoa"
+   }
+  },
+  {
+   "tipo": "barbearia",
+   "de": "8",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "8:mesmo",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "corte",
+   "de": "9",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "9",
+     "estilo": "social",
+     "rotulo": "Castanho"
+    },
+    {
+     "em": "10:média",
+     "estilo": "topete",
+     "rotulo": "Média: 110 mil"
+    },
+    {
+     "em": "11:preto",
+     "estilo": "degrade-baixo",
+     "rotulo": "Preto: 100 mil"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "12",
+   "linhas": [
+    "No fim da fila:",
+    "os ruivos."
+   ],
+   "destaque": [
+    "ruivos."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "texto",
+   "de": "13",
+   "linhas": [
+    "Ruivo",
+    "fios em média"
+   ],
+   "destaque": [
+    "Ruivo"
+   ],
+   "fundo": "claro",
+   "numero": {
+    "de": 0,
+    "ate": 90,
+    "sufixo": " mil",
+    "em": "13:pessoa"
+   }
+  },
+  {
+   "tipo": "passos",
+   "de": "14",
+   "titulo": "Média de fios",
+   "passos": [
+    {
+     "em": "14",
+     "texto": "Loiro: 150 mil"
+    },
+    {
+     "em": "14:loiro",
+     "texto": "Castanho: 110 mil"
+    },
+    {
+     "em": "14:tem",
+     "texto": "Preto: 100 mil"
+    },
+    {
+     "em": "14:fios",
+     "texto": "Ruivo: 90 mil"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "Média não é",
+    "regra."
+   ],
+   "destaque": [
+    "regra."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "16",
+   "barbeiro": "rafa",
+   "cliente": "juninho",
+   "reacoes": [
+    {
+     "em": "16:cheia",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "17",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "17:branqueou",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "18:diferente",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "19:agenda",
+     "boca": "neutra",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "20",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "13:10",
+    "toques": {
+     "servico": "21:serviço",
+     "dia": "21:vê",
+     "horario": "21:livres",
+     "nome": "22:Confirmou",
+     "confirmar": "22:cai"
+    }
+   },
+   "frases": [
+    {
+     "em": "21:link",
+     "texto": "Cliente marca pelo link"
+    },
+    {
+     "em": "21:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "22:agenda",
+     "texto": "O horário já cai na agenda"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "23",
+   "tela": {
+    "nome": "agenda",
+    "realizar": {
+     "nome": "Matheus Lima",
+     "em": "24:realizado"
+    },
+    "clientes": [
+     {
+      "hora": "14:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "15:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "16:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

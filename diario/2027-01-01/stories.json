@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Caderno",
+      "quadros": [
+        { "tipo": "dor", "titulo": "Ano novo, e o caderno não avisa quem marcou às 23h.", "destaque": "não avisa", "personagem": "juninho", "boca": "torta" },
+        { "tipo": "prova", "titulo": "Na agenda, o dia aparece com nome, serviço e hora.", "destaque": "nome, serviço e hora", "tela": { "nome": "agenda" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Comece 2027 com a agenda no celular.", "destaque": "no celular" }
+      ]
+    }
+  ]
+}

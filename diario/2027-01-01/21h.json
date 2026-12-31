@@ -1,0 +1,446 @@
+{
+ "id": "2027-01-01-21h-disfarce-no-corte",
+ "tipo": "conceito",
+ "tema": "disfarce-no-corte",
+ "titulo": "O que é o disfarce no corte",
+ "legenda": "Disfarce é o segredo entre os tamanhos. 💈\n\nÉ a passagem suave entre uma parte mais curta e outra mais comprida. É o que se vê no degradê quando não aparece linha marcada. O barbeiro faz trocando o pente da máquina ou usando pente e tesoura. Quando o cabelo cresce, a passagem perde a suavidade.\n\nSalva pra pedir no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nDe quanto em quanto tempo você retoca o seu disfarce?",
+ "falas": [
+  {
+   "texto": "Cadê a linha? O segredo é o disfarce."
+  },
+  {
+   "texto": "Você olha a lateral: embaixo está curto, em cima está comprido."
+  },
+  {
+   "texto": "Mas não dá pra ver onde um tamanho vira o outro."
+  },
+  {
+   "texto": "Isso não é mágica. É o disfarce."
+  },
+  {
+   "texto": "Disfarce é a passagem suave entre a parte curta e a comprida."
+  },
+  {
+   "texto": "Sem degrau e sem susto pro olho."
+  },
+  {
+   "texto": "Sabe aquele degradê limpinho, sem linha marcada?"
+  },
+  {
+   "texto": "O que você está vendo ali é o disfarce bem feito."
+  },
+  {
+   "texto": "Quando aparece uma linha no meio, a passagem não ficou suave."
+  },
+  {
+   "texto": "E como o barbeiro faz isso? Tem dois caminhos."
+  },
+  {
+   "texto": "Um é trocando o pente da máquina, um tamanho depois do outro."
+  },
+  {
+   "texto": "Cada pente deixa um comprimento, e a mistura vai acontecendo."
+  },
+  {
+   "texto": "O outro é no pente e tesoura."
+  },
+  {
+   "texto": "O pente levanta o cabelo, e a tesoura acerta aos poucos."
+  },
+  {
+   "texto": "Por isso essa parte pede paciência e um olho atento."
+  },
+  {
+   "texto": "Só tem um porém, e todo mundo já sentiu: cabelo cresce."
+  },
+  {
+   "texto": "E quando cresce, a passagem perde a suavidade."
+  },
+  {
+   "texto": "Disfarce bom, então, pede retoque de tempos em tempos."
+  },
+  {
+   "texto": "E o melhor é você escolher quando voltar, sem complicação."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "No link, o cliente escolhe o serviço, o dia e um horário livre."
+  },
+  {
+   "texto": "Na véspera, a mensagem vem pronta, e o barbeiro envia num toque."
+  },
+  {
+   "texto": "Não vai dar? O cliente remarca pelo link, e você é avisado."
+  },
+  {
+   "texto": "E cada horário aparece na agenda do dia."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "pausa": 0.3,
+   "texto": "Fio. O retoque já com hora marcada."
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "De quanto em quanto tempo você retoca o seu disfarce? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "disfarce",
+  "suave",
+  "degradê",
+  "pente",
+  "tesoura",
+  "retoque"
+ ],
+ "ponte": "18",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "corte",
+   "de": "1",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "1",
+     "estilo": "degrade-medio",
+     "rotulo": "Cadê a linha?"
+    },
+    {
+     "em": "1:disfarce",
+     "estilo": "degrade-alto",
+     "rotulo": "Disfarce"
+    }
+   ]
+  },
+  {
+   "tipo": "corte",
+   "de": "2",
+   "personagem": "matheus",
+   "estilos": [
+    {
+     "em": "2:curto",
+     "estilo": "degrade-baixo",
+     "rotulo": "Embaixo: curto"
+    },
+    {
+     "em": "2:comprido",
+     "estilo": "topete",
+     "rotulo": "Em cima: comprido"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "3",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "3:ver",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Não é mágica.",
+    "É disfarce."
+   ],
+   "destaque": [
+    "disfarce."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "corte",
+   "de": "5",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "5",
+     "estilo": "degrade-medio",
+     "rotulo": "Passagem suave"
+    },
+    {
+     "em": "6:degrau",
+     "estilo": "degrade-medio",
+     "rotulo": "Sem degrau"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "7",
+   "linhas": [
+    "Degradê limpo,",
+    "sem linha."
+   ],
+   "destaque": [
+    "sem"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "8",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "8:disfarce",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "9",
+   "esquerda": {
+    "titulo": "Com linha",
+    "itens": [
+     "Passagem marcada"
+    ]
+   },
+   "direita": {
+    "titulo": "Disfarçado",
+    "itens": [
+     "Passagem suave"
+    ]
+   },
+   "revela": [
+    "9:linha",
+    "9:passagem"
+   ],
+   "vencedor": "direita"
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "Como faz?",
+    "Dois caminhos."
+   ],
+   "destaque": [
+    "Dois"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "passos",
+   "de": "11",
+   "titulo": "Na máquina",
+   "passos": [
+    {
+     "em": "11",
+     "texto": "Troca o pente",
+     "objeto": "maquina"
+    },
+    {
+     "em": "11:depois",
+     "texto": "Um tamanho após outro",
+     "objeto": "pente"
+    },
+    {
+     "em": "12:pente",
+     "texto": "A mistura acontece"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "13",
+   "titulo": "Pente e tesoura",
+   "passos": [
+    {
+     "em": "13",
+     "texto": "Pente e tesoura",
+     "objeto": "pente"
+    },
+    {
+     "em": "14:levanta",
+     "texto": "O pente levanta"
+    },
+    {
+     "em": "14:e",
+     "texto": "A tesoura acerta",
+     "objeto": "tesoura"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "15",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "15:paciência",
+     "boca": "neutra",
+     "olhar": "frente"
+    },
+    {
+     "em": "15:atento",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "16",
+   "linhas": [
+    "Só que",
+    "cabelo cresce."
+   ],
+   "destaque": [
+    "cresce."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "corte",
+   "de": "17",
+   "personagem": "matheus",
+   "estilos": [
+    {
+     "em": "17",
+     "estilo": "degrade-medio",
+     "rotulo": "Recém-feito"
+    },
+    {
+     "em": "17:perde",
+     "estilo": "social",
+     "rotulo": "Cresceu"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "18:retoque",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "19",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "19:voltar",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "20",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "21:10",
+    "toques": {
+     "servico": "21:serviço",
+     "dia": "21:dia",
+     "horario": "21:livre",
+     "confirmar": "22:véspera"
+    }
+   },
+   "frases": [
+    {
+     "em": "21:link",
+     "texto": "Cliente escolhe quando voltar"
+    },
+    {
+     "em": "22:mensagem",
+     "texto": "Mensagem pronta, um toque"
+    },
+    {
+     "em": "23:remarca",
+     "texto": "Remarcou pelo link? Você sabe"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "entrada": "subir",
+   "tela": {
+    "nome": "agenda",
+    "destaque": {
+     "nome": "Davi Rocha",
+     "em": "24:horário"
+    },
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

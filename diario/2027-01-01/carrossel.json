@@ -1,0 +1,15 @@
+{
+  "id": "2027-01-01-carrossel-agenda-na-cabeca-vs-escrita",
+  "tema": "agenda-na-cabeca-vs-escrita",
+  "rotulo": "Agenda",
+  "legenda": "Ano novo é uma boa hora pra tirar a agenda da cabeça.\n\nQuem guarda tudo de cabeça costuma esquecer um horário combinado por mensagem no meio do dia, e pode marcar dois clientes na mesma hora sem perceber.\n\nCom a agenda escrita e num lugar só, você olha o dia antes de abrir, e outro barbeiro da casa enxerga o mesmo dia. Salve e mande pra outro barbeiro.\n\nLink na bio pra testar 7 dias grátis.\n\nSua agenda hoje fica na cabeça, no caderno ou no celular?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Agenda na cabeça falha. A escrita não.", "curiosidade": "Veja onde cada uma te deixa na mão.", "ilustracao": { "personagem": "juninho" } },
+    { "tipo": "compara", "titulo": "No meio do dia", "a": { "rotulo": "Na cabeça", "linhas": ["Combinou por mensagem", "Costuma esquecer o horário"] }, "b": { "rotulo": "Escrita", "linhas": ["O horário fica anotado", "Você confere quando quiser"] }, "puxada": "E antes de abrir a porta?" },
+    { "tipo": "compara", "titulo": "Antes de abrir", "a": { "rotulo": "Na cabeça", "linhas": ["Tenta lembrar quem vem", "O serviço fica na memória"] }, "b": { "rotulo": "Escrita", "linhas": ["Você sabe quem vem", "E qual serviço vai fazer"] }, "puxada": "Tem um erro que só aparece na hora." },
+    { "tipo": "compara", "titulo": "Dois no mesmo horário", "a": { "rotulo": "Na cabeça", "linhas": ["Marca um cliente por cima", "Ninguém percebe antes"] }, "b": { "rotulo": "Escrita", "linhas": ["O horário aparece ocupado", "Você vê antes de marcar"] }, "puxada": "E se tem mais alguém na cadeira do lado?" },
+    { "tipo": "compara", "titulo": "Com outro barbeiro na casa", "a": { "rotulo": "Na cabeça", "linhas": ["Só você sabe o dia", "O outro precisa perguntar"] }, "b": { "rotulo": "Escrita", "linhas": ["Um lugar só", "Todo mundo vê o mesmo dia"] }, "puxada": "Salve pra lembrar." },
+    { "tipo": "tela", "tela": { "nome": "agenda" }, "frase": "No Fio, o horário marcado pelo link já entra na sua agenda." },
+    { "tipo": "fecho", "frase": "Tire a agenda da cabeça. No Fio, o dia e a semana ficam num lugar só." }
+  ]
+}

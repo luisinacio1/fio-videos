@@ -1,0 +1,417 @@
+{
+ "id": "2027-01-01-08h-escolher-barbeiro-novo",
+ "tipo": "dica",
+ "tema": "escolher-barbeiro-novo",
+ "titulo": "Como escolher um barbeiro novo",
+ "legenda": "Precisa de um barbeiro novo? Dá pra escolher sem ser no chute. ✂️\n\n1. Olhe o Instagram da barbearia: os cortes postados parecem com o que você quer?\n2. Veja se aparecem de frente, de lado e de trás, não só o ângulo bonito.\n3. No primeiro corte, peça algo parecido com o que você já usa. Ousar fica pra segunda visita.\n\nSalva pra quando precisar.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nComo você achou o seu barbeiro?",
+ "falas": [
+  {
+   "texto": "Vai trocar de barbeiro? Não vá no chute."
+  },
+  {
+   "texto": "Mudou de bairro, ou o antigo parou de atender. E agora?"
+  },
+  {
+   "texto": "Sentar na primeira cadeira que aparecer pode virar arrependimento."
+  },
+  {
+   "texto": "São três passos simples, e dá pra fazer os dois primeiros do sofá."
+  },
+  {
+   "texto": "Primeiro: abre o Instagram da barbearia."
+  },
+  {
+   "texto": "Olha os cortes que eles postam, um por um."
+  },
+  {
+   "texto": "E se pergunta: parece com o que eu quero na minha cabeça?"
+  },
+  {
+   "texto": "Se só tem moicano e você quer social, já é uma pista."
+  },
+  {
+   "texto": "Segundo: repara se o corte aparece de frente, de lado e de trás."
+  },
+  {
+   "texto": "Porque um ângulo bonito só conta uma parte da história."
+  },
+  {
+   "texto": "A nuca e a lateral mostram o capricho no acabamento."
+  },
+  {
+   "texto": "Terceiro passo, já na cadeira: não invente moda de cara."
+  },
+  {
+   "texto": "No primeiro corte, peça algo parecido com o que você já usa."
+  },
+  {
+   "texto": "Assim você compara e vê se ele entendeu o seu jeito."
+  },
+  {
+   "texto": "Gostou? Aí sim, na segunda visita, pode ousar."
+  },
+  {
+   "texto": "Barbeiro bom a gente escolhe com calma e guarda com carinho."
+  },
+  {
+   "texto": "Achou o seu? Então o próximo passo é marcar."
+  },
+  {
+   "texto": "E marcar tem que ser fácil, sem ficar esperando resposta no celular."
+  },
+  {
+   "texto": "É pra isso que existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Se o barbeiro usa, o link da bio mostra só os horários livres."
+  },
+  {
+   "texto": "Você escolhe o serviço, o dia e o horário, e confirma."
+  },
+  {
+   "texto": "Não precisa baixar aplicativo nem criar conta."
+  },
+  {
+   "texto": "E o barbeiro recebe o aviso de novo agendamento no celular."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "pausa": 0.3,
+   "texto": "Fio. Barbeiro escolhido, horário marcado."
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Como você achou o seu barbeiro? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "chute",
+  "Instagram",
+  "nuca",
+  "primeiro",
+  "ousar",
+  "marcar"
+ ],
+ "ponte": "17",
+ "fio": "19",
+ "cenas": [
+  {
+   "tipo": "corte",
+   "de": "1",
+   "personagem": "matheus",
+   "estilos": [
+    {
+     "em": "1:trocar",
+     "estilo": "topete",
+     "rotulo": "Barbeiro novo?"
+    },
+    {
+     "em": "1:chute",
+     "estilo": "degrade-alto",
+     "rotulo": "Sem chute"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2:agora",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "3",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "3:arrependimento",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Três passos",
+    "simples."
+   ],
+   "destaque": [
+    "simples."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "5",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "5:Instagram",
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ],
+   "pensamento": {
+    "em": "5:abre",
+    "rotulo": "Passo 1",
+    "titulo": "Instagram",
+    "texto": "da barbearia"
+   }
+  },
+  {
+   "tipo": "corte",
+   "de": "6",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "6:cortes",
+     "estilo": "social",
+     "rotulo": "Os cortes postados"
+    },
+    {
+     "em": "7:parece",
+     "estilo": "degrade-medio",
+     "rotulo": "Parece com o que quero?"
+    },
+    {
+     "em": "8:moicano",
+     "estilo": "topete",
+     "rotulo": "Só um estilo?"
+    },
+    {
+     "em": "8:social",
+     "estilo": "social",
+     "rotulo": "Quero social"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "9",
+   "titulo": "O corte aparece",
+   "passos": [
+    {
+     "em": "9",
+     "texto": "De frente"
+    },
+    {
+     "em": "9:frente",
+     "texto": "De lado"
+    },
+    {
+     "em": "9:lado",
+     "texto": "De trás"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "Um ângulo só",
+    "não conta tudo."
+   ],
+   "destaque": [
+    "tudo."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "corte",
+   "de": "11",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "11:nuca",
+     "estilo": "degrade-baixo",
+     "rotulo": "A nuca"
+    },
+    {
+     "em": "11:lateral",
+     "estilo": "degrade-baixo",
+     "rotulo": "A lateral"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "12",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "12:cadeira",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "12:invente",
+     "boca": "torta"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "13",
+   "esquerda": {
+    "titulo": "1ª visita",
+    "itens": [
+     "Parecido com o seu",
+     "Compare o resultado"
+    ]
+   },
+   "direita": {
+    "titulo": "2ª visita",
+    "itens": [
+     "Gostou?",
+     "Pode ousar"
+    ]
+   },
+   "revela": [
+    "13:primeiro",
+    "13:parecido",
+    "15:Gostou",
+    "15:sim"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "16",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "16:carinho",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "17",
+   "linhas": [
+    "Achou o seu?",
+    "Marque."
+   ],
+   "destaque": [
+    "Marque."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "sala",
+   "de": "18",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "18:esperando",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ],
+   "mensagem": {
+    "em": "18:marcar",
+    "para": "Barbearia",
+    "texto": "Tem horário amanhã?"
+   }
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "19",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "10:05",
+    "toques": {
+     "servico": "21:serviço",
+     "dia": "21:dia",
+     "horario": "21:horário",
+     "nome": "21:confirma",
+     "confirmar": "22:aplicativo"
+    }
+   },
+   "frases": [
+    {
+     "em": "20:link",
+     "texto": "O link da bio leva à agenda"
+    },
+    {
+     "em": "20:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "22:aplicativo",
+     "texto": "Sem aplicativo e sem conta"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "23",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "10:06",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "23:aviso",
+      "tipo": "novo",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "24",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "25:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "26"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "24:manda",
+   "ate": "25:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "25:monta",
+   "ate": "25:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

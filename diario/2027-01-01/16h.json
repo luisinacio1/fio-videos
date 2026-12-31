@@ -1,0 +1,438 @@
+{
+ "id": "2027-01-01-16h-cabelo-crespo-ou-cacheado-pergunte",
+ "tipo": "dica",
+ "tema": "cabelo-crespo-ou-cacheado-pergunte",
+ "titulo": "Cabelo crespo ou cacheado: pergunte como o barbeiro corta",
+ "legenda": "Cabelo cacheado ou crespo? Pergunte antes de sentar. 💈\n\n1. Lembre que o fio encolhe quando seca.\n2. Pergunte se o barbeiro corta seco, pra ver o volume real, ou molhado.\n3. Veja no perfil da barbearia cortes em cabelo parecido com o seu.\n4. Na cadeira, diga como você costuma usar: solto, curto ou com definição.\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nSeu barbeiro corta seu cabelo seco ou molhado?",
+ "falas": [
+  {
+   "texto": "Cacheado? Pergunte isso antes de sentar."
+  },
+  {
+   "texto": "Cabelo crespo e cacheado não se comporta igual ao liso."
+  },
+  {
+   "texto": "Molhado, ele parece de um tamanho."
+  },
+  {
+   "texto": "Quando seca, o fio encolhe."
+  },
+  {
+   "texto": "Aí vem o susto: saiu bem mais curto do que você queria."
+  },
+  {
+   "texto": "Pra evitar isso, faz uma pergunta simples pro barbeiro."
+  },
+  {
+   "texto": "Como você corta: seco ou molhado?"
+  },
+  {
+   "texto": "Tem barbeiro que prefere cortar seco, pra ver o volume real."
+  },
+  {
+   "texto": "Outros preferem molhar antes."
+  },
+  {
+   "texto": "O importante é saber como ele trabalha, antes da primeira tesourada."
+  },
+  {
+   "texto": "Segunda dica: olhe o perfil da barbearia antes de marcar."
+  },
+  {
+   "texto": "Procure fotos de cortes em cabelo parecido com o seu."
+  },
+  {
+   "texto": "Se tem cacho bem cuidado por lá, é um bom sinal."
+  },
+  {
+   "texto": "Terceira: na cadeira, conte como você usa o cabelo no dia a dia."
+  },
+  {
+   "texto": "Solto, curto ou com definição? Cada jeito pede um corte."
+  },
+  {
+   "texto": "Assim o corte combina com você, e não só com a foto."
+  },
+  {
+   "texto": "E quem gosta de perguntar antes também gosta de marcar antes."
+  },
+  {
+   "texto": "Sem ficar mandando mensagem pro barbeiro no meio de um corte."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Pelo link da barbearia, você vê só os horários livres."
+  },
+  {
+   "texto": "Escolhe o serviço, o dia, o horário e confirma sozinho."
+  },
+  {
+   "texto": "Na véspera, o barbeiro te manda o lembrete no WhatsApp, em um toque."
+  },
+  {
+   "texto": "Não vai dar pra ir? Você cancela ou remarca pelo link."
+  },
+  {
+   "texto": "E, barbeiro, ainda anota no caderno? Manda sua lista no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "pausa": 0.3,
+   "texto": "Fio. Marque sem atrapalhar o corte."
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Seu barbeiro corta seu cabelo seco ou molhado? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "encolhe",
+  "seco",
+  "molhado",
+  "perfil",
+  "definição",
+  "marcar"
+ ],
+ "ponte": "17",
+ "fio": "19",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "1:Pergunte",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Cacheado não é",
+    "igual ao liso."
+   ],
+   "destaque": [
+    "liso."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Molhado parece",
+    "um tamanho."
+   ],
+   "destaque": [
+    "Molhado"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Secou,",
+    "encolheu."
+   ],
+   "destaque": [
+    "encolheu."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "sala",
+   "de": "5",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "5:susto",
+     "boca": "aberta",
+     "olhar": "celular",
+     "sacode": true
+    },
+    {
+     "em": "5:curto",
+     "boca": "torta"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "6",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "6:pergunta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "7",
+   "linhas": [
+    "Seco ou",
+    "molhado?"
+   ],
+   "destaque": [
+    "Seco",
+    "molhado?"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "compara",
+   "de": "8",
+   "esquerda": {
+    "titulo": "Seco",
+    "itens": [
+     "Vê o volume real"
+    ]
+   },
+   "direita": {
+    "titulo": "Molhado",
+    "itens": [
+     "Molha antes"
+    ]
+   },
+   "revela": [
+    "8:volume",
+    "9:molhar"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "10",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "10:trabalha",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "11",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "11:perfil",
+     "boca": "neutra",
+     "olhar": "celular"
+    }
+   ],
+   "pensamento": {
+    "em": "11:olhe",
+    "rotulo": "Antes de marcar",
+    "titulo": "O perfil",
+    "texto": "da barbearia"
+   }
+  },
+  {
+   "tipo": "passos",
+   "de": "12",
+   "titulo": "No perfil",
+   "passos": [
+    {
+     "em": "12",
+     "texto": "Fotos de cortes"
+    },
+    {
+     "em": "12:parecido",
+     "texto": "Cabelo como o seu"
+    },
+    {
+     "em": "13:sinal",
+     "texto": "Cacho bem cuidado"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "14",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "14:conte",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "15",
+   "titulo": "Como você usa",
+   "passos": [
+    {
+     "em": "15:Solto",
+     "texto": "Solto"
+    },
+    {
+     "em": "15:curto",
+     "texto": "Curto"
+    },
+    {
+     "em": "15:definição",
+     "texto": "Com definição"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "16",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "16:combina",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "17",
+   "linhas": [
+    "Perguntou antes?",
+    "Marque antes."
+   ],
+   "destaque": [
+    "antes."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "18:mensagem",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "18:mensagem",
+     "de": "Diego",
+     "texto": "Tem horário hoje?"
+    }
+   ],
+   "olhaCelular": "18:meio"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "19",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "16:05",
+    "toques": {
+     "servico": "21:serviço",
+     "dia": "21:dia",
+     "horario": "21:horário",
+     "confirmar": "21:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "20:link",
+     "texto": "Você marca pelo link"
+    },
+    {
+     "em": "20:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "21:sozinho",
+     "texto": "Confirma sem mandar mensagem"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "22",
+   "entrada": "subir",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "22:lembrete",
+      "enviar": "22:toque"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "app",
+   "de": "23",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "09:12",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "23:cancela",
+      "tipo": "cancelado",
+      "nome": "Davi Rocha",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "24",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "25:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "26"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "24:manda",
+   "ate": "25:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "25:monta",
+   "ate": "25:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

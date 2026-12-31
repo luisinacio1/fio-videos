@@ -1,0 +1,447 @@
+{
+ "id": "2027-01-01-18h-turner-filho-de-barbeiro",
+ "tipo": "atracao-2d",
+ "tema": "turner-filho-de-barbeiro",
+ "titulo": "Turner: o pintor que expunha na vitrine do pai barbeiro",
+ "legenda": "A primeira galeria de um grande pintor foi uma barbearia. 💈\n\nJ. M. W. Turner, nascido em 1775, é visto como um dos maiores pintores britânicos. O pai tinha uma barbearia com loja de perucas e, quando o menino tinha cerca de dez anos, exibia os desenhos dele na vitrine, deixando os clientes verem de perto por um xelim. Aos 14, Turner entrou como aluno na Academia Real de Artes. Mais tarde, o pai largou a barbearia pra ajudar o filho.\n\nFonte: verbete \"J. M. W. Turner\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQuem foi a primeira pessoa que acreditou no seu talento?",
+ "falas": [
+  {
+   "texto": "A primeira galeria dele foi uma barbearia."
+  },
+  {
+   "texto": "Parece história inventada, mas aconteceu com um grande pintor."
+  },
+  {
+   "texto": "O nome dele é Turner, nascido em 1775."
+  },
+  {
+   "texto": "Hoje ele é visto como um dos maiores pintores britânicos."
+  },
+  {
+   "texto": "Mas antes da fama, ele era só o filho do barbeiro."
+  },
+  {
+   "texto": "O pai tinha uma barbearia, com loja de perucas junto."
+  },
+  {
+   "texto": "E o menino gostava de desenhar."
+  },
+  {
+   "texto": "Quando ele tinha cerca de dez anos, o pai teve uma ideia."
+  },
+  {
+   "texto": "Pegou os desenhos do filho e colocou na vitrine."
+  },
+  {
+   "texto": "Quem passava via. E o cliente podia olhar de perto."
+  },
+  {
+   "texto": "Só tinha um detalhe: custava um xelim, a moeda da época."
+  },
+  {
+   "texto": "Ou seja: o barbeiro virou o primeiro divulgador do próprio filho."
+  },
+  {
+   "texto": "Cliente vinha cuidar da aparência e encontrava arte."
+  },
+  {
+   "texto": "E o talento do garoto não ficou só na vitrine."
+  },
+  {
+   "texto": "Aos 14 anos, Turner entrou como aluno na Academia Real de Artes."
+  },
+  {
+   "texto": "Mais tarde, o pai fez outra aposta grande."
+  },
+  {
+   "texto": "Largou a barbearia pra ajudar o filho no ateliê e na galeria."
+  },
+  {
+   "texto": "De barbeiro a braço direito de um artista."
+  },
+  {
+   "texto": "Aquela vitrine mostrava o trabalho do filho pra quem passava."
+  },
+  {
+   "texto": "Hoje o barbeiro também mostra o seu trabalho, e o cliente quer marcar."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Você manda o seu link pra quem gostou do corte."
+  },
+  {
+   "texto": "A pessoa escolhe o serviço, o dia e um horário livre."
+  },
+  {
+   "texto": "Confirma sozinha, sem baixar aplicativo e sem criar conta."
+  },
+  {
+   "texto": "E o aviso de novo agendamento chega no seu celular."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "pausa": 0.3,
+   "texto": "Fio. Seu trabalho a um link do horário."
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Quem foi a primeira pessoa que acreditou no seu talento? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "barbearia",
+  "Turner",
+  "vitrine",
+  "xelim",
+  "Academia",
+  "link"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "1:galeria",
+     "boca": "aberta",
+     "olhar": "lado"
+    },
+    {
+     "em": "1:barbearia",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Parece invenção.",
+    "Não é."
+   ],
+   "destaque": [
+    "Não"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "3",
+   "marcos": [
+    {
+     "em": "3",
+     "ano": "1775",
+     "texto": "Nasce Turner"
+    },
+    {
+     "em": "4:maiores",
+     "ano": "Hoje",
+     "texto": "Um dos maiores pintores"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "5",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "5:filho",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "6",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "6:perucas",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "7",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "7:desenhar",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "pensamento": {
+    "em": "7:gostava",
+    "rotulo": "O menino",
+    "titulo": "Desenhar",
+    "texto": "era com ele"
+   }
+  },
+  {
+   "tipo": "texto",
+   "de": "8",
+   "linhas": [
+    "Uns dez anos.",
+    "O pai teve uma ideia."
+   ],
+   "destaque": [
+    "ideia."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "passos",
+   "de": "9",
+   "titulo": "Na barbearia",
+   "passos": [
+    {
+     "em": "9",
+     "texto": "Desenhos na vitrine"
+    },
+    {
+     "em": "10:passava",
+     "texto": "Quem passava via"
+    },
+    {
+     "em": "10:cliente",
+     "texto": "Cliente olha de perto"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "11",
+   "linhas": [
+    "Para ver de perto:",
+    "um xelim."
+   ],
+   "destaque": [
+    "xelim."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "12",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "12:divulgador",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "13",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "reacoes": [
+    {
+     "em": "13:arte",
+     "boca": "aberta",
+     "olhar": "lado",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "14",
+   "linhas": [
+    "O talento saiu",
+    "da vitrine."
+   ],
+   "destaque": [
+    "talento"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "15",
+   "marcos": [
+    {
+     "em": "15",
+     "ano": "10 anos",
+     "texto": "Desenhos na vitrine"
+    },
+    {
+     "em": "15:Turner",
+     "ano": "14 anos",
+     "texto": "Aluno da Academia Real"
+    },
+    {
+     "em": "16",
+     "ano": "Depois",
+     "texto": "O pai ajuda no ateliê"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "17",
+   "esquerda": {
+    "titulo": "Antes",
+    "itens": [
+     "Barbearia"
+    ]
+   },
+   "direita": {
+    "titulo": "Depois",
+    "itens": [
+     "Ateliê",
+     "Galeria"
+    ]
+   },
+   "revela": [
+    "17:Largou",
+    "17:pra",
+    "17:filho"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "18",
+   "linhas": [
+    "De barbeiro a",
+    "braço direito."
+   ],
+   "destaque": [
+    "direito."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "cidade",
+   "de": "19",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "20",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "20:trabalho",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "20:marcar",
+     "de": "Lucas",
+     "texto": "Que corte! Tem horário?"
+    }
+   ],
+   "olhaCelular": "20:marcar"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "18:15",
+    "toques": {
+     "servico": "23:serviço",
+     "dia": "23:dia",
+     "horario": "23:livre",
+     "nome": "24:Confirma",
+     "confirmar": "24:conta"
+    }
+   },
+   "frases": [
+    {
+     "em": "22:link",
+     "texto": "Você manda o seu link"
+    },
+    {
+     "em": "23:livre",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "24:aplicativo",
+     "texto": "Sem aplicativo e sem conta"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "25",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:16",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "25:aviso",
+      "tipo": "novo",
+      "nome": "Matheus Lima",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

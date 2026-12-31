@@ -1,0 +1,410 @@
+{
+ "id": "2027-01-01-11h-sumo-e-o-coque-chonmage",
+ "tipo": "atracao-2d",
+ "tema": "sumo-e-o-coque-chonmage",
+ "titulo": "Sumô: o coque que só sai numa cerimônia",
+ "legenda": "No sumô, cortar o coque é a despedida do lutador. 💈\n\nO chonmage é um coque tradicional japonês. Ele ajudava a prender o capacete do samurai e depois virou símbolo de status. Hoje, segundo o verbete, só lutadores de sumô e atores de kabuki ainda usam. Cabeleireiros especializados, os tokoyama, cuidam do cabelo dos lutadores. E na aposentadoria, cada convidado corta uma mecha, e o treinador dá o último corte.\n\nFonte: verbete \"Chonmage\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual corte de cabelo marcou uma fase da sua vida?",
+ "falas": [
+  {
+   "texto": "No sumô, um corte de cabelo encerra carreiras."
+  },
+  {
+   "texto": "Sabe aquele coque no alto da cabeça do lutador?"
+  },
+  {
+   "texto": "Ele tem nome: chonmage, um coque tradicional japonês usado por homens."
+  },
+  {
+   "texto": "Lá atrás, ele ajudava a prender o capacete do samurai."
+  },
+  {
+   "texto": "Depois virou símbolo de status. O coque dizia muito sobre a pessoa."
+  },
+  {
+   "texto": "Hoje, segundo os registros, só dois grupos ainda usam."
+  },
+  {
+   "texto": "Lutadores de sumô e atores de kabuki, o teatro japonês."
+  },
+  {
+   "texto": "E no sumô o penteado é coisa séria de verdade."
+  },
+  {
+   "texto": "A associação tem cabeleireiros só pra isso, chamados tokoyama."
+  },
+  {
+   "texto": "São eles que cortam e preparam o cabelo dos lutadores."
+  },
+  {
+   "texto": "Alguns lutadores afinam o cabelo no alto, ou raspam o topo."
+  },
+  {
+   "texto": "Esse topo raspado, o nakazori, é feito cerca de uma vez a cada três meses."
+  },
+  {
+   "texto": "Mas o momento mais forte vem na aposentadoria."
+  },
+  {
+   "texto": "Tem uma cerimônia, e o ponto central é cortar o coque."
+  },
+  {
+   "texto": "Os convidados sobem, e cada um corta uma mecha."
+  },
+  {
+   "texto": "Um por um, o coque vai se despedindo."
+  },
+  {
+   "texto": "E o último corte fica com o treinador."
+  },
+  {
+   "texto": "Pronto: cortou o coque, acabou a carreira de lutador."
+  },
+  {
+   "texto": "Repara: esse último corte tem data marcada e convidados."
+  },
+  {
+   "texto": "O corte do seu cliente também tem data, mas às vezes ele esquece."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega o aviso dos lembretes de amanhã."
+  },
+  {
+   "texto": "Você abre a lista e vê quem precisa lembrar."
+  },
+  {
+   "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+  },
+  {
+   "texto": "E quem já foi avisado fica marcado."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "pausa": 0.3,
+   "texto": "Fio. O lembrete antes do horário furado."
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Qual corte de cabelo marcou uma fase da sua vida? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "coque",
+  "samurai",
+  "status",
+  "tokoyama",
+  "mecha",
+  "lembrar"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "juninho",
+   "reacoes": [
+    {
+     "em": "1:corte",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    },
+    {
+     "em": "1:carreiras",
+     "boca": "torta"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Aquele coque",
+    "no alto."
+   ],
+   "destaque": [
+    "coque"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Chonmage:",
+    "coque japonês."
+   ],
+   "destaque": [
+    "Chonmage:"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "4",
+   "marcos": [
+    {
+     "em": "4",
+     "ano": "Antes",
+     "texto": "Prendia o capacete"
+    },
+    {
+     "em": "5:status",
+     "ano": "Depois",
+     "texto": "Símbolo de status"
+    },
+    {
+     "em": "6",
+     "ano": "Hoje",
+     "texto": "Sumô e kabuki"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "7",
+   "esquerda": {
+    "titulo": "Sumô",
+    "itens": [
+     "Lutadores"
+    ]
+   },
+   "direita": {
+    "titulo": "Kabuki",
+    "itens": [
+     "Atores"
+    ]
+   },
+   "revela": [
+    "7:sumô",
+    "7:atores"
+   ]
+  },
+  {
+   "tipo": "cidade",
+   "de": "8",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "9",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "9:tokoyama",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "10:preparam",
+     "boca": "aberta"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "11",
+   "titulo": "No alto da cabeça",
+   "passos": [
+    {
+     "em": "11",
+     "texto": "Afinar o cabelo",
+     "objeto": "tesoura"
+    },
+    {
+     "em": "11:raspam",
+     "texto": "Ou raspar o topo",
+     "objeto": "navalha"
+    },
+    {
+     "em": "12:três",
+     "texto": "A cada 3 meses"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "13",
+   "linhas": [
+    "O momento forte:",
+    "a despedida."
+   ],
+   "destaque": [
+    "despedida."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "passos",
+   "de": "14",
+   "titulo": "A cerimônia",
+   "passos": [
+    {
+     "em": "14",
+     "texto": "Cortar o coque"
+    },
+    {
+     "em": "15:convidados",
+     "texto": "Convidados sobem"
+    },
+    {
+     "em": "15:mecha",
+     "texto": "Cada um, uma mecha",
+     "objeto": "tesoura"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "16",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "16:despedindo",
+     "boca": "torta",
+     "olhar": "frente"
+    },
+    {
+     "em": "17:treinador",
+     "boca": "neutra"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "18",
+   "linhas": [
+    "Cortou o coque:",
+    "fim da carreira."
+   ],
+   "destaque": [
+    "fim"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "19:data",
+     "boca": "neutra",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "20",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "20:esquece",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "20:esquece",
+     "de": "Diego",
+     "texto": "Esqueci, foi mal!"
+    }
+   ],
+   "olhaCelular": "20:esquece"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "22:aviso",
+      "tipo": "lembretes",
+      "quantidade": 4
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "22:seis",
+     "texto": "Aviso às 18h, na véspera"
+    },
+    {
+     "em": "23:lista",
+     "texto": "A lista de quem lembrar"
+    },
+    {
+     "em": "23:lembrar",
+     "texto": "Você não precisa puxar de cabeça"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "entrada": "subir",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "24:pronta",
+      "enviar": "24:enviar"
+     }
+    ],
+    "todos": "25:marcado"
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

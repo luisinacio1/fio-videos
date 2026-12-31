@@ -1,0 +1,429 @@
+{
+ "id": "2027-01-01-10h-texturizacao",
+ "tipo": "conceito",
+ "tema": "texturizacao",
+ "titulo": "O que é texturizar o cabelo",
+ "legenda": "Texturizar não é cortar tudo curto. 💈\n\nÉ cortar as pontas em alturas diferentes pra dar movimento ao cabelo. Pode ser com a ponta da tesoura, com tesoura dentada ou com navalha. Ajuda o penteado a não ficar com cara de bloco, e o jeito certo depende do tipo de fio, por isso o barbeiro olha antes.\n\nSalva pra pedir no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nSeu cabelo tem movimento ou fica com cara de bloco?",
+ "falas": [
+  {
+   "texto": "Cabelo com cara de capacete? Peça isso."
+  },
+  {
+   "texto": "Você corta, penteia, e fica tudo pesado, parado, igual um bloco."
+  },
+  {
+   "texto": "Pra isso o barbeiro tem um recurso com nome chique: texturizar."
+  },
+  {
+   "texto": "E calma: texturizar não é cortar tudo curto."
+  },
+  {
+   "texto": "É cortar as pontas em alturas diferentes."
+  },
+  {
+   "texto": "Umas ficam um pouco mais compridas, outras um pouco mais curtas."
+  },
+  {
+   "texto": "Com essa diferença, o cabelo ganha movimento."
+  },
+  {
+   "texto": "Pensa assim: tudo do mesmo tamanho tende a assentar junto."
+  },
+  {
+   "texto": "Em alturas diferentes, o penteado fica mais solto."
+  },
+  {
+   "texto": "E como se faz isso? Tem mais de um jeito."
+  },
+  {
+   "texto": "Pode ser com a ponta da tesoura, picotando aos poucos."
+  },
+  {
+   "texto": "Pode ser com a tesoura dentada, aquela que parece um pente."
+  },
+  {
+   "texto": "Ou pode ser com a navalha, na mão de quem sabe."
+  },
+  {
+   "texto": "Mas não existe receita única pra todo mundo."
+  },
+  {
+   "texto": "O jeito certo depende do tipo de fio."
+  },
+  {
+   "texto": "Por isso o barbeiro olha o seu cabelo antes de escolher."
+  },
+  {
+   "texto": "Então, se o topete sai com cara de bloco, pergunta: dá pra texturizar?"
+  },
+  {
+   "texto": "Detalhe de acabamento leva tempo, e o barbeiro precisa desse tempo livre."
+  },
+  {
+   "texto": "Com horário espremido, o capricho é o primeiro a sofrer."
+  },
+  {
+   "texto": "É aí que entra o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Ele vê o dia inteiro: quem vem, qual serviço e a que horas."
+  },
+  {
+   "texto": "O cliente marca pelo link, só num horário que está livre."
+  },
+  {
+   "texto": "E cada horário novo já entra na agenda."
+  },
+  {
+   "texto": "Assim dá pra saber quanto espaço tem antes de começar."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "pausa": 0.3,
+   "texto": "Fio. O dia organizado pra caprichar."
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Seu cabelo tem movimento ou fica com cara de bloco? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "bloco",
+  "texturizar",
+  "pontas",
+  "movimento",
+  "navalha",
+  "tempo"
+ ],
+ "ponte": "18",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "corte",
+   "de": "1",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "1",
+     "estilo": "social",
+     "rotulo": "Cara de capacete?"
+    },
+    {
+     "em": "1:Peça",
+     "estilo": "topete",
+     "rotulo": "Peça isso"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "2",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "2:pesado",
+     "boca": "torta",
+     "olhar": "frente"
+    },
+    {
+     "em": "2:bloco",
+     "boca": "torta",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "O nome é",
+    "texturizar."
+   ],
+   "destaque": [
+    "texturizar."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Não é cortar",
+    "tudo curto."
+   ],
+   "destaque": [
+    "Não"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "corte",
+   "de": "5",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "5",
+     "estilo": "social",
+     "rotulo": "Pontas do mesmo tamanho"
+    },
+    {
+     "em": "5:alturas",
+     "estilo": "topete",
+     "rotulo": "Alturas diferentes"
+    },
+    {
+     "em": "7:movimento",
+     "estilo": "risco",
+     "rotulo": "Com movimento"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "8",
+   "esquerda": {
+    "titulo": "Mesmo tamanho",
+    "itens": [
+     "Assenta junto",
+     "Cara de bloco"
+    ]
+   },
+   "direita": {
+    "titulo": "Alturas",
+    "itens": [
+     "Mais solto",
+     "Com movimento"
+    ]
+   },
+   "revela": [
+    "8:mesmo",
+    "8:tamanho",
+    "9:alturas",
+    "9:diferentes"
+   ],
+   "vencedor": "direita"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "10",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "10:jeito",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "11",
+   "titulo": "Como se faz",
+   "passos": [
+    {
+     "em": "11",
+     "texto": "Ponta da tesoura",
+     "objeto": "tesoura"
+    },
+    {
+     "em": "12:dentada",
+     "texto": "Tesoura dentada"
+    },
+    {
+     "em": "13:navalha",
+     "texto": "Navalha",
+     "objeto": "navalha"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "14",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "14:receita",
+     "boca": "torta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "Depende do",
+    "tipo de fio."
+   ],
+   "destaque": [
+    "fio."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "16",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "16:olha",
+     "boca": "neutra",
+     "olhar": "frente"
+    },
+    {
+     "em": "16:escolher",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "17",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "17:texturizar",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "pensamento": {
+    "em": "17:pergunta",
+    "rotulo": "No próximo corte",
+    "titulo": "Texturizar?",
+    "texto": "pergunte ao barbeiro"
+   }
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "19:espremido",
+     "boca": "torta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "18:tempo",
+     "de": "Lucas",
+     "texto": "Consegue me encaixar?"
+    },
+    {
+     "em": "19:capricho",
+     "de": "Pedro",
+     "texto": "Tô chegando!"
+    }
+   ],
+   "olhaCelular": "19:capricho"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "20",
+   "tela": {
+    "nome": "agenda",
+    "destaque": {
+     "nome": "Davi Rocha",
+     "em": "22:marca"
+    },
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "21:dia",
+     "texto": "O dia inteiro num lugar só"
+    },
+    {
+     "em": "22:livre",
+     "texto": "Cliente marca só no horário livre"
+    },
+    {
+     "em": "23:entra",
+     "texto": "Horário novo entra na agenda"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "entrada": "subir",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "08:40",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:espaço",
+      "tipo": "novo",
+      "nome": "Matheus Lima",
+      "servico": "Corte masculino",
+      "quando": "seg 02/11 às 15:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}
