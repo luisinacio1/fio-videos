@@ -1,0 +1,436 @@
+{
+ "id": "2027-01-02-21h-bay-rum-a-locao-do-barbeiro",
+ "tipo": "curiosidade",
+ "tema": "bay-rum-a-locao-do-barbeiro",
+ "titulo": "Bay rum: a loção de barbeiro que leva rum",
+ "legenda": "Já teve loção de barbear feita com rum. 💈\n\nBay rum é um tipo de colônia e loção pós-barba. Por volta de 1840, era produzido na ilha de Saint Thomas, com rum e folhas ou frutos de uma árvore caribenha chamada bay. Em 1883, a empresa de A. H. Riise começou a produzir o bay rum original. Também há quem use como fragrância em sabão de barbear e creme de cabelo.\n\nFonte: verbete \"Bay rum\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual cheiro de barbearia você não esquece?",
+ "falas": [
+  {
+   "texto": "Já teve loção de barbear feita com rum."
+  },
+  {
+   "texto": "Rum mesmo, aquela bebida do Caribe. Só que aqui ele ia pro rosto, não pro copo."
+  },
+  {
+   "texto": "Ela se chama bay rum."
+  },
+  {
+   "texto": "É um tipo de colônia e de loção pós-barba."
+  },
+  {
+   "texto": "Loção pós-barba é o que se passa no rosto depois de barbear."
+  },
+  {
+   "texto": "Mas de onde ela veio? A resposta fica numa ilha."
+  },
+  {
+   "texto": "Volta lá pra por volta de 1840."
+  },
+  {
+   "texto": "Ela era produzida na ilha de Saint Thomas."
+  },
+  {
+   "texto": "A receita juntava rum com uma planta. Nada de frasco cheio de nome complicado."
+  },
+  {
+   "texto": "Folhas ou frutos de uma árvore caribenha chamada bay."
+  },
+  {
+   "texto": "Daí o nome: bay, da árvore, e rum, da bebida."
+  },
+  {
+   "texto": "Depois entrou uma empresa na história. E essa data é conhecida."
+  },
+  {
+   "texto": "Em 1883, a empresa de A. H. Riise começou a produzir o bay rum original."
+  },
+  {
+   "texto": "E a loção não ficou só no rosto."
+  },
+  {
+   "texto": "Tem quem use como fragrância em sabão de barbear."
+  },
+  {
+   "texto": "E até em creme de cabelo."
+  },
+  {
+   "texto": "Um cheiro que lembra barbearia antiga. Daqueles que ficam na lembrança de quem sentou na cadeira."
+  },
+  {
+   "texto": "Loção clássica tem cheiro de barbearia de antigamente."
+  },
+  {
+   "texto": "Caderno de horários também é de antigamente. E esse pode ficar no passado."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "A agenda do dia fica no celular, com nome, serviço e hora."
+  },
+  {
+   "texto": "O cliente marca pelo link e só vê horário livre."
+  },
+  {
+   "texto": "Folga ou bloqueio? O que está fechado some do link."
+  },
+  {
+   "texto": "E o novo agendamento chega avisando no seu celular."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. A agenda do dia no seu bolso.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Qual cheiro de barbearia você não esquece? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "rum",
+  "loção",
+  "Saint",
+  "1883",
+  "sabão"
+ ],
+ "ponte": "18",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "1:loção",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "1:rum",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Rum,",
+    "do Caribe."
+   ],
+   "destaque": [
+    "Rum,"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Bay rum."
+   ],
+   "destaque": [
+    "Bay"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "passos",
+   "de": "4",
+   "titulo": "O que é",
+   "passos": [
+    {
+     "em": "4",
+     "texto": "Colônia"
+    },
+    {
+     "em": "4:loção",
+     "texto": "Loção pós-barba"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "5",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "5:rosto",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "6",
+   "linhas": [
+    "De onde",
+    "ela veio?"
+   ],
+   "destaque": [
+    "veio?"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "7",
+   "marcos": [
+    {
+     "em": "7",
+     "ano": "1840",
+     "texto": "Data aproximada"
+    },
+    {
+     "em": "8:ilha",
+     "ano": "1840",
+     "texto": "Ilha de Saint Thomas"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "9",
+   "titulo": "A receita",
+   "passos": [
+    {
+     "em": "9",
+     "texto": "Rum"
+    },
+    {
+     "em": "10:folhas",
+     "texto": "Folhas ou frutos"
+    },
+    {
+     "em": "10:árvore",
+     "texto": "Da árvore bay"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "11",
+   "esquerda": {
+    "titulo": "Bay",
+    "itens": [
+     "A árvore"
+    ]
+   },
+   "direita": {
+    "titulo": "Rum",
+    "itens": [
+     "A bebida"
+    ]
+   },
+   "revela": [
+    "11:árvore",
+    "11:rum"
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "12",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "12:empresa",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "13",
+   "marcos": [
+    {
+     "em": "13",
+     "ano": "1840",
+     "texto": "Saint Thomas"
+    },
+    {
+     "em": "13:empresa",
+     "ano": "1883",
+     "texto": "Produção de A. H. Riise"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "14",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "14:rosto",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "passos",
+   "de": "15",
+   "titulo": "Também perfuma",
+   "passos": [
+    {
+     "em": "15",
+     "texto": "Sabão de barbear"
+    },
+    {
+     "em": "16",
+     "texto": "Creme de cabelo"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "17",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "17:cheiro",
+     "boca": "sorriso",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "18:cheiro",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "19:passado",
+     "boca": "aberta"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "20",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "21:celular",
+     "texto": "A agenda do dia no celular"
+    },
+    {
+     "em": "21:nome",
+     "texto": "Nome, serviço e hora"
+    },
+    {
+     "em": "22:livre",
+     "texto": "No link, só horário livre"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "23",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "José Prado",
+    "hora": "21:10",
+    "toques": {
+     "servico": "23:folga",
+     "dia": "23:bloqueio",
+     "horario": "23:fechado"
+    }
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "21:12",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:agendamento",
+      "tipo": "novo",
+      "nome": "José Prado",
+      "servico": "Barba",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

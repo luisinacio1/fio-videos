@@ -1,0 +1,15 @@
+{
+  "id": "2027-01-02-carrossel-pro-labore-separe-o-seu-salario",
+  "tema": "pro-labore-separe-o-seu-salario",
+  "rotulo": "Dinheiro",
+  "legenda": "Dinheiro da barbearia e dinheiro da casa são duas contas diferentes.\n\nPró-labore é a remuneração pelo trabalho de sócio, gerente ou profissional, e é uma das duas formas de remunerar os sócios; a outra é a distribuição de lucros. Com valor fixo e data certa, fica mais fácil planejar. Fonte: verbete \"Pro-labore\" (Wikipédia em português).\n\nLink na bio pra testar 7 dias grátis.\n\nVocê tira um valor fixo ou pega do caixa quando precisa?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Você tira salário ou pega do caixa?", "curiosidade": "A diferença aparece nas contas.", "ilustracao": { "personagem": "rafa" } },
+    { "tipo": "compara", "titulo": "Como o dono recebe", "a": { "rotulo": "Do caixa", "linhas": ["Pega quando precisa", "Não anota nada"] }, "b": { "rotulo": "Pró-labore", "linhas": ["Pagamento pelo seu trabalho", "Um valor definido"] }, "puxada": "E no fim do mês, o que muda?" },
+    { "tipo": "compara", "titulo": "O que sobra de verdade", "a": { "rotulo": "Do caixa", "linhas": ["Ninguém sabe quanto saiu", "Esconde quanto a barbearia dá"] }, "b": { "rotulo": "Pró-labore", "linhas": ["Salário do dono conhecido", "A conta fica clara"] }, "puxada": "E as contas de casa?" },
+    { "tipo": "compara", "titulo": "Na hora de planejar", "a": { "rotulo": "Do caixa", "linhas": ["Cada dia sai um valor", "Casa e barbearia misturam"] }, "b": { "rotulo": "Pró-labore", "linhas": ["Data certa pra retirar", "Casa separada da barbearia"] }, "puxada": "E o lucro, como fica?" },
+    { "tipo": "compara", "titulo": "Salário não é lucro", "a": { "rotulo": "Misturado", "linhas": ["Tudo vira retirada", "Não dá pra saber o lucro"] }, "b": { "rotulo": "Separado", "linhas": ["Pró-labore: seu trabalho", "Lucro: distribuído à parte"] }, "puxada": "Salve pra lembrar." },
+    { "tipo": "tela", "tela": { "nome": "agenda" }, "frase": "No Fio, o atendimento marcado como realizado entra no financeiro." },
+    { "tipo": "fecho", "frase": "Separe o seu salário. No Fio, você vê a receita que entrou." }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+ "id": "2027-01-02-13h-silencio-ou-conversa-diga-ao-barbeiro",
+ "tipo": "dica",
+ "tema": "silencio-ou-conversa-diga-ao-barbeiro",
+ "titulo": "Conversa ou silêncio? Diga o que você prefere ao barbeiro",
+ "legenda": "Quer conversar ou só cortar? Diga ao barbeiro. ✂️\n\nTem cliente que gosta de papo e tem cliente que prefere silêncio. Dizer logo no começo o que você prefere deixa os dois à vontade, e como o barbeiro costuma seguir o tom do cliente, uma frase já resolve.\n\nSalva pra usar no próximo corte.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê é do time da conversa ou do silêncio?",
+ "falas": [
+  {
+   "texto": "Quer conversar ou só cortar? Avisa."
+  },
+  {
+   "texto": "Tem dia que a pessoa chega cheia de assunto."
+  },
+  {
+   "texto": "Tem dia que só quer fechar o olho e relaxar."
+  },
+  {
+   "texto": "E o barbeiro não lê pensamento. Por mais experiente que ele seja na tesoura."
+  },
+  {
+   "texto": "Tem cliente que gosta de conversar durante o corte."
+  },
+  {
+   "texto": "E tem cliente que prefere ficar em silêncio."
+  },
+  {
+   "texto": "Os dois estão certos. É gosto de cada um."
+  },
+  {
+   "texto": "O problema é quando ninguém fala nada sobre isso. Aí cada um fica tentando adivinhar o outro."
+  },
+  {
+   "texto": "Um puxa assunto, o outro responde só com hum hum."
+  },
+  {
+   "texto": "E fica aquele clima esquisito na cadeira. E o corte, que era pra relaxar, vira um aperto."
+  },
+  {
+   "texto": "A dica é simples: diga logo no começo o que você prefere. Pode ser enquanto coloca a capa."
+  },
+  {
+   "texto": "Isso deixa os dois à vontade."
+  },
+  {
+   "texto": "O barbeiro costuma seguir o tom do cliente."
+  },
+  {
+   "texto": "Então uma frase já resolve. Não precisa de explicação nem de desculpa."
+  },
+  {
+   "texto": "Por exemplo: hoje eu tô cansado, vou ficar quietinho."
+  },
+  {
+   "texto": "Ou: senta que hoje eu tenho novidade pra contar."
+  },
+  {
+   "texto": "Pronto. Ninguém fica adivinhando. E o corte segue do jeito que você gosta."
+  },
+  {
+   "texto": "Tem cliente que quer chegar, cortar e ir embora."
+  },
+  {
+   "texto": "Marcando pelo link, ele chega na hora combinada e a espera diminui."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente escolhe o serviço, o dia e um horário livre."
+  },
+  {
+   "texto": "Coloca o nome e o telefone, confirma, e pronto."
+  },
+  {
+   "texto": "Na véspera, o lembrete sai do seu WhatsApp em um toque seu."
+  },
+  {
+   "texto": "Não vai dar pra ir? O cliente cancela pelo link, e você é avisado."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Hora marcada, menos espera.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você é do time da conversa ou do silêncio? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "conversar",
+  "silêncio",
+  "começo",
+  "frase",
+  "vontade"
+ ],
+ "ponte": "18",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "1:conversar",
+     "boca": "aberta",
+     "olhar": "frente"
+    },
+    {
+     "em": "1:cortar",
+     "boca": "torta",
+     "sacode": true
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "2:assunto",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "3",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "3:olho",
+     "boca": "neutra",
+     "olhar": "cima"
+    },
+    {
+     "em": "3:relaxar",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Barbeiro não lê",
+    "pensamento."
+   ],
+   "destaque": [
+    "pensamento."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "compara",
+   "de": "5",
+   "esquerda": {
+    "titulo": "Conversa",
+    "itens": [
+     "Gosta de papo",
+     "Fala no corte"
+    ]
+   },
+   "direita": {
+    "titulo": "Silêncio",
+    "itens": [
+     "Quer sossego",
+     "Fica quieto"
+    ]
+   },
+   "revela": [
+    "5:gosta",
+    "5:corte",
+    "6:tem",
+    "6:prefere"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "7",
+   "linhas": [
+    "Os dois",
+    "estão certos."
+   ],
+   "destaque": [
+    "certos."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "8",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "8:ninguém",
+     "boca": "neutra",
+     "olhar": "lado"
+    },
+    {
+     "em": "9:assunto",
+     "boca": "aberta"
+    },
+    {
+     "em": "9:hum",
+     "boca": "torta",
+     "sacode": true
+    },
+    {
+     "em": "10:clima",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "passos",
+   "de": "11",
+   "titulo": "A dica",
+   "passos": [
+    {
+     "em": "11",
+     "texto": "Fale logo no começo"
+    },
+    {
+     "em": "12:deixa",
+     "texto": "Os dois ficam à vontade"
+    },
+    {
+     "em": "13:seguir",
+     "texto": "O barbeiro segue o tom"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "14",
+   "linhas": [
+    "Uma frase",
+    "resolve."
+   ],
+   "destaque": [
+    "frase"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "15",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "15:cansado",
+     "boca": "torta",
+     "olhar": "frente"
+    },
+    {
+     "em": "15:quietinho",
+     "boca": "sorriso"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "16",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "16:senta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "16:novidade",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "texto",
+   "de": "17",
+   "linhas": [
+    "Sem",
+    "adivinhação."
+   ],
+   "destaque": [
+    "adivinhação."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "18:cortar",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "20",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "12:15",
+    "toques": {
+     "servico": "21:serviço",
+     "dia": "21:dia",
+     "horario": "21:livre",
+     "nome": "22:nome",
+     "confirmar": "22:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "21:serviço",
+     "texto": "Escolhe o serviço no link"
+    },
+    {
+     "em": "21:livre",
+     "texto": "Só aparece horário livre"
+    },
+    {
+     "em": "22:confirma",
+     "texto": "Confirmou, tá marcado"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "23",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "23:lembrete",
+      "enviar": "23:toque"
+     }
+    ]
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "09:40",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:cancela",
+      "tipo": "cancelado",
+      "nome": "Davi Rocha",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

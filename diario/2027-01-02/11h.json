@@ -1,0 +1,455 @@
+{
+ "id": "2027-01-02-11h-jasmin-o-cabeleireiro-poeta",
+ "tipo": "atracao-2d",
+ "tema": "jasmin-o-cabeleireiro-poeta",
+ "titulo": "Jasmin: o cabeleireiro que virou poeta premiado",
+ "legenda": "Ele fazia cabelo e escrevia poesia. 💈\n\nO francês Jacques Jasmin, nascido em 1798, começou aos 16 anos num salão de cabeleireiro e depois abriu o próprio em Agen. Em 1825 publicou o primeiro livro, Papillotos, palavra ligada aos papelotes de enrolar cabelo. Escrevia em occitano, fazia muitos recitais beneficentes e em 1852 teve a obra premiada pela Academia Francesa.\n\nFonte: verbete \"Jacques Jasmin\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQue outro talento o seu barbeiro tem?",
+ "falas": [
+  {
+   "texto": "Ele fazia cabelo e escrevia poesia."
+  },
+  {
+   "texto": "E acabou premiado pela Academia Francesa."
+  },
+  {
+   "texto": "Bora conhecer essa história."
+  },
+  {
+   "texto": "O francês Jacques Jasmin nasceu em 1798."
+  },
+  {
+   "texto": "Aos dezesseis anos, começou num salão de cabeleireiro."
+  },
+  {
+   "texto": "Depois abriu o próprio salão, na cidade de Agen."
+  },
+  {
+   "texto": "E além de cuidar de cabelo, ele escrevia versos."
+  },
+  {
+   "texto": "Em 1825, ele publicou o primeiro livro."
+  },
+  {
+   "texto": "O nome era Papillotos."
+  },
+  {
+   "texto": "Uma palavra ligada aos papelotes de enrolar cabelo."
+  },
+  {
+   "texto": "Até o título do livro saiu do salão."
+  },
+  {
+   "texto": "Jasmin escrevia em occitano, a língua do povo da sua região."
+  },
+  {
+   "texto": "E não guardava a poesia na gaveta: fazia recitais."
+  },
+  {
+   "texto": "Muitos deles eram beneficentes."
+  },
+  {
+   "texto": "O dinheiro ia pra boas obras."
+  },
+  {
+   "texto": "Até que, em 1852, veio o grande reconhecimento."
+  },
+  {
+   "texto": "A Academia Francesa premiou a sua obra."
+  },
+  {
+   "texto": "Do salão em Agen para um prêmio famoso."
+  },
+  {
+   "texto": "Jasmin juntava o salão e a poesia."
+  },
+  {
+   "texto": "Barbeiro também tem mais o que fazer, e com o link o cliente marca sem chamar."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente escolhe o serviço, o dia e um horário livre."
+  },
+  {
+   "texto": "Coloca o nome, confirma, e pronto. Sem mandar mensagem."
+  },
+  {
+   "texto": "No seu celular, chega o aviso: novo agendamento."
+  },
+  {
+   "texto": "E o dia inteiro fica na sua agenda, num lugar só."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. O cliente marca sem te chamar.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Que outro talento o seu barbeiro tem? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "poesia",
+  "salão",
+  "Papillotos",
+  "occitana",
+  "Academia"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "1",
+   "barbeiro": "juninho",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "1:cabelo",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "1:poesia",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Premiado pela",
+    "Academia Francesa."
+   ],
+   "destaque": [
+    "Premiado"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "cidade",
+   "de": "3",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "4",
+   "marcos": [
+    {
+     "em": "4",
+     "ano": "1798",
+     "texto": "Nasce Jacques Jasmin"
+    },
+    {
+     "em": "5",
+     "ano": "16 anos",
+     "texto": "Começa num salão"
+    },
+    {
+     "em": "6:abriu",
+     "ano": "Depois",
+     "texto": "Salão próprio em Agen"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "7",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "7:cabelo",
+     "boca": "sorriso"
+    },
+    {
+     "em": "7:versos",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "8",
+   "linhas": [
+    "1825:",
+    "o primeiro livro."
+   ],
+   "destaque": [
+    "primeiro"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "texto",
+   "de": "9",
+   "linhas": [
+    "Papillotos"
+   ],
+   "destaque": [
+    "Papillotos"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "passos",
+   "de": "10",
+   "titulo": "O nome do livro",
+   "passos": [
+    {
+     "em": "10",
+     "texto": "Papillotos"
+    },
+    {
+     "em": "10:papelotes",
+     "texto": "Papelotes de enrolar"
+    },
+    {
+     "em": "11:salão",
+     "texto": "Direto do salão"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "12",
+   "barbeiro": "juninho",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "12:occitano",
+     "boca": "aberta",
+     "olhar": "frente"
+    },
+    {
+     "em": "12:povo",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "13",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "13:poesia",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "13:recitais",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "14",
+   "titulo": "Os recitais",
+   "passos": [
+    {
+     "em": "14",
+     "texto": "Muitos beneficentes"
+    },
+    {
+     "em": "15:dinheiro",
+     "texto": "O dinheiro arrecadado"
+    },
+    {
+     "em": "15:obras",
+     "texto": "Ia para boas obras"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "16",
+   "marcos": [
+    {
+     "em": "16",
+     "ano": "1825",
+     "texto": "Primeiro livro"
+    },
+    {
+     "em": "16:veio",
+     "ano": "1852",
+     "texto": "Vem o reconhecimento"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "17",
+   "linhas": [
+    "Obra premiada",
+    "pela Academia."
+   ],
+   "destaque": [
+    "premiada"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "18",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "18:prêmio",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "19:poesia",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "20:fazer",
+     "de": "Lucas",
+     "texto": "Tem horário hoje?"
+    }
+   ],
+   "olhaCelular": "20:fazer",
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "15:20",
+    "toques": {
+     "servico": "22:serviço",
+     "dia": "22:dia",
+     "horario": "22:livre",
+     "nome": "23:nome",
+     "confirmar": "23:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "22:serviço",
+     "texto": "Escolhe o serviço no link"
+    },
+    {
+     "em": "22:livre",
+     "texto": "Só aparece horário livre"
+    },
+    {
+     "em": "23:mensagem",
+     "texto": "Marca sem mandar mensagem"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "15:21",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:aviso",
+      "tipo": "novo",
+      "nome": "Matheus Lima",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "app",
+   "de": "25",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "25:agenda"
+    }
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

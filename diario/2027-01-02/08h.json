@@ -1,0 +1,398 @@
+{
+ "id": "2027-01-02-08h-americano-afro",
+ "tipo": "conceito",
+ "tema": "americano-afro",
+ "titulo": "O que é o corte americano afro",
+ "legenda": "Americano afro: o que pedir ao barbeiro? 💈\n\nÉ um corte para cabelo crespo, com as laterais baixinhas em degradê e o topo mais volumoso. Não é o mesmo que o black power, que é o cabelo afro masculino volumoso, um clássico. Para manter as laterais marcadas, o retoque costuma ser a cada duas ou três semanas.\n\nSalva pra pedir certo no próximo corte.\n\nFonte: Sebrae, ideia de negócio \"barbearia\".\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual corte você pede pelo nome?",
+ "falas": [
+  {
+   "texto": "Americano afro: o que pedir ao barbeiro?"
+  },
+  {
+   "texto": "Tem muita gente que pede pelo nome sem saber direito o que é."
+  },
+  {
+   "texto": "Bora explicar, sem complicação."
+  },
+  {
+   "texto": "O americano afro é um corte pra cabelo crespo."
+  },
+  {
+   "texto": "Do lado, o cabelo fica bem baixinho, em degradê."
+  },
+  {
+   "texto": "Degradê é quando o tamanho vai diminuindo aos poucos."
+  },
+  {
+   "texto": "E em cima, o topo fica mais volumoso."
+  },
+  {
+   "texto": "Ou seja: lateral curtinha, topo cheio de presença."
+  },
+  {
+   "texto": "Esse contraste é o que faz o corte aparecer."
+  },
+  {
+   "texto": "Mas não confunda com o black power."
+  },
+  {
+   "texto": "O black power é o cabelo afro masculino volumoso."
+  },
+  {
+   "texto": "Um clássico, que dispensa apresentação."
+  },
+  {
+   "texto": "No americano afro, o volume fica no topo e o lado é baixinho."
+  },
+  {
+   "texto": "E pra lateral continuar marcada, tem que voltar."
+  },
+  {
+   "texto": "O retoque costuma ser a cada duas ou três semanas."
+  },
+  {
+   "texto": "Passou disso, o degradê começa a perder o desenho."
+  },
+  {
+   "texto": "Então anota: crespo, lado baixo, topo com volume."
+  },
+  {
+   "texto": "Cada cabelo tem o seu tempo na cadeira."
+  },
+  {
+   "texto": "Marcando pelo link, o barbeiro já sabe o serviço antes de você chegar."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente escolhe o serviço, o dia e um horário livre."
+  },
+  {
+   "texto": "Confirma, e o barbeiro recebe o aviso de novo agendamento."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega a lista de quem lembrar."
+  },
+  {
+   "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Cada cliente no seu horário.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Qual corte você pede pelo nome? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "crespo",
+  "degradê",
+  "volume",
+  "retoque",
+  "semanas"
+ ],
+ "ponte": "18",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "corte",
+   "de": "1",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "1:americano",
+     "estilo": "degrade-medio",
+     "rotulo": "Americano afro"
+    },
+    {
+     "em": "1:pedir",
+     "estilo": "degrade-alto",
+     "rotulo": "O que pedir?"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "2",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "2:pede",
+     "boca": "aberta",
+     "olhar": "frente"
+    },
+    {
+     "em": "2:sem",
+     "boca": "torta",
+     "sacode": true
+    },
+    {
+     "em": "3:bora",
+     "boca": "sorriso"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Corte pra",
+    "cabelo crespo."
+   ],
+   "destaque": [
+    "crespo."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "corte",
+   "de": "5",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "5:lado",
+     "estilo": "degrade-medio",
+     "rotulo": "Lado bem baixinho"
+    },
+    {
+     "em": "6:degradê",
+     "estilo": "degrade-alto",
+     "rotulo": "Diminui aos poucos"
+    },
+    {
+     "em": "7:topo",
+     "estilo": "degrade-medio",
+     "rotulo": "Topo com volume"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "8",
+   "titulo": "O desenho do corte",
+   "passos": [
+    {
+     "em": "8",
+     "texto": "Lateral curtinha"
+    },
+    {
+     "em": "8:topo",
+     "texto": "Topo cheio de presença"
+    },
+    {
+     "em": "9:contraste",
+     "texto": "Contraste entre os dois"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "Não é o mesmo que",
+    "black power."
+   ],
+   "destaque": [
+    "black"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "compara",
+   "de": "11",
+   "esquerda": {
+    "titulo": "Black power",
+    "itens": [
+     "Afro volumoso",
+     "Um clássico"
+    ]
+   },
+   "direita": {
+    "titulo": "Americano afro",
+    "itens": [
+     "Topo com volume",
+     "Lado baixinho"
+    ]
+   },
+   "revela": [
+    "11:black",
+    "12:clássico",
+    "13:volume",
+    "13:lado"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "14",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "14:voltar",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "Retoque a cada",
+    "2 ou 3 semanas."
+   ],
+   "destaque": [
+    "semanas."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "16",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "16:perder",
+     "boca": "torta",
+     "sacode": true
+    }
+   ],
+   "cabeloBagunca": "16:começa"
+  },
+  {
+   "tipo": "passos",
+   "de": "17",
+   "titulo": "Pra lembrar",
+   "passos": [
+    {
+     "em": "17",
+     "texto": "Cabelo crespo"
+    },
+    {
+     "em": "17:lado",
+     "texto": "Lado baixo"
+    },
+    {
+     "em": "17:topo",
+     "texto": "Topo com volume"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "18",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "18:tempo",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "20",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "14:10",
+    "toques": {
+     "servico": "21:serviço",
+     "dia": "21:dia",
+     "horario": "21:livre",
+     "confirmar": "22:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "21:serviço",
+     "texto": "Escolhe o serviço no link"
+    },
+    {
+     "em": "21:livre",
+     "texto": "Só aparece horário livre"
+    },
+    {
+     "em": "22:aviso",
+     "texto": "Você recebe o aviso"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "23",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "23:seis",
+      "tipo": "lembretes",
+      "quantidade": 4
+     }
+    ]
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "24:pronta",
+      "enviar": "24:enviar"
+     }
+    ]
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Desistência",
+      "quadros": [
+        { "tipo": "dor", "titulo": "14h, cadeira vazia, e o cliente nem avisou que não vinha.", "destaque": "nem avisou", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "Se ele cancela pelo link, o aviso chega no seu celular.", "destaque": "o aviso chega", "tela": { "nome": "aviso", "aviso": { "tipo": "cancelado", "nome": "Davi Rocha", "quando": "ter 03/11 às 11:00" }, "hora": "09:40", "data": "segunda-feira, 2 de novembro" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Dê ao cliente um jeito fácil de desmarcar.", "destaque": "fácil de desmarcar" }
+      ]
+    }
+  ]
+}

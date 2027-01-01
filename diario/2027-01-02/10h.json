@@ -1,0 +1,411 @@
+{
+ "id": "2027-01-02-10h-cabelo-mais-comprido-do-mundo",
+ "tipo": "curiosidade",
+ "tema": "cabelo-mais-comprido-do-mundo",
+ "titulo": "Um cabelo de mais de 5 metros",
+ "legenda": "Um cabelo de mais de cinco metros. 💈\n\nXie Qiuping tem o recorde de cabelo mais longo do mundo. Ela começou a deixar crescer em 1973, aos 13 anos. Em 8 de maio de 2004, o cabelo foi medido com 5,627 metros, e em 2018 ela consta como recordista do Guinness.\n\nFonte: verbete \"Xie Qiuping\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nAté onde você já deixou o cabelo crescer?",
+ "falas": [
+  {
+   "texto": "Esse cabelo tem mais de cinco metros."
+  },
+  {
+   "texto": "Não é peruca nem alongamento. É recorde mundial."
+  },
+  {
+   "texto": "A dona se chama Xie Qiuping."
+  },
+  {
+   "texto": "Ela tem o recorde de cabelo mais longo do mundo."
+  },
+  {
+   "texto": "E essa história começou lá em 1973."
+  },
+  {
+   "texto": "Xie tinha só treze anos. Uma menina ainda, começando um projeto sem saber o tamanho."
+  },
+  {
+   "texto": "Foi quando decidiu deixar o cabelo crescer."
+  },
+  {
+   "texto": "E o cabelo foi crescendo, ano depois de ano. Enquanto o mundo mudava, ele só ficava mais comprido."
+  },
+  {
+   "texto": "Passou da cintura, passou dos pés, e continuou."
+  },
+  {
+   "texto": "Até que chegou o dia de medir. Fita na mão e muito cabelo pra esticar."
+  },
+  {
+   "texto": "Foi em oito de maio de 2004."
+  },
+  {
+   "texto": "O resultado: cinco metros, sessenta e dois centímetros e sete milímetros."
+  },
+  {
+   "texto": "É comprimento de sobra pra atravessar uma sala inteira. E ainda arrastar pelo corredor."
+  },
+  {
+   "texto": "Imagina lavar, secar e desembaraçar tudo isso."
+  },
+  {
+   "texto": "E em 2018 ela aparece como recordista do Guinness."
+  },
+  {
+   "texto": "Décadas de paciência, contadas em metros. Tudo começou com uma decisão aos treze anos."
+  },
+  {
+   "texto": "Cabelo que passa décadas sem tesoura é raro."
+  },
+  {
+   "texto": "Cliente de verdade volta de tempos em tempos, e um lembrete ajuda a não esquecer."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente marca pelo link e o horário cai na sua agenda."
+  },
+  {
+   "texto": "Na véspera, às seis da tarde, chega o aviso dos lembretes."
+  },
+  {
+   "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+  },
+  {
+   "texto": "Quem já foi avisado fica marcado."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Lembrete pronto em um toque.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Até onde você já deixou o cabelo crescer? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "recorde",
+  "1973",
+  "metros",
+  "Guinness",
+  "tesoura"
+ ],
+ "ponte": "17",
+ "fio": "19",
+ "cenas": [
+  {
+   "tipo": "texto",
+   "de": "1",
+   "linhas": [
+    "Cabelo de",
+    "mais de 5 metros."
+   ],
+   "destaque": [
+    "5"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "2:peruca",
+     "boca": "aberta",
+     "olhar": "frente"
+    },
+    {
+     "em": "2:recorde",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Xie Qiuping"
+   ],
+   "destaque": [
+    "Xie"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "4",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "4:recorde",
+     "boca": "aberta",
+     "sacode": true
+    },
+    {
+     "em": "4:mundo",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "bia"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "5",
+   "marcos": [
+    {
+     "em": "5",
+     "ano": "1973",
+     "texto": "Começa a deixar crescer"
+    },
+    {
+     "em": "6:treze",
+     "ano": "13 anos",
+     "texto": "A idade dela"
+    },
+    {
+     "em": "7:decidiu",
+     "ano": "Depois",
+     "texto": "O cabelo só cresce"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "8",
+   "personagem": "bia",
+   "reacoes": [
+    {
+     "em": "8:crescendo",
+     "boca": "sorriso",
+     "olhar": "cima"
+    },
+    {
+     "em": "9:pés",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "Chegou o dia",
+    "de medir."
+   ],
+   "destaque": [
+    "medir."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "texto",
+   "de": "11",
+   "linhas": [
+    "8 de maio",
+    "de 2004."
+   ],
+   "destaque": [
+    "2004."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "texto",
+   "de": "12",
+   "linhas": [
+    "5,627",
+    "metros."
+   ],
+   "destaque": [
+    "5,627"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "13",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "13:sobra",
+     "boca": "aberta",
+     "sacode": true
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "passos",
+   "de": "14",
+   "titulo": "Imagina cuidar",
+   "passos": [
+    {
+     "em": "14",
+     "texto": "Lavar"
+    },
+    {
+     "em": "14:secar",
+     "texto": "Secar"
+    },
+    {
+     "em": "14:desembaraçar",
+     "texto": "Desembaraçar"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "15",
+   "marcos": [
+    {
+     "em": "15",
+     "ano": "1973",
+     "texto": "Começou a crescer"
+    },
+    {
+     "em": "15:ela",
+     "ano": "2004",
+     "texto": "5,627 metros"
+    },
+    {
+     "em": "15:recordista",
+     "ano": "2018",
+     "texto": "Recordista no Guinness"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "16",
+   "linhas": [
+    "Décadas de",
+    "paciência."
+   ],
+   "destaque": [
+    "paciência."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "17",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "17:raro",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "18:lembrete",
+     "boca": "aberta"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "19",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "11:30",
+    "toques": {
+     "servico": "19:existe",
+     "dia": "20:cliente",
+     "horario": "20:link",
+     "confirmar": "20:agenda"
+    }
+   },
+   "frases": [
+    {
+     "em": "19:agenda",
+     "texto": "A agenda do barbeiro"
+    },
+    {
+     "em": "20:link",
+     "texto": "Cliente marca pelo link"
+    },
+    {
+     "em": "20:cai",
+     "texto": "O horário cai na sua agenda"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "21",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "21:seis",
+      "tipo": "lembretes",
+      "quantidade": 4
+     }
+    ]
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "app",
+   "de": "22",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "22:pronta",
+      "enviar": "22:enviar"
+     }
+    ],
+    "todos": "23:foi"
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "sala",
+   "de": "24",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "25:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "26"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "24:manda",
+   "ate": "25:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "25:monta",
+   "ate": "25:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

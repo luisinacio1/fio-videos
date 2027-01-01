@@ -1,0 +1,372 @@
+{
+ "id": "2027-01-02-16h-link-de-agendamento",
+ "tipo": "conceito",
+ "tema": "link-de-agendamento",
+ "titulo": "O que é link de agendamento",
+ "legenda": "Marcar horário sem mandar mensagem: como? 💈\n\nLink de agendamento é um endereço que o cliente abre no celular para marcar um horário. Ele escolhe o serviço, o dia e a hora entre o que está livre. Funciona mesmo com o barbeiro cortando ou com a barbearia fechada, e pode ficar na bio do perfil.\n\nSalva pra lembrar.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nSeu barbeiro já tem link ou é só mensagem?",
+ "falas": [
+  {
+   "texto": "Como marcar horário sem mandar mensagem?"
+  },
+  {
+   "texto": "Com um negócio chamado link de agendamento."
+  },
+  {
+   "texto": "O nome parece difícil, mas não é. Você provavelmente já abriu um parecido."
+  },
+  {
+   "texto": "É um endereço que o cliente abre no celular."
+  },
+  {
+   "texto": "E serve pra uma coisa: marcar um horário. Sem ligação e sem esperar resposta."
+  },
+  {
+   "texto": "Funciona assim. Primeiro, o cliente abre o link."
+  },
+  {
+   "texto": "Depois escolhe o serviço que quer fazer. Corte, barba, o que for."
+  },
+  {
+   "texto": "Escolhe o dia."
+  },
+  {
+   "texto": "E escolhe a hora, entre o que está livre."
+  },
+  {
+   "texto": "Nada de perguntar: tem vaga às três?"
+  },
+  {
+   "texto": "O que está livre já aparece ali. É só olhar e tocar no que serve."
+  },
+  {
+   "texto": "E olha a parte boa."
+  },
+  {
+   "texto": "Funciona mesmo quando o barbeiro está cortando."
+  },
+  {
+   "texto": "E funciona com a barbearia fechada. Porta trancada, e o link continua lá."
+  },
+  {
+   "texto": "Lembrou do corte tarde da noite? Dá pra marcar. Do sofá mesmo, sem acordar ninguém."
+  },
+  {
+   "texto": "E onde o cliente acha esse link?"
+  },
+  {
+   "texto": "O barbeiro pode deixar na bio do perfil."
+  },
+  {
+   "texto": "Abriu o perfil, tocou, marcou. Três passos, e o horário é seu."
+  },
+  {
+   "texto": "Enquanto isso, o barbeiro segue com a tesoura na mão."
+  },
+  {
+   "texto": "Sem parar o corte pra responder: tem horário?"
+  },
+  {
+   "texto": "O link do Fio é exatamente assim."
+  },
+  {
+   "texto": "O cliente põe nome e telefone e confirma."
+  },
+  {
+   "texto": "Sem baixar aplicativo e sem criar conta."
+  },
+  {
+   "texto": "No seu celular, chega o aviso: novo agendamento."
+  },
+  {
+   "texto": "E o horário já entra na agenda do dia."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Seu link marca enquanto você corta.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Seu barbeiro já tem link ou é só mensagem? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "link",
+  "serviço",
+  "livre",
+  "fechada",
+  "bio"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "sala",
+   "de": "1",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "1:marcar",
+     "boca": "torta",
+     "olhar": "celular"
+    },
+    {
+     "em": "1:mensagem",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "2",
+   "linhas": [
+    "Link de",
+    "agendamento."
+   ],
+   "destaque": [
+    "Link"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "3",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "3:difícil",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "4",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "16:00",
+    "toques": {
+     "servico": "7:serviço",
+     "dia": "8:dia",
+     "horario": "9:hora"
+    }
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "passos",
+   "de": "10",
+   "titulo": "Sem perguntar",
+   "passos": [
+    {
+     "em": "10",
+     "texto": "Tem vaga às três?"
+    },
+    {
+     "em": "11:livre",
+     "texto": "O livre já aparece"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "13",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "13:cortando",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "cliente": "matheus"
+  },
+  {
+   "tipo": "quarto",
+   "de": "14",
+   "personagem": "davi",
+   "hora": "23:00",
+   "placa": "FECHADO",
+   "celularAcende": "15:noite",
+   "reacoes": [
+    {
+     "em": "15:corte",
+     "acorda": true,
+     "boca": "sorriso",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "16",
+   "linhas": [
+    "Onde achar",
+    "o link?"
+   ],
+   "destaque": [
+    "link?"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "passos",
+   "de": "17",
+   "titulo": "No perfil",
+   "passos": [
+    {
+     "em": "17",
+     "texto": "Link na bio"
+    },
+    {
+     "em": "18:tocou",
+     "texto": "Tocou no link"
+    },
+    {
+     "em": "18:marcou",
+     "texto": "Marcou o horário"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "19:tesoura",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "20:horário",
+     "de": "Lucas",
+     "texto": "Tem horário?"
+    }
+   ],
+   "cliente": "ze"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "20:05",
+    "toques": {
+     "servico": "21:link",
+     "dia": "21:assim",
+     "horario": "22:cliente",
+     "nome": "22:nome",
+     "confirmar": "22:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "22:nome",
+     "texto": "Nome, telefone e confirma"
+    },
+    {
+     "em": "23:aplicativo",
+     "texto": "Sem baixar aplicativo"
+    },
+    {
+     "em": "23:conta",
+     "texto": "E sem criar conta"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "20:06",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:aviso",
+      "tipo": "novo",
+      "nome": "Matheus Lima",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "app",
+   "de": "25",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "25:entra"
+    }
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "juninho",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

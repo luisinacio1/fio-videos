@@ -1,0 +1,469 @@
+{
+ "id": "2027-01-02-18h-rainey-do-salao-ao-congresso",
+ "tipo": "atracao-2d",
+ "tema": "rainey-do-salao-ao-congresso",
+ "titulo": "Joseph Rainey: o barbeiro que chegou ao Congresso",
+ "legenda": "Um barbeiro abriu caminho no Congresso americano. 💈\n\nJoseph Rainey, nascido em 1832 na Carolina do Sul, seguiu o pai e virou barbeiro. Em 1862 fugiu com a família para as Bermudas, onde trabalhou como barbeiro. De volta, foi eleito senador estadual em 1870, foi a primeira pessoa negra a servir na Câmara dos Representantes dos Estados Unidos, com quatro mandatos, e em 1874 o primeiro afro-americano a presidir uma sessão da Câmara.\n\nFonte: verbete \"Joseph Rainey\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê já conhecia essa história?",
+ "falas": [
+  {
+   "texto": "Um barbeiro abriu caminho no Congresso americano."
+  },
+  {
+   "texto": "E o caminho dele começou longe de qualquer palácio."
+  },
+  {
+   "texto": "O nome dele é Joseph Rainey."
+  },
+  {
+   "texto": "Rainey nasceu em 1832, na Carolina do Sul."
+  },
+  {
+   "texto": "Seguiu os passos do pai e virou barbeiro."
+  },
+  {
+   "texto": "Ofício de família: tesoura e navalha na mão."
+  },
+  {
+   "texto": "Em 1862, a vida virou."
+  },
+  {
+   "texto": "Ele e a família fugiram para as Bermudas."
+  },
+  {
+   "texto": "E lá, Rainey continuou trabalhando como barbeiro."
+  },
+  {
+   "texto": "Depois ele voltou para os Estados Unidos."
+  },
+  {
+   "texto": "E em 1870 foi eleito senador estadual na Carolina do Sul."
+  },
+  {
+   "texto": "Mas não parou por aí."
+  },
+  {
+   "texto": "Foi a primeira pessoa negra na Câmara dos Representantes do país."
+  },
+  {
+   "texto": "A Câmara é como a nossa Câmara dos Deputados."
+  },
+  {
+   "texto": "E ele teve quatro mandatos."
+  },
+  {
+   "texto": "Em 1874, outro marco na história."
+  },
+  {
+   "texto": "Foi o primeiro afro-americano a presidir uma sessão da Câmara."
+  },
+  {
+   "texto": "Da cadeira de barbeiro à cadeira de presidente da sessão."
+  },
+  {
+   "texto": "Rainey começou atendendo cliente na cadeira."
+  },
+  {
+   "texto": "Hoje, quem atende precisa ver o dia e a semana sem se perder."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "A agenda mostra o dia e a semana, com nome, serviço e hora."
+  },
+  {
+   "texto": "O cliente marca sozinho pelo link, só em horário livre."
+  },
+  {
+   "texto": "E no seu celular chega o aviso: novo agendamento."
+  },
+  {
+   "texto": "Terminou o corte? Marca como realizado e a receita entra no financeiro."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Seu dia inteiro num lugar só.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você já conhecia essa história? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "barbeiro",
+  "Bermudas",
+  "senador",
+  "Câmara",
+  "mandatos"
+ ],
+ "ponte": "19",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "1:barbeiro",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "1:Congresso",
+     "boca": "aberta"
+    }
+   ]
+  },
+  {
+   "tipo": "cidade",
+   "de": "2",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Joseph",
+    "Rainey."
+   ],
+   "destaque": [
+    "Rainey."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "4",
+   "marcos": [
+    {
+     "em": "4",
+     "ano": "1832",
+     "texto": "Nasce na Carolina do Sul"
+    },
+    {
+     "em": "5:passos",
+     "ano": "Depois",
+     "texto": "Vira barbeiro como o pai"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "6",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "6:família",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "7",
+   "linhas": [
+    "1862:",
+    "a vida virou."
+   ],
+   "destaque": [
+    "virou."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "cidade",
+   "de": "8",
+   "sentido": "volta"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "9",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "9:barbeiro",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "10",
+   "marcos": [
+    {
+     "em": "10",
+     "ano": "1862",
+     "texto": "Vai para as Bermudas"
+    },
+    {
+     "em": "10:voltou",
+     "ano": "Depois",
+     "texto": "Volta aos Estados Unidos"
+    },
+    {
+     "em": "11:eleito",
+     "ano": "1870",
+     "texto": "Senador estadual"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "12",
+   "linhas": [
+    "Não parou",
+    "por aí."
+   ],
+   "destaque": [
+    "parou"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "13",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "13:primeira",
+     "boca": "aberta",
+     "olhar": "frente",
+     "sacode": true
+    },
+    {
+     "em": "13:país",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "14",
+   "linhas": [
+    "Parecida com a",
+    "Câmara dos Deputados."
+   ],
+   "destaque": [
+    "Deputados."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "Mandatos",
+    "na Câmara."
+   ],
+   "destaque": [
+    "Mandatos"
+   ],
+   "fundo": "escuro",
+   "numero": {
+    "de": 0,
+    "ate": 4,
+    "em": "15"
+   }
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "16",
+   "marcos": [
+    {
+     "em": "16",
+     "ano": "1870",
+     "texto": "Senador estadual"
+    },
+    {
+     "em": "16:outro",
+     "ano": "1874",
+     "texto": "Preside uma sessão"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "17",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "17:primeiro",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "18",
+   "esquerda": {
+    "titulo": "Antes",
+    "itens": [
+     "Barbeiro"
+    ]
+   },
+   "direita": {
+    "titulo": "Depois",
+    "itens": [
+     "Preside sessão"
+    ]
+   },
+   "revela": [
+    "18:barbeiro",
+    "18:cadeira#2"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "juninho",
+   "reacoes": [
+    {
+     "em": "19:cliente",
+     "boca": "sorriso",
+     "olhar": "frente"
+    },
+    {
+     "em": "20:perder",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ],
+   "cliente": "davi"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "22:semana",
+     "texto": "O dia e a semana na tela"
+    },
+    {
+     "em": "22:nome",
+     "texto": "Nome, serviço e hora"
+    },
+    {
+     "em": "23:livre",
+     "texto": "Cliente marca só no horário livre"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "10:12",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:aviso",
+      "tipo": "novo",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "app",
+   "de": "25",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "realizar": {
+     "nome": "Davi Rocha",
+     "em": "25:realizado"
+    }
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}
