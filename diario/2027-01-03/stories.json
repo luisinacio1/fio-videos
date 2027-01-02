@@ -1,0 +1,14 @@
+{
+  "blocos": [
+    {
+      "hora": "9h",
+      "tema": "Sem app",
+      "quadros": [
+        { "tipo": "dor", "titulo": "\"Meu cliente não vai baixar mais um aplicativo.\"", "destaque": "não vai baixar", "personagem": "rafa", "boca": "torta" },
+        { "tipo": "prova", "titulo": "É um link: ele escolhe o serviço e um horário livre.", "destaque": "É um link", "tela": { "nome": "link" } },
+        { "tipo": "beneficios" },
+        { "tipo": "chamada", "titulo": "Mande um link no lugar de pedir pra baixar app.", "destaque": "um link" }
+      ]
+    }
+  ]
+}

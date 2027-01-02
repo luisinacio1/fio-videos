@@ -1,0 +1,453 @@
+{
+ "id": "2027-01-03-08h-sombra-das-cinco-horas",
+ "tipo": "curiosidade",
+ "tema": "sombra-das-cinco-horas",
+ "titulo": "Sombra das cinco horas: o apelido da barba que aparece",
+ "legenda": "A barba tem até apelido com hora. 💈\n\nEm inglês, a barba que começa a aparecer ganhou o nome de \"five o'clock shadow\", a sombra das cinco horas. A expressão foi criada por volta de 1942, na propaganda das lâminas Gem, e lá a barba por fazer era mostrada como algo ruim. Já no fim do século 20, a barba de uns três dias, deixada de propósito, ficou popular com George Michael e Don Johnson.\n\nFontes: verbetes \"Beard\" e \"Designer stubble\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nE a sua sombra, você raspa ou deixa?",
+ "falas": [
+  {
+   "texto": "A barba tem até apelido com hora."
+  },
+  {
+   "texto": "Sabe aquela sombra que aparece no rosto depois do barbear?"
+  },
+  {
+   "texto": "Em inglês, ela ganhou um nome curioso."
+  },
+  {
+   "texto": "Five o'clock shadow. A sombra das cinco horas."
+  },
+  {
+   "texto": "É a barba que começa a aparecer de novo."
+  },
+  {
+   "texto": "Mas de onde saiu esse apelido?"
+  },
+  {
+   "texto": "Não foi de poeta nem de barbeiro. Foi de propaganda."
+  },
+  {
+   "texto": "Por volta de 1942, as lâminas Gem usaram a expressão."
+  },
+  {
+   "texto": "A marca era da American Safety Razor Company."
+  },
+  {
+   "texto": "E a ideia caiu na boca do povo."
+  },
+  {
+   "texto": "Só que o apelido não era nada carinhoso."
+  },
+  {
+   "texto": "Na propaganda, barba por fazer era mostrada como coisa ruim."
+  },
+  {
+   "texto": "O recado era simples: apareceu a sombra, passa a lâmina."
+  },
+  {
+   "texto": "Décadas depois, o jogo virou."
+  },
+  {
+   "texto": "No fim do século 20, a barba por fazer virou estilo."
+  },
+  {
+   "texto": "De propósito, com uns três dias sem raspar."
+  },
+  {
+   "texto": "George Michael e Don Johnson ajudaram esse visual a ficar popular."
+  },
+  {
+   "texto": "De defeito de propaganda a charme: a mesma sombra, outra fama."
+  },
+  {
+   "texto": "A barba volta todo dia. Já o cliente nem sempre lembra de voltar, e a cadeira fica vazia."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Às seis da tarde, chega o aviso: lembretes de amanhã."
+  },
+  {
+   "texto": "A mensagem vem pronta. Você aperta enviar no WhatsApp. Um toque."
+  },
+  {
+   "texto": "Quem já foi avisado fica marcado na lista."
+  },
+  {
+   "texto": "E o dia inteiro fica na agenda: nome, serviço e hora."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. O lembrete pronto, num toque.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "E a sua sombra, você raspa ou deixa? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "sombra",
+  "propaganda",
+  "lâminas",
+  "três",
+  "popular"
+ ],
+ "ponte": "19",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "1:apelido",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2:sombra",
+     "boca": "torta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Em inglês, um",
+    "nome curioso."
+   ],
+   "destaque": [
+    "curioso."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Sombra das",
+    "cinco horas."
+   ],
+   "destaque": [
+    "cinco"
+   ],
+   "fundo": "escuro",
+   "numero": {
+    "de": 0,
+    "ate": 5,
+    "sufixo": " horas",
+    "em": "4:cinco"
+   }
+  },
+  {
+   "tipo": "barbearia",
+   "de": "5",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "5:barba",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "6",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "6:apelido",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "7",
+   "titulo": "De onde veio",
+   "passos": [
+    {
+     "em": "7",
+     "texto": "Não foi de poeta"
+    },
+    {
+     "em": "7:barbeiro",
+     "texto": "Nem de barbeiro"
+    },
+    {
+     "em": "7:propaganda",
+     "texto": "Foi de propaganda"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "8",
+   "marcos": [
+    {
+     "em": "8",
+     "ano": "1942",
+     "texto": "Lâminas Gem usam a expressão"
+    },
+    {
+     "em": "9",
+     "ano": "Gem",
+     "texto": "Marca da American Safety Razor"
+    },
+    {
+     "em": "10",
+     "ano": "Depois",
+     "texto": "Cai na boca do povo"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "11",
+   "linhas": [
+    "Não era um",
+    "elogio."
+   ],
+   "destaque": [
+    "elogio."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "compara",
+   "de": "12",
+   "esquerda": {
+    "titulo": "Propaganda",
+    "itens": [
+     "Barba por fazer",
+     "Algo ruim"
+    ]
+   },
+   "direita": {
+    "titulo": "Recado",
+    "itens": [
+     "Apareceu?",
+     "Passa a lâmina"
+    ]
+   },
+   "revela": [
+    "12:barba",
+    "12:ruim",
+    "13:apareceu",
+    "13:lâmina"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "14",
+   "linhas": [
+    "Aí o jogo",
+    "virou."
+   ],
+   "destaque": [
+    "virou."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "15",
+   "barbeiro": "rafa",
+   "cliente": "juninho",
+   "reacoes": [
+    {
+     "em": "15:estilo",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "16",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "16:três",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "17",
+   "titulo": "Quem popularizou",
+   "passos": [
+    {
+     "em": "17",
+     "texto": "George Michael"
+    },
+    {
+     "em": "17:Johnson",
+     "texto": "Don Johnson"
+    },
+    {
+     "em": "17:popular",
+     "texto": "O visual pegou"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "18",
+   "esquerda": {
+    "titulo": "Antes",
+    "itens": [
+     "Defeito"
+    ]
+   },
+   "direita": {
+    "titulo": "Depois",
+    "itens": [
+     "Charme"
+    ]
+   },
+   "revela": [
+    "18:defeito",
+    "18:charme"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "19:cliente",
+     "boca": "torta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "20",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "22:pronta",
+      "enviar": "22:enviar"
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "20:agenda",
+     "texto": "A agenda do barbeiro no celular"
+    },
+    {
+     "em": "21:aviso",
+     "texto": "Lembretes de amanhã, às 18h"
+    },
+    {
+     "em": "22:pronta",
+     "texto": "Mensagem pronta, você só envia"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "23",
+   "tela": {
+    "nome": "lembretes",
+    "toques": [
+     {
+      "toque": "23:avisado"
+     }
+    ],
+    "todos": "23:marcado"
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "24:nome"
+    }
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

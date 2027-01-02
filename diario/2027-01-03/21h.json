@@ -1,0 +1,451 @@
+{
+ "id": "2027-01-03-21h-pergunte-quanto-tempo-leva",
+ "tipo": "dica",
+ "tema": "pergunte-quanto-tempo-leva",
+ "titulo": "Antes de marcar, saiba quanto tempo o serviço leva",
+ "legenda": "Quanto tempo você vai ficar na cadeira? ✂️\n\nPra copiar:\n• Corte, barba, sobrancelha e química tomam tempos diferentes.\n• Pergunte antes, principalmente se tiver compromisso depois.\n• Serviço extra pedido já na cadeira pode apertar quem vem em seguida.\n• Diga tudo o que quer na hora de marcar.\n\nSalva pra usar no próximo horário.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQual serviço te prende mais na cadeira?",
+ "falas": [
+  {
+   "texto": "Quanto tempo você vai ficar na cadeira?"
+  },
+  {
+   "texto": "Muita gente senta sem fazer ideia."
+  },
+  {
+   "texto": "Aí olha o relógio, olha o celular e começa a correria."
+  },
+  {
+   "texto": "A verdade é que cada serviço tem o seu tempo."
+  },
+  {
+   "texto": "Corte é um. Barba é outro."
+  },
+  {
+   "texto": "Sobrancelha é outro. E química, outro bem diferente."
+  },
+  {
+   "texto": "Então a dica é simples: pergunte antes."
+  },
+  {
+   "texto": "Principalmente se você tiver compromisso depois."
+  },
+  {
+   "texto": "Reunião, trabalho, buscar alguém: avisa o barbeiro."
+  },
+  {
+   "texto": "Segundo cuidado: o famoso já que estou aqui."
+  },
+  {
+   "texto": "Já que estou aqui, faz a barba também?"
+  },
+  {
+   "texto": "Pedir um serviço extra na cadeira pode apertar a fila."
+  },
+  {
+   "texto": "Quem vem em seguida acaba esperando."
+  },
+  {
+   "texto": "E o barbeiro fica entre dizer não e atrasar todo mundo."
+  },
+  {
+   "texto": "O melhor é dizer tudo na hora de marcar."
+  },
+  {
+   "texto": "Corte, barba, sobrancelha: fala logo o pacote completo."
+  },
+  {
+   "texto": "Assim o seu horário já nasce do tamanho certo."
+  },
+  {
+   "texto": "E você sai tranquilo, sem ficar olhando o relógio."
+  },
+  {
+   "texto": "Pro barbeiro, vale o mesmo: com o tempo de cada serviço definido, o horário não vira chute."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "No link, o cliente escolhe o serviço e o dia."
+  },
+  {
+   "texto": "Aparecem só os horários livres para marcar."
+  },
+  {
+   "texto": "Depois ele coloca o nome e confirma, sem criar conta."
+  },
+  {
+   "texto": "E o barbeiro vê na agenda quem vem, com qual serviço."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Cada serviço no seu horário.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Qual serviço te prende mais na cadeira? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "tempo",
+  "sobrancelha",
+  "química",
+  "compromisso",
+  "extra"
+ ],
+ "ponte": "19",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "barbearia",
+   "de": "1",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "1:tempo",
+     "boca": "aberta",
+     "olhar": "lado"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2:ideia",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "3",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "3:relógio",
+     "boca": "torta",
+     "olhar": "cima"
+    },
+    {
+     "em": "3:correria",
+     "boca": "aberta",
+     "olhar": "celular",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "Cada serviço,",
+    "um tempo."
+   ],
+   "destaque": [
+    "tempo."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "passos",
+   "de": "5",
+   "titulo": "Cada um é um",
+   "passos": [
+    {
+     "em": "5",
+     "texto": "Corte",
+     "objeto": "tesoura"
+    },
+    {
+     "em": "5:barba",
+     "texto": "Barba",
+     "objeto": "navalha"
+    },
+    {
+     "em": "6",
+     "texto": "Sobrancelha"
+    },
+    {
+     "em": "6:química",
+     "texto": "Química"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "7",
+   "linhas": [
+    "Pergunte",
+    "antes."
+   ],
+   "destaque": [
+    "antes."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "sala",
+   "de": "8",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "8:compromisso",
+     "boca": "aberta",
+     "olhar": "celular"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "9",
+   "titulo": "Tem compromisso?",
+   "passos": [
+    {
+     "em": "9",
+     "texto": "Reunião"
+    },
+    {
+     "em": "9:trabalho",
+     "texto": "Trabalho"
+    },
+    {
+     "em": "9:buscar",
+     "texto": "Buscar alguém"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "10",
+   "linhas": [
+    "O famoso",
+    "já que estou aqui."
+   ],
+   "destaque": [
+    "aqui."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "11",
+   "barbeiro": "rafa",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "11:barba",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "12",
+   "barbeiro": "rafa",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "12:extra",
+     "boca": "torta",
+     "olhar": "lado",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "13",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "13:esperando",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "compara",
+   "de": "14",
+   "esquerda": {
+    "titulo": "Dizer não",
+    "itens": [
+     "Fica chato"
+    ]
+   },
+   "direita": {
+    "titulo": "Dizer sim",
+    "itens": [
+     "Atrasa a fila"
+    ]
+   },
+   "revela": [
+    "14:não",
+    "14:atrasar"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "15",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "15:marcar",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "16",
+   "titulo": "Fale tudo",
+   "passos": [
+    {
+     "em": "16",
+     "texto": "Corte"
+    },
+    {
+     "em": "16:barba",
+     "texto": "Barba"
+    },
+    {
+     "em": "16:sobrancelha",
+     "texto": "Sobrancelha"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "17",
+   "linhas": [
+    "Horário do",
+    "tamanho certo."
+   ],
+   "destaque": [
+    "certo."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "19:chute",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "20",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "20:15",
+    "toques": {
+     "servico": "21:serviço",
+     "dia": "21:dia",
+     "horario": "22:livres",
+     "nome": "23:nome",
+     "confirmar": "23:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "21:serviço",
+     "texto": "Escolhe o serviço no link"
+    },
+    {
+     "em": "22:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "23:conta",
+     "texto": "Marca sem criar conta"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "24:serviço"
+    }
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

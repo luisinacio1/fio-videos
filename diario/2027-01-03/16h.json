@@ -1,0 +1,443 @@
+{
+ "id": "2027-01-03-16h-barbeiro-do-kaiser",
+ "tipo": "curiosidade",
+ "tema": "barbeiro-do-kaiser",
+ "titulo": "O barbeiro que chegava ao palácio toda manhã",
+ "legenda": "O imperador tinha barbeiro todo santo dia. 💈\n\nFrançois Haby, de família huguenote, tinha um salão em Berlim desde 1880 e em 1890 recebeu o título de cabeleireiro da corte. Segundo o texto, ele aparecia no palácio toda manhã com uma lata de cera para o bigode do imperador. O kit tinha ainda a cinta de bigode \"Es ist erreicht\" (\"está conseguido\"), usada à noite, e a pomada de barba \"Donnerwetter, tadellos!\".\n\nFonte: artigo \"Des Kaisers Bart\" (Berliner Zeitung).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê tem dia fixo no barbeiro?",
+ "falas": [
+  {
+   "texto": "O imperador tinha barbeiro todo santo dia."
+  },
+  {
+   "texto": "E o assunto principal era o bigode."
+  },
+  {
+   "texto": "O nome do profissional: François Haby."
+  },
+  {
+   "texto": "Ele era cabeleireiro, de uma família huguenote."
+  },
+  {
+   "texto": "Desde 1880, tinha um salão em Berlim."
+  },
+  {
+   "texto": "E em 1890 veio a grande honra."
+  },
+  {
+   "texto": "Haby recebeu o título de cabeleireiro da corte."
+  },
+  {
+   "texto": "Segundo a história, ele aparecia no palácio toda manhã."
+  },
+  {
+   "texto": "Levava uma lata de cera para o bigode do imperador."
+  },
+  {
+   "texto": "Toda manhã, o bigode mais importante da casa ganhava forma."
+  },
+  {
+   "texto": "Mas o cuidado não parava de dia."
+  },
+  {
+   "texto": "Tinha uma cinta de bigode para usar à noite."
+  },
+  {
+   "texto": "Ela segurava as pontas no lugar durante o sono."
+  },
+  {
+   "texto": "O nome da cinta? Es ist erreicht."
+  },
+  {
+   "texto": "Em português: está conseguido."
+  },
+  {
+   "texto": "E a pomada de barba do kit tinha nome ainda mais animado."
+  },
+  {
+   "texto": "Donnerwetter, tadellos!"
+  },
+  {
+   "texto": "Bigode de imperador dava trabalho de dia e de noite."
+  },
+  {
+   "texto": "E quem cuidava disso era um cabeleireiro de confiança."
+  },
+  {
+   "texto": "Cliente com hora certa todo dia é raro. Mas todo barbeiro tem os fixos, e a agenda não pode bagunçar."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "Você vê o dia e a semana, direto no celular."
+  },
+  {
+   "texto": "Dá pra bloquear horário, e o que está fechado some do link."
+  },
+  {
+   "texto": "O cliente abre o link e vê só os horários livres."
+  },
+  {
+   "texto": "Quando alguém marca, chega o aviso de novo agendamento."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Seus fixos no lugar certo.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você tem dia fixo no barbeiro? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "imperador",
+  "palácio",
+  "cera",
+  "bigode",
+  "pomada"
+ ],
+ "ponte": "20",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "1",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "1:imperador",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "2:bigode",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "O barbeiro:",
+    "François Haby."
+   ],
+   "destaque": [
+    "Haby."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "4",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "4:cabeleireiro",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "5",
+   "marcos": [
+    {
+     "em": "5",
+     "ano": "1880",
+     "texto": "Salão em Berlim"
+    },
+    {
+     "em": "6",
+     "ano": "1890",
+     "texto": "Vem a grande honra"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "7",
+   "linhas": [
+    "Cabeleireiro",
+    "da corte."
+   ],
+   "destaque": [
+    "corte."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "cidade",
+   "de": "8",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "passos",
+   "de": "9",
+   "titulo": "Toda manhã",
+   "passos": [
+    {
+     "em": "9",
+     "texto": "Uma lata de cera"
+    },
+    {
+     "em": "9:bigode",
+     "texto": "Para o bigode"
+    },
+    {
+     "em": "9:imperador",
+     "texto": "Do imperador"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "10",
+   "barbeiro": "rafa",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "10:bigode",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "11",
+   "personagem": "carlos",
+   "reacoes": [
+    {
+     "em": "11:dia",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "12",
+   "titulo": "À noite",
+   "passos": [
+    {
+     "em": "12",
+     "texto": "Uma cinta de bigode"
+    },
+    {
+     "em": "13:pontas",
+     "texto": "Segura as pontas"
+    },
+    {
+     "em": "13:sono",
+     "texto": "Durante o sono"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "14",
+   "linhas": [
+    "Es ist",
+    "erreicht."
+   ],
+   "destaque": [
+    "erreicht."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "Está",
+    "conseguido."
+   ],
+   "destaque": [
+    "conseguido."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "sala",
+   "de": "16",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "16:animado",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "17",
+   "linhas": [
+    "Donnerwetter,",
+    "tadellos!"
+   ],
+   "destaque": [
+    "tadellos!"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "compara",
+   "de": "18",
+   "esquerda": {
+    "titulo": "De dia",
+    "itens": [
+     "Cera"
+    ]
+   },
+   "direita": {
+    "titulo": "De noite",
+    "itens": [
+     "Cinta"
+    ]
+   },
+   "revela": [
+    "18:dia",
+    "18:noite"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "20",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "20:fixos",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ]
+   },
+   "frases": [
+    {
+     "em": "21:existe",
+     "texto": "A agenda do barbeiro no celular"
+    },
+    {
+     "em": "22:semana",
+     "texto": "O dia e a semana no celular"
+    },
+    {
+     "em": "23:bloquear",
+     "texto": "Horário bloqueado some do link"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "José Prado",
+    "hora": "08:30",
+    "toques": {
+     "servico": "24:abre",
+     "dia": "24:link",
+     "horario": "24:livres"
+    }
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "app",
+   "de": "25",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "08:31",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "25:aviso",
+      "tipo": "novo",
+      "nome": "José Prado",
+      "servico": "Barba",
+      "quando": "ter 03/11 às 11:00"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

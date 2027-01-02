@@ -1,0 +1,444 @@
+{
+ "id": "2027-01-03-18h-arkwright-barbeiro-da-fabrica",
+ "tipo": "atracao-2d",
+ "tema": "arkwright-barbeiro-da-fabrica",
+ "titulo": "Richard Arkwright: de barbeiro a dono de fábrica",
+ "legenda": "Um barbeiro ajudou a criar a fábrica moderna. 💈\n\nO inglês Richard Arkwright foi aprendiz de barbeiro e começou a vida como barbeiro e peruqueiro, com loja em Bolton no começo dos anos 1760. Ali inventou uma tinta à prova d'água para perucas, e o dinheiro pagou depois as suas máquinas de algodão. Em 1771, ele e os sócios construíram em Cromford a primeira fábrica de fiação movida a água do mundo, com 200 empregados.\n\nFonte: verbete \"Richard Arkwright\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nQue invenção o seu barbeiro faria?",
+ "falas": [
+  {
+   "texto": "Um barbeiro ajudou a criar a fábrica moderna."
+  },
+  {
+   "texto": "Parece história inventada, mas aconteceu na Inglaterra."
+  },
+  {
+   "texto": "O nome dele era Richard Arkwright."
+  },
+  {
+   "texto": "Na juventude, foi aprendiz de barbeiro."
+  },
+  {
+   "texto": "Depois, trabalhou como barbeiro e peruqueiro."
+  },
+  {
+   "texto": "No começo dos anos 1760, tinha loja em Bolton."
+  },
+  {
+   "texto": "Naquela época, peruca era coisa séria."
+  },
+  {
+   "texto": "E foi ali que ele inventou uma tinta."
+  },
+  {
+   "texto": "Uma tinta à prova d'água, feita para perucas."
+  },
+  {
+   "texto": "O dinheiro dessa tinta não ficou parado."
+  },
+  {
+   "texto": "Mais tarde, pagou as máquinas de algodão dele."
+  },
+  {
+   "texto": "Arkwright é visto como o principal nome de uma invenção."
+  },
+  {
+   "texto": "A máquina de fiar movida a água."
+  },
+  {
+   "texto": "Em 1771, ele e os sócios deram um passo gigante."
+  },
+  {
+   "texto": "Construíram uma fábrica na cidade de Cromford."
+  },
+  {
+   "texto": "Foi a primeira do mundo a fiar com força da água."
+  },
+  {
+   "texto": "E já começou com duzentos empregados."
+  },
+  {
+   "texto": "Da tesoura e da peruca para a fábrica de fiação."
+  },
+  {
+   "texto": "Arkwright organizou a fábrica em volta da máquina. Já o barbeiro organiza o dia inteiro em volta da agenda."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O dia e a semana aparecem no seu celular."
+  },
+  {
+   "texto": "O cliente marca pelo link, só nos horários livres."
+  },
+  {
+   "texto": "Marcou como realizado, a receita entra no financeiro."
+  },
+  {
+   "texto": "Na véspera, a lista de quem lembrar chega às seis da tarde."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. Seu dia organizado no celular.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Que invenção o seu barbeiro faria? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "barbeiro",
+  "perucas",
+  "algodão",
+  "água",
+  "Cromford"
+ ],
+ "ponte": "19",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "1",
+   "barbeiro": "juninho",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "1:fábrica",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "cidade",
+   "de": "2",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "texto",
+   "de": "3",
+   "linhas": [
+    "Richard",
+    "Arkwright."
+   ],
+   "destaque": [
+    "Arkwright."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "4",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "4:aprendiz",
+     "boca": "sorriso"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "5",
+   "titulo": "O começo",
+   "passos": [
+    {
+     "em": "5",
+     "texto": "Barbeiro",
+     "objeto": "tesoura"
+    },
+    {
+     "em": "5:peruqueiro",
+     "texto": "E peruqueiro"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "6",
+   "marcos": [
+    {
+     "em": "6",
+     "ano": "1760",
+     "texto": "Começo da década"
+    },
+    {
+     "em": "6:loja",
+     "ano": "Bolton",
+     "texto": "A loja dele"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "7",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "7:séria",
+     "boca": "aberta",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "8",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "ano": "1760",
+   "reacoes": [
+    {
+     "em": "8:inventou",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "9",
+   "linhas": [
+    "Tinta à prova",
+    "d'água."
+   ],
+   "destaque": [
+    "prova"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "10",
+   "barbeiro": "rafa",
+   "reacoes": [
+    {
+     "em": "10:dinheiro",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "11",
+   "linhas": [
+    "Da tinta para",
+    "o algodão."
+   ],
+   "destaque": [
+    "algodão."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "texto",
+   "de": "12",
+   "linhas": [
+    "O principal",
+    "nome."
+   ],
+   "destaque": [
+    "principal"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "passos",
+   "de": "13",
+   "titulo": "A invenção",
+   "passos": [
+    {
+     "em": "13",
+     "texto": "Máquina de fiar"
+    },
+    {
+     "em": "13:água",
+     "texto": "Movida a água"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "14",
+   "marcos": [
+    {
+     "em": "14",
+     "ano": "1771",
+     "texto": "Arkwright e os sócios"
+    },
+    {
+     "em": "15",
+     "ano": "Cromford",
+     "texto": "Surge a fábrica"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "16",
+   "linhas": [
+    "A primeira",
+    "do mundo."
+   ],
+   "destaque": [
+    "primeira"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "texto",
+   "de": "17",
+   "linhas": [
+    "Empregados",
+    "na fábrica."
+   ],
+   "destaque": [
+    "fábrica."
+   ],
+   "fundo": "escuro",
+   "numero": {
+    "de": 0,
+    "ate": 200,
+    "em": "17:duzentos"
+   }
+  },
+  {
+   "tipo": "compara",
+   "de": "18",
+   "esquerda": {
+    "titulo": "Antes",
+    "itens": [
+     "Tesoura",
+     "Peruca"
+    ]
+   },
+   "direita": {
+    "titulo": "Depois",
+    "itens": [
+     "Fábrica"
+    ]
+   },
+   "revela": [
+    "18:tesoura",
+    "18:peruca",
+    "18:fábrica"
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "19:agenda",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "20",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "realizar": {
+     "nome": "Davi Rocha",
+     "em": "23:realizado"
+    }
+   },
+   "frases": [
+    {
+     "em": "21:semana",
+     "texto": "O dia e a semana no celular"
+    },
+    {
+     "em": "22:link",
+     "texto": "O cliente marca pelo link"
+    },
+    {
+     "em": "23:receita",
+     "texto": "A receita entra no financeiro"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "18:00",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "24:lista",
+      "tipo": "lembretes",
+      "quantidade": 3
+     }
+    ]
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

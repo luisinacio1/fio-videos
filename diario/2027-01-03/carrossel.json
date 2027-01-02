@@ -1,0 +1,15 @@
+{
+  "id": "2027-01-03-carrossel-avaliacao-responder-com-calma",
+  "tema": "avaliacao-responder-com-calma",
+  "rotulo": "Reputação",
+  "legenda": "Avaliação ruim chegou? Respira antes de responder.\n\nO Google recomenda responder às avaliações e compartilhar a sua perspectiva: seja gentil e profissional, peça desculpas se necessário, assine com o seu nome e não demore. A resposta é pública, e quem lê é o próximo cliente. Fonte: Ajuda do Perfil da Empresa no Google.\n\nLink na bio pra testar 7 dias grátis.\n\nVocê já respondeu uma avaliação ruim? Como foi?",
+  "slides": [
+    { "tipo": "capa", "titulo": "Avaliação ruim: responda assim", "curiosidade": "Quem lê é o próximo cliente.", "ilustracao": { "personagem": "rafa" } },
+    { "tipo": "texto", "titulo": "Não deixe sem resposta", "paragrafos": ["O Google recomenda responder às avaliações e contar o seu lado.", "As respostas são públicas e ajudam a criar bons relacionamentos com os clientes."], "puxada": "E na sua barbearia?", "fonte": "Ajuda do Perfil da Empresa no Google" },
+    { "tipo": "texto", "titulo": "Você não responde só pra quem reclamou", "paragrafos": ["O próximo cliente lê a sua resposta.", "Ver o dono educado pesa mais do que a reclamação."], "puxada": "O que escrever, então?" },
+    { "tipo": "lista", "titulo": "Antes de publicar a resposta", "itens": [ { "termo": "Calma", "texto": "Responda sem pressa de brigar, mas sem demorar" }, { "termo": "Desculpas", "texto": "Peça se o erro foi seu" }, { "termo": "Seu nome", "texto": "Assine a resposta" }, { "termo": "Convite", "texto": "Chame o cliente pra voltar" } ], "puxada": "Salve pra lembrar." },
+    { "tipo": "texto", "titulo": "Um exemplo de resposta", "paragrafos": ["\"Oi, aqui é o Rafa. Desculpa pela espera.", "Obrigado por avisar. Quero te receber de novo e fazer direito.\""], "puxada": "E quem lê isso e quer marcar?" },
+    { "tipo": "tela", "tela": { "nome": "horarios" }, "frase": "No link do Fio, o cliente vê só os horários livres e marca." },
+    { "tipo": "fecho", "frase": "Responda com calma. E deixe fácil marcar, com o link do Fio." }
+  ]
+}

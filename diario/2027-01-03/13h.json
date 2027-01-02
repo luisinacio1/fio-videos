@@ -1,0 +1,453 @@
+{
+ "id": "2027-01-03-13h-retoque",
+ "tipo": "conceito",
+ "tema": "retoque",
+ "titulo": "O que é retoque no corte",
+ "legenda": "Retoque: a passada rápida que salva o corte. ✂️\n\nRetoque é uma passada rápida só para refazer o acabamento, sem cortar o cabelo inteiro de novo. Costuma ser no pezinho, no contorno ou na barba. É um serviço curto, que cabe num buraco pequeno da agenda, mas também precisa de horário marcado.\n\nSalva pra pedir do jeito certo.\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nVocê faz retoque entre um corte e outro?",
+ "falas": [
+  {
+   "texto": "Retoque: a passada rápida que salva o corte."
+  },
+  {
+   "texto": "O cabelo cresceu um pouco e perdeu o desenho."
+  },
+  {
+   "texto": "Mas você ainda não quer cortar tudo."
+  },
+  {
+   "texto": "Pra isso existe um nome: retoque."
+  },
+  {
+   "texto": "É uma passada rápida, só pra refazer o acabamento."
+  },
+  {
+   "texto": "Não corta o cabelo inteiro de novo."
+  },
+  {
+   "texto": "O topo, o comprimento, tudo isso fica como está."
+  },
+  {
+   "texto": "O que muda são as bordas, que voltam a ficar limpas."
+  },
+  {
+   "texto": "E onde o retoque costuma acontecer?"
+  },
+  {
+   "texto": "No pezinho, que é aquele acabamento lá na nuca."
+  },
+  {
+   "texto": "No contorno, a linha que desenha o corte."
+  },
+  {
+   "texto": "Ou na barba, pra ela voltar pro desenho."
+  },
+  {
+   "texto": "Por ser um serviço curto, ele cabe em pouco espaço."
+  },
+  {
+   "texto": "Sabe aquele buraco pequeno na agenda? Dá pra encaixar."
+  },
+  {
+   "texto": "Mas atenção: curto não quer dizer sem hora."
+  },
+  {
+   "texto": "Retoque também precisa de horário marcado."
+  },
+  {
+   "texto": "Chegar sem avisar aperta quem já estava marcado."
+  },
+  {
+   "texto": "Então, quando pedir, diga: é só o retoque."
+  },
+  {
+   "texto": "Só que o retoque muita gente pede de última hora, com o celular apitando no meio de outro corte."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente marca pelo link, só nos horários livres."
+  },
+  {
+   "texto": "No celular do barbeiro chega o aviso: novo agendamento."
+  },
+  {
+   "texto": "Ele nem precisa parar o corte pra responder."
+  },
+  {
+   "texto": "E o buraco preenchido já aparece na agenda do dia."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. O retoque marcado, sem parar o corte.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Você faz retoque entre um corte e outro? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "retoque",
+  "acabamento",
+  "pezinho",
+  "contorno",
+  "curto"
+ ],
+ "ponte": "19",
+ "fio": "20",
+ "cenas": [
+  {
+   "tipo": "corte",
+   "de": "1",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "1",
+     "estilo": "degrade-medio",
+     "rotulo": "Retoque"
+    },
+    {
+     "em": "1:salva",
+     "estilo": "pezinho",
+     "rotulo": "Passada rápida"
+    }
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "2",
+   "personagem": "matheus",
+   "reacoes": [
+    {
+     "em": "2:desenho",
+     "boca": "torta",
+     "olhar": "cima"
+    }
+   ],
+   "cabeloBagunca": "2:cresceu"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "3",
+   "barbeiro": "juninho",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "3:tudo",
+     "boca": "aberta",
+     "olhar": "lado",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "4",
+   "linhas": [
+    "O nome disso:",
+    "retoque."
+   ],
+   "destaque": [
+    "retoque."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "corte",
+   "de": "5",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "5",
+     "estilo": "degrade-medio",
+     "rotulo": "Passada rápida"
+    },
+    {
+     "em": "5:acabamento",
+     "estilo": "pezinho",
+     "rotulo": "Só o acabamento"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "6",
+   "linhas": [
+    "Sem cortar",
+    "tudo de novo."
+   ],
+   "destaque": [
+    "Sem"
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "compara",
+   "de": "7",
+   "esquerda": {
+    "titulo": "Fica",
+    "itens": [
+     "O topo",
+     "O comprimento"
+    ]
+   },
+   "direita": {
+    "titulo": "Muda",
+    "itens": [
+     "As bordas",
+     "Mais limpas"
+    ]
+   },
+   "revela": [
+    "7:topo",
+    "7:comprimento",
+    "8:bordas",
+    "8:limpas"
+   ]
+  },
+  {
+   "tipo": "sala",
+   "de": "9",
+   "personagem": "davi",
+   "reacoes": [
+    {
+     "em": "9:onde",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "10",
+   "titulo": "Onde se faz",
+   "passos": [
+    {
+     "em": "10",
+     "texto": "No pezinho"
+    },
+    {
+     "em": "11",
+     "texto": "No contorno"
+    },
+    {
+     "em": "12",
+     "texto": "Na barba",
+     "objeto": "navalha"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "13",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "reacoes": [
+    {
+     "em": "13:curto",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "14",
+   "linhas": [
+    "Cabe num",
+    "buraco pequeno."
+   ],
+   "destaque": [
+    "pequeno."
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "texto",
+   "de": "15",
+   "linhas": [
+    "Curto não é",
+    "sem hora."
+   ],
+   "destaque": [
+    "hora."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "16",
+   "barbeiro": "rafa",
+   "cliente": "juninho",
+   "reacoes": [
+    {
+     "em": "16:marcado",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "17",
+   "barbeiro": "juninho",
+   "cliente": "carlos",
+   "reacoes": [
+    {
+     "em": "17:aperta",
+     "boca": "torta",
+     "olhar": "lado",
+     "sacode": true
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "18",
+   "linhas": [
+    "Diga: é só",
+    "o retoque."
+   ],
+   "destaque": [
+    "retoque."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbearia",
+   "de": "19",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "19:última",
+     "boca": "torta"
+    }
+   ],
+   "mensagens": [
+    {
+     "em": "19:retoque",
+     "de": "Lucas",
+     "texto": "Dá pra um retoque agora?"
+    }
+   ],
+   "olhaCelular": "19:pede"
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "20",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Davi Rocha",
+    "hora": "16:20",
+    "toques": {
+     "servico": "21:marca",
+     "dia": "21:link",
+     "horario": "21:livres",
+     "confirmar": "21:fim"
+    }
+   },
+   "frases": [
+    {
+     "em": "20:existe",
+     "texto": "A agenda do barbeiro no celular"
+    },
+    {
+     "em": "20:agenda",
+     "texto": "O cliente marca pelo link"
+    },
+    {
+     "em": "21:link",
+     "texto": "Só os horários livres aparecem"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "22",
+   "tela": {
+    "nome": "bloqueio",
+    "hora": "16:21",
+    "data": "segunda-feira, 2 de novembro",
+    "avisos": [
+     {
+      "em": "22:aviso",
+      "tipo": "novo",
+      "nome": "Davi Rocha",
+      "servico": "Barba",
+      "quando": "seg 02/11 às 17:00"
+     }
+    ]
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "app",
+   "de": "24",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Davi Rocha",
+     "em": "24:aparece"
+    }
+   }
+  },
+  {
+   "tipo": "sala",
+   "de": "25",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "26:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "27"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "25:manda",
+   "ate": "26:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "26:monta",
+   "ate": "26:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}

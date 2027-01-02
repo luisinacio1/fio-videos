@@ -1,0 +1,452 @@
+{
+ "id": "2027-01-03-11h-pierre-toussaint-o-cabeleireiro-generoso",
+ "tipo": "atracao-2d",
+ "tema": "pierre-toussaint-o-cabeleireiro-generoso",
+ "titulo": "Pierre Toussaint: o cabeleireiro que ajudava órfãos",
+ "legenda": "Ele nasceu escravizado e virou benfeitor. 💈\n\nPierre Toussaint nasceu em 1766, na colônia francesa onde hoje é o Haiti, e foi levado para Nova York em 1787. Lá aprendeu o ofício de cabeleireiro e fez sucesso entre famílias ricas. Libertado em 1807, usou o que ganhava em obras de caridade, como ajuda a órfãos. Em 1996 a Igreja Católica o declarou venerável, e ele é o único leigo enterrado na cripta da Catedral de São Patrício.\n\nFonte: verbete \"Pierre Toussaint\" (Wikipédia em inglês).\n\nÉ barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro.\n\nEm qual barbeiro você confia?",
+ "falas": [
+  {
+   "texto": "Ele nasceu escravizado e virou benfeitor."
+  },
+  {
+   "texto": "E o ofício dele era cuidar de cabelo."
+  },
+  {
+   "texto": "Bora conhecer essa história."
+  },
+  {
+   "texto": "Pierre Toussaint nasceu em 1766."
+  },
+  {
+   "texto": "Foi numa colônia francesa, onde hoje é o Haiti."
+  },
+  {
+   "texto": "Ele veio ao mundo escravizado, sem ser dono da própria vida."
+  },
+  {
+   "texto": "Em 1787, foi levado para Nova York."
+  },
+  {
+   "texto": "Lá, aprendeu o ofício de cabeleireiro."
+  },
+  {
+   "texto": "E aprendeu tão bem que fez sucesso."
+  },
+  {
+   "texto": "As famílias ricas da cidade passaram a procurar por ele."
+  },
+  {
+   "texto": "Em 1807, veio a virada: ele foi libertado."
+  },
+  {
+   "texto": "E o que fez com o que ganhava no trabalho?"
+  },
+  {
+   "texto": "Usou em obras de caridade, como ajuda a órfãos."
+  },
+  {
+   "texto": "A tesoura sustentava o ofício, e o ofício ajudava gente."
+  },
+  {
+   "texto": "Em 1996, a Igreja Católica o declarou venerável."
+  },
+  {
+   "texto": "É um título de reconhecimento pela vida que ele levou."
+  },
+  {
+   "texto": "Ele está enterrado na cripta da Catedral de São Patrício."
+  },
+  {
+   "texto": "É o único leigo enterrado ali."
+  },
+  {
+   "texto": "De escravizado a lembrado por uma vida de generosidade."
+  },
+  {
+   "texto": "Toussaint era procurado porque confiavam nele. Barbeiro de confiança também é procurado, e o cliente quer achar horário."
+  },
+  {
+   "texto": "Pra isso existe o Fio, a agenda do barbeiro."
+  },
+  {
+   "texto": "O cliente abre o link e escolhe o serviço e o dia."
+  },
+  {
+   "texto": "Vê só os horários livres, coloca o nome e confirma."
+  },
+  {
+   "texto": "Ele não precisa baixar aplicativo nem criar conta."
+  },
+  {
+   "texto": "E o barbeiro vê o dia inteiro na agenda, num lugar só."
+  },
+  {
+   "texto": "Ainda anota tudo no caderno? Manda sua lista pra gente no direct."
+  },
+  {
+   "texto": "A gente monta a sua agenda pra você. Sem custo."
+  },
+  {
+   "texto": "Fio. O cliente volta pelo link.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "É barbeiro? Link na bio. Não é? Manda esse vídeo pro seu barbeiro."
+  },
+  {
+   "texto": "Em qual barbeiro você confia? Conta aqui."
+  }
+ ],
+ "chaves": [
+  "escravizado",
+  "cabeleireiro",
+  "libertado",
+  "órfãos",
+  "venerável"
+ ],
+ "ponte": "20",
+ "fio": "21",
+ "cenas": [
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "1",
+   "barbeiro": "juninho",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "1:benfeitor",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "corte",
+   "de": "2",
+   "personagem": "davi",
+   "estilos": [
+    {
+     "em": "2",
+     "estilo": "social",
+     "rotulo": "O ofício dele"
+    },
+    {
+     "em": "2:cabelo",
+     "estilo": "topete",
+     "rotulo": "Cuidar de cabelo"
+    }
+   ]
+  },
+  {
+   "tipo": "cidade",
+   "de": "3",
+   "sentido": "ida"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "4",
+   "marcos": [
+    {
+     "em": "4",
+     "ano": "1766",
+     "texto": "Nasce Pierre Toussaint"
+    },
+    {
+     "em": "5:onde",
+     "ano": "Haiti",
+     "texto": "Então colônia francesa"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "6",
+   "linhas": [
+    "Nasceu",
+    "escravizado."
+   ],
+   "destaque": [
+    "escravizado."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "7",
+   "marcos": [
+    {
+     "em": "7",
+     "ano": "1787",
+     "texto": "Levado para Nova York"
+    },
+    {
+     "em": "8",
+     "ano": "Ofício",
+     "texto": "Vira cabeleireiro"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "9",
+   "barbeiro": "juninho",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "9:sucesso",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "10",
+   "titulo": "O sucesso",
+   "passos": [
+    {
+     "em": "10",
+     "texto": "Famílias ricas"
+    },
+    {
+     "em": "10:cidade",
+     "texto": "Da cidade toda"
+    },
+    {
+     "em": "10:procurar",
+     "texto": "Procuravam por ele",
+     "objeto": "tesoura"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "11",
+   "linhas": [
+    "1807:",
+    "libertado."
+   ],
+   "destaque": [
+    "libertado."
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "sala",
+   "de": "12",
+   "personagem": "ze",
+   "reacoes": [
+    {
+     "em": "12:ganhava",
+     "boca": "aberta",
+     "olhar": "cima"
+    }
+   ]
+  },
+  {
+   "tipo": "passos",
+   "de": "13",
+   "titulo": "A caridade",
+   "passos": [
+    {
+     "em": "13",
+     "texto": "Usou o que ganhava"
+    },
+    {
+     "em": "13:caridade",
+     "texto": "Obras de caridade"
+    },
+    {
+     "em": "13:órfãos",
+     "texto": "Ajuda a órfãos"
+    }
+   ]
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "14",
+   "barbeiro": "rafa",
+   "cliente": "davi",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "14:ajudava",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "linhaDoTempo",
+   "de": "15",
+   "marcos": [
+    {
+     "em": "15",
+     "ano": "1807",
+     "texto": "Libertado"
+    },
+    {
+     "em": "15:Igreja",
+     "ano": "1996",
+     "texto": "Declarado venerável"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": "16",
+   "linhas": [
+    "Reconhecimento",
+    "pela vida."
+   ],
+   "destaque": [
+    "vida"
+   ],
+   "fundo": "claro"
+  },
+  {
+   "tipo": "texto",
+   "de": "17",
+   "linhas": [
+    "Catedral de",
+    "São Patrício."
+   ],
+   "destaque": [
+    "Patrício."
+   ],
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "texto",
+   "de": "18",
+   "linhas": [
+    "O único leigo",
+    "enterrado ali."
+   ],
+   "destaque": [
+    "único"
+   ],
+   "fundo": "acento"
+  },
+  {
+   "tipo": "barbeariaAntiga",
+   "de": "19",
+   "barbeiro": "juninho",
+   "cliente": "ze",
+   "ano": "sempre",
+   "reacoes": [
+    {
+     "em": "19:generosidade",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "barbearia",
+   "de": "20",
+   "barbeiro": "rafa",
+   "cliente": "matheus",
+   "reacoes": [
+    {
+     "em": "20:confiavam",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "apresentaFio",
+   "de": "21",
+   "tela": {
+    "nome": "agendamento",
+    "cliente": "Matheus Lima",
+    "hora": "11:05",
+    "toques": {
+     "servico": "22:serviço",
+     "dia": "22:dia",
+     "horario": "23:livres",
+     "nome": "23:nome",
+     "confirmar": "23:confirma"
+    }
+   },
+   "frases": [
+    {
+     "em": "22:link",
+     "texto": "O cliente marca pelo link"
+    },
+    {
+     "em": "23:livres",
+     "texto": "Só os horários livres aparecem"
+    },
+    {
+     "em": "24:aplicativo",
+     "texto": "Sem aplicativo e sem conta"
+    }
+   ]
+  },
+  {
+   "tipo": "app",
+   "de": "25",
+   "tela": {
+    "nome": "agenda",
+    "clientes": [
+     {
+      "hora": "09:00",
+      "nome": "Davi Rocha",
+      "servico": "Corte masculino"
+     },
+     {
+      "hora": "10:00",
+      "nome": "Matheus Lima",
+      "servico": "Corte + barba"
+     },
+     {
+      "hora": "11:00",
+      "nome": "José Prado",
+      "servico": "Barba"
+     }
+    ],
+    "destaque": {
+     "nome": "Matheus Lima",
+     "em": "25:agenda"
+    }
+   },
+   "entrada": "subir"
+  },
+  {
+   "tipo": "sala",
+   "de": "26",
+   "personagem": "rafa",
+   "reacoes": [
+    {
+     "em": "27:monta",
+     "boca": "sorriso",
+     "olhar": "frente"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "de": "28"
+  }
+ ],
+ "extras": [
+  {
+   "tipo": "zap",
+   "em": "26:manda",
+   "ate": "27:fim",
+   "de": "Você",
+   "texto": "@agendafio, segue minha lista de clientes e serviços."
+  },
+  {
+   "tipo": "zap",
+   "em": "27:monta",
+   "ate": "27:fim",
+   "de": "@agendafio",
+   "texto": "Recebido! Em até 2 dias sua agenda fica pronta."
+  }
+ ]
+}
